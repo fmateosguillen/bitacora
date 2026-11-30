@@ -50,7 +50,7 @@ class _BitacoraScreenState extends State<BitacoraScreen> {
         : <Hecho>[];
 
     return ListView(
-      padding: const EdgeInsets.all(16),
+      padding: margenLista(context),
       children: [
         Text('Bitácora', style: tt.headlineMedium),
         const SizedBox(height: 4),
@@ -247,7 +247,7 @@ class _HojaFiltrosState extends State<_HojaFiltros> {
           Expanded(
             child: ListView(
               controller: scroll,
-              padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+              padding: margenLista(context, 16, 0, 16),
               children: [
                 const TituloSeccion('Tipo'),
                 Wrap(

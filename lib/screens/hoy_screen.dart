@@ -21,7 +21,7 @@ class HoyScreen extends StatelessWidget {
     return RefreshIndicator(
       onRefresh: st.actualizar,
       child: ListView(
-        padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
+        padding: margenLista(context),
         children: [
           Text(
             'ENTRADA Nº ${e.numero}',

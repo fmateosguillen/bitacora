@@ -38,7 +38,7 @@ class _PartidosScreenState extends State<PartidosScreen> {
     return Scaffold(
       appBar: AppBar(title: const Text('Partidos')),
       body: ListView(
-        padding: const EdgeInsets.fromLTRB(16, 4, 16, 32),
+        padding: margenLista(context, 16, 4, 16),
         children: [
           Text(
             'Las ${todos.length} candidaturas que se presentaron a las elecciones '
@@ -158,7 +158,7 @@ class PartidoScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: Text(p.nombre)),
       body: ListView(
-        padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
+        padding: margenLista(context, 20, 8, 20),
         children: [
           Row(
             children: [

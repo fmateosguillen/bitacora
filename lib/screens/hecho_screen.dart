@@ -15,7 +15,7 @@ class HechoScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: Text(nombresTipo[hecho.tipo] ?? 'Hecho')),
       body: ListView(
-        padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
+        padding: margenLista(context, 20, 8, 20),
         children: [
           Row(
             children: [

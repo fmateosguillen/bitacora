@@ -19,7 +19,7 @@ class GobiernoScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: const Text('Gobierno')),
       body: ListView(
-        padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
+        padding: margenLista(context, 20, 8, 20),
         children: [
           Text(g.titulo, style: tt.headlineSmall),
           Text(g.presidente, style: tt.titleMedium?.copyWith(color: t.suave)),

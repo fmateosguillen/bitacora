@@ -302,3 +302,27 @@ class EtiquetasTema extends StatelessWidget {
     );
   }
 }
+
+/// Dirección del código de la app.
+const repoUrl = 'https://github.com/fmateosguillen/bitacora';
+
+/// Número de compilación que pone GitHub Actions (o «local»).
+const numeroCompilacion = String.fromEnvironment(
+  'BUILD',
+  defaultValue: 'local',
+);
+const versionApp = '0.1.0-$numeroCompilacion';
+
+/// Relleno de las listas: deja aire al final para que lo último no quede
+/// pegado al borde, contando también la barra de gestos del sistema.
+EdgeInsets margenLista(
+  BuildContext context, [
+  double izq = 16,
+  double arriba = 16,
+  double der = 16,
+]) => EdgeInsets.fromLTRB(
+  izq,
+  arriba,
+  der,
+  72 + MediaQuery.paddingOf(context).bottom,
+);
