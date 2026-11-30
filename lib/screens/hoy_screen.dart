@@ -104,9 +104,7 @@ class HoyScreen extends StatelessWidget {
                   const SizedBox(width: 6),
                   Expanded(
                     child: Text(
-                      zonas.isEmpty
-                          ? 'Viendo: todo'
-                          : 'Viendo: ${[if (zonas.contains(todoElPais)) 'todo el país', ...zonas.where((z) => z != todoElPais).map(nombreTerritorio)].join(', ')}',
+                      'Viendo: ${st.resumenZona}',
                       style: TextStyle(color: t.suave, fontSize: 14),
                     ),
                   ),
