@@ -66,3 +66,30 @@ jobs:
             APK para instalar en Android. Descárgalo desde el móvil y ábrelo.
           files: Bitacora-*.apk
           make_latest: true
+
+      # Paquete para Google Play (.aab), firmado con la clave de subida. Solo se
+      # hace si existen los secretos UPLOAD_KEYSTORE_BASE64 y
+      # UPLOAD_KEYSTORE_PASSWORD. Queda en «Artifacts» de esta ejecución, no en
+      # Releases. Google firma la app final con su propia clave (Play App Signing).
+      - name: Paquete para Google Play
+        env:
+          UPLOAD_KEYSTORE_BASE64: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
+          UPLOAD_KEYSTORE_PASSWORD: ${{ secrets.UPLOAD_KEYSTORE_PASSWORD }}
+        run: |
+          if [ -z "$UPLOAD_KEYSTORE_BASE64" ]; then
+            echo "Sin clave de subida: no se hace el .aab"
+            exit 0
+          fi
+          echo "$UPLOAD_KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/subida.jks"
+          BITACORA_KEYSTORE="$RUNNER_TEMP/subida.jks" \
+          BITACORA_KEYSTORE_PASSWORD="$UPLOAD_KEYSTORE_PASSWORD" \
+            flutter build appbundle --release --build-number=${{ github.run_number }} --dart-define=BUILD=${{ github.run_number }} --dart-define=PLAY=true
+          cp build/app/outputs/bundle/release/app-release.aab "Bitacora-$VERSION-${{ github.run_number }}.aab"
+          rm "$RUNNER_TEMP/subida.jks"
+
+      - name: Guardar el .aab
+        uses: actions/upload-artifact@v4
+        with:
+          name: bitacora-google-play
+          path: Bitacora-*.aab
+          if-no-files-found: ignore

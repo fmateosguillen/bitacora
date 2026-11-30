@@ -30,6 +30,43 @@ class HoyScreen extends StatelessWidget {
       child: ListView(
         padding: margenLista(context),
         children: [
+          if (st.versionNueva != null) ...[
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(16, 12, 8, 4),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      'Hay una versión nueva de la app',
+                      style: tt.titleMedium,
+                    ),
+                    const SizedBox(height: 4),
+                    const Text(
+                      'Descárgala e instálala encima de esta: no pierdes '
+                      'nada de lo que tienes.',
+                    ),
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.end,
+                      children: [
+                        TextButton(
+                          onPressed: st.descartarVersion,
+                          child: const Text('Ahora no'),
+                        ),
+                        FilledButton.icon(
+                          icon: const Icon(Icons.download),
+                          label: const Text('Descargar'),
+                          onPressed: () =>
+                              abrirEnlace(context, st.versionNueva!.url),
+                        ),
+                      ],
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            const SizedBox(height: 12),
+          ],
           Text(
             'ENTRADA Nº ${e.numero}',
             style: TextStyle(

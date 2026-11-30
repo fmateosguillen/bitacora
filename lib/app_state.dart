@@ -4,6 +4,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'data_repo.dart';
 import 'models.dart';
 import 'territorios.dart';
+import 'version_nueva.dart';
 
 /// Tipos de aviso que puede elegir la persona.
 const tiposAviso = <String, String>{
@@ -24,6 +25,9 @@ class AppState extends ChangeNotifier {
 
   /// Modo daltonismo: colores que se distinguen y separaciones en las barras.
   bool daltonismo = false;
+
+  /// APK más nueva en GitHub (null si no hay o si se ha descartado el aviso).
+  VersionNueva? versionNueva;
   DateTime? ultimaActualizacion;
 
   bool bienvenidaVista = false;
@@ -47,6 +51,7 @@ class AppState extends ChangeNotifier {
     datos = await repo.cargarLocal();
     notifyListeners();
     actualizar();
+    _mirarVersion();
     WidgetsBinding.instance.addObserver(_AlVolver(this));
   }
 
@@ -67,6 +72,21 @@ class AppState extends ChangeNotifier {
   void terminarBienvenida() {
     bienvenidaVista = true;
     _prefs.setBool('bienvenida', true);
+    notifyListeners();
+  }
+
+  Future<void> _mirarVersion() async {
+    final v = await buscarVersionNueva();
+    if (v == null || _prefs.getInt('aviso_descartado') == v.compilacion) return;
+    versionNueva = v;
+    notifyListeners();
+  }
+
+  void descartarVersion() {
+    if (versionNueva != null) {
+      _prefs.setInt('aviso_descartado', versionNueva!.compilacion);
+    }
+    versionNueva = null;
     notifyListeners();
   }
 
