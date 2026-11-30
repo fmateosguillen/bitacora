@@ -1,6 +1,6 @@
 # Plan A del robot diario
 
-Lo ejecuta cada mañana una tarea programada en la nube de Claude, con la
+Lo ejecuta cada mañana (8:44) una tarea programada en la nube de Claude, con la
 suscripción de Javi (no gasta API ni necesita el ordenador encendido).
 
 ## Pasos
@@ -38,9 +38,29 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
    qué fuentes has revisado, qué has incluido y qué has descartado y por qué.
    Ese archivo le dice al plan B que hoy no hace falta.
 
+## Pasadas ligeras (15:00 y 21:00)
+
+Son para no perder lo que pase durante el día. Deben ser rápidas y gastar poco.
+
+1. No vuelvas a leer el BOE ni hagas el repaso completo. Busca solo novedades
+   políticas desde la hora de la última pasada (mira `robot/registro/DIA.md`):
+   votaciones o leyes aprobadas hoy, Consejo de Ministros, cambios de cargos,
+   acuerdos o anuncios oficiales de partidos.
+2. Haz pocas búsquedas (unas 5) y lee solo lo necesario para confirmar.
+3. Si nada cumple la regla de oro, añade una línea a `robot/registro/DIA.md`
+   («15:00: sin novedades») y termina. No escribas nada más.
+4. Si hay novedades:
+   - Si el PR de hoy (`robot/DIA`) sigue abierto, añade los hechos a esa misma
+     rama, en la entrada de hoy.
+   - Si ya está aprobado, o no hubo entrada por la mañana, crea la rama
+     `robot/DIA-tarde` o `robot/DIA-noche` y abre un PR que añada los hechos a
+     la entrada de hoy (o la cree si no existe).
+   - Anota en el registro qué has añadido.
+
 ## Reglas de los commits
 
 - Autor: `Fco Javier Mateos Guillén <57353821+fmateosguillen@users.noreply.github.com>`.
 - Nunca menciones a Claude: sin `Co-Authored-By`, sin enlaces de sesión, sin
   firmas de herramientas, ni en commits ni en el PR.
 - No toques el código de la app ni los colores. Solo `data/` y `robot/`.
+- Para GitHub usa solo `gh api` (REST). `gh pr` y `gh issue` no funcionan en la nube.
