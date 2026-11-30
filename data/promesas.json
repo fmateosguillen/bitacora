@@ -1,12 +1,52 @@
 {
   "actualizado": "2026-11-30T17:00:00+01:00",
   "criterio": "Solo contamos lo que cada partido prometió por escrito en su programa electoral oficial de 2026. Verde: cumplida, con una norma publicada en el BOE o un dato oficial que lo demuestre. Amarillo: cumplida a medias, con un avance medible pero sin llegar a lo prometido. Gris: sin cumplir todavía. Cada cambio de color enlaza su prueba.",
-  "aviso": "Estamos pasando a limpio los programas electorales oficiales. Las promesas aparecerán aquí cuando estén comprobadas, una a una y con enlace al programa. No publicamos ninguna promesa que no podamos citar.",
+  "aviso": "Cada medida está copiada tal cual del programa electoral oficial, con su página. Ya están los de PP, Vox y SALF; los demás partidos los estamos pasando a la app.",
   "partidos": [
-    {"id": "pp", "promesas": []},
-    {"id": "psoe", "promesas": []},
-    {"id": "vox", "promesas": []},
-    {"id": "erc", "promesas": []},
-    {"id": "fa", "promesas": []}
+    {
+      "id": "pp",
+      "promesas": [],
+      "programa": {
+        "titulo": "Reconstrucción Nacional. El programa del cambio necesario para España",
+        "medidas": 241,
+        "verde": 0,
+        "amarillo": 0
+      }
+    },
+    {
+      "id": "psoe",
+      "promesas": [],
+      "nota": "Lo estamos pasando a la app."
+    },
+    {
+      "id": "vox",
+      "promesas": [],
+      "programa": {
+        "titulo": "Programa electoral. 29 de noviembre de 2026. Es sentido común",
+        "medidas": 115,
+        "verde": 0,
+        "amarillo": 0
+      }
+    },
+    {
+      "id": "erc",
+      "promesas": [],
+      "nota": "Lo estamos pasando a la app."
+    },
+    {
+      "id": "fa",
+      "promesas": [],
+      "nota": "Lo estamos pasando a la app."
+    },
+    {
+      "id": "salf",
+      "promesas": [],
+      "programa": {
+        "titulo": "Contrato electoral simplificado. Generales 2026",
+        "medidas": 119,
+        "verde": 0,
+        "amarillo": 0
+      }
+    }
   ]
 }

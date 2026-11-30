@@ -4,6 +4,7 @@ import '../app_state.dart';
 import '../models.dart';
 import '../theme.dart';
 import '../widgets/comunes.dart';
+import 'programa_screen.dart';
 
 class EstadoPromesa {
   final String texto;
@@ -60,11 +61,8 @@ class RumboScreen extends StatelessWidget {
           ],
         ),
         const SizedBox(height: 16),
-        Vacio(
-          icono: Icons.explore_outlined,
-          titulo: 'Preparando las promesas',
-          texto: d.promesas.aviso,
-        ),
+        if (d.promesas.aviso.isNotEmpty)
+          Text(d.promesas.aviso, style: tt.bodyMedium),
         const TituloSeccion('Partidos con escaño'),
         for (final p in d.congreso.partidos.where((p) => p.conEscano)) ...[
           _TarjetaPartido(_promesasDe(d, p.id)),
@@ -122,8 +120,15 @@ class _TarjetaPartido extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final p = AppScope.of(context).datos!.congreso.partido(pp.partido);
-    final total = pp.promesas.length;
-    int n(String e) => pp.promesas.where((x) => x.estado == e).length;
+    final pr = pp.programa;
+    final total = pr?.medidas ?? pp.promesas.length;
+    int n(String e) => pr != null
+        ? (e == 'verde'
+              ? pr.verde
+              : e == 'amarillo'
+              ? pr.amarillo
+              : pr.gris)
+        : pp.promesas.where((x) => x.estado == e).length;
     return Card(
       child: ListTile(
         contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
@@ -135,17 +140,22 @@ class _TarjetaPartido extends StatelessWidget {
         subtitle: Text(
           p != null && !p.conEscano
               ? (total == 0
-                    ? 'Programa en revisión · sin escaño'
-                    : '$total propuestas · sin escaño')
+                    ? 'Programa: ${pp.nota.isEmpty ? 'lo estamos pasando a la app.' : pp.nota} · sin escaño'
+                    : '$total medidas · sin escaño')
               : total == 0
-              ? 'Programa en revisión'
-              : '${n('verde')} cumplidas · ${n('amarillo')} a medias · ${n('gris')} sin cumplir',
+              ? 'Programa: ${pp.nota.isEmpty ? 'lo estamos pasando a la app.' : pp.nota}'
+              : '$total medidas: ${n('verde')} cumplidas · '
+                    '${n('amarillo')} a medias · ${n('gris')} sin cumplir',
         ),
         trailing: total == 0 ? null : const Icon(Icons.chevron_right),
         onTap: total == 0
             ? null
             : () => Navigator.of(context).push(
-                MaterialPageRoute(builder: (_) => PromesasPartidoScreen(pp)),
+                MaterialPageRoute(
+                  builder: (_) => pr != null
+                      ? ProgramaScreen(pp.partido)
+                      : PromesasPartidoScreen(pp),
+                ),
               ),
       ),
     );
