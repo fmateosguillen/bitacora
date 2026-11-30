@@ -165,8 +165,11 @@ class _BarraEscanos extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = Tinta.of(context);
     return Semantics(
+      excludeSemantics: true,
       label:
-          'Reparto de los ${c.total} escaños. La mayoría absoluta son ${c.mayoria}.',
+          'Reparto de los ${c.total} escaños. La mayoría absoluta son '
+          '${c.mayoria}. '
+          '${c.partidos.where((p) => p.conEscano).map((p) => '${p.nombre}, ${p.escanos}').join('; ')}.',
       child: LayoutBuilder(
         builder: (context, box) {
           final w = box.maxWidth;
@@ -187,11 +190,18 @@ class _BarraEscanos extends StatelessWidget {
                         for (final p in c.partidos.where((p) => p.conEscano))
                           Expanded(
                             flex: p.escanos,
-                            child: Container(
-                              color: colorHex(p.color),
-                              // Modo daltonismo: raya entre partidos.
-                              margin: EdgeInsets.only(
+                            // Modo daltonismo: raya entre partidos, trama
+                            // y siglas cuando caben.
+                            child: Padding(
+                              padding: EdgeInsets.only(
                                 right: AppScope.of(context).daltonismo ? 2 : 0,
+                              ),
+                              child: RellenoPartido(
+                                partidoId: p.id,
+                                color: colorHex(p.color),
+                                child: AppScope.of(context).daltonismo
+                                    ? _Siglas(p.nombre, colorHex(p.color))
+                                    : null,
                               ),
                             ),
                           ),
@@ -223,6 +233,41 @@ class _BarraEscanos extends StatelessWidget {
           );
         },
       ),
+    );
+  }
+}
+
+/// Siglas del partido dentro de su tramo de barra, solo si caben.
+class _Siglas extends StatelessWidget {
+  final String texto;
+  final Color fondo;
+  const _Siglas(this.texto, this.fondo);
+
+  @override
+  Widget build(BuildContext context) {
+    return LayoutBuilder(
+      builder: (context, box) {
+        if (box.maxWidth < texto.length * 7.5 + 8) {
+          return const SizedBox.expand();
+        }
+        final tinta = tintaSobre(fondo);
+        return Center(
+          child: Container(
+            padding: const EdgeInsets.symmetric(horizontal: 3),
+            color: fondo,
+            child: Text(
+              texto,
+              maxLines: 1,
+              textScaler: TextScaler.noScaling,
+              style: TextStyle(
+                color: tinta,
+                fontSize: 11,
+                fontWeight: FontWeight.w800,
+              ),
+            ),
+          ),
+        );
+      },
     );
   }
 }

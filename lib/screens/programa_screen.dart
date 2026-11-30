@@ -212,8 +212,46 @@ class MedidaScreen extends StatelessWidget {
             Text(m.titulo, style: tt.headlineSmall),
           ],
           if (m.resumen.isNotEmpty) ...[
-            const TituloSeccion('En resumen'),
-            Text(m.resumen, style: tt.bodyLarge),
+            const SizedBox(height: 16),
+            // Recuadro dorado: lo primero que hay que leer.
+            Semantics(
+              container: true,
+              label: 'En resumen',
+              child: Container(
+                padding: const EdgeInsets.fromLTRB(16, 12, 16, 14),
+                decoration: BoxDecoration(
+                  color: t.acento.withValues(alpha: 0.12),
+                  border: Border.all(color: t.acento, width: 1.5),
+                  borderRadius: BorderRadius.circular(14),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        Icon(
+                          Icons.lightbulb_outline,
+                          size: 20,
+                          color: t.acento,
+                        ),
+                        const SizedBox(width: 6),
+                        ExcludeSemantics(
+                          child: Text(
+                            'En resumen',
+                            style: tt.titleMedium?.copyWith(
+                              color: t.acento,
+                              fontWeight: FontWeight.w800,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 6),
+                    Text(m.resumen, style: tt.bodyLarge),
+                  ],
+                ),
+              ),
+            ),
           ],
           const TituloSeccion('Lo que dice el programa'),
           Text(

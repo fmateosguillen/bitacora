@@ -169,12 +169,15 @@ class _BarraProvincia extends StatelessWidget {
             for (final x in r.resultados.where((x) => x.escanos > 0))
               for (var i = 0; i < x.escanos; i++)
                 Expanded(
-                  child: Container(
-                    // Modo daltonismo: hueco más ancho entre partidos.
-                    margin: EdgeInsets.only(
+                  child: Padding(
+                    // Modo daltonismo: hueco más ancho entre partidos y trama.
+                    padding: EdgeInsets.only(
                       right: daltonismo && i == x.escanos - 1 ? 4 : 1,
                     ),
-                    color: colorHex(c.partido(x.partido)?.color ?? ''),
+                    child: RellenoPartido(
+                      partidoId: x.partido,
+                      color: colorHex(c.partido(x.partido)?.color ?? ''),
+                    ),
                   ),
                 ),
             for (var i = asignados; i < r.escanos; i++)
@@ -219,7 +222,10 @@ class ProvinciaScreen extends StatelessWidget {
           ),
           const SizedBox(height: 12),
           Semantics(
-            label: 'Reparto de los ${r.escanos} escaños de la provincia',
+            excludeSemantics: true,
+            label:
+                'Reparto de los ${r.escanos} escaños de la provincia: '
+                '${r.resultados.where((x) => x.escanos > 0).map((x) => '${c.partido(x.partido)?.nombre ?? x.nombre}, ${x.escanos}').join('; ')}.',
             child: _BarraProvincia(r),
           ),
           const SizedBox(height: 10),
