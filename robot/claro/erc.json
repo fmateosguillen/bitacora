@@ -2055,5 +2055,402 @@
     "Enfermedad causada por hongos que ataca a la vid."
    ]
   ]
+ },
+ "erc-163": {
+  "resumen": "ERC pide al Estado dinero suficiente y estable para modernizar los regadíos catalanes frente a la sequía, empezando por los Canals d'Urgell y su conexión con el Segarra-Garrigues, con un calendario plurianual que no cargue el coste a los regantes.",
+  "claves": [
+   [
+    "Regadío",
+    "Cultivo que se riega con agua de canales o pozos."
+   ],
+   [
+    "Eficiencia hídrica",
+    "Usar menos agua para el mismo resultado."
+   ]
+  ]
+ },
+ "erc-164": {
+  "resumen": "ERC quiere regularizar la potencia real de los motores de los barcos de pesca, sobre todo de arrastre, y que el Estado pida a la UE revisar los criterios de capacidad de la flota sin aumentar el esfuerzo pesquero.",
+  "claves": [
+   [
+    "Arrastre",
+    "Pesca que arrastra una red por el fondo del mar."
+   ],
+   [
+    "GT",
+    "Arqueo bruto: medida del volumen de un barco."
+   ],
+   [
+    "Esfuerzo pesquero",
+    "Cantidad de actividad de pesca, según barcos, potencia y días en el mar."
+   ]
+  ]
+ },
+ "erc-165": {
+  "resumen": "ERC quiere revisar el régimen de sanciones pesqueras para que errores formales o leves no hagan perder automáticamente las ayudas europeas del FEMPA, valorando la intención y el impacto real de cada caso.",
+  "claves": [
+   [
+    "FEMPA",
+    "Fondo Europeo Marítimo, de Pesca y de Acuicultura."
+   ],
+   [
+    "Proporcionalidad",
+    "Que la sanción se ajuste a la gravedad de la falta."
+   ]
+  ]
+ },
+ "erc-166": {
+  "resumen": "ERC pide cuotas o permisos específicos para el atún rojo que se captura por accidente en la pesca de pequeños pelágicos, para poder desembarcarlo y venderlo con control y trazabilidad.",
+  "claves": [
+   [
+    "Pequeños pelágicos",
+    "Peces pequeños de aguas abiertas, como la sardina o la anchoa."
+   ],
+   [
+    "Cerco",
+    "Pesca que rodea un banco de peces con una red."
+   ],
+   [
+    "Trazabilidad",
+    "Poder seguir el recorrido de un producto desde su origen."
+   ]
+  ]
+ },
+ "erc-167": {
+  "resumen": "ERC propone un fondo estatal para los municipios propietarios de bosques que financie su gestión, la prevención de incendios y los servicios ambientales que prestan, pagado en parte con los derechos de emisión de CO₂ o los impuestos a los combustibles fósiles.",
+  "claves": [
+   [
+    "Servicios ecosistémicos",
+    "Beneficios que da la naturaleza, como regular el agua o absorber carbono."
+   ],
+   [
+    "Derechos de emisión",
+    "Permisos que pagan las empresas por cada tonelada de CO₂ que emiten."
+   ]
+  ]
+ },
+ "erc-168": {
+  "resumen": "ERC propone una estrategia de soberanía digital para depender menos de las grandes tecnológicas: más inversión pública en infraestructuras, IA y nube, contratación pública que favorezca soluciones europeas y abiertas, y más capacidad de Cataluña para decidir sobre sus datos y usar el catalán en el entorno digital.",
+  "claves": [
+   [
+    "Soberanía digital",
+    "Capacidad de un país de controlar su tecnología y sus datos."
+   ],
+   [
+    "Interoperable",
+    "Que puede funcionar con otros sistemas sin depender de un solo proveedor."
+   ],
+   [
+    "Nube",
+    "Servicios informáticos que funcionan en servidores remotos por internet."
+   ]
+  ]
+ },
+ "erc-169": {
+  "resumen": "ERC quiere que la tecnología y la inteligencia artificial sirvan a las personas, que sus beneficios y aumentos de productividad se repartan de forma justa, y proteger los empleos y los derechos laborales ante la automatización.",
+  "claves": [
+   [
+    "Automatización",
+    "Sustituir trabajo humano por máquinas o programas."
+   ],
+   [
+    "Productividad",
+    "Lo que se produce por hora trabajada."
+   ]
+  ]
+ },
+ "erc-170": {
+  "resumen": "ERC quiere reforzar la protección de datos y la privacidad, defender el cifrado de las comunicaciones, rechazar la vigilancia masiva y combatir los negocios basados en rastrear a las personas y los diseños manipuladores o adictivos.",
+  "claves": [
+   [
+    "Cifrado",
+    "Codificar un mensaje para que solo lo lea el destinatario."
+   ],
+   [
+    "Vigilancia masiva",
+    "Control indiscriminado de las comunicaciones de mucha gente."
+   ],
+   [
+    "Perfilado",
+    "Analizar datos de alguien para predecir su comportamiento."
+   ]
+  ]
+ },
+ "erc-171": {
+  "resumen": "ERC quiere obligar a las grandes plataformas a proteger a niños y adolescentes del acoso, la explotación, los contenidos dañinos y los diseños adictivos, con canales de denuncia y diseños adaptados a la edad, y reforzar la educación digital de familias y profesionales.",
+  "claves": [
+   [
+    "Publicidad comportamental",
+    "Anuncios elegidos según lo que el usuario hace en internet."
+   ],
+   [
+    "Diseño adictivo",
+    "Funciones pensadas para que se pase el máximo tiempo en una aplicación."
+   ]
+  ]
+ },
+ "erc-172": {
+  "resumen": "ERC propone una ley que obligue a que los algoritmos sean transparentes, que las personas puedan entender y recurrir las decisiones automáticas que les afecten, con supervisión humana y auditorías independientes, también cuando la IA la use la Administración.",
+  "claves": [
+   [
+    "Algoritmo",
+    "Conjunto de instrucciones que sigue un programa para decidir o calcular."
+   ],
+   [
+    "Decisión automatizada",
+    "Decisión tomada por un programa sin intervención humana."
+   ],
+   [
+    "Auditoría",
+    "Revisión independiente de cómo funciona algo."
+   ]
+  ]
+ },
+ "erc-173": {
+  "resumen": "ERC quiere más supervisión de la inteligencia artificial en ámbitos sensibles como el empleo, la educación, la salud o la justicia para evitar discriminaciones, y una aplicación ambiciosa de la ley europea de IA sin rebajar garantías.",
+  "claves": [
+   [
+    "Discriminación algorítmica",
+    "Trato injusto causado por un sistema automático entrenado con datos sesgados."
+   ],
+   [
+    "Ley europea de IA",
+    "Reglamento de la UE que regula los sistemas de inteligencia artificial según su riesgo."
+   ]
+  ]
+ },
+ "erc-174": {
+  "resumen": "ERC quiere garantizar los derechos digitales de niños y adolescentes, como la privacidad y un desarrollo saludable, obligar a las plataformas a protegerlos desde el diseño y prohibir las prácticas que exploten sus vulnerabilidades o manipulen su conducta.",
+  "claves": [
+   [
+    "Protección desde el diseño",
+    "Que un servicio se cree ya pensado para proteger a quien lo usa."
+   ],
+   [
+    "Neurodesarrollo",
+    "Desarrollo del cerebro durante la infancia y la adolescencia."
+   ]
+  ]
+ },
+ "erc-175": {
+  "resumen": "ERC propone revisar las normas de la profesión veterinaria para mejorar sus condiciones laborales, reconocer su papel en la salud pública y el bienestar animal y quitar trabas burocráticas.",
+  "claves": [
+   [
+    "Salud pública",
+    "Protección de la salud de toda la población."
+   ]
+  ]
+ },
+ "erc-176": {
+  "resumen": "ERC quiere que la ley reconozca la violencia contra los animales de compañía, usada para controlar o hacer sufrir a mujeres víctimas de violencia machista, como forma de violencia vicaria.",
+  "claves": [
+   [
+    "Violencia vicaria",
+    "Hacer daño a alguien querido por la víctima para hacerle daño a ella."
+   ]
+  ]
+ },
+ "erc-177": {
+  "resumen": "ERC propone cambiar la ley estatal de bienestar animal para que los perros de caza, de trabajo y otros usos tengan la misma protección que el resto, porque considera que ninguna actividad justifica protegerlos menos.",
+  "claves": [
+   [
+    "Ley de bienestar animal",
+    "Ley estatal de 2023 de protección de los animales, que excluyó a los perros de caza."
+   ]
+  ]
+ },
+ "erc-178": {
+  "resumen": "ERC quiere reformar el Código Penal para endurecer las consecuencias del maltrato animal y que los animales retirados a condenados no vuelvan con ellos.",
+  "claves": [
+   [
+    "Código Penal",
+    "Ley que define los delitos y sus penas."
+   ]
+  ]
+ },
+ "erc-179": {
+  "resumen": "ERC quiere que los aeropuertos catalanes se gestionen desde Cataluña y no desde el modelo centralizado de Aena: una Autoritat Aeroportuària de Catalunya plenamente operativa, un órgano bilateral Generalitat-Estado y participación en los DORA y las decisiones de Aena.",
+  "claves": [
+   [
+    "Aena",
+    "Empresa pública que gestiona los aeropuertos de interés general en España."
+   ],
+   [
+    "DORA",
+    "Documento de Regulación Aeroportuaria: plan quinquenal de inversiones y tasas de Aena."
+   ]
+  ]
+ },
+ "erc-180": {
+  "resumen": "ERC propone traspasar a la Generalitat la propiedad y gestión de los aeropuertos de Girona, Reus y Sabadell como paso hacia un sistema aeroportuario catalán propio, menos concentrado en Barcelona y en el turismo de bajo coste.",
+  "claves": [
+   [
+    "Intermodalidad",
+    "Facilidad para combinar distintos medios de transporte, como avión y tren."
+   ],
+   [
+    "Países Catalanes",
+    "Término con que el independentismo designa los territorios de habla catalana."
+   ]
+  ]
+ },
+ "erc-181": {
+  "resumen": "ERC quiere conectar los aeropuertos de Girona y Reus con la alta velocidad, acelerando el proyecto y las obras de la estación del AVE en el aeropuerto de Girona y estudiando la conexión ferroviaria del de Reus.",
+  "claves": [
+   [
+    "AVE",
+    "Tren de alta velocidad."
+   ]
+  ]
+ },
+ "erc-182": {
+  "resumen": "ERC propone financiar el aislamiento acústico de viviendas y equipamientos afectados por el ruido de los aeropuertos estatales en Cataluña, sobre todo el de El Prat, con participación de los municipios y los vecinos.",
+  "claves": [
+   [
+    "Aislamiento acústico",
+    "Obras para que entre menos ruido en un edificio."
+   ]
+  ]
+ },
+ "erc-183": {
+  "resumen": "ERC quiere cambiar la ley para dar más autonomía de gestión a las autoridades portuarias y menos burocracia, siguiendo el modelo del centro y norte de Europa.",
+  "claves": [
+   [
+    "Autoridad portuaria",
+    "Organismo público que gestiona un puerto."
+   ]
+  ]
+ },
+ "erc-184": {
+  "resumen": "ERC quiere poner en marcha el Consorci d'Inversions de Catalunya y una sociedad mixta, al 50 % entre Generalitat y Estado, para planificar y vigilar las inversiones estatales en Cataluña y acabar con lo que llama baja ejecución crónica de esas inversiones.",
+  "claves": [
+   [
+    "Ejecución presupuestaria",
+    "Parte del dinero presupuestado que realmente se gasta."
+   ],
+   [
+    "Paritario",
+    "Con el mismo número de representantes de cada parte."
+   ]
+  ]
+ },
+ "erc-185": {
+  "resumen": "ERC propone ampliar las encomiendas para que la Generalitat proyecte y mantenga carreteras estatales como la AP-7, AP-2, A-2 y A-27, y traspasarle nacionales como la N-II, N-340, N-260, N-230 y N-240 con los recursos necesarios.",
+  "claves": [
+   [
+    "Encomienda de gestión",
+    "Encargo de una administración a otra para que realice un trabajo de su competencia."
+   ],
+   [
+    "Vía de alta capacidad",
+    "Autopista o autovía."
+   ]
+  ]
+ },
+ "erc-186": {
+  "resumen": "ERC propone un consorcio Estado-Generalitat de carreteras y una viñeta como sistema único de pago por usar las autovías, pagando más el transporte pesado de paso, para financiar su mantenimiento.",
+  "claves": [
+   [
+    "Viñeta",
+    "Pago por tiempo (por ejemplo, anual) para poder circular por las autopistas, como en Suiza o Austria."
+   ],
+   [
+    "Mancomunar",
+    "Juntar recursos de varias administraciones para gestionarlos en común."
+   ]
+  ]
+ },
+ "erc-187": {
+  "resumen": "ERC quiere más dinero para mejorar el Eje Pirenaico (N-260), primero en el Pirineo de Lleida y luego en el de Girona, y que después la Generalitat sea titular de la carretera entre el Pont de Suert y Portbou.",
+  "claves": [
+   [
+    "Titularidad",
+    "Propiedad y responsabilidad legal sobre una infraestructura."
+   ]
+  ]
+ },
+ "erc-188": {
+  "resumen": "ERC pide acelerar el tercer carril por sentido de la AP-7 entre Amposta y L'Hospitalet de l'Infant.",
+  "claves": [
+   [
+    "AP-7",
+    "Autopista del Mediterráneo."
+   ]
+  ]
+ },
+ "erc-189": {
+  "resumen": "ERC pide terminar la A-27 entre Valls y Montblanc y conectarla con la AP-2, dar acceso directo a varios polígonos y completar la A-2 y la N-II en Girona, como el tramo Tordera-Maçanet y la variante de Figueres.",
+  "claves": [
+   [
+    "Variante",
+    "Tramo de carretera que rodea una población para no atravesarla."
+   ]
+  ]
+ },
+ "erc-190": {
+  "resumen": "ERC quiere que los nuevos accesos ferroviarios y por carretera al puerto de Barcelona tengan proyecto, se liciten en 2027 y tengan presupuesto, dando prioridad al tren de mercancías.",
+  "claves": [
+   [
+    "Licitación",
+    "Concurso público para adjudicar una obra."
+   ]
+  ]
+ },
+ "erc-191": {
+  "resumen": "ERC pide desdoblar la vía de tren entre la futura estación intermodal de Lleida y Picamoixons, y conectar en ambos sentidos con el puerto de Tarragona para más trenes de mercancías.",
+  "claves": [
+   [
+    "Desdoblar",
+    "Pasar de una vía a dos, para que circulen trenes en ambos sentidos a la vez."
+   ],
+   [
+    "Autopista ferroviaria",
+    "Tren que transporta camiones o remolques."
+   ]
+  ]
+ },
+ "erc-192": {
+  "resumen": "ERC quiere acelerar el traspaso de Rodalies a la nueva empresa Rodalies de Catalunya: hacer efectivo el de la R1 e iniciar el de la R2 Sud, R3, R4 Nord y R16, con vías, estaciones y todos los recursos.",
+  "claves": [
+   [
+    "Rodalies",
+    "Trenes de cercanías en Cataluña."
+   ]
+  ]
+ },
+ "erc-193": {
+  "resumen": "ERC pide a Adif un mantenimiento preventivo adecuado de la alta velocidad y más obligaciones para las operadoras sobre el estado de los trenes, para reducir incidencias.",
+  "claves": [
+   [
+    "Adif",
+    "Empresa pública que gestiona las vías y estaciones de tren."
+   ],
+   [
+    "Material móvil",
+    "Los trenes y vagones."
+   ]
+  ]
+ },
+ "erc-194": {
+  "resumen": "ERC quiere traspasar poco a poco a Cataluña el mantenimiento y la gestión de las infraestructuras de Rodalies, y mientras tanto controlar y pedir cuentas a Adif y Renfe.",
+  "claves": [
+   [
+    "Renfe",
+    "Empresa pública que opera los trenes."
+   ],
+   [
+    "Rendición de cuentas",
+    "Obligación de explicar y justificar lo que se ha hecho."
+   ]
+  ]
+ },
+ "erc-195": {
+  "resumen": "ERC pide financiar y ejecutar entero el Plan de Rodalies 2026-2030, incluidos 1.400 millones adicionales anunciados por el Ministerio de Transportes, formalizándolo en la Comisión Mixta de Asuntos Económicos y Fiscales con compromisos plurianuales.",
+  "claves": [
+   [
+    "CMAEF",
+    "Comisión Mixta de Asuntos Económicos y Fiscales Estado-Generalitat."
+   ]
+  ]
  }
 }
