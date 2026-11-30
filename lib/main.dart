@@ -4,6 +4,7 @@ import 'package:intl/date_symbol_data_local.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'app_state.dart';
+import 'avisos_push.dart';
 import 'data_repo.dart';
 import 'screens/ajustes_screen.dart';
 import 'screens/bienvenida_screen.dart';
@@ -36,6 +37,7 @@ class BitacoraApp extends StatelessWidget {
         listenable: state,
         builder: (context, _) => MaterialApp(
           title: 'Bitácora',
+          navigatorKey: AvisosPush.navegador,
           debugShowCheckedModeBanner: false,
           theme: temaDia,
           darkTheme: temaNoche,
