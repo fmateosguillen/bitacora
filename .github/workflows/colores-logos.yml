@@ -1,0 +1,10 @@
+name: Colores de los logos (a mano)
+on:
+  workflow_dispatch:
+jobs:
+  colores:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pillow
+      - run: python3 robot/colores_logos.py robot/logos.json
