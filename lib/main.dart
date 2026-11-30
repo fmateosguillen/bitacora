@@ -10,6 +10,7 @@ import 'screens/bienvenida_screen.dart';
 import 'screens/bitacora_screen.dart';
 import 'screens/hoy_screen.dart';
 import 'screens/leyes_screen.dart';
+import 'screens/partidos_screen.dart';
 import 'screens/rumbo_screen.dart';
 import 'theme.dart';
 import 'widgets/gobierno_banner.dart';
@@ -54,7 +55,9 @@ class BitacoraApp extends StatelessWidget {
               child: child!,
             );
           },
-          home: state.bienvenidaVista ? const Inicio() : const BienvenidaScreen(),
+          home: state.bienvenidaVista
+              ? const Inicio()
+              : const BienvenidaScreen(),
         ),
       ),
     );
@@ -85,29 +88,71 @@ class _InicioState extends State<Inicio> {
     return Scaffold(
       appBar: AppBar(
         toolbarHeight: 64,
-        title: Row(children: [
-          Icon(Icons.explore_outlined, color: t.acento),
-          const SizedBox(width: 8),
-          Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            const Text('Bitácora'),
-            Text('El diario de a bordo de la política española',
-                style: TextStyle(fontSize: 12, color: t.suave, fontWeight: FontWeight.w600)),
-          ]),
-        ]),
+        actions: [
+          IconButton(
+            tooltip: 'Partidos',
+            icon: const Icon(Icons.groups_outlined),
+            onPressed: () => Navigator.of(
+              context,
+            ).push(MaterialPageRoute(builder: (_) => const PartidosScreen())),
+          ),
+        ],
+        title: Row(
+          children: [
+            Icon(Icons.explore_outlined, color: t.acento),
+            const SizedBox(width: 8),
+            Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                const Text('Bitácora'),
+                Text(
+                  'El diario de a bordo de la política española',
+                  style: TextStyle(
+                    fontSize: 12,
+                    color: t.suave,
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
+              ],
+            ),
+          ],
+        ),
       ),
-      body: Column(children: [
-        const GobiernoBanner(),
-        Expanded(child: _pantallas[_tab]),
-      ]),
+      body: Column(
+        children: [
+          const GobiernoBanner(),
+          Expanded(child: _pantallas[_tab]),
+        ],
+      ),
       bottomNavigationBar: NavigationBar(
         selectedIndex: _tab,
         onDestinationSelected: (i) => setState(() => _tab = i),
         destinations: const [
-          NavigationDestination(icon: Icon(Icons.today_outlined), selectedIcon: Icon(Icons.today), label: 'Hoy'),
-          NavigationDestination(icon: Icon(Icons.gavel_outlined), selectedIcon: Icon(Icons.gavel), label: 'Leyes'),
-          NavigationDestination(icon: Icon(Icons.explore_outlined), selectedIcon: Icon(Icons.explore), label: 'Rumbo'),
-          NavigationDestination(icon: Icon(Icons.menu_book_outlined), selectedIcon: Icon(Icons.menu_book), label: 'Bitácora'),
-          NavigationDestination(icon: Icon(Icons.tune_outlined), selectedIcon: Icon(Icons.tune), label: 'Ajustes'),
+          NavigationDestination(
+            icon: Icon(Icons.today_outlined),
+            selectedIcon: Icon(Icons.today),
+            label: 'Hoy',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.gavel_outlined),
+            selectedIcon: Icon(Icons.gavel),
+            label: 'Leyes',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.explore_outlined),
+            selectedIcon: Icon(Icons.explore),
+            label: 'Rumbo',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.menu_book_outlined),
+            selectedIcon: Icon(Icons.menu_book),
+            label: 'Bitácora',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.tune_outlined),
+            selectedIcon: Icon(Icons.tune),
+            label: 'Ajustes',
+          ),
         ],
       ),
     );

@@ -17,19 +17,25 @@ class HechoScreen extends StatelessWidget {
       body: ListView(
         padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
         children: [
-          Row(children: [
-            Text(fechaLarga(hecho.fecha),
-                style: TextStyle(color: t.suave, fontWeight: FontWeight.w700)),
-            const Spacer(),
-            Sello(hecho.sello),
-          ]),
+          Row(
+            children: [
+              Text(
+                fechaLarga(hecho.fecha),
+                style: TextStyle(color: t.suave, fontWeight: FontWeight.w700),
+              ),
+              const Spacer(),
+              Sello(hecho.sello),
+            ],
+          ),
           const SizedBox(height: 12),
           Text(hecho.titulo, style: tt.headlineSmall),
           if (hecho.partidos.isNotEmpty) ...[
             const SizedBox(height: 12),
-            Wrap(spacing: 6, runSpacing: 6, children: [
-              for (final p in hecho.partidos) PartidoMarca(p),
-            ]),
+            Wrap(
+              spacing: 6,
+              runSpacing: 6,
+              children: [for (final p in hecho.partidos) PartidoMarca(p)],
+            ),
           ],
           const TituloSeccion('Qué ha pasado'),
           Text(hecho.resumen, style: tt.bodyLarge),
@@ -40,7 +46,7 @@ class HechoScreen extends StatelessWidget {
             hecho.sello == 'oficial'
                 ? 'Dato tomado de un documento oficial.'
                 : 'Dato confirmado por varios medios. Cuando se publique el '
-                    'documento oficial, lo enlazaremos aquí.',
+                      'documento oficial, lo enlazaremos aquí.',
             style: tt.bodyMedium?.copyWith(color: t.suave),
           ),
           const SizedBox(height: 4),

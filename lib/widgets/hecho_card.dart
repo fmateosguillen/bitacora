@@ -17,50 +17,65 @@ class HechoCard extends StatelessWidget {
     return Card(
       clipBehavior: Clip.antiAlias,
       child: InkWell(
-        onTap: () => Navigator.of(context).push(
-          MaterialPageRoute(builder: (_) => HechoScreen(hecho)),
-        ),
+        onTap: () =>
+            Navigator.of(context)
+                .push(MaterialPageRoute(builder: (_) => HechoScreen(hecho))),
         child: Padding(
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Row(children: [
-                Icon(iconosTipo[hecho.tipo] ?? Icons.circle_outlined,
-                    size: 18, color: t.suave),
-                const SizedBox(width: 6),
-                Text(
-                  [
-                    nombresTipo[hecho.tipo] ?? hecho.tipo,
-                    if (mostrarFecha) fechaCorta(hecho.fecha),
-                  ].join(' · '),
-                  style: TextStyle(fontSize: 14, color: t.suave, fontWeight: FontWeight.w700),
-                ),
-                const Spacer(),
-                Sello(hecho.sello),
-              ]),
+              Row(
+                children: [
+                  Icon(
+                    iconosTipo[hecho.tipo] ?? Icons.circle_outlined,
+                    size: 18,
+                    color: t.suave,
+                  ),
+                  const SizedBox(width: 6),
+                  Text(
+                    [
+                      nombresTipo[hecho.tipo] ?? hecho.tipo,
+                      if (mostrarFecha) fechaCorta(hecho.fecha),
+                    ].join(' · '),
+                    style: TextStyle(
+                      fontSize: 14,
+                      color: t.suave,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+                  const Spacer(),
+                  Sello(hecho.sello),
+                ],
+              ),
               const SizedBox(height: 10),
               Text(hecho.titulo, style: tt.titleLarge),
               const SizedBox(height: 8),
               Text(hecho.resumen, style: tt.bodyMedium),
               if (hecho.partidos.isNotEmpty) ...[
                 const SizedBox(height: 12),
-                Wrap(spacing: 6, runSpacing: 6, children: [
-                  for (final p in hecho.partidos) PartidoMarca(p),
-                ]),
+                Wrap(
+                  spacing: 6,
+                  runSpacing: 6,
+                  children: [for (final p in hecho.partidos) PartidoMarca(p)],
+                ),
               ],
               const SizedBox(height: 12),
-              Row(children: [
-                Text('¿Qué significa? · ${hecho.fuentes.length} '
+              Row(
+                children: [
+                  Text(
+                    '¿Qué significa? · ${hecho.fuentes.length} '
                     '${hecho.fuentes.length == 1 ? 'fuente' : 'fuentes'}',
                     style: TextStyle(
                       color: t.acento,
                       fontWeight: FontWeight.w800,
                       fontSize: 15,
-                    )),
-                const SizedBox(width: 4),
-                Icon(Icons.arrow_forward, size: 18, color: t.acento),
-              ]),
+                    ),
+                  ),
+                  const SizedBox(width: 4),
+                  Icon(Icons.arrow_forward, size: 18, color: t.acento),
+                ],
+              ),
             ],
           ),
         ),

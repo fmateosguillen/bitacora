@@ -14,20 +14,24 @@ class HoyScreen extends StatelessWidget {
     final entradas = st.datos?.entradas ?? [];
     final t = Tinta.of(context);
     final tt = Theme.of(context).textTheme;
-    if (entradas.isEmpty) return const Center(child: CircularProgressIndicator());
+    if (entradas.isEmpty) {
+      return const Center(child: CircularProgressIndicator());
+    }
     final e = entradas.first;
     return RefreshIndicator(
       onRefresh: st.actualizar,
       child: ListView(
         padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
         children: [
-          Text('ENTRADA Nº ${e.numero}',
-              style: TextStyle(
-                letterSpacing: 2,
-                fontWeight: FontWeight.w800,
-                color: t.acento,
-                fontSize: 13,
-              )),
+          Text(
+            'ENTRADA Nº ${e.numero}',
+            style: TextStyle(
+              letterSpacing: 2,
+              fontWeight: FontWeight.w800,
+              color: t.acento,
+              fontSize: 13,
+            ),
+          ),
           const SizedBox(height: 4),
           Text(fechaLarga(e.fecha), style: tt.headlineMedium),
           const SizedBox(height: 10),
@@ -36,7 +40,10 @@ class HoyScreen extends StatelessWidget {
             decoration: BoxDecoration(
               border: Border(left: BorderSide(color: t.acento, width: 3)),
             ),
-            child: Text(e.resumen, style: tt.bodyLarge?.copyWith(fontStyle: FontStyle.italic)),
+            child: Text(
+              e.resumen,
+              style: tt.bodyLarge?.copyWith(fontStyle: FontStyle.italic),
+            ),
           ),
           const SizedBox(height: 16),
           for (final h in e.hechos) ...[
