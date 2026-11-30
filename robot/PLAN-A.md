@@ -9,7 +9,9 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
    hoy en Madrid (AAAA-MM-DD).
 2. Si `data/bitacora.json` ya tiene una entrada con `fecha` = `DIA`, o ya existe
    la rama `robot/DIA`, no hagas nada más que el paso 8.
-3. Lee `robot/GUIA-REDACCION.md` entera. Es obligatoria.
+3. Antes de nada, crea en `main` el archivo `robot/registro/DIA.md` con la línea
+   «En curso» y súbelo. Así el plan B sabe que hoy ya hay quien trabaja.
+   Después lee `robot/GUIA-REDACCION.md` entera. Es obligatoria.
 4. Reúne lo ocurrido desde la última entrada:
    - BOE: `robot/bruto/DIA.json` si existe (lo deja el robot de GitHub a las
      7:20). Si no, consulta el sumario en boe.es.
@@ -32,7 +34,7 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
    no está, valida al menos que el JSON se lee), crea la rama `robot/DIA`,
    haz commit y abre un PR a `main` titulado «Bitácora del DIA» con un resumen
    de cada hecho y sus fuentes, para que Javi lo apruebe.
-8. Siempre, haya entrada o no, escribe `robot/registro/DIA.md` en `main` con
+8. Siempre, haya entrada o no, completa `robot/registro/DIA.md` en `main` con
    qué fuentes has revisado, qué has incluido y qué has descartado y por qué.
    Ese archivo le dice al plan B que hoy no hace falta.
 
