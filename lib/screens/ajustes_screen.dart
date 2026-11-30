@@ -6,6 +6,7 @@ import '../widgets/comunes.dart';
 import 'partidos_screen.dart';
 import 'reportar_screen.dart';
 import 'territorios_screen.dart';
+import 'tutorial_screen.dart';
 import '../territorios.dart';
 
 class AjustesScreen extends StatelessWidget {
@@ -115,6 +116,18 @@ class AjustesScreen extends StatelessWidget {
           onTap: () => Navigator.of(
             context,
           ).push(MaterialPageRoute(builder: (_) => const MetodologiaScreen())),
+        ),
+        ListTile(
+          contentPadding: EdgeInsets.zero,
+          leading: const Icon(Icons.school_outlined),
+          title: const Text('Ver la guía de la app'),
+          trailing: const Icon(Icons.chevron_right),
+          onTap: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(
+              builder: (ctx) =>
+                  TutorialScreen(alTerminar: () => Navigator.of(ctx).pop()),
+            ),
+          ),
         ),
         ListTile(
           contentPadding: EdgeInsets.zero,

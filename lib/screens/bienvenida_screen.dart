@@ -4,6 +4,7 @@ import '../app_state.dart';
 import '../theme.dart';
 import '../widgets/comunes.dart';
 import 'partidos_screen.dart';
+import 'tutorial_screen.dart';
 
 class BienvenidaScreen extends StatelessWidget {
   const BienvenidaScreen({super.key});
@@ -102,7 +103,16 @@ class BienvenidaScreen extends StatelessWidget {
                   fontWeight: FontWeight.w800,
                 ),
               ),
-              onPressed: st.terminarBienvenida,
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (ctx) => TutorialScreen(
+                    alTerminar: () {
+                      Navigator.of(ctx).pop();
+                      st.terminarBienvenida();
+                    },
+                  ),
+                ),
+              ),
               child: const Text('Empezar'),
             ),
           ],
