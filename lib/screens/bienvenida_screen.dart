@@ -29,11 +29,18 @@ class BienvenidaScreen extends StatelessWidget {
         child: ListView(
           padding: margenLista(context, 24, 32, 24),
           children: [
-            Icon(Icons.explore_outlined, size: 56, color: t.acento),
-            const SizedBox(height: 16),
-            Text('Bitácora', style: estiloLogo(context, size: 48)),
+            Center(
+              child: Icon(Icons.explore_outlined, size: 56, color: t.acento),
+            ),
+            const SizedBox(height: 12),
+            Text(
+              'Bitácora',
+              textAlign: TextAlign.center,
+              style: estiloLogo(context, size: 48),
+            ),
             Text(
               'El diario de a bordo de la política española',
+              textAlign: TextAlign.center,
               style: tt.titleMedium?.copyWith(color: t.suave),
             ),
             const SizedBox(height: 28),
