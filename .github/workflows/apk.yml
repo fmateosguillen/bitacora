@@ -6,6 +6,7 @@ on:
     paths-ignore:
       - 'data/**'
       - '**.md'
+      - 'robot/**'
   workflow_dispatch:
 
 permissions:
