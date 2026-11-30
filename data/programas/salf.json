@@ -10,7 +10,22 @@
    "titulo": "Tu primera vivienda, un 35 % más barata. Por ley",
    "texto": "Cero impuestos (ITP y AJD al 0 %; IVA al 4 % devuelto íntegro en la renta), licencia en plazo y suelo público sin coste. Resultado garantizado por ley: el comprador de primera vivienda paga, como mínimo, un 35 % menos que hoy. Coste: ≈ 5.000 M€/año. Lo paga el sobrecoste autonómico.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se Acabó La Fiesta propone quitar impuestos a la compra de la primera vivienda: ITP y AJD al 0 % y el IVA del 4 % devuelto en la declaración de la renta, además de licencias en plazo y suelo público gratis. Según el programa, una ley garantizaría que quien compra su primera casa pague al menos un 35 % menos que hoy. Calcula un coste de unos 5.000 millones al año, que pagaría recortando lo que llama «sobrecoste autonómico».",
+   "claves": [
+    [
+     "ITP",
+     "Impuesto de Transmisiones Patrimoniales: se paga al comprar una vivienda usada."
+    ],
+    [
+     "AJD",
+     "Impuesto de Actos Jurídicos Documentados: se paga al firmar ante notario la compra o la hipoteca."
+    ],
+    [
+     "IVA",
+     "Impuesto que se paga al comprar vivienda nueva; para vivienda protegida es del 4 %."
+    ]
+   ]
   },
   {
    "id": "salf-2",
@@ -18,7 +33,18 @@
    "titulo": "El negocio de la casta con tu casa, al descubierto",
    "texto": "La vivienda deja 52.000 millones al año a las administraciones; cada subida del 10 % del precio son 1.200 millones más para ellos. Ley de neutralidad: la recaudación por vivienda no puede crecer más que el IPC y el exceso se devuelve bajando tipos. Y nadie legisla sobre vivienda sin publicar sus pisos: 19 miembros del Gobierno suman 39 viviendas.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Según el programa, las administraciones ingresan 52.000 millones al año por la vivienda y ganan más cuando sube el precio. Propone una ley para que lo que se recauda por vivienda no crezca más que el IPC, devolviendo el exceso con bajadas de impuestos. También obligaría a quien legisle sobre vivienda a publicar los pisos que tiene.",
+   "claves": [
+    [
+     "IPC",
+     "Índice de Precios de Consumo: mide cuánto suben los precios en general."
+    ],
+    [
+     "Neutralidad fiscal",
+     "Que la recaudación no aumente solo porque suben los precios."
+    ]
+   ]
   },
   {
    "id": "salf-3",
@@ -26,7 +52,22 @@
    "titulo": "Okupa fuera en 48 horas. Inquiokupa, en 30 días",
    "texto": "Con denuncia y título de propiedad, la Policía desaloja en 48 horas. Al que deja de pagar, juicio verbal y lanzamiento en 30 días, sin excusas de 'vulnerabilidad': a los vulnerables los atiende el Estado, no tu casa.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Quiere que, con denuncia y título de propiedad, la Policía desaloje a los okupas en 48 horas. A los inquilinos que dejan de pagar, lo que el programa llama «inquiokupas», se les juzgaría por juicio verbal y se les echaría en 30 días, sin aplazamientos por vulnerabilidad: según el programa, de las personas vulnerables debe ocuparse el Estado.",
+   "claves": [
+    [
+     "Okupación",
+     "Entrar a vivir en una vivienda ajena sin permiso del dueño."
+    ],
+    [
+     "Lanzamiento",
+     "Desalojo ordenado por un juez."
+    ],
+    [
+     "Juicio verbal",
+     "Tipo de juicio civil más rápido y sencillo."
+    ]
+   ]
   },
   {
    "id": "salf-4",
@@ -34,7 +75,18 @@
    "titulo": "Suelo público gratis y vivienda en propiedad",
    "texto": "Todo el suelo de la Sareb y del Estado, en 12 meses, a concurso para construir vivienda protegida en propiedad a precio tasado. El joven que compra es dueño, no inquilino del Ayuntamiento.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Sacaría a concurso en 12 meses todo el suelo de la Sareb y del Estado para construir vivienda protegida en propiedad a precio tasado. Según el programa, el joven que compre sería dueño, no inquilino de la administración.",
+   "claves": [
+    [
+     "Sareb",
+     "Sociedad creada en 2012 con los inmuebles y préstamos problemáticos de los bancos rescatados; hoy es mayoritariamente pública."
+    ],
+    [
+     "Precio tasado",
+     "Precio máximo fijado por la administración para la vivienda protegida."
+    ]
+   ]
   },
   {
    "id": "salf-5",
@@ -42,7 +94,18 @@
    "titulo": "Licencia en un mes o silencio positivo",
    "texto": "Un mes obra menor, dos obra mayor, tres grandes desarrollos. Pasado el plazo, licencia concedida y el ayuntamiento paga el retraso. Las reformas no requerirán declaración responsable.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Fijaría plazos máximos para las licencias de obra: un mes para obras menores, dos para mayores y tres para grandes desarrollos. Si el ayuntamiento no responde a tiempo, la licencia se daría por concedida y el ayuntamiento pagaría el retraso. Las reformas no necesitarían declaración responsable.",
+   "claves": [
+    [
+     "Silencio positivo",
+     "Si la administración no contesta en plazo, se entiende que dice que sí."
+    ],
+    [
+     "Declaración responsable",
+     "Documento en el que el interesado afirma cumplir la norma para empezar una obra sin esperar permiso."
+    ]
+   ]
   },
   {
    "id": "salf-6",
@@ -50,7 +113,18 @@
    "titulo": "Los fondos pagan el 0 %. Se acabó",
    "texto": "Las SOCIMI con más de 100 viviendas en alquiler tributan al 25 %, como cualquier empresa. Y el Estado deja de contratar a los fondos que dice combatir.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las SOCIMI con más de 100 viviendas en alquiler pagarían un 25 % en el impuesto de sociedades, como el resto de empresas. Además, el Estado dejaría de contratar a esos fondos, a los que según el programa dice combatir.",
+   "claves": [
+    [
+     "SOCIMI",
+     "Sociedad que invierte en inmuebles para alquilar y, si reparte beneficios, paga un 0 % en el impuesto de sociedades."
+    ],
+    [
+     "Impuesto de sociedades",
+     "Impuesto sobre los beneficios de las empresas; el tipo general es del 25 %."
+    ]
+   ]
   },
   {
    "id": "salf-7",
@@ -58,7 +132,18 @@
    "titulo": "Hipoteca joven: el Estado avala tu entrada",
    "texto": "Aval público del 20 % de entrada para menores de 40 en su primera vivienda. Con un 35 % de ahorro y la entrada avalada, comprar vuelve a ser posible con un sueldo normal. Garantía de 2.000 M€; no es gasto.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El Estado avalaría el 20 % de la entrada de la primera vivienda para menores de 40 años. Según el programa, junto con el abaratamiento del 35 % que promete, esto permitiría comprar con un sueldo normal. La garantía sería de 2.000 millones y, según el programa, no supondría gasto.",
+   "claves": [
+    [
+     "Aval público",
+     "El Estado responde ante el banco si el comprador no paga esa parte del préstamo."
+    ],
+    [
+     "Entrada",
+     "Parte del precio que el banco no financia y hay que pagar con ahorros, normalmente un 20 %."
+    ]
+   ]
   },
   {
    "id": "salf-8",
@@ -66,7 +151,18 @@
    "titulo": "Aval del Estado para que el casero no tenga miedo",
    "texto": "Seguro público de impago: doce meses de renta y daños garantizados; después, el Estado persigue al moroso. A cambio, se alquila sin exigir tres nóminas y un aval bancario. Prioridad a menores de 45 y familias con hijos. Coste: ≈ 150 M€/año.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Crearía un seguro público de impago de alquiler que cubriría doce meses de renta y los daños, y después el Estado reclamaría al deudor. A cambio, los propietarios no podrían exigir tres nóminas ni aval bancario. Tendrían prioridad los menores de 45 y las familias con hijos. Calcula un coste de unos 150 millones al año.",
+   "claves": [
+    [
+     "Seguro de impago",
+     "Seguro que paga al casero si el inquilino deja de pagar."
+    ],
+    [
+     "Moroso",
+     "Persona que no paga una deuda a tiempo."
+    ]
+   ]
   },
   {
    "id": "salf-9",
@@ -74,7 +170,18 @@
    "titulo": "Construir rápido: licencia automática en 15 días",
    "texto": "Vivienda industrializada en suelo público y urbano consolidado con licencia automática y estándar técnico único: lo que vale en Sevilla vale en Bilbao. Registro único de alquiler turístico con cumplimiento fiscal, sin prohibiciones.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Daría licencia automática en 15 días a la vivienda industrializada en suelo público y urbano, con una norma técnica única para toda España. También crearía un registro único de pisos turísticos con control fiscal, sin prohibirlos.",
+   "claves": [
+    [
+     "Vivienda industrializada",
+     "Casa fabricada en buena parte en fábrica y montada después en el terreno."
+    ],
+    [
+     "Suelo urbano consolidado",
+     "Terreno ya urbanizado, con calles y servicios."
+    ]
+   ]
   },
   {
    "id": "salf-10",
@@ -82,7 +189,14 @@
    "titulo": "Eliminación total del IBI",
    "texto": "El IBI se elimina por completo, para todos. Sin compensaciones a nadie: el impuesto desaparece y punto. Un tributo aberrante no se parchea, se quita. Menos ingresos municipales: ≈ 13.400 M€/año; los ayuntamientos lo absorben con ahorro, no con otros impuestos.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Eliminaría por completo el IBI para todos, sin compensar a los ayuntamientos. Según el programa, perderían unos 13.400 millones al año y tendrían que asumirlo ahorrando, no subiendo otros impuestos.",
+   "claves": [
+    [
+     "IBI",
+     "Impuesto sobre Bienes Inmuebles: lo pagan cada año los dueños de casas y locales a su ayuntamiento; es una de sus principales fuentes de ingresos."
+    ]
+   ]
   },
   {
    "id": "salf-11",
@@ -90,7 +204,18 @@
    "titulo": "Macrocárcel para asesinos, violadores, narcos y corruptos",
    "texto": "Máxima seguridad para asesinos, agresores sexuales, narcotraficantes, crimen organizado, terroristas, multirreincidentes violentos y políticos corruptos. Sin permisos, sin tercer grado, sin teléfono. Donde se ha hecho, los homicidios cayeron de 105 a 1 por 100.000 habitantes. Coste de obra: ≈ 3.000 M€, pagados con lo decomisado al narco y al crimen organizado.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Construiría una cárcel de máxima seguridad para asesinos, agresores sexuales, narcotraficantes, crimen organizado, terroristas, reincidentes violentos y políticos corruptos, sin permisos, tercer grado ni teléfono. El programa cita un país donde, según dice, los homicidios cayeron de 105 a 1 por 100.000 habitantes. La obra costaría unos 3.000 millones, pagados con bienes decomisados al crimen.",
+   "claves": [
+    [
+     "Tercer grado",
+     "Régimen de semilibertad en el que el preso solo duerme en prisión o lleva pulsera."
+    ],
+    [
+     "Decomiso",
+     "Bienes que la justicia quita a los condenados por proceder del delito."
+    ]
+   ]
   },
   {
    "id": "salf-12",
@@ -98,7 +223,22 @@
    "titulo": "Cumplimiento íntegro",
    "texto": "Violadores, asesinos, narcos y corruptos: cumplimiento íntegro, sin reducción ninguna ni permisos. Prisión permanente revisable por violación a menores o con lesiones graves. Tres condenas: prisión sin suspensión.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los condenados por violación, asesinato, narcotráfico y corrupción cumplirían la pena entera, sin reducciones ni permisos. Habría prisión permanente revisable por violar a menores o con lesiones graves, y tras tres condenas no se podría suspender la entrada en prisión.",
+   "claves": [
+    [
+     "Cumplimiento íntegro",
+     "Cumplir toda la condena sin salir antes por buena conducta u otros beneficios."
+    ],
+    [
+     "Prisión permanente revisable",
+     "Pena de cárcel sin fecha de fin que se revisa tras muchos años."
+    ],
+    [
+     "Suspensión de la pena",
+     "Cuando el juez deja sin ejecutar una condena corta si no se vuelve a delinquir."
+    ]
+   ]
   },
   {
    "id": "salf-13",
@@ -106,7 +246,22 @@
    "titulo": "Agresores sexuales: registro público y castración química",
    "texto": "Registro público de reincidentes, pulsera telemática de por vida y castración química voluntaria como condición de cualquier beneficio penitenciario.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Crearía un registro público de agresores sexuales reincidentes, les pondría pulsera telemática de por vida y exigiría la castración química voluntaria para obtener cualquier beneficio en prisión.",
+   "claves": [
+    [
+     "Castración química",
+     "Medicación que reduce el deseo sexual; su efecto es reversible."
+    ],
+    [
+     "Beneficio penitenciario",
+     "Ventaja para el preso, como permisos o reducción de condena."
+    ],
+    [
+     "Pulsera telemática",
+     "Dispositivo que permite localizar a una persona en todo momento."
+    ]
+   ]
   },
   {
    "id": "salf-14",
@@ -114,7 +269,18 @@
    "titulo": "Pena fuera",
    "texto": "Extranjero condenado: cumple la pena fuera. Convenios con terceros países para que los extranjeros condenados cumplan la pena allí, en prisiones de máxima dureza, no en una celda con televisión y permisos. Después, veto de por vida del acceso a España. Ahorro: ≈ 500 M€/año. Una plaza aquí cuesta ≈ 80 € al día.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los extranjeros condenados cumplirían la pena en otros países mediante acuerdos, en lo que el programa llama prisiones de máxima dureza, y después tendrían prohibida de por vida la entrada en España. Según el programa, una plaza en prisión cuesta unos 80 euros al día y se ahorrarían unos 500 millones al año.",
+   "claves": [
+    [
+     "Convenio de traslado de presos",
+     "Acuerdo entre países para que un condenado cumpla la pena en otro Estado."
+    ],
+    [
+     "Prohibición de entrada",
+     "Veto que impide a un extranjero volver a un país."
+    ]
+   ]
   },
   {
    "id": "salf-15",
@@ -122,7 +288,22 @@
    "titulo": "Guardia Civil y Policía: el mismo sueldo que un mosso",
    "texto": "Equiparación salarial real en dos años, jubilación a los 60 sin penalización y reconocimiento de profesión de riesgo. Hoy cobran 7.500 euros menos al año y trabajan 130 horas más.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Igualaría en dos años el sueldo de guardias civiles y policías nacionales con el de los Mossos d'Esquadra, permitiría jubilarse a los 60 sin penalización y los reconocería como profesión de riesgo. Según el programa, hoy cobran 7.500 euros menos al año y trabajan 130 horas más.",
+   "claves": [
+    [
+     "Equiparación salarial",
+     "Igualar el sueldo de cuerpos que hacen trabajos parecidos."
+    ],
+    [
+     "Mossos d'Esquadra",
+     "Policía autonómica de Cataluña."
+    ],
+    [
+     "Profesión de riesgo",
+     "Reconocimiento legal que permite, entre otras cosas, jubilarse antes."
+    ]
+   ]
   },
   {
    "id": "salf-16",
@@ -130,7 +311,18 @@
    "titulo": "Plan Estrecho: la Armada contra el narco",
    "texto": "Apoyo permanente de la Armada y el Ejército del Aire, 180 millones en lanchas, drones y medios aéreos, y decomiso civil de todo bien del narcotráfico. Cuatro guardias civiles muertos por narcolanchas desde 2024.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Crearía un «Plan Estrecho» con apoyo permanente de la Armada y el Ejército del Aire contra el narcotráfico, 180 millones en lanchas, drones y medios aéreos, y decomiso de todos los bienes del narco. El programa recuerda que, según sus datos, han muerto cuatro guardias civiles por narcolanchas desde 2024.",
+   "claves": [
+    [
+     "Narcolancha",
+     "Lancha rápida usada para transportar droga, sobre todo en el Estrecho de Gibraltar."
+    ],
+    [
+     "Decomiso civil",
+     "Quitar bienes ligados a un delito por vía civil, sin necesidad de condena penal."
+    ]
+   ]
   },
   {
    "id": "salf-17",
@@ -138,7 +330,18 @@
    "titulo": "La mili voluntaria: 1.600 euros al mes",
    "texto": "De seis a doce meses, militar o civil, entre 18 y 30 años: 1.600 euros netos, formación oficial, puntos en todas las oposiciones, vivienda protegida preferente y 5.000 euros al terminar. Coste: ≈ 1.200 M€/año.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Crearía un servicio voluntario de seis a doce meses, militar o civil, para jóvenes de 18 a 30 años. Pagaría 1.600 euros netos al mes, formación oficial, puntos en oposiciones, preferencia en vivienda protegida y 5.000 euros al terminar. Calcula un coste de unos 1.200 millones al año.",
+   "claves": [
+    [
+     "Servicio militar",
+     "La «mili»; en España fue obligatoria hasta 2001."
+    ],
+    [
+     "Oposiciones",
+     "Exámenes para conseguir una plaza de empleo público."
+    ]
+   ]
   },
   {
    "id": "salf-18",
@@ -146,7 +349,18 @@
    "titulo": "La mili: quien sirve a España paga menos impuestos",
    "texto": "Quien complete la mili voluntaria tendrá un mínimo exento de IRPF de 50.000 euros durante diez años (15.000 más que el resto), cero cotización del trabajador en sus tres primeros años de contrato y matrícula gratuita en universidad y FP. Servir a España tiene que notarse en la nómina. Coste: ≈ 250 M€/año con 30.000 plazas anuales.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Quien termine ese servicio voluntario no pagaría IRPF por los primeros 50.000 euros de ingresos durante diez años, no pagaría cotización como trabajador en sus tres primeros años de contrato y tendría matrícula gratis en universidad y FP. Calcula un coste de unos 250 millones al año con 30.000 plazas.",
+   "claves": [
+    [
+     "Mínimo exento",
+     "Parte de los ingresos por la que no se paga IRPF."
+    ],
+    [
+     "Cotización",
+     "Lo que se paga a la Seguridad Social por cada trabajador, una parte el trabajador y otra la empresa."
+    ]
+   ]
   },
   {
    "id": "salf-19",
@@ -154,7 +368,18 @@
    "titulo": "Justicia en 72 horas",
    "texto": "2.000 jueces y 1.500 fiscales más. Juicios rápidos en 72 horas para multirreincidentes y delitos flagrantes. Expediente digital único en toda España. Coste: ≈ 400 M€/año.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Contrataría 2.000 jueces y 1.500 fiscales más, haría juicios rápidos en 72 horas para reincidentes y delitos cometidos en el momento, y crearía un expediente judicial digital único para toda España. Calcula un coste de unos 400 millones al año.",
+   "claves": [
+    [
+     "Delito flagrante",
+     "Delito descubierto mientras se comete o justo después."
+    ],
+    [
+     "Multirreincidente",
+     "Persona que comete delitos repetidamente."
+    ]
+   ]
   },
   {
    "id": "salf-20",
@@ -162,7 +387,22 @@
    "titulo": "Legítima defensa: el que entra en tu casa asume el riesgo",
    "texto": "Presunción legal de legítima defensa en tu vivienda o negocio, incluido el uso de armas de fuego legalmente tenidas: quien irrumpe por la fuerza o de noche asume las consecuencias. La acusación tiene que probar el exceso, no la víctima. Licencia de arma para defensa del domicilio sin trabas para ciudadanos sin antecedentes.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La ley presumiría legítima defensa cuando alguien se defiende en su casa o negocio, incluso con armas legales, frente a quien entra por la fuerza o de noche; sería la acusación quien tendría que probar que hubo exceso. También facilitaría la licencia de armas para defender el domicilio a quien no tenga antecedentes.",
+   "claves": [
+    [
+     "Legítima defensa",
+     "Causa que exime de culpa a quien se defiende de una agresión, si la respuesta es proporcionada."
+    ],
+    [
+     "Presunción legal",
+     "Algo que la ley da por cierto salvo que se demuestre lo contrario."
+    ],
+    [
+     "Carga de la prueba",
+     "Quién tiene que demostrar un hecho en un juicio."
+    ]
+   ]
   },
   {
    "id": "salf-21",
@@ -170,7 +410,18 @@
    "titulo": "Policía judicial blindada",
    "texto": "El agente que investiga a un político obedece al juez, no al ministro. La injerencia política es delito. Ningún policía vuelve a fichar periodistas por encargo.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los policías que investigan a políticos obedecerían solo al juez y no al ministro del Interior. La interferencia política en esas investigaciones sería delito y, según el programa, ningún policía volvería a investigar a periodistas por encargo.",
+   "claves": [
+    [
+     "Policía judicial",
+     "Agentes que investigan delitos bajo las órdenes de jueces y fiscales."
+    ],
+    [
+     "Injerencia política",
+     "Que un cargo político interfiera en una investigación o en la justicia."
+    ]
+   ]
   },
   {
    "id": "salf-22",
@@ -178,7 +429,26 @@
    "titulo": "Triplicar la UCO, la UDEF y la UDYCO: 3.000 investigadores más",
    "texto": "La UCO tiene 580 plazas y 3,5 millones de presupuesto propio; la UDEF ha perdido la mitad de sus agentes desde 2022. Resultado: 600 cuentas bancarias y 300 móviles sin analizar, informes con meses de retraso y causas que prescriben por falta de manos. Plan 2027-2029: UCO de 580 a 1.800 agentes, UDEF de 320 a 1.000, 1.200 más en UDYCO y Vigilancia Aduanera, peritos contables y laboratorio forense propio. Partida finalista blindada por ley: ningún ministro puede recortarla ni apartar a un investigador. Coste: ≈ 400 M€/año. Lo paga el decomiso al narco y al corrupto.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Según el programa, las unidades policiales contra la corrupción y el crimen organizado tienen pocos agentes, con pruebas sin analizar y causas que prescriben. Propone entre 2027 y 2029 pasar la UCO de 580 a 1.800 agentes, la UDEF de 320 a 1.000 y sumar 1.200 en UDYCO y Vigilancia Aduanera, con peritos y laboratorio propio. Su presupuesto estaría protegido por ley y costaría unos 400 millones al año, pagados con decomisos.",
+   "claves": [
+    [
+     "UCO",
+     "Unidad Central Operativa de la Guardia Civil, que investiga corrupción y crimen organizado."
+    ],
+    [
+     "UDEF",
+     "Unidad de Delincuencia Económica y Fiscal de la Policía Nacional."
+    ],
+    [
+     "UDYCO",
+     "Unidad de Drogas y Crimen Organizado de la Policía Nacional."
+    ],
+    [
+     "Prescripción",
+     "Cuando pasa tanto tiempo que un delito ya no se puede juzgar."
+    ]
+   ]
   },
   {
    "id": "salf-23",
@@ -186,7 +456,22 @@
    "titulo": "Vigilantes de seguridad: protección penal reforzada, como bomberos y sanitarios",
    "texto": "94.400 vigilantes cobran 1.161 euros de salario base y 24 euros de plus de peligrosidad, y seis de cada diez han sido agredidos. Reforma de la Ley de Seguridad Privada: estatuto de colaborador de la seguridad pública, con la misma protección penal que bomberos y personal sanitario: agredirlos es atentado, sin ser agentes de la autoridad ni invadir una sola competencia de la Policía y la Guardia Civil. Chaleco, guantes anticorte y defensa a cargo de la empresa; binomio obligatorio en transporte, hospitales y centros de menores; TIP en 30 días, no en nueve meses; título oficial de FP y reglamento nuevo en seis meses: el vigente es de 1994.",
    "pagina": 11,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Según el programa, los vigilantes de seguridad cobran poco y la mayoría ha sufrido agresiones. Reformaría la Ley de Seguridad Privada para que agredirlos se castigue como atentado, igual que a bomberos y sanitarios, sin darles funciones de policía. Las empresas pagarían su equipo de protección, trabajarían en parejas en lugares de riesgo, la acreditación se daría en 30 días y habría título de FP y un reglamento nuevo.",
+   "claves": [
+    [
+     "Atentado",
+     "Delito de agredir o intimidar gravemente a una autoridad o a quien la ley protege igual; se castiga más que una agresión normal."
+    ],
+    [
+     "TIP",
+     "Tarjeta de Identidad Profesional que necesitan los vigilantes para trabajar."
+    ],
+    [
+     "Seguridad privada",
+     "Vigilantes y escoltas contratados por empresas, no por el Estado."
+    ]
+   ]
   },
   {
    "id": "salf-24",
@@ -194,7 +479,22 @@
    "titulo": "Ningún contrato público por debajo del convenio. Jubilación a los 60",
    "texto": "El Estado no vuelve a adjudicar vigilancia a precio de nómina impagada: precio mínimo de licitación igual al coste del convenio más estructura, pago directo al trabajador si la empresa no paga y exclusión de la contratación pública a quien incumpla. Plus de peligrosidad de 150 euros en todo contrato público. Coeficientes reductores para jubilarse a los 60 con 35 años cotizados, financiados con cotización adicional, como la policía local. Coste para el Estado: 0. Lo financia la cotización adicional, como en la policía local.",
    "pagina": 11,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El Estado no contrataría vigilancia por debajo de lo que cuesta pagar el convenio: fijaría un precio mínimo, pagaría directamente al trabajador si la empresa no lo hace y excluiría de los contratos públicos a quien incumpla. Añadiría un plus de peligrosidad de 150 euros y permitiría jubilarse a los 60 con 35 años cotizados, pagado con una cotización adicional, según el programa sin coste para el Estado.",
+   "claves": [
+    [
+     "Convenio colectivo",
+     "Acuerdo entre sindicatos y empresas que fija sueldos y condiciones de un sector."
+    ],
+    [
+     "Coeficiente reductor",
+     "Mecanismo que adelanta la edad de jubilación en profesiones duras o peligrosas."
+    ],
+    [
+     "Licitación",
+     "Concurso público para adjudicar un contrato de la administración."
+    ]
+   ]
   },
   {
    "id": "salf-25",
@@ -202,7 +502,18 @@
    "titulo": "35.000 euros libres de IRPF para todos",
    "texto": "Mínimo exento de 35.000 euros (hoy, 5.550), con reducción gradual hasta 50.000 para que ganar un euro más nunca cueste dinero. Calendario: 15.000 en 2027, 22.000 en 2028, 28.000 en 2029 y 35.000 en 2030. Coste: ≈ 43.000 M€/año en 2030. Ver 'Cómo se paga'.",
    "pagina": 12,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Nadie pagaría IRPF por los primeros 35.000 euros de ingresos (hoy el mínimo personal es de 5.550), con una reducción gradual hasta 50.000 para que ganar más nunca salga peor. Se aplicaría por etapas entre 2027 y 2030. Según el programa costaría unos 43.000 millones al año en 2030.",
+   "claves": [
+    [
+     "IRPF",
+     "Impuesto sobre la Renta de las Personas Físicas: lo que se paga por el sueldo y otros ingresos."
+    ],
+    [
+     "Mínimo exento",
+     "Parte de los ingresos por la que no se paga IRPF."
+    ]
+   ]
   },
   {
    "id": "salf-26",
@@ -210,7 +521,18 @@
    "titulo": "5.000 euros más por cada hijo, para el padre y para la madre",
    "texto": "Cada hijo suma 5.000 euros al mínimo exento de cada progenitor: ni el padre ni la madre pagan IRPF por esa parte. Una pareja con dos hijos no paga hasta 45.000 euros cada uno. El Estado que cobra por tener hijos no puede hablar de natalidad. Coste: ≈ 5.500 M€/año.",
    "pagina": 12,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Cada hijo añadiría 5.000 euros más libres de IRPF al padre y a la madre. Así, según el programa, una pareja con dos hijos no pagaría IRPF hasta ganar 45.000 euros cada uno. Calcula un coste de unos 5.500 millones al año.",
+   "claves": [
+    [
+     "Progenitor",
+     "Padre o madre."
+    ],
+    [
+     "Natalidad",
+     "Número de nacimientos en un país."
+    ]
+   ]
   },
   {
    "id": "salf-27",
@@ -218,7 +540,18 @@
    "titulo": "Fin de la subida de impuestos por inflación",
    "texto": "Tarifa, mínimos y deducciones del IRPF actualizados cada año con el IPC, por ley. La recaudación subió un 10 % en 2025 sin tocar un tipo: eso es una subida encubierta y se acaba.",
    "pagina": 12,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Actualizaría por ley cada año la tarifa, los mínimos y las deducciones del IRPF con la inflación. Según el programa, la recaudación subió un 10 % en 2025 sin cambiar los tipos, lo que considera una subida de impuestos encubierta.",
+   "claves": [
+    [
+     "Deflactar",
+     "Ajustar los tramos de un impuesto a la inflación para que no se pague más solo porque suben los sueldos nominales."
+    ],
+    [
+     "Progresividad en frío",
+     "Subida de impuestos que ocurre cuando los sueldos suben con la inflación y se pasa a tramos más altos."
+    ]
+   ]
   },
   {
    "id": "salf-28",
@@ -226,7 +559,18 @@
    "titulo": "Autónomos: eliminación total de la cuota",
    "texto": "Cuota cero, total y para siempre: ningún autónomo vuelve a pagar cuota. IVA de caja: si no cobras, no adelantas.",
    "pagina": 12,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Eliminaría para siempre la cuota mensual que pagan los autónomos a la Seguridad Social. También aplicaría el IVA de caja: no habría que adelantar el IVA de facturas que todavía no se han cobrado.",
+   "claves": [
+    [
+     "Cuota de autónomos",
+     "Pago mensual de los trabajadores por cuenta propia a la Seguridad Social, que da derecho a pensión y prestaciones."
+    ],
+    [
+     "IVA de caja",
+     "Sistema en el que el IVA se paga a Hacienda cuando se cobra la factura, no cuando se emite."
+    ]
+   ]
   },
   {
    "id": "salf-29",
@@ -234,7 +578,18 @@
    "titulo": "Sociedades: 20 %. 15 % si reinviertes. 10 % startups",
    "texto": "Del 25 al 20 % en dos años; 15 % sobre el beneficio reinvertido; 10 % los tres primeros años de una empresa nueva. Coste: ≈ 6.000 M€/año.",
    "pagina": 13,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Bajaría el impuesto de sociedades del 25 % al 20 % en dos años, al 15 % para los beneficios que se reinviertan y al 10 % durante los tres primeros años de las empresas nuevas. Calcula un coste de unos 6.000 millones al año.",
+   "claves": [
+    [
+     "Impuesto de sociedades",
+     "Impuesto sobre los beneficios de las empresas."
+    ],
+    [
+     "Startup",
+     "Empresa nueva, normalmente tecnológica y con mucho potencial de crecimiento."
+    ]
+   ]
   },
   {
    "id": "salf-30",
@@ -242,7 +597,22 @@
    "titulo": "Sucesiones, Donaciones y Patrimonio: suprimidos",
    "texto": "Heredar la casa de tus padres no es un hecho imponible. Es un duelo. Fuera también el impuesto a las grandes fortunas. Coste: ≈ 3.500 M€/año.",
    "pagina": 13,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Suprimiría los impuestos de Sucesiones, Donaciones y Patrimonio, y el impuesto a las grandes fortunas. Según el programa, heredar la casa de los padres no debería pagar impuestos. Calcula un coste de unos 3.500 millones al año.",
+   "claves": [
+    [
+     "Impuesto de Sucesiones",
+     "Lo que se paga al heredar; cada comunidad lo rebaja de forma distinta."
+    ],
+    [
+     "Impuesto de Patrimonio",
+     "Impuesto anual sobre la riqueza acumulada por encima de cierta cantidad."
+    ],
+    [
+     "Impuesto de grandes fortunas",
+     "Impuesto estatal temporal creado en 2022 para patrimonios de más de 3 millones."
+    ]
+   ]
   },
   {
    "id": "salf-31",
@@ -250,7 +620,18 @@
    "titulo": "Luz y agua al 4 % de IVA para siempre",
    "texto": "La luz, del 21 al 4 %; el agua, del 10 al 4 %. Y fuera el impuesto a la producción eléctrica que va directo a tu factura. Coste: ≈ 2.600 M€/año.",
    "pagina": 13,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Bajaría para siempre el IVA de la luz del 21 % al 4 % y el del agua del 10 % al 4 %, y eliminaría el impuesto a la producción eléctrica que, según el programa, se traslada a la factura. Calcula un coste de unos 2.600 millones al año.",
+   "claves": [
+    [
+     "IVA superreducido",
+     "El tipo más bajo de IVA, del 4 %, para productos básicos."
+    ],
+    [
+     "Impuesto a la producción eléctrica",
+     "Impuesto del 7 % sobre lo que ingresan las centrales por vender electricidad."
+    ]
+   ]
   },
   {
    "id": "salf-32",
@@ -258,7 +639,22 @@
    "titulo": "Regla de oro: un euro de rebaja, un euro de ahorro certificado",
    "texto": "Ninguna bajada entra en vigor sin ahorro estructural certificado por la AIReF. Techo de gasto real. Déficit cero en 2030.",
    "pagina": 13,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Ninguna bajada de impuestos entraría en vigor sin un recorte de gasto equivalente y permanente certificado por la AIReF. Habría un techo de gasto real y el objetivo sería no tener déficit en 2030.",
+   "claves": [
+    [
+     "AIReF",
+     "Autoridad Independiente de Responsabilidad Fiscal, que vigila las cuentas públicas."
+    ],
+    [
+     "Techo de gasto",
+     "Límite máximo de lo que puede gastar el Estado en un año."
+    ],
+    [
+     "Déficit",
+     "Cuando el Estado gasta más de lo que ingresa."
+    ]
+   ]
   },
   {
    "id": "salf-33",
@@ -266,7 +662,22 @@
    "titulo": "Hacienda demuestra. Tú no pruebas tu inocencia",
    "texto": "Renta en una página, liquidación en 30 días, carga de la prueba para la Administración e intereses de demora simétricos: Hacienda devuelve con el mismo interés con el que cobra. Eliminación inmediata de incentivos a la persecución fiscal; el 50 % de los inspectores fiscales se dedicarán en exclusiva a la investigación de políticos, cargos públicos y empresas subvencionadas directa o indirectamente.",
    "pagina": 13,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Simplificaría la declaración de la renta a una página, con resolución en 30 días. Hacienda tendría que demostrar las irregularidades y pagaría los mismos intereses que cobra cuando devuelve con retraso. Eliminaría lo que el programa llama incentivos a la persecución fiscal y dedicaría la mitad de los inspectores a investigar a políticos, cargos públicos y empresas subvencionadas.",
+   "claves": [
+    [
+     "Carga de la prueba",
+     "Quién tiene que demostrar un hecho; en este caso, Hacienda en lugar del contribuyente."
+    ],
+    [
+     "Intereses de demora",
+     "Intereses que se pagan por retrasarse en un pago."
+    ],
+    [
+     "Inspección fiscal",
+     "Revisión de Hacienda para comprobar si alguien ha pagado bien sus impuestos."
+    ]
+   ]
   },
   {
    "id": "salf-34",
@@ -274,7 +685,18 @@
    "titulo": "Tres quintos para subir impuestos. Y tu factura fiscal cada año",
    "texto": "Toda subida de impuestos exigirá tres quintos del Congreso (reforma constitucional). Cada contribuyente recibirá cada año cuánto pagó en total y en qué se gastó, euro a euro.",
    "pagina": 13,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Reformaría la Constitución para que subir impuestos necesite tres quintos del Congreso. Además, cada contribuyente recibiría cada año un resumen de cuánto pagó en total y en qué se gastó.",
+   "claves": [
+    [
+     "Mayoría de tres quintos",
+     "210 de los 350 diputados del Congreso."
+    ],
+    [
+     "Reforma constitucional",
+     "Cambio de la Constitución, que exige mayorías amplias en Congreso y Senado."
+    ]
+   ]
   },
   {
    "id": "salf-35",
@@ -282,7 +704,18 @@
    "titulo": "Financiación autonómica justa, solidaria y responsable. Ni condonaciones ni moneda de cambio",
    "texto": "Nos batiremos por una financiación interterritorial justa, solidaria y responsable. Frente a modelos de financiación improvisados ad hoc por el sanchismo para contentar a sus socios separatistas y mantenerse un día más en el poder, defenderemos un sistema justo, solidario y responsable, regido por criterios objetivos y transparentes, iguales para todas las Comunidades Autónomas. Presionaremos con firmeza en esta dirección y denunciaremos incansablemente la utilización de la financiación autonómica, y por tanto de la riqueza, las necesidades y el futuro de los españoles, como moneda de cambio al servicio de intereses políticos. Nos opondremos a las condonaciones de deuda entre administraciones, salvo en caso de catástrofe.",
    "pagina": 14,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Defendería un sistema de financiación de las comunidades autónomas con criterios objetivos, transparentes e iguales para todas. Según el programa, el Gobierno de Sánchez, al que llama «sanchismo», ha improvisado modelos para contentar a sus socios separatistas. Se opondría a que unas administraciones perdonen deuda a otras, salvo catástrofes.",
+   "claves": [
+    [
+     "Financiación autonómica",
+     "Sistema que reparte el dinero de los impuestos entre las comunidades autónomas."
+    ],
+    [
+     "Condonación de deuda",
+     "Perdonar una deuda; aquí, que el Estado asuma deuda de las comunidades."
+    ]
+   ]
   },
   {
    "id": "salf-36",
@@ -290,7 +723,18 @@
    "titulo": "Encadenar a los políticos: techo constitucional a los impuestos y a la deuda",
    "texto": "Reforma constitucional para establecer límites claramente definidos a la presión fiscal y al endeudamiento. Creación de tipos penales constitucionalmente blindados para castigar su vulneración. El umbral de confiscatoriedad será individualmente invocable por cualquier persona física o jurídica ante la Administración tributaria, los Tribunales Económico-Administrativos y la jurisdicción competente.",
    "pagina": 14,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Reformaría la Constitución para poner límites claros a los impuestos y a la deuda pública, y crearía delitos para castigar a quien los supere. Cualquier persona o empresa podría alegar ante Hacienda y los tribunales que un impuesto es confiscatorio.",
+   "claves": [
+    [
+     "Presión fiscal",
+     "Lo que se recauda en impuestos y cotizaciones en relación con el PIB."
+    ],
+    [
+     "Confiscatoriedad",
+     "Cuando un impuesto es tan alto que equivale a quitar el patrimonio; la Constitución lo prohíbe."
+    ]
+   ]
   },
   {
    "id": "salf-37",
@@ -298,7 +742,18 @@
    "titulo": "El efectivo, derecho constitucional",
    "texto": "Derecho a pagar y cobrar en efectivo sin límite de importe: se deroga el tope de 1.000 euros y España vetará el de 10.000 que impone Bruselas desde 2027. Comercios, bancos y administraciones estarán obligados a aceptarlo. El euro digital nunca sustituirá ni condicionará al efectivo: tu dinero no es un permiso que alguien pueda apagar. Negarse a aceptar u obstaculizar el pago en efectivo será penado por ley.",
    "pagina": 15,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Haría del pago en efectivo un derecho constitucional sin límite de cantidad: quitaría el tope de 1.000 euros y España vetaría el límite europeo de 10.000 euros previsto desde 2027. Comercios, bancos y administraciones tendrían que aceptarlo, y negarse sería delito. El euro digital nunca sustituiría al efectivo.",
+   "claves": [
+    [
+     "Límite al pago en efectivo",
+     "Cantidad máxima que se puede pagar en billetes entre empresas o profesionales; en España es de 1.000 euros."
+    ],
+    [
+     "Euro digital",
+     "Moneda digital que prepara el Banco Central Europeo como complemento del efectivo."
+    ]
+   ]
   },
   {
    "id": "salf-38",
@@ -306,7 +761,22 @@
    "titulo": "La banca devuelve el rescate: 70.000 millones en 15 años",
    "texto": "El rescate de las cajas ha costado 66.617 millones según el Tribunal de Cuentas; sumando lo que falta por recuperar, los intereses y el agujero de la Sareb, la factura real del contribuyente ronda los 70.000. La banca ha devuelto el 11 %. Ley de Devolución del Rescate: las entidades que se quedaron con las cajas rescatadas (CaixaBank, BBVA, Sabadell, Unicaja y Abanca) pagan 4.700 millones al año durante 15 años, en proporción a las ayudas que absorbieron, con tope del 40 % de su beneficio anual y el exceso aplazado con interés. No deducible, prohibido repercutirlo al cliente (multa del triple) y heredable por quien compre la entidad. Ganan 20.000 millones al año: pueden. Ingreso: ≈ 4.700 M€/año, contado en 'Cómo se paga'.",
    "pagina": 15,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Según el programa, el rescate de las cajas costó al contribuyente unos 70.000 millones y la banca solo ha devuelto el 11 %. Aprobaría una ley para que CaixaBank, BBVA, Sabadell, Unicaja y Abanca paguen 4.700 millones al año durante 15 años, según las ayudas que recibieron, con un tope del 40 % de su beneficio. No podrían deducirlo ni cobrárselo a los clientes.",
+   "claves": [
+    [
+     "Rescate bancario",
+     "Dinero público usado desde 2009 para salvar cajas de ahorros en quiebra."
+    ],
+    [
+     "Tribunal de Cuentas",
+     "Órgano que fiscaliza las cuentas del sector público."
+    ],
+    [
+     "Repercutir",
+     "Trasladar un coste al cliente subiendo precios o comisiones."
+    ]
+   ]
   },
   {
    "id": "salf-39",
@@ -314,7 +784,18 @@
    "titulo": "Orden de expulsión = expulsión. En 48 horas",
    "texto": "Identificación, orden y salida en 48 horas. El 100 % de las órdenes ejecutadas en 90 días. Internamiento hasta la expulsión. Coste: ≈ 300 M€/año; se recupera en acogida.",
    "pagina": 17,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las órdenes de expulsión de extranjeros se ejecutarían en 48 horas, con el objetivo de cumplir todas en 90 días y mantener internadas a las personas hasta expulsarlas. Calcula un coste de unos 300 millones al año, que según el programa se recuperaría en gasto de acogida.",
+   "claves": [
+    [
+     "Orden de expulsión",
+     "Decisión que obliga a un extranjero en situación irregular a salir de España."
+    ],
+    [
+     "Internamiento",
+     "Estancia en un CIE (Centro de Internamiento de Extranjeros) mientras se tramita la expulsión; la ley actual lo limita a 60 días."
+    ]
+   ]
   },
   {
    "id": "salf-40",
@@ -322,7 +803,18 @@
    "titulo": "Fin de las regularizaciones",
    "texto": "Derogación de la regularización de 2026, revisión una por una de las concesiones y prohibición por ley orgánica de cualquier regularización masiva. Cada regularización es una invitación.",
    "pagina": 17,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Derogaría la regularización extraordinaria de inmigrantes de 2026, revisaría una por una las autorizaciones concedidas y prohibiría por ley orgánica cualquier regularización masiva. Según el programa, cada regularización anima a venir a más personas.",
+   "claves": [
+    [
+     "Regularización",
+     "Dar permiso de residencia y trabajo a extranjeros que vivían en España sin papeles."
+    ],
+    [
+     "Ley orgánica",
+     "Ley que regula derechos fundamentales y exige mayoría absoluta del Congreso."
+    ]
+   ]
   },
   {
    "id": "salf-41",
