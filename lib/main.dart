@@ -104,7 +104,7 @@ class _InicioState extends State<Inicio> {
             Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const Text('Bitácora'),
+                Text('Bitácora', style: estiloLogo(context, size: 28)),
                 Text(
                   'El diario de a bordo de la política española',
                   style: TextStyle(

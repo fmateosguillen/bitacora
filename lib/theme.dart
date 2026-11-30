@@ -167,3 +167,12 @@ ThemeData _tema({required bool oscuro}) {
 
 final temaDia = _tema(oscuro: false);
 final temaNoche = _tema(oscuro: true);
+
+/// Tipografía propia del logo «Bitácora». Solo se usa en el nombre.
+TextStyle estiloLogo(BuildContext context, {double size = 28}) =>
+    GoogleFonts.imFellEnglishSc(
+      fontSize: size,
+      color: Tinta.of(context).texto,
+      height: 1.0,
+      letterSpacing: 0.5,
+    );

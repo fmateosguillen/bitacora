@@ -31,7 +31,7 @@ class BienvenidaScreen extends StatelessWidget {
           children: [
             Icon(Icons.explore_outlined, size: 56, color: t.acento),
             const SizedBox(height: 16),
-            Text('Bitácora', style: tt.displaySmall),
+            Text('Bitácora', style: estiloLogo(context, size: 48)),
             Text(
               'El diario de a bordo de la política española',
               style: tt.titleMedium?.copyWith(color: t.suave),

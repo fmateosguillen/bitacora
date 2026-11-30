@@ -21,6 +21,7 @@ class DataRepo {
     'bitacora',
     'leyes',
     'promesas',
+    'temas',
   ];
 
   final http.Client _client;
@@ -78,6 +79,7 @@ class DataRepo {
             .toList()
           ..sort((a, b) => b.fecha.compareTo(a.fecha));
     return Datos(
+      temas: m['temas'] == null ? Temas.vacio : Temas.fromJson(m['temas']!),
       gobierno: Gobierno.fromJson(m['gobierno']!),
       congreso: Congreso.fromJson(m['congreso']!),
       entradas: entradas,

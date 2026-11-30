@@ -157,6 +157,9 @@ class Hecho {
   final String queSignifica;
   final String sello; // oficial | contrastado
   final List<Fuente> fuentes;
+  final List<String> temas;
+  final List<String> subtemas;
+  final List<String> etiquetas;
   DateTime fecha;
 
   Hecho({
@@ -169,6 +172,9 @@ class Hecho {
     required this.sello,
     required this.fuentes,
     required this.fecha,
+    this.temas = const [],
+    this.subtemas = const [],
+    this.etiquetas = const [],
   });
 
   factory Hecho.fromJson(Map<String, dynamic> j, DateTime fecha) => Hecho(
@@ -181,6 +187,9 @@ class Hecho {
     sello: j['sello'] as String,
     fuentes: _fuentes(j['fuentes']),
     fecha: fecha,
+    temas: ((j['temas'] as List?) ?? const []).cast<String>(),
+    subtemas: ((j['subtemas'] as List?) ?? const []).cast<String>(),
+    etiquetas: ((j['etiquetas'] as List?) ?? const []).cast<String>(),
   );
 }
 
@@ -372,7 +381,86 @@ class Promesas {
   );
 }
 
+class Tema {
+  final String id;
+  final String nombre;
+  final List<String> sinonimos;
+  final List<Tema> subtemas;
+
+  Tema({
+    required this.id,
+    required this.nombre,
+    required this.sinonimos,
+    this.subtemas = const [],
+  });
+
+  factory Tema.fromJson(Map<String, dynamic> j) => Tema(
+    id: j['id'] as String,
+    nombre: j['nombre'] as String,
+    sinonimos: ((j['sinonimos'] as List?) ?? const []).cast<String>(),
+    subtemas: ((j['subtemas'] as List?) ?? const [])
+        .map((e) => Tema.fromJson(e as Map<String, dynamic>))
+        .toList(),
+  );
+}
+
+class Periodo {
+  final String id;
+  final String nombre;
+  final String presidente;
+  final DateTime desde;
+  final DateTime? hasta;
+  final List<String> alias;
+
+  Periodo({
+    required this.id,
+    required this.nombre,
+    required this.presidente,
+    required this.desde,
+    required this.hasta,
+    required this.alias,
+  });
+
+  factory Periodo.fromJson(Map<String, dynamic> j) => Periodo(
+    id: j['id'] as String,
+    nombre: j['nombre'] as String,
+    presidente: j['presidente'] as String,
+    desde: DateTime.parse(j['desde'] as String),
+    hasta: j['hasta'] == null ? null : DateTime.parse(j['hasta'] as String),
+    alias: ((j['alias'] as List?) ?? const []).cast<String>(),
+  );
+}
+
+class Temas {
+  final List<Tema> temas;
+  final List<Periodo> periodos;
+
+  Temas({required this.temas, required this.periodos});
+
+  static final vacio = Temas(temas: const [], periodos: const []);
+
+  Tema? tema(String id) {
+    for (final t in temas) {
+      if (t.id == id) return t;
+      for (final s in t.subtemas) {
+        if (s.id == id) return s;
+      }
+    }
+    return null;
+  }
+
+  factory Temas.fromJson(Map<String, dynamic> j) => Temas(
+    temas: ((j['temas'] as List?) ?? const [])
+        .map((e) => Tema.fromJson(e as Map<String, dynamic>))
+        .toList(),
+    periodos: ((j['periodos'] as List?) ?? const [])
+        .map((e) => Periodo.fromJson(e as Map<String, dynamic>))
+        .toList(),
+  );
+}
+
 class Datos {
+  final Temas temas;
   final Gobierno gobierno;
   final Congreso congreso;
   final List<Entrada> entradas;
@@ -380,6 +468,7 @@ class Datos {
   final Promesas promesas;
 
   Datos({
+    required this.temas,
     required this.gobierno,
     required this.congreso,
     required this.entradas,
