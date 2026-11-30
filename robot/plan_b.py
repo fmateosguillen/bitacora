@@ -31,6 +31,10 @@ PRECIO_ENTRADA = 0.20
 PRECIO_SALIDA = 1.00
 LIMITE_USD = 1.50  # al mes; por debajo de 2 € con margen
 MAX_HECHOS = 5
+# Códigos de salida que el workflow convierte en avisos para Javi.
+SALIDA_SIN_CREDITOS = 3
+SALIDA_TOPE = 4
+SALIDA_CLAVE = 5
 TIPOS = {"elecciones", "gobierno", "partidos", "ley", "boe", "votacion"}
 
 
@@ -84,13 +88,23 @@ class Gasto:
 
 def pedir(cliente, gasto: Gasto, sistema: str, texto: str, max_tokens: int):
     if not gasto.queda():
-        raise SystemExit(f"Tope mensual alcanzado ({gasto.total:.2f} $). Paro.")
-    r = cliente.messages.create(
-        model=MODELO,
-        max_tokens=max_tokens,
-        system=sistema,
-        messages=[{"role": "user", "content": texto}],
-    )
+        print(f"Tope mensual alcanzado ({gasto.total:.2f} $). Paro.")
+        sys.exit(SALIDA_TOPE)
+    try:
+        r = cliente.messages.create(
+            model=MODELO,
+            max_tokens=max_tokens,
+            system=sistema,
+            messages=[{"role": "user", "content": texto}],
+        )
+    except anthropic.AuthenticationError:
+        print("La clave ANTHROPIC_API_KEY no es válida.")
+        sys.exit(SALIDA_CLAVE)
+    except anthropic.APIStatusError as e:
+        if "credit" in str(e).lower():
+            print("La cuenta de la API no tiene créditos.")
+            sys.exit(SALIDA_SIN_CREDITOS)
+        raise
     gasto.sumar(r.usage)
     salida = "".join(b.text for b in r.content if b.type == "text")
     m = re.search(r"\{.*\}", salida, re.S)
