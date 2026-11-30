@@ -2694,7 +2694,18 @@
    "titulo": "",
    "texto": "Transitoriamente, en tanto non se abordaren as anteditas reformas de maior alcance, derrogación da reforma local que limita a autonomía neste ámbito e a prestación de servizos públicos municipais.",
    "pagina": 42,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Mientras no lleguen esas reformas mayores, se derogaría la reforma local que según el programa limita la autonomía y los servicios de los ayuntamientos.",
+   "claves": [
+    [
+     "Reforma local",
+     "Ley de 2013 de racionalización y sostenibilidad de la administración local."
+    ],
+    [
+     "Autonomía local",
+     "Capacidad de los ayuntamientos para gestionar sus asuntos."
+    ]
+   ]
   },
   {
    "id": "bng-162",
@@ -2702,7 +2713,18 @@
    "titulo": "",
    "texto": "Incrementar a súa progresividade: que pague máis quen máis renda obtén.",
    "pagina": 43,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "En el IRPF, aumentaría la progresividad: pagaría más quien más gana.",
+   "claves": [
+    [
+     "IRPF",
+     "Impuesto sobre lo que gana cada persona."
+    ],
+    [
+     "Progresividad",
+     "Que paga un porcentaje mayor quien gana más."
+    ]
+   ]
   },
   {
    "id": "bng-163",
@@ -2710,7 +2732,14 @@
    "titulo": "",
    "texto": "Axustar os tramos estatais do IRPF en función do incremento anual do Índice de Prezos de Consumo en Galiza.",
    "pagina": 43,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los tramos estatales del IRPF se ajustarían cada año a la subida de precios en Galicia.",
+   "claves": [
+    [
+     "Deflactar",
+     "Ajustar los tramos del impuesto a la inflación para no pagar más solo por la subida de precios."
+    ]
+   ]
   },
   {
    "id": "bng-164",
@@ -2718,7 +2747,14 @@
    "titulo": "",
    "texto": "Estabelecer distintos tipos de gravame en función da natureza dos rendementos, minorando a tributación polos ingresos do traballo e aumentando a correspondente aos derivados do capital.",
    "pagina": 43,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría tipos distintos según el origen de los ingresos: menos impuestos para el trabajo y más para el capital.",
+   "claves": [
+    [
+     "Rentas del capital",
+     "Ganancias por intereses, dividendos o venta de bienes."
+    ]
+   ]
   },
   {
    "id": "bng-165",
@@ -2726,7 +2762,14 @@
    "titulo": "",
    "texto": "Realizar deducións inversamente proporcionais aos tipos de gravame.",
    "pagina": 43,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las deducciones serían mayores cuanto menor sea el tipo que paga cada contribuyente.",
+   "claves": [
+    [
+     "Deducción",
+     "Cantidad que se resta para pagar menos impuesto."
+    ]
+   ]
   },
   {
    "id": "bng-166",
@@ -2734,7 +2777,14 @@
    "titulo": "",
    "texto": "Modificar a normativa reguladora, elevando os limites para exceptuar de gravame e non computar entre os ingresos procedentes do traballo persoal, as cantidades destinadas pola empresa a compensar os gastos por locomoción retribuídos a traballadores e traballadoras que utilicen medios de transporte privado, de 0,26€ por km a 0,40€ por km percorrido mais os gastos de portaxes e aparcadoiro que se xustifiquen, para así evitar que tributen polo exceso derivado do aumento dos prezos.",
    "pagina": 43,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Lo que la empresa paga por usar el coche propio en el trabajo estaría libre de impuestos hasta 0,40 euros por kilómetro, en lugar de 0,26, más peajes y aparcamiento justificados.",
+   "claves": [
+    [
+     "Dieta por kilometraje",
+     "Pago de la empresa por los kilómetros hechos con vehículo propio."
+    ]
+   ]
   },
   {
    "id": "bng-167",
@@ -2742,7 +2792,14 @@
    "titulo": "",
    "texto": "Deber de tributación en Galiza de todas as empresas que exercen a súa actividade no noso país e sitúan o seu domicilio social noutras partes do Estado.",
    "pagina": 43,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las empresas que trabajen en Galicia y tengan su sede en otra parte tendrían que tributar en Galicia.",
+   "claves": [
+    [
+     "Domicilio social",
+     "Sede legal de una empresa."
+    ]
+   ]
   },
   {
    "id": "bng-168",
@@ -2750,7 +2807,14 @@
    "titulo": "",
    "texto": "Estabelecer a súa progresividade en función da dimensión da empresa.",
    "pagina": 44,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El Impuesto de Sociedades sería progresivo según el tamaño de la empresa.",
+   "claves": [
+    [
+     "Impuesto de Sociedades",
+     "Impuesto sobre los beneficios de las empresas."
+    ]
+   ]
   },
   {
    "id": "bng-169",
@@ -2758,7 +2822,14 @@
    "titulo": "",
    "texto": "Aplicar deducións inversamente proporcionais aos tipos de gravame soportados.",
    "pagina": 44,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las deducciones del Impuesto de Sociedades serían mayores cuanto menor sea el tipo que paga la empresa.",
+   "claves": [
+    [
+     "Tipo de gravamen",
+     "Porcentaje del impuesto."
+    ]
+   ]
   },
   {
    "id": "bng-170",
@@ -2766,7 +2837,18 @@
    "titulo": "",
    "texto": "Aplicar un incremento da porcentaxe de redución da base impoñíbel do IS do 10 % ao 25 %, pola denominada reserva de capitalización ás entidades de reducida dimensión ou PEMES, premiando a non-distribución dos beneficios, para que as empresas se capitalicen cos seus propios beneficios en lugar de recorreren ao financiamento externo, reducindo a súa débeda.",
    "pagina": 44,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La reserva de capitalización de las pymes permitiría reducir la base del impuesto un 25 % en vez del 10 %, premiando que reinviertan los beneficios en vez de endeudarse.",
+   "claves": [
+    [
+     "Reserva de capitalización",
+     "Rebaja fiscal por dejar beneficios dentro de la empresa."
+    ],
+    [
+     "Base imponible",
+     "Cantidad sobre la que se calcula el impuesto."
+    ]
+   ]
   },
   {
    "id": "bng-171",
@@ -2774,7 +2856,14 @@
    "titulo": "",
    "texto": "Estabelecer deducións adicionais para empresas cuxa actividade complemente ciclos produtivos inseridos nos sectores estratéxicos galegos.",
    "pagina": 44,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría deducciones extra para empresas que completen cadenas productivas de los sectores estratégicos gallegos.",
+   "claves": [
+    [
+     "Sector estratégico",
+     "Actividad clave para una economía."
+    ]
+   ]
   },
   {
    "id": "bng-172",
@@ -2782,7 +2871,14 @@
    "titulo": "",
    "texto": "Reducir a imposición do IVE de bens e servizos esenciais, así como os bens de carácter cultural, para que tributen no tramo superreducido.",
    "pagina": 44,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los bienes y servicios esenciales y los culturales pasarían al IVA superreducido.",
+   "claves": [
+    [
+     "IVA superreducido",
+     "Tipo más bajo del IVA, el 4 %."
+    ]
+   ]
   },
   {
    "id": "bng-173",
@@ -2790,7 +2886,14 @@
    "titulo": "",
    "texto": "Estabelecer a rebaixa permanente do IVE de produtos de alimentación básica, produtos do mar, elementos de hixiene persoal e feminina, transporte público de pasaxeiros, investimentos en eficiencia enerxética e enerxías renovábeis no ámbito doméstico e nas pequenas e medianas empresas.",
    "pagina": 44,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Bajaría para siempre el IVA de alimentos básicos, productos del mar, higiene personal y femenina, transporte público y de las inversiones en eficiencia energética y renovables de hogares y pymes.",
+   "claves": [
+    [
+     "IVA",
+     "Impuesto que se paga al comprar productos y servicios."
+    ]
+   ]
   },
   {
    "id": "bng-174",
@@ -2798,7 +2901,14 @@
    "titulo": "",
    "texto": "Rebaixar de novo o IVE aplicado á electricidade, gas, biomasa para quecemento e madeira para leña, e do resto de subministracións básicas ao 5% e estabelecer a súa permanencia.",
    "pagina": 44,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El IVA de la luz, el gas, la biomasa y la leña para calefacción y otros suministros básicos volvería a bajar al 5 % de forma permanente.",
+   "claves": [
+    [
+     "Suministros básicos",
+     "Luz, gas, agua y calefacción."
+    ]
+   ]
   },
   {
    "id": "bng-175",
@@ -2806,7 +2916,14 @@
    "titulo": "",
    "texto": "Estabelecer a permanencia incondicionada da redución da taxa impositiva do Imposto Especial sobre a Electricidade (IEE) do 5,1 % ao 0,5 %.",
    "pagina": 44,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El Impuesto Especial sobre la Electricidad quedaría rebajado para siempre del 5,1 % al 0,5 %.",
+   "claves": [
+    [
+     "Impuesto Especial sobre la Electricidad",
+     "Impuesto que se aplica en el recibo de la luz."
+    ]
+   ]
   },
   {
    "id": "bng-176",
@@ -2814,7 +2931,18 @@
    "titulo": "",
    "texto": "Blindar a permanencia dos impostos específicos aos beneficios da banca, das grandes enerxéticas e ás grandes fortunas, reducir os límites de exención, aumentar a súa progresividade e traspasar a súa xestión á Galiza.",
    "pagina": 44,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los impuestos sobre los beneficios de la banca, las grandes energéticas y las grandes fortunas serían permanentes, con menos exenciones, más progresividad y gestión gallega.",
+   "claves": [
+    [
+     "Impuesto a la banca",
+     "Gravamen temporal creado en 2022 sobre los ingresos de los grandes bancos."
+    ],
+    [
+     "Exención",
+     "Estar libre de pagar un impuesto."
+    ]
+   ]
   },
   {
    "id": "bng-177",
@@ -2822,7 +2950,14 @@
    "titulo": "",
    "texto": "Promover a eficacia das actuacións de prevención e loita contra a fraude e a evasión fiscal con dotación de medios e recursos suficientes, para conseguir una maior equidade e xustiza social na repartición das cargas tributarias.",
    "pagina": 45,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría medios suficientes para prevenir y luchar contra el fraude y la evasión fiscal y repartir los impuestos de forma más justa.",
+   "claves": [
+    [
+     "Fraude fiscal",
+     "No pagar los impuestos que corresponden."
+    ]
+   ]
   },
   {
    "id": "bng-178",
@@ -2830,7 +2965,14 @@
    "titulo": "",
    "texto": "Prohibir a contratación e a recepción de axudas públicas ás empresas que posúen, directa ou indirectamente, sociedades domiciliadas en paraísos fiscais sen actividade económica real xustificativa.",
    "pagina": 45,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "No podrían contratar con la administración ni recibir ayudas las empresas con sociedades en paraísos fiscales sin actividad real que lo justifique.",
+   "claves": [
+    [
+     "Paraíso fiscal",
+     "País con impuestos muy bajos y secreto bancario que se usa para eludir impuestos."
+    ]
+   ]
   },
   {
    "id": "bng-179",
@@ -2838,7 +2980,14 @@
    "titulo": "",
    "texto": "Estabelecer un sistema de fiscalidade ambiental nos ámbitos da enerxía, o transporte, a contaminación e os recursos naturais, cuxa finalidade, máis que recadatoria, sexa a modificación de condutas que inciden negativamente sobre o medio.",
    "pagina": 45,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría impuestos ambientales sobre energía, transporte, contaminación y recursos naturales, pensados más para cambiar conductas que para recaudar.",
+   "claves": [
+    [
+     "Fiscalidad ambiental",
+     "Impuestos que encarecen lo que contamina."
+    ]
+   ]
   },
   {
    "id": "bng-180",
@@ -2846,7 +2995,18 @@
    "titulo": "",
    "texto": "Reclamar, como vimos facendo, que se permita a utilización incondicional dos remanentes municipais para o despregamento de políticas públicas para a mellor atención das necesidades da veciñanza dos nosos concellos, co seu desbloqueo definitivo.",
    "pagina": 45,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se seguiría reclamando que los ayuntamientos puedan usar sin condiciones sus remanentes para atender a los vecinos.",
+   "claves": [
+    [
+     "Remanente",
+     "Dinero ahorrado de años anteriores por un ayuntamiento."
+    ],
+    [
+     "Regla de gasto",
+     "Límite al crecimiento del gasto de las administraciones."
+    ]
+   ]
   },
   {
    "id": "bng-181",
@@ -2854,7 +3014,14 @@
    "titulo": "",
    "texto": "Seguiremos a reclamar que se permita a utilización incondicional dos remanentes municipais para o despregamento de políticas públicas para a mellor atención das necesidades da veciñanza dos nosos concellos, co seu desbloqueo definitivo.",
    "pagina": 45,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El BNG repite aquí que seguirá reclamando que los ayuntamientos puedan usar sin condiciones sus remanentes para atender a los vecinos.",
+   "claves": [
+    [
+     "Remanente",
+     "Dinero ahorrado de años anteriores por un ayuntamiento."
+    ]
+   ]
   },
   {
    "id": "bng-182",
@@ -2862,7 +3029,18 @@
    "titulo": "",
    "texto": "O saneamento dos sectores industriais en crise e unha política real de reindustrialización baseada no impulso á industria auxiliar, na optimización dos custos loxísticos e no apoio aos sectores industriais emerxentes e a I+D+i, á que debería destinarse un incremento considerábel dos fondos e da porcentaxe do PIB.",
    "pagina": 45,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se sanearían los sectores industriales en crisis y habría una política de reindustrialización basada en la industria auxiliar, en abaratar la logística y en apoyar sectores emergentes y la I+D+i, con mucho más dinero y más porcentaje del PIB.",
+   "claves": [
+    [
+     "Industria auxiliar",
+     "Empresas que fabrican piezas o servicios para otras industrias."
+    ],
+    [
+     "I+D+i",
+     "Investigación, desarrollo e innovación."
+    ]
+   ]
   },
   {
    "id": "bng-183",
@@ -2870,7 +3048,14 @@
    "titulo": "",
    "texto": "nomeadamente industriais, e no desenvolvemento das potencialidades de Galiza no ámbito da innovación, a tecnoloxía e as comunicacións.",
    "pagina": 47,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El texto del programa llega cortado: habla de impulsar sectores, sobre todo industriales, y desarrollar el potencial de Galicia en innovación, tecnología y comunicaciones.",
+   "claves": [
+    [
+     "Innovación",
+     "Crear o mejorar productos y procesos."
+    ]
+   ]
   },
   {
    "id": "bng-184",
@@ -2878,7 +3063,18 @@
    "titulo": "",
    "texto": "A modificación da Lei da cadea alimentaria para que regule de xeito efectivo as relacións entre os elos da cadea, con transaccións comerciais transparentes e resultado de negociacións levadas a cabo en igualdade de condicións, garantindo que non se fan vendas por debaixo de custos de produción. Para esta protección apoiaranse en datos derivados de estudos técnicos e económicos que recollan as achegas das distintas CCAA, onde se reflictan as súas propias particularidades nos distintos sectores produtivos, garantindo a viabilidade do sector agrogandeiro galego.",
    "pagina": 47,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se cambiaría la Ley de la Cadena Alimentaria para regular de verdad las relaciones entre sus eslabones, con transacciones transparentes, negociación en igualdad y sin ventas por debajo del coste, con estudios que recojan las particularidades de cada comunidad.",
+   "claves": [
+    [
+     "Ley de la Cadena Alimentaria",
+     "Ley que prohíbe pagar al productor por debajo de lo que le cuesta producir."
+    ],
+    [
+     "Eslabón de la cadena",
+     "Cada paso entre el productor y el consumidor."
+    ]
+   ]
   },
   {
    "id": "bng-185",
@@ -2886,7 +3082,18 @@
    "titulo": "",
    "texto": "desaparición do 2º piar da PAC, fundos FEADER, e con elo as medidas de desenvolvemento rural.",
    "pagina": 49,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El texto del programa llega cortado: se refiere a la desaparición del segundo pilar de la PAC y de los fondos FEADER, y con ellos de las medidas de desarrollo rural.",
+   "claves": [
+    [
+     "Segundo pilar de la PAC",
+     "Parte de las ayudas europeas dedicada al desarrollo rural."
+    ],
+    [
+     "FEADER",
+     "Fondo Europeo Agrícola de Desarrollo Rural."
+    ]
+   ]
   },
   {
    "id": "bng-186",
@@ -2894,7 +3101,18 @@
    "titulo": "",
    "texto": "Defensa dunha nova orientación das políticas estatais en materia forestal e ambiental co obxectivo de recuperar o bosque autóctono, diversificar usos e ordenación do territorio con creación de valor engadigo no país, fronte a un modelo de monocultivo ao servizo de grandes intereses industriais.",
    "pagina": 49,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La política forestal y ambiental del Estado se orientaría a recuperar el bosque autóctono, diversificar usos y ordenar el territorio, frente a lo que el programa llama monocultivo al servicio de grandes intereses industriales.",
+   "claves": [
+    [
+     "Bosque autóctono",
+     "Bosque de especies propias del lugar, como robles o castaños."
+    ],
+    [
+     "Monocultivo",
+     "Plantar una sola especie en grandes superficies."
+    ]
+   ]
   },
   {
    "id": "bng-187",
@@ -2902,7 +3120,18 @@
    "titulo": "O Estado debe asumir que Galiza precisa unha política forestal diferente, coherente co interese xeral e coa loita contra a crise climática",
    "texto": "A expansión descontrolada do eucalipto, amparada por unha pseudomoratoria chea de excepcións, agravou o abandono do monte, incrementou os riscos de incendio e empobreceu a base produtiva do medio rural.",
    "pagina": 49,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Galicia necesitaría una política forestal distinta frente a la crisis climática: según el programa, la expansión descontrolada del eucalipto, amparada en una moratoria con muchas excepciones, ha agravado el abandono del monte y el riesgo de incendios.",
+   "claves": [
+    [
+     "Eucalipto",
+     "Árbol de crecimiento rápido usado para papel, muy extendido en Galicia."
+    ],
+    [
+     "Moratoria",
+     "Suspensión temporal de algo, aquí de nuevas plantaciones."
+    ]
+   ]
   },
   {
    "id": "bng-188",
@@ -2910,7 +3139,14 @@
    "titulo": "",
    "texto": "O recoñecemento da Galiza como “zona altamente dependente da pesca”.",
    "pagina": 49,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Galicia sería reconocida como «zona altamente dependiente de la pesca».",
+   "claves": [
+    [
+     "Zona dependiente de la pesca",
+     "Calificación europea que da ventajas en el reparto de cuotas."
+    ]
+   ]
   },
   {
    "id": "bng-189",
@@ -2918,7 +3154,14 @@
    "titulo": "",
    "texto": "Eliminación do principio de estabilidade relativa, en vigor desde o ano 1986 e que non deixa de ser unha discriminación para a frota galega.",
    "pagina": 49,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se eliminaría el principio de estabilidad relativa, vigente desde 1986, que el programa considera discriminatorio para la flota gallega.",
+   "claves": [
+    [
+     "Estabilidad relativa",
+     "Regla europea que reparte las cuotas de pesca según lo que pescaba cada país en el pasado."
+    ]
+   ]
   },
   {
    "id": "bng-190",
@@ -2926,7 +3169,14 @@
    "titulo": "",
    "texto": "O recoñecemento da capacidade directa de negociación de Galiza , a súa participación e consentimento naquelas cuestións de especial relevancia en materia pesqueira, nomeadamente, na reforma ou na revisión da PPC.",
    "pagina": 49,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Galicia podría negociar directamente y tendría que dar su consentimiento en los asuntos pesqueros más importantes, como la reforma de la Política Pesquera Común.",
+   "claves": [
+    [
+     "PPC",
+     "Política Pesquera Común de la Unión Europea."
+    ]
+   ]
   },
   {
    "id": "bng-191",
@@ -2934,7 +3184,14 @@
    "titulo": "",
    "texto": "A negociación da distribución equitativa de cotas de pesca para a frota galega, que parta da capacidade extractiva do sector.",
    "pagina": 49,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se negociaría un reparto justo de cuotas de pesca para la flota gallega según su capacidad de captura.",
+   "claves": [
+    [
+     "Cuota de pesca",
+     "Cantidad máxima de una especie que puede capturar un país o barco."
+    ]
+   ]
   },
   {
    "id": "bng-192",
@@ -2942,7 +3199,18 @@
    "titulo": "",
    "texto": "A exixencia de que a pesca artesanal fique exenta de TAC e cotas .",
    "pagina": 49,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La pesca artesanal quedaría exenta de los TAC y las cuotas.",
+   "claves": [
+    [
+     "TAC",
+     "Total Admisible de Capturas: límite anual de pesca de una especie."
+    ],
+    [
+     "Pesca artesanal",
+     "Pesca con barcos pequeños cerca de la costa."
+    ]
+   ]
   },
   {
    "id": "bng-193",
@@ -2950,7 +3218,14 @@
    "titulo": "",
    "texto": "A redución do IVE aos produtos pesqueiros.",
    "pagina": 49,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Bajaría el IVA de los productos pesqueros.",
+   "claves": [
+    [
+     "IVA",
+     "Impuesto que se paga al comprar productos y servicios."
+    ]
+   ]
   },
   {
    "id": "bng-194",
@@ -2958,7 +3233,18 @@
    "titulo": "",
    "texto": "Elaboración dun catálogo de enfermidades profesionais propias dos traballadores e traballadoras do mar, nomeadamente mexilloeiros, mariscadoras e mariscadores, percebeiros e mergulladores para a recolección de recursos específicos.",
    "pagina": 50,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría un catálogo de enfermedades profesionales del mar, sobre todo de mejilloneros, mariscadores, percebeiros y buceadores.",
+   "claves": [
+    [
+     "Enfermedad profesional",
+     "Enfermedad causada por el trabajo, con más protección legal."
+    ],
+    [
+     "Percebeiro",
+     "Quien recoge percebes en las rocas."
+    ]
+   ]
   },
   {
    "id": "bng-195",
@@ -2966,7 +3252,14 @@
    "titulo": "",
    "texto": "Voto dos tripulantes embarcados en altura e grande altura.",
    "pagina": 50,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los tripulantes embarcados en pesca de altura y gran altura podrían votar.",
+   "claves": [
+    [
+     "Pesca de gran altura",
+     "Pesca en aguas lejanas durante meses."
+    ]
+   ]
   },
   {
    "id": "bng-196",
@@ -2974,7 +3267,14 @@
    "titulo": "",
    "texto": "Convenios colectivos que garantan condicións laborais dignas para os tripulantes de pesca de altura, grande altura e litoral.",
    "pagina": 50,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría convenios colectivos que garanticen condiciones dignas a los tripulantes de pesca de altura, gran altura y litoral.",
+   "claves": [
+    [
+     "Convenio colectivo",
+     "Acuerdo que fija sueldos y condiciones de un sector."
+    ]
+   ]
   },
   {
    "id": "bng-197",
@@ -2982,7 +3282,14 @@
    "titulo": "",
    "texto": "A exixencia da exclusión da pesca artesanal do Regulamento (UE) do Control da Pesca.",
    "pagina": 51,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se exigiría excluir la pesca artesanal del Reglamento europeo de Control de la Pesca.",
+   "claves": [
+    [
+     "Reglamento de Control de la Pesca",
+     "Norma europea sobre vigilancia, registro y sanciones en la pesca."
+    ]
+   ]
   },
   {
    "id": "bng-198",
@@ -2990,7 +3297,14 @@
    "titulo": "",
    "texto": "Promover un sistema fiscal máis sinxelo, transparente e adaptado á capacidade económica real das persoas autónomas.",
    "pagina": 51,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los autónomos tendrían un sistema fiscal más sencillo, transparente y adaptado a sus ingresos reales.",
+   "claves": [
+    [
+     "Autónomo",
+     "Trabajador por cuenta propia."
+    ]
+   ]
   },
   {
    "id": "bng-199",
@@ -2998,7 +3312,18 @@
    "titulo": "",
    "texto": "Traballar para aproximar progresivamente os dereitos das persoas autónomas aos das persoas traballadoras por conta allea , especialmente en materia de incapacidade temporal, maternidade, paternidade, conciliación, xubilación e protección ante o cesamento da actividade.",
    "pagina": 51,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los derechos de los autónomos se irían acercando a los de los asalariados en bajas, maternidad y paternidad, conciliación, jubilación y cese de actividad.",
+   "claves": [
+    [
+     "Cese de actividad",
+     "Prestación tipo paro para autónomos."
+    ],
+    [
+     "Trabajador por cuenta ajena",
+     "Asalariado."
+    ]
+   ]
   },
   {
    "id": "bng-200",
@@ -3006,7 +3331,14 @@
    "titulo": "",
    "texto": "Promover mecanismos que permitan exercer o dereito a unha baixa médica sen que iso poña en risco o mantemento da actividade.",
    "pagina": 52,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría mecanismos para que un autónomo pueda coger la baja médica sin poner en riesgo su negocio.",
+   "claves": [
+    [
+     "Baja médica",
+     "Periodo sin trabajar por enfermedad, con prestación."
+    ]
+   ]
   },
   {
    "id": "bng-201",
