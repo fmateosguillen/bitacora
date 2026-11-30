@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       paso:
-        description: 'recoger o plan-b'
+        description: 'recoger, plan-b o prueba-aviso'
         default: 'recoger'
       dia:
         description: 'AAAA-MM-DD (vacío = hoy)'
@@ -109,3 +109,19 @@ jobs:
             git commit -m "Gasto del robot ($DIA)"
             git pull --rebase -q origin main && git push origin main
           fi
+
+  prueba-aviso:
+    if: inputs.paso == 'prueba-aviso'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mandar un aviso de prueba y cerrarlo
+        run: |
+          URL=$(gh issue create --title "Prueba de aviso de Bitácora" \
+            --body "Esto es una prueba para comprobar que los avisos del robot te llegan al móvil. Se cierra sola en dos minutos." \
+            --label aviso --assignee fmateosguillen)
+          echo "$URL"
+          sleep 120
+          gh issue close "$URL" --reason completed
