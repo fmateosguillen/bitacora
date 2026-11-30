@@ -57,16 +57,17 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-      - name: ¿Hace falta el plan B?
+      - name: ¿Ha trabajado hoy el plan A?
         id: mirar
         run: |
           DIA="${{ inputs.dia }}"; [ -z "$DIA" ] && DIA=$(TZ=Europe/Madrid date +%F)
           echo "dia=$DIA" >> "$GITHUB_OUTPUT"
-          if [ -z "$ANTHROPIC_API_KEY" ]; then
-            echo "Plan B sin activar (falta el secreto ANTHROPIC_API_KEY)."
-            echo "seguir=no" >> "$GITHUB_OUTPUT"
-          elif [ -f "robot/registro/$DIA.md" ] || git ls-remote --exit-code origin "refs/heads/robot/$DIA" >/dev/null; then
+          if [ -f "robot/registro/$DIA.md" ] || git ls-remote --exit-code origin "refs/heads/robot/$DIA" >/dev/null; then
             echo "El plan A ya ha trabajado hoy. Nada que hacer."
+            echo "seguir=no" >> "$GITHUB_OUTPUT"
+          elif [ -z "$ANTHROPIC_API_KEY" ]; then
+            bash robot/avisar.sh "El robot no ha trabajado el $DIA" \
+              "El plan A (la tarea diaria en la nube) no ha dejado su registro hoy, y el plan B está apagado porque no hay clave ANTHROPIC_API_KEY. La Bitácora de hoy se queda sin entrada. Puede que se haya agotado el límite semanal de la suscripción. Mira la tarea «Bitácora diaria» en claude.ai."
             echo "seguir=no" >> "$GITHUB_OUTPUT"
           else
             echo "seguir=si" >> "$GITHUB_OUTPUT"
@@ -77,16 +78,30 @@ jobs:
         name: Redactar con Haiku y proponer
         run: |
           DIA="${{ steps.mirar.outputs.dia }}"
-          python3 robot/plan_b.py "$DIA" || echo "El plan B no ha terminado bien. Guardo el gasto igualmente."
+          set +e
+          python3 robot/plan_b.py "$DIA"
+          CODIGO=$?
+          set -e
+          case $CODIGO in
+            0) ;;
+            3) bash robot/avisar.sh "Plan B sin créditos" \
+                 "El plan A no ha trabajado el $DIA y el plan B no ha podido redactar porque la cuenta de la API de Anthropic no tiene créditos. Recarga en console.anthropic.com (prepago, sin recarga automática) o deja el plan B apagado." ;;
+            4) bash robot/avisar.sh "Plan B: tope de gasto del mes alcanzado" \
+                 "El plan B ha llegado al tope de 1,50 $ este mes y no gastará más hasta el mes que viene. Hoy ($DIA) no hay entrada automática." ;;
+            5) bash robot/avisar.sh "Plan B: la clave de la API no es válida" \
+                 "El secreto ANTHROPIC_API_KEY del repositorio no funciona. Crea una clave nueva en console.anthropic.com y cámbiala en Settings › Secrets › Actions." ;;
+            *) bash robot/avisar.sh "Plan B ha fallado el $DIA" \
+                 "El plan B ha terminado con un error inesperado. Detalles: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}" ;;
+          esac
           if ! git diff --quiet data/bitacora.json; then
             git checkout -b "robot/$DIA"
             git add data/bitacora.json
             git commit -m "Entrada del $DIA (plan B)"
             git push -u origin "robot/$DIA"
             CUERPO="Propuesta del plan B (Claude Haiku, solo BOE). Revísala y apruébala para publicarla en la app."
-            gh pr create --base main --head "robot/$DIA" --title "Bitácora del $DIA (plan B)" --body "$CUERPO" \
-              || gh issue create --title "Bitácora del $DIA lista para revisar (plan B)" \
-                   --body "$CUERPO Rama: https://github.com/${{ github.repository }}/compare/main...robot/$DIA"
+            gh pr create --base main --head "robot/$DIA" --title "Bitácora del $DIA (plan B)" --body "$CUERPO" --assignee fmateosguillen \
+              || bash robot/avisar.sh "Bitácora del $DIA lista para revisar (plan B)" \
+                   "$CUERPO Rama: https://github.com/${{ github.repository }}/compare/main...robot/$DIA"
             git checkout main
           fi
           git add robot/gasto.json 2>/dev/null || true
