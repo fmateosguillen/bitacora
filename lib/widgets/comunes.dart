@@ -4,6 +4,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../app_state.dart';
 import '../models.dart';
+import '../screens/partidos_screen.dart';
 import '../theme.dart';
 
 String fechaLarga(DateTime d) {
@@ -44,9 +45,7 @@ class Sello extends StatelessWidget {
     final texto = oficial ? 'OFICIAL' : 'CONTRASTADO';
     final icono = oficial ? Icons.verified_outlined : Icons.fact_check_outlined;
     return Semantics(
-      label: oficial
-          ? 'Dato oficial'
-          : 'Dato contrastado en varios medios',
+      label: oficial ? 'Dato oficial' : 'Dato contrastado en varios medios',
       child: Transform.rotate(
         angle: -0.03,
         child: Container(
@@ -55,17 +54,22 @@ class Sello extends StatelessWidget {
             border: Border.all(color: t.acento, width: 1.5),
             borderRadius: BorderRadius.circular(4),
           ),
-          child: Row(mainAxisSize: MainAxisSize.min, children: [
-            Icon(icono, size: 14, color: t.acento),
-            const SizedBox(width: 4),
-            Text(texto,
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Icon(icono, size: 14, color: t.acento),
+              const SizedBox(width: 4),
+              Text(
+                texto,
                 style: TextStyle(
                   color: t.acento,
                   fontSize: 11,
                   letterSpacing: 1.2,
                   fontWeight: FontWeight.w800,
-                )),
-          ]),
+                ),
+              ),
+            ],
+          ),
         ),
       ),
     );
@@ -81,31 +85,55 @@ class PartidoMarca extends StatelessWidget {
   Widget build(BuildContext context) {
     final p = AppScope.of(context).datos?.congreso.partido(id);
     final t = Tinta.of(context);
-    return Container(
+    final marca = Container(
       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
       decoration: BoxDecoration(
         border: Border.all(color: t.linea),
         borderRadius: BorderRadius.circular(20),
       ),
-      child: Row(mainAxisSize: MainAxisSize.min, children: [
-        Container(
-          width: 10,
-          height: 10,
-          decoration: BoxDecoration(
-            color: p == null ? Paleta.gris : colorHex(p.color),
-            shape: BoxShape.circle,
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Container(
+            width: 10,
+            height: 10,
+            decoration: BoxDecoration(
+              color: p == null ? Paleta.gris : colorHex(p.color),
+              shape: BoxShape.circle,
+            ),
           ),
-        ),
-        const SizedBox(width: 6),
-        Text(p?.nombre ?? id.toUpperCase(),
-            style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700)),
-      ]),
+          const SizedBox(width: 6),
+          Text(
+            p?.nombre ?? id.toUpperCase(),
+            style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700),
+          ),
+        ],
+      ),
+    );
+    if (p == null) return marca;
+    return Semantics(
+      button: true,
+      label: 'Ver ficha de ${p.nombreLargo}',
+      child: InkWell(
+        borderRadius: BorderRadius.circular(20),
+        onTap: () =>
+            Navigator.of(context)
+                .push(MaterialPageRoute(builder: (_) => PartidoScreen(p))),
+        child: marca,
+      ),
     );
   }
 }
 
+String numero(int n) => NumberFormat.decimalPattern('es').format(n);
+String porcentaje(double v) =>
+    '${v < 0.01 ? '<0,01' : v.toStringAsFixed(2).replaceAll('.', ',')} %';
+
 Future<void> abrirEnlace(BuildContext context, String url) async {
-  final ok = await launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
+  final ok = await launchUrl(
+    Uri.parse(url),
+    mode: LaunchMode.externalApplication,
+  );
   if (!ok && context.mounted) {
     ScaffoldMessenger.of(context).showSnackBar(
       const SnackBar(content: Text('No se ha podido abrir el enlace')),
@@ -129,32 +157,39 @@ class ListaFuentes extends StatelessWidget {
             onTap: () => abrirEnlace(context, f.url),
             child: Padding(
               padding: const EdgeInsets.symmetric(vertical: 10),
-              child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Icon(
-                  f.tipo == 'oficial'
-                      ? Icons.account_balance_outlined
-                      : Icons.newspaper_outlined,
-                  size: 20,
-                  color: t.acento,
-                ),
-                const SizedBox(width: 10),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(f.nombre,
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Icon(
+                    f.tipo == 'oficial'
+                        ? Icons.account_balance_outlined
+                        : Icons.newspaper_outlined,
+                    size: 20,
+                    color: t.acento,
+                  ),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          f.nombre,
                           style: TextStyle(
                             fontSize: 16,
                             decoration: TextDecoration.underline,
                             decorationColor: t.linea,
-                          )),
-                      Text(Uri.parse(f.url).host.replaceFirst('www.', ''),
-                          style: TextStyle(fontSize: 13, color: t.suave)),
-                    ],
+                          ),
+                        ),
+                        Text(
+                          Uri.parse(f.url).host.replaceFirst('www.', ''),
+                          style: TextStyle(fontSize: 13, color: t.suave),
+                        ),
+                      ],
+                    ),
                   ),
-                ),
-                Icon(Icons.open_in_new, size: 18, color: t.suave),
-              ]),
+                  Icon(Icons.open_in_new, size: 18, color: t.suave),
+                ],
+              ),
             ),
           ),
       ],
@@ -172,17 +207,21 @@ class TituloSeccion extends StatelessWidget {
     final t = Tinta.of(context);
     return Padding(
       padding: const EdgeInsets.only(top: 24, bottom: 8),
-      child: Row(children: [
-        Text(texto.toUpperCase(),
+      child: Row(
+        children: [
+          Text(
+            texto.toUpperCase(),
             style: TextStyle(
               fontSize: 13,
               letterSpacing: 1.4,
               fontWeight: FontWeight.w800,
               color: t.acento,
-            )),
-        const SizedBox(width: 10),
-        Expanded(child: Divider(color: t.linea, height: 1)),
-      ]),
+            ),
+          ),
+          const SizedBox(width: 10),
+          Expanded(child: Divider(color: t.linea, height: 1)),
+        ],
+      ),
     );
   }
 }
@@ -192,7 +231,12 @@ class Vacio extends StatelessWidget {
   final IconData icono;
   final String titulo;
   final String texto;
-  const Vacio({super.key, required this.icono, required this.titulo, required this.texto});
+  const Vacio({
+    super.key,
+    required this.icono,
+    required this.titulo,
+    required this.texto,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -200,17 +244,24 @@ class Vacio extends StatelessWidget {
     return Card(
       child: Padding(
         padding: const EdgeInsets.all(20),
-        child: Column(children: [
-          Icon(icono, size: 40, color: t.acento),
-          const SizedBox(height: 12),
-          Text(titulo,
+        child: Column(
+          children: [
+            Icon(icono, size: 40, color: t.acento),
+            const SizedBox(height: 12),
+            Text(
+              titulo,
               textAlign: TextAlign.center,
-              style: Theme.of(context).textTheme.titleLarge),
-          const SizedBox(height: 8),
-          Text(texto,
+              style: Theme.of(context).textTheme.titleLarge,
+            ),
+            const SizedBox(height: 8),
+            Text(
+              texto,
               textAlign: TextAlign.center,
-              style: Theme.of(context).textTheme.bodyMedium?.copyWith(color: t.suave)),
-        ]),
+              style: Theme.of(context).textTheme.bodyMedium
+                  ?.copyWith(color: t.suave),
+            ),
+          ],
+        ),
       ),
     );
   }

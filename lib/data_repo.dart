@@ -37,8 +37,9 @@ class DataRepo {
           m = jsonDecode(cache) as Map<String, dynamic>;
         } catch (_) {}
       }
-      m ??= jsonDecode(await rootBundle.loadString('data/$a.json'))
-          as Map<String, dynamic>;
+      m ??= jsonDecode(
+        await rootBundle.loadString('data/$a.json'),
+      ) as Map<String, dynamic>;
       mapas[a] = m;
     }
     return _construir(mapas);
@@ -71,10 +72,11 @@ class DataRepo {
   }
 
   Datos _construir(Map<String, Map<String, dynamic>> m) {
-    final entradas = (m['bitacora']!['entradas'] as List)
-        .map((e) => Entrada.fromJson(e as Map<String, dynamic>))
-        .toList()
-      ..sort((a, b) => b.fecha.compareTo(a.fecha));
+    final entradas =
+        (m['bitacora']!['entradas'] as List)
+            .map((e) => Entrada.fromJson(e as Map<String, dynamic>))
+            .toList()
+          ..sort((a, b) => b.fecha.compareTo(a.fecha));
     return Datos(
       gobierno: Gobierno.fromJson(m['gobierno']!),
       congreso: Congreso.fromJson(m['congreso']!),

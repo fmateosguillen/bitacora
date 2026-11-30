@@ -44,14 +44,19 @@ class Tinta extends ThemeExtension<Tinta> {
   static Tinta of(BuildContext c) => Theme.of(c).extension<Tinta>()!;
 
   @override
-  Tinta copyWith({Color? hoja, Color? texto, Color? suave, Color? linea, Color? acento}) =>
-      Tinta(
-        hoja: hoja ?? this.hoja,
-        texto: texto ?? this.texto,
-        suave: suave ?? this.suave,
-        linea: linea ?? this.linea,
-        acento: acento ?? this.acento,
-      );
+  Tinta copyWith({
+    Color? hoja,
+    Color? texto,
+    Color? suave,
+    Color? linea,
+    Color? acento,
+  }) => Tinta(
+    hoja: hoja ?? this.hoja,
+    texto: texto ?? this.texto,
+    suave: suave ?? this.suave,
+    linea: linea ?? this.linea,
+    acento: acento ?? this.acento,
+  );
 
   @override
   Tinta lerp(ThemeExtension<Tinta>? other, double t) => this;
@@ -66,34 +71,47 @@ ThemeData _tema({required bool oscuro}) {
   final acento = oscuro ? Paleta.latonNoche : Paleta.laton;
 
   final cuerpo = GoogleFonts.atkinsonHyperlegibleTextTheme(
-    ThemeData(brightness: oscuro ? Brightness.dark : Brightness.light).textTheme,
+    ThemeData(brightness: oscuro ? Brightness.dark : Brightness.light)
+        .textTheme,
   ).apply(bodyColor: texto, displayColor: texto);
 
   TextStyle serif(double size, {FontWeight w = FontWeight.w600}) =>
-      GoogleFonts.fraunces(fontSize: size, fontWeight: w, color: texto, height: 1.2);
+      GoogleFonts.fraunces(
+        fontSize: size,
+        fontWeight: w,
+        color: texto,
+        height: 1.2,
+      );
 
   final textTheme = cuerpo.copyWith(
     displaySmall: serif(34),
     headlineMedium: serif(28),
     headlineSmall: serif(24),
     titleLarge: serif(21),
-    titleMedium: cuerpo.titleMedium?.copyWith(fontSize: 18, fontWeight: FontWeight.w700),
+    titleMedium: cuerpo.titleMedium?.copyWith(
+      fontSize: 18,
+      fontWeight: FontWeight.w700,
+    ),
     bodyLarge: cuerpo.bodyLarge?.copyWith(fontSize: 18, height: 1.5),
     bodyMedium: cuerpo.bodyMedium?.copyWith(fontSize: 16, height: 1.5),
-    labelLarge: cuerpo.labelLarge?.copyWith(fontSize: 16, fontWeight: FontWeight.w700),
+    labelLarge: cuerpo.labelLarge?.copyWith(
+      fontSize: 16,
+      fontWeight: FontWeight.w700,
+    ),
   );
 
-  final scheme = ColorScheme.fromSeed(
-    seedColor: Paleta.tinta,
-    brightness: oscuro ? Brightness.dark : Brightness.light,
-  ).copyWith(
-    primary: oscuro ? Paleta.crema : Paleta.tinta,
-    onPrimary: oscuro ? Paleta.noche : Paleta.papel,
-    secondary: acento,
-    surface: fondo,
-    onSurface: texto,
-    outline: linea,
-  );
+  final scheme =
+      ColorScheme.fromSeed(
+        seedColor: Paleta.tinta,
+        brightness: oscuro ? Brightness.dark : Brightness.light,
+      ).copyWith(
+        primary: oscuro ? Paleta.crema : Paleta.tinta,
+        onPrimary: oscuro ? Paleta.noche : Paleta.papel,
+        secondary: acento,
+        surface: fondo,
+        onSurface: texto,
+        outline: linea,
+      );
 
   return ThemeData(
     useMaterial3: true,
@@ -122,7 +140,11 @@ ThemeData _tema({required bool oscuro}) {
       indicatorColor: acento.withValues(alpha: 0.22),
       height: 72,
       labelTextStyle: WidgetStatePropertyAll(
-        cuerpo.labelMedium?.copyWith(fontSize: 13, fontWeight: FontWeight.w700, color: texto),
+        cuerpo.labelMedium?.copyWith(
+          fontSize: 13,
+          fontWeight: FontWeight.w700,
+          color: texto,
+        ),
       ),
       iconTheme: WidgetStatePropertyAll(IconThemeData(color: texto)),
     ),
@@ -132,7 +154,13 @@ ThemeData _tema({required bool oscuro}) {
       labelStyle: cuerpo.labelLarge?.copyWith(fontSize: 15, color: texto),
     ),
     extensions: [
-      Tinta(hoja: hoja, texto: texto, suave: suave, linea: linea, acento: acento),
+      Tinta(
+        hoja: hoja,
+        texto: texto,
+        suave: suave,
+        linea: linea,
+        acento: acento,
+      ),
     ],
   );
 }

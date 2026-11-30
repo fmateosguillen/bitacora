@@ -8,10 +8,10 @@ class Fuente {
   Fuente({required this.nombre, required this.url, required this.tipo});
 
   factory Fuente.fromJson(Map<String, dynamic> j) => Fuente(
-        nombre: j['nombre'] as String,
-        url: j['url'] as String,
-        tipo: (j['tipo'] as String?) ?? 'prensa',
-      );
+    nombre: j['nombre'] as String,
+    url: j['url'] as String,
+    tipo: (j['tipo'] as String?) ?? 'prensa',
+  );
 }
 
 List<Fuente> _fuentes(dynamic l) => ((l as List?) ?? const [])
@@ -34,12 +34,12 @@ class Fase {
   });
 
   factory Fase.fromJson(Map<String, dynamic> j) => Fase(
-        id: j['id'] as String,
-        nombre: j['nombre'] as String,
-        estado: j['estado'] as String,
-        fecha: j['fecha'] == null ? null : DateTime.parse(j['fecha'] as String),
-        explicacion: j['explicacion'] as String,
-      );
+    id: j['id'] as String,
+    nombre: j['nombre'] as String,
+    estado: j['estado'] as String,
+    fecha: j['fecha'] == null ? null : DateTime.parse(j['fecha'] as String),
+    explicacion: j['explicacion'] as String,
+  );
 }
 
 class Gobierno {
@@ -59,19 +59,18 @@ class Gobierno {
     required this.fuentes,
   });
 
-  Fase? get faseActual =>
-      fases.where((f) => f.estado == 'actual').firstOrNull;
+  Fase? get faseActual => fases.where((f) => f.estado == 'actual').firstOrNull;
 
   factory Gobierno.fromJson(Map<String, dynamic> j) => Gobierno(
-        estado: j['estado'] as String,
-        titulo: j['titulo'] as String,
-        presidente: j['presidente'] as String,
-        explicacion: j['explicacion'] as String,
-        fases: (j['fases'] as List)
-            .map((e) => Fase.fromJson(e as Map<String, dynamic>))
-            .toList(),
-        fuentes: _fuentes(j['fuentes']),
-      );
+    estado: j['estado'] as String,
+    titulo: j['titulo'] as String,
+    presidente: j['presidente'] as String,
+    explicacion: j['explicacion'] as String,
+    fases: (j['fases'] as List)
+        .map((e) => Fase.fromJson(e as Map<String, dynamic>))
+        .toList(),
+    fuentes: _fuentes(j['fuentes']),
+  );
 }
 
 class Partido {
@@ -82,6 +81,11 @@ class Partido {
   final double voto;
   final int? escanos2023;
   final String color;
+  final int? votos;
+  final String? descripcion;
+  final List<Fuente> fuentes;
+
+  bool get conEscano => escanos > 0;
 
   Partido({
     required this.id,
@@ -91,17 +95,23 @@ class Partido {
     required this.voto,
     required this.escanos2023,
     required this.color,
+    this.votos,
+    this.descripcion,
+    this.fuentes = const [],
   });
 
   factory Partido.fromJson(Map<String, dynamic> j) => Partido(
-        id: j['id'] as String,
-        nombre: j['nombre'] as String,
-        nombreLargo: j['nombreLargo'] as String,
-        escanos: j['escanos'] as int,
-        voto: (j['voto'] as num).toDouble(),
-        escanos2023: j['escanos2023'] as int?,
-        color: j['color'] as String,
-      );
+    id: j['id'] as String,
+    nombre: j['nombre'] as String,
+    nombreLargo: j['nombreLargo'] as String,
+    escanos: j['escanos'] as int,
+    voto: (j['voto'] as num).toDouble(),
+    escanos2023: j['escanos2023'] as int?,
+    color: j['color'] as String,
+    votos: j['votos'] as int?,
+    descripcion: j['descripcion'] as String?,
+    fuentes: _fuentes(j['fuentes']),
+  );
 }
 
 class Congreso {
@@ -123,20 +133,19 @@ class Congreso {
     required this.fuentes,
   });
 
-  Partido? partido(String id) =>
-      partidos.where((p) => p.id == id).firstOrNull;
+  Partido? partido(String id) => partidos.where((p) => p.id == id).firstOrNull;
 
   factory Congreso.fromJson(Map<String, dynamic> j) => Congreso(
-        provisional: j['provisional'] as bool,
-        nota: j['nota'] as String,
-        total: j['total'] as int,
-        mayoria: j['mayoria'] as int,
-        participacion: (j['participacion'] as num).toDouble(),
-        partidos: (j['partidos'] as List)
-            .map((e) => Partido.fromJson(e as Map<String, dynamic>))
-            .toList(),
-        fuentes: _fuentes(j['fuentes']),
-      );
+    provisional: j['provisional'] as bool,
+    nota: j['nota'] as String,
+    total: j['total'] as int,
+    mayoria: j['mayoria'] as int,
+    participacion: (j['participacion'] as num).toDouble(),
+    partidos: (j['partidos'] as List)
+        .map((e) => Partido.fromJson(e as Map<String, dynamic>))
+        .toList(),
+    fuentes: _fuentes(j['fuentes']),
+  );
 }
 
 class Hecho {
@@ -163,16 +172,16 @@ class Hecho {
   });
 
   factory Hecho.fromJson(Map<String, dynamic> j, DateTime fecha) => Hecho(
-        id: j['id'] as String,
-        tipo: j['tipo'] as String,
-        partidos: ((j['partidos'] as List?) ?? const []).cast<String>(),
-        titulo: j['titulo'] as String,
-        resumen: j['resumen'] as String,
-        queSignifica: j['queSignifica'] as String,
-        sello: j['sello'] as String,
-        fuentes: _fuentes(j['fuentes']),
-        fecha: fecha,
-      );
+    id: j['id'] as String,
+    tipo: j['tipo'] as String,
+    partidos: ((j['partidos'] as List?) ?? const []).cast<String>(),
+    titulo: j['titulo'] as String,
+    resumen: j['resumen'] as String,
+    queSignifica: j['queSignifica'] as String,
+    sello: j['sello'] as String,
+    fuentes: _fuentes(j['fuentes']),
+    fecha: fecha,
+  );
 }
 
 class Entrada {
@@ -215,11 +224,11 @@ class Votacion {
   });
 
   factory Votacion.fromJson(Map<String, dynamic> j) => Votacion(
-        aFavor: j['aFavor'] as int,
-        enContra: j['enContra'] as int,
-        abstencion: j['abstencion'] as int,
-        porPartido: (j['porPartido'] as Map).cast<String, String>(),
-      );
+    aFavor: j['aFavor'] as int,
+    enContra: j['enContra'] as int,
+    abstencion: j['abstencion'] as int,
+    porPartido: (j['porPartido'] as Map).cast<String, String>(),
+  );
 }
 
 class Postura {
@@ -236,13 +245,13 @@ class Postura {
   });
 
   factory Postura.fromJson(Map<String, dynamic> j) => Postura(
-        partido: j['partido'] as String,
-        voto: j['voto'] as String,
-        porQue: j['porQue'] as String,
-        fuente: j['fuente'] == null
-            ? null
-            : Fuente.fromJson(j['fuente'] as Map<String, dynamic>),
-      );
+    partido: j['partido'] as String,
+    voto: j['voto'] as String,
+    porQue: j['porQue'] as String,
+    fuente: j['fuente'] == null
+        ? null
+        : Fuente.fromJson(j['fuente'] as Map<String, dynamic>),
+  );
 }
 
 class Ley {
@@ -269,20 +278,20 @@ class Ley {
   });
 
   factory Ley.fromJson(Map<String, dynamic> j) => Ley(
-        id: j['id'] as String,
-        titulo: j['titulo'] as String,
-        estado: j['estado'] as String,
-        fecha: j['fecha'] == null ? null : DateTime.parse(j['fecha'] as String),
-        enEspanolNormal: j['enEspanolNormal'] as String,
-        aQuienAfecta: j['aQuienAfecta'] as String,
-        votacion: j['votacion'] == null
-            ? null
-            : Votacion.fromJson(j['votacion'] as Map<String, dynamic>),
-        posturas: ((j['posturas'] as List?) ?? const [])
-            .map((e) => Postura.fromJson(e as Map<String, dynamic>))
-            .toList(),
-        fuentes: _fuentes(j['fuentes']),
-      );
+    id: j['id'] as String,
+    titulo: j['titulo'] as String,
+    estado: j['estado'] as String,
+    fecha: j['fecha'] == null ? null : DateTime.parse(j['fecha'] as String),
+    enEspanolNormal: j['enEspanolNormal'] as String,
+    aQuienAfecta: j['aQuienAfecta'] as String,
+    votacion: j['votacion'] == null
+        ? null
+        : Votacion.fromJson(j['votacion'] as Map<String, dynamic>),
+    posturas: ((j['posturas'] as List?) ?? const [])
+        .map((e) => Postura.fromJson(e as Map<String, dynamic>))
+        .toList(),
+    fuentes: _fuentes(j['fuentes']),
+  );
 }
 
 class Leyes {
@@ -292,11 +301,11 @@ class Leyes {
   Leyes({required this.vacio, required this.leyes});
 
   factory Leyes.fromJson(Map<String, dynamic> j) => Leyes(
-        vacio: j['vacio'] as String,
-        leyes: ((j['leyes'] as List?) ?? const [])
-            .map((e) => Ley.fromJson(e as Map<String, dynamic>))
-            .toList(),
-      );
+    vacio: j['vacio'] as String,
+    leyes: ((j['leyes'] as List?) ?? const [])
+        .map((e) => Ley.fromJson(e as Map<String, dynamic>))
+        .toList(),
+  );
 }
 
 class Promesa {
@@ -319,14 +328,14 @@ class Promesa {
   });
 
   factory Promesa.fromJson(Map<String, dynamic> j) => Promesa(
-        id: j['id'] as String,
-        titulo: j['titulo'] as String,
-        textoPrograma: j['textoPrograma'] as String,
-        estado: j['estado'] as String,
-        situacion: j['situacion'] as String,
-        queSupone: j['queSupone'] as String,
-        fuentes: _fuentes(j['fuentes']),
-      );
+    id: j['id'] as String,
+    titulo: j['titulo'] as String,
+    textoPrograma: j['textoPrograma'] as String,
+    estado: j['estado'] as String,
+    situacion: j['situacion'] as String,
+    queSupone: j['queSupone'] as String,
+    fuentes: _fuentes(j['fuentes']),
+  );
 }
 
 class PromesasPartido {
@@ -336,11 +345,11 @@ class PromesasPartido {
   PromesasPartido({required this.partido, required this.promesas});
 
   factory PromesasPartido.fromJson(Map<String, dynamic> j) => PromesasPartido(
-        partido: j['id'] as String,
-        promesas: ((j['promesas'] as List?) ?? const [])
-            .map((e) => Promesa.fromJson(e as Map<String, dynamic>))
-            .toList(),
-      );
+    partido: j['id'] as String,
+    promesas: ((j['promesas'] as List?) ?? const [])
+        .map((e) => Promesa.fromJson(e as Map<String, dynamic>))
+        .toList(),
+  );
 }
 
 class Promesas {
@@ -348,15 +357,19 @@ class Promesas {
   final String aviso;
   final List<PromesasPartido> partidos;
 
-  Promesas({required this.criterio, required this.aviso, required this.partidos});
+  Promesas({
+    required this.criterio,
+    required this.aviso,
+    required this.partidos,
+  });
 
   factory Promesas.fromJson(Map<String, dynamic> j) => Promesas(
-        criterio: j['criterio'] as String,
-        aviso: j['aviso'] as String,
-        partidos: (j['partidos'] as List)
-            .map((e) => PromesasPartido.fromJson(e as Map<String, dynamic>))
-            .toList(),
-      );
+    criterio: j['criterio'] as String,
+    aviso: j['aviso'] as String,
+    partidos: (j['partidos'] as List)
+        .map((e) => PromesasPartido.fromJson(e as Map<String, dynamic>))
+        .toList(),
+  );
 }
 
 class Datos {

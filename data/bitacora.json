@@ -9,39 +9,66 @@
         {
           "id": "2026-11-30-sanchez",
           "tipo": "partidos",
-          "partidos": ["psoe"],
+          "partidos": [
+            "psoe"
+          ],
           "titulo": "Pedro Sánchez deja el liderazgo del PSOE y su escaño",
           "resumen": "Pedro Sánchez anunció el lunes 30 de noviembre que deja de ser secretario general del PSOE y presidente de la Internacional Socialista. Tampoco ocupará su escaño de diputado por Madrid.",
           "queSignifica": "Sánchez sigue siendo presidente del Gobierno «en funciones» hasta que el Congreso elija a otra persona. Su salida afecta al partido, no al Gobierno: el PSOE tendrá que elegir un nuevo líder.",
           "sello": "contrastado",
           "fuentes": [
-            {"nombre": "Última Hora: la despedida de Pedro Sánchez", "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/30/2760797/despedida-politica-pedro-sanchez-frases.html", "tipo": "prensa"},
-            {"nombre": "Tribuna: Sánchez renuncia al liderazgo del PSOE y a su escaño", "url": "https://tribuna.com.mx/mundo/2026/11/30/pedro-sanchez-renuncia-como-lider-del-psoe-y-a-su-escano-tras-derrota-electoral-en-espana_730066/", "tipo": "prensa"}
+            {
+              "nombre": "Última Hora: la despedida de Pedro Sánchez",
+              "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/30/2760797/despedida-politica-pedro-sanchez-frases.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Tribuna: Sánchez renuncia al liderazgo del PSOE y a su escaño",
+              "url": "https://tribuna.com.mx/mundo/2026/11/30/pedro-sanchez-renuncia-como-lider-del-psoe-y-a-su-escano-tras-derrota-electoral-en-espana_730066/",
+              "tipo": "prensa"
+            }
           ]
         },
         {
           "id": "2026-11-30-psoe-provisional",
           "tipo": "partidos",
-          "partidos": ["psoe"],
+          "partidos": [
+            "psoe"
+          ],
           "titulo": "Rebeca Torró dirige el PSOE de forma provisional",
           "resumen": "Mientras el PSOE no tenga nuevo líder, lo dirige de forma provisional Rebeca Torró, su secretaria de Organización. Según lo anunciado, el Comité Federal del partido nombrará esta semana una «gestora» (un equipo temporal de dirección).",
           "queSignifica": "La gestora dirigiría el partido hasta elegir un nuevo secretario general. Te avisaremos cuando el Comité Federal lo apruebe.",
           "sello": "contrastado",
           "fuentes": [
-            {"nombre": "Tribuna: Sánchez renuncia al liderazgo del PSOE", "url": "https://tribuna.com.mx/mundo/2026/11/30/pedro-sanchez-renuncia-como-lider-del-psoe-y-a-su-escano-tras-derrota-electoral-en-espana_730066/", "tipo": "prensa"}
+            {
+              "nombre": "Tribuna: Sánchez renuncia al liderazgo del PSOE",
+              "url": "https://tribuna.com.mx/mundo/2026/11/30/pedro-sanchez-renuncia-como-lider-del-psoe-y-a-su-escano-tras-derrota-electoral-en-espana_730066/",
+              "tipo": "prensa"
+            }
           ]
         },
         {
           "id": "2026-11-30-sin-acuerdo",
           "tipo": "gobierno",
-          "partidos": ["pp", "vox"],
+          "partidos": [
+            "pp",
+            "vox"
+          ],
           "titulo": "PP y Vox suman mayoría, pero no hay acuerdo anunciado",
           "resumen": "Juntos, PP y Vox tienen 184 diputados (186 si se suman los 2 de UPN-PP), más de los 176 que hacen falta para la mayoría absoluta. A día de hoy no han anunciado ningún acuerdo para gobernar juntos.",
           "queSignifica": "Tener los números no basta: hace falta un acuerdo y una votación en el Congreso. Lo publicaremos aquí solo cuando sea oficial.",
           "sello": "contrastado",
           "fuentes": [
-            {"nombre": "Jerez Sin Fronteras: «sin que exista ningún pacto cerrado»", "url": "https://jerezsinfronteras.es/esultados-elecciones-generales-29n-2026/", "tipo": "prensa"},
-            {"nombre": "Estrella Digital: así queda el Congreso", "url": "https://www.estrelladigital.es/espana/asi-cambia-congreso-29-n-partidos-que-ganan-pierden-escanos-respecto-2023/20261130170040454381.html", "tipo": "prensa"}
+            {
+              "nombre": "Jerez Sin Fronteras: «sin que exista ningún pacto cerrado»",
+              "url": "https://jerezsinfronteras.es/esultados-elecciones-generales-29n-2026/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Estrella Digital: así queda el Congreso",
+              "url": "https://www.estrelladigital.es/espana/asi-cambia-congreso-29-n-partidos-que-ganan-pierden-escanos-respecto-2023/20261130170040454381.html",
+              "tipo": "prensa"
+            }
           ]
         },
         {
@@ -53,8 +80,16 @@
           "queSignifica": "Hasta la investidura, España tiene un Gobierno en funciones. Puedes ver en qué paso estamos tocando la cabecera de la app.",
           "sello": "contrastado",
           "fuentes": [
-            {"nombre": "Estrella Digital: el escrutinio general empieza el 4 de diciembre", "url": "https://www.estrelladigital.es/espana/asi-cambia-congreso-29-n-partidos-que-ganan-pierden-escanos-respecto-2023/20261130170040454381.html", "tipo": "prensa"},
-            {"nombre": "Tribuna: el nuevo Congreso se constituirá el próximo mes", "url": "https://tribuna.com.mx/mundo/2026/11/30/pedro-sanchez-renuncia-como-lider-del-psoe-y-a-su-escano-tras-derrota-electoral-en-espana_730066/", "tipo": "prensa"}
+            {
+              "nombre": "Estrella Digital: el escrutinio general empieza el 4 de diciembre",
+              "url": "https://www.estrelladigital.es/espana/asi-cambia-congreso-29-n-partidos-que-ganan-pierden-escanos-respecto-2023/20261130170040454381.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Tribuna: el nuevo Congreso se constituirá el próximo mes",
+              "url": "https://tribuna.com.mx/mundo/2026/11/30/pedro-sanchez-renuncia-como-lider-del-psoe-y-a-su-escano-tras-derrota-electoral-en-espana_730066/",
+              "tipo": "prensa"
+            }
           ]
         }
       ]
@@ -67,15 +102,31 @@
         {
           "id": "2026-11-29-resultados",
           "tipo": "elecciones",
-          "partidos": ["pp", "psoe", "vox"],
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox"
+          ],
           "titulo": "El PP gana las elecciones generales",
           "resumen": "Con el 99,99 % de los votos contados, el PP logra 132 diputados, el PSOE 116 y Vox 52. Les siguen ERC (11), Frente Amplio (10), EH Bildu (7), Junts (5), Adelante Andalucía (4), Compromís, BNG y PNV (3 cada uno), y Coalición Canaria y UPN-PP (2 cada uno).",
           "queSignifica": "Ningún partido tiene mayoría absoluta (176 de 350) por sí solo. PP y Vox juntos sí la superan. Son datos provisionales: el voto desde el extranjero puede cambiar algún escaño.",
           "sello": "contrastado",
           "fuentes": [
-            {"nombre": "Estrella Digital: datos provisionales del Ministerio del Interior", "url": "https://www.estrelladigital.es/espana/asi-cambia-congreso-29-n-partidos-que-ganan-pierden-escanos-respecto-2023/20261130170040454381.html", "tipo": "prensa"},
-            {"nombre": "Jerez Sin Fronteras: resultados del 29-N", "url": "https://jerezsinfronteras.es/esultados-elecciones-generales-29n-2026/", "tipo": "prensa"},
-            {"nombre": "The Objective: escaños y votos", "url": "https://theobjective.com/espana/politica/2026-11-30/pp-victoria-senado-tres-quintos-camara-vox/", "tipo": "prensa"}
+            {
+              "nombre": "Estrella Digital: datos provisionales del Ministerio del Interior",
+              "url": "https://www.estrelladigital.es/espana/asi-cambia-congreso-29-n-partidos-que-ganan-pierden-escanos-respecto-2023/20261130170040454381.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Jerez Sin Fronteras: resultados del 29-N",
+              "url": "https://jerezsinfronteras.es/esultados-elecciones-generales-29n-2026/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: escaños y votos",
+              "url": "https://theobjective.com/espana/politica/2026-11-30/pp-victoria-senado-tres-quintos-camara-vox/",
+              "tipo": "prensa"
+            }
           ]
         },
         {
@@ -87,19 +138,60 @@
           "queSignifica": "Es una participación alta: votaron unas 8 de cada 10 personas que podían hacerlo.",
           "sello": "contrastado",
           "fuentes": [
-            {"nombre": "The Objective: participación con el 99,95 % escrutado", "url": "https://theobjective.com/espana/politica/2026-11-30/pp-victoria-senado-tres-quintos-camara-vox/", "tipo": "prensa"}
+            {
+              "nombre": "The Objective: participación con el 99,95 % escrutado",
+              "url": "https://theobjective.com/espana/politica/2026-11-30/pp-victoria-senado-tres-quintos-camara-vox/",
+              "tipo": "prensa"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-29-sin-escano",
+          "tipo": "elecciones",
+          "partidos": [
+            "salf",
+            "podemos",
+            "pacma"
+          ],
+          "titulo": "Más de un millón de votos fueron a partidos sin escaño",
+          "resumen": "35 candidaturas no lograron ningún diputado y sumaron 1.047.228 votos. La que más, SALF (Se Acabó La Fiesta), con 462.618 votos (1,64 %). Le siguen Podemos (91.891), Frente Obrero (89.676) y PACMA (83.764).",
+          "queSignifica": "En España los escaños se reparten por provincias. Un partido con muchos votos repartidos por todo el país puede quedarse sin diputados si no llega al mínimo en ninguna provincia. Todos los partidos tienen su ficha en Bitácora, con o sin escaño.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+              "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Benavente Digital: votos sin escaño de SALF y Podemos",
+              "url": "https://www.benaventedigital.es/elecciones-29n-2026-votos-sin-escano-salf-podemos-reparto-congreso/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Política Electoral: resultados del 29-N por partido",
+              "url": "https://politicaelectoral.com/es/espana/generales-2026/nacional",
+              "tipo": "prensa"
+            }
           ]
         },
         {
           "id": "2026-11-29-senado",
           "tipo": "elecciones",
-          "partidos": ["pp", "vox"],
+          "partidos": [
+            "pp",
+            "vox"
+          ],
           "titulo": "El PP tendrá mayoría absoluta en el Senado",
           "resumen": "El PP gana 128 de los senadores que se eligen en las urnas (incluidos 2 de UPN-PP). Sumando los que nombran los parlamentos autonómicos, tiene la mayoría absoluta del Senado. Con Vox no llega a tres quintos (162), la mayoría que piden algunas decisiones.",
           "queSignifica": "El Senado puede frenar o retrasar leyes del Congreso. Con mayoría propia, el PP no necesita a otros partidos allí.",
           "sello": "contrastado",
           "fuentes": [
-            {"nombre": "The Objective: el PP rubrica su victoria en el Senado", "url": "https://theobjective.com/espana/politica/2026-11-30/pp-victoria-senado-tres-quintos-camara-vox/", "tipo": "prensa"}
+            {
+              "nombre": "The Objective: el PP rubrica su victoria en el Senado",
+              "url": "https://theobjective.com/espana/politica/2026-11-30/pp-victoria-senado-tres-quintos-camara-vox/",
+              "tipo": "prensa"
+            }
           ]
         }
       ]

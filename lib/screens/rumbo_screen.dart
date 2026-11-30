@@ -13,7 +13,11 @@ class EstadoPromesa {
 }
 
 const estadosPromesa = {
-  'gris': EstadoPromesa('Sin cumplir', Icons.radio_button_unchecked, Paleta.gris),
+  'gris': EstadoPromesa(
+    'Sin cumplir',
+    Icons.radio_button_unchecked,
+    Paleta.gris,
+  ),
   'amarillo': EstadoPromesa('A medias', Icons.contrast, Paleta.amarillo),
   'verde': EstadoPromesa('Cumplida', Icons.check_circle, Paleta.verde),
 };
@@ -32,34 +36,68 @@ class RumboScreen extends StatelessWidget {
       children: [
         Text('Rumbo', style: tt.headlineMedium),
         const SizedBox(height: 4),
-        Text('Lo que prometió cada partido en campaña y si lo cumple.',
-            style: TextStyle(color: t.suave, fontSize: 16)),
+        Text(
+          'Lo que prometió cada partido en campaña y si lo cumple.',
+          style: TextStyle(color: t.suave, fontSize: 16),
+        ),
         const SizedBox(height: 12),
-        Wrap(spacing: 14, runSpacing: 6, children: [
-          for (final e in estadosPromesa.values)
-            Row(mainAxisSize: MainAxisSize.min, children: [
-              Icon(e.icono, color: e.color, size: 20),
-              const SizedBox(width: 4),
-              Text(e.texto, style: const TextStyle(fontWeight: FontWeight.w700)),
-            ]),
-        ]),
+        Wrap(
+          spacing: 14,
+          runSpacing: 6,
+          children: [
+            for (final e in estadosPromesa.values)
+              Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Icon(e.icono, color: e.color, size: 20),
+                  const SizedBox(width: 4),
+                  Text(
+                    e.texto,
+                    style: const TextStyle(fontWeight: FontWeight.w700),
+                  ),
+                ],
+              ),
+          ],
+        ),
         const SizedBox(height: 16),
         Vacio(
           icono: Icons.explore_outlined,
           titulo: 'Preparando las promesas',
           texto: d.promesas.aviso,
         ),
-        const TituloSeccion('Partidos'),
-        for (final pp in d.promesas.partidos) ...[
-          _TarjetaPartido(pp),
+        const TituloSeccion('Partidos con escaño'),
+        for (final p in d.congreso.partidos.where((p) => p.conEscano)) ...[
+          _TarjetaPartido(_promesasDe(d, p.id)),
           const SizedBox(height: 10),
         ],
+        Theme(
+          data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
+          child: ExpansionTile(
+            tilePadding: EdgeInsets.zero,
+            title: Text(
+              'Partidos sin escaño (${d.congreso.partidos.where((p) => !p.conEscano).length})',
+              style: const TextStyle(fontWeight: FontWeight.w800),
+            ),
+            children: [
+              for (final p in d.congreso.partidos.where(
+                (p) => !p.conEscano,
+              )) ...[
+                _TarjetaPartido(_promesasDe(d, p.id)),
+                const SizedBox(height: 10),
+              ],
+            ],
+          ),
+        ),
         const TituloSeccion('Cómo lo medimos'),
         Text(d.promesas.criterio, style: tt.bodyMedium),
       ],
     );
   }
 }
+
+PromesasPartido _promesasDe(Datos d, String id) =>
+    d.promesas.partidos.where((x) => x.partido == id).firstOrNull ??
+    PromesasPartido(partido: id, promesas: const []);
 
 class _TarjetaPartido extends StatelessWidget {
   final PromesasPartido pp;
@@ -77,17 +115,21 @@ class _TarjetaPartido extends StatelessWidget {
           radius: 8,
           backgroundColor: p == null ? Paleta.gris : colorHex(p.color),
         ),
-        title: Text(p?.nombreLargo ?? pp.partido,
-            style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700)),
-        subtitle: Text(total == 0
-            ? 'Programa en revisión'
-            : '${n('verde')} cumplidas · ${n('amarillo')} a medias · ${n('gris')} sin cumplir'),
+        title: Text(
+          p?.nombreLargo ?? pp.partido,
+          style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700),
+        ),
+        subtitle: Text(
+          total == 0
+              ? 'Programa en revisión'
+              : '${n('verde')} cumplidas · ${n('amarillo')} a medias · ${n('gris')} sin cumplir',
+        ),
         trailing: total == 0 ? null : const Icon(Icons.chevron_right),
         onTap: total == 0
             ? null
-            : () => Navigator.of(context).push(MaterialPageRoute(
-                  builder: (_) => PromesasPartidoScreen(pp),
-                )),
+            : () => Navigator.of(context).push(
+                MaterialPageRoute(builder: (_) => PromesasPartidoScreen(pp)),
+              ),
       ),
     );
   }
@@ -109,13 +151,24 @@ class PromesasPartidoScreen extends StatelessWidget {
             Card(
               child: ListTile(
                 contentPadding: const EdgeInsets.all(14),
-                leading: Icon(estadosPromesa[pr.estado]!.icono,
-                    color: estadosPromesa[pr.estado]!.color, size: 28),
-                title: Text(pr.titulo, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700)),
+                leading: Icon(
+                  estadosPromesa[pr.estado]!.icono,
+                  color: estadosPromesa[pr.estado]!.color,
+                  size: 28,
+                ),
+                title: Text(
+                  pr.titulo,
+                  style: const TextStyle(
+                    fontSize: 17,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
                 subtitle: Text(estadosPromesa[pr.estado]!.texto),
                 trailing: const Icon(Icons.chevron_right),
                 onTap: () => Navigator.of(context).push(
-                  MaterialPageRoute(builder: (_) => PromesaScreen(pr, pp.partido)),
+                  MaterialPageRoute(
+                    builder: (_) => PromesaScreen(pr, pp.partido),
+                  ),
                 ),
               ),
             ),
@@ -141,18 +194,25 @@ class PromesaScreen extends StatelessWidget {
       body: ListView(
         padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
         children: [
-          Row(children: [
-            PartidoMarca(partido),
-            const Spacer(),
-            Icon(e.icono, color: e.color),
-            const SizedBox(width: 6),
-            Text(e.texto, style: TextStyle(color: e.color, fontWeight: FontWeight.w800)),
-          ]),
+          Row(
+            children: [
+              PartidoMarca(partido),
+              const Spacer(),
+              Icon(e.icono, color: e.color),
+              const SizedBox(width: 6),
+              Text(
+                e.texto,
+                style: TextStyle(color: e.color, fontWeight: FontWeight.w800),
+              ),
+            ],
+          ),
           const SizedBox(height: 12),
           Text(promesa.titulo, style: tt.headlineSmall),
           const TituloSeccion('Lo que dice el programa'),
-          Text('«${promesa.textoPrograma}»',
-              style: tt.bodyLarge?.copyWith(fontStyle: FontStyle.italic)),
+          Text(
+            '«${promesa.textoPrograma}»',
+            style: tt.bodyLarge?.copyWith(fontStyle: FontStyle.italic),
+          ),
           const TituloSeccion('Cómo va'),
           Text(promesa.situacion, style: tt.bodyLarge),
           const TituloSeccion('Qué supone'),

@@ -1,28 +1,771 @@
 {
   "actualizado": "2026-11-30T07:42:00+01:00",
   "provisional": true,
-  "nota": "Resultados provisionales del Ministerio del Interior con el 99,99 % escrutado. Falta el voto desde el extranjero y el recuento oficial, que pueden mover algún escaño.",
+  "nota": "Resultados provisionales del Ministerio del Interior con el 99,99 % escrutado. Falta el voto desde el extranjero y el recuento oficial, que pueden mover algún escaño. Se muestran todas las candidaturas: las que lograron escaño y las que no.",
   "total": 350,
   "mayoria": 176,
   "participacion": 79.52,
   "partidos": [
-    {"id": "pp", "nombre": "PP", "nombreLargo": "Partido Popular", "escanos": 132, "voto": 32.53, "escanos2023": 137, "color": "#1D84CE"},
-    {"id": "psoe", "nombre": "PSOE", "nombreLargo": "Partido Socialista Obrero Español", "escanos": 116, "voto": 28.87, "escanos2023": 121, "color": "#E1001A"},
-    {"id": "vox", "nombre": "Vox", "nombreLargo": "Vox", "escanos": 52, "voto": 16.10, "escanos2023": 33, "color": "#5AC035"},
-    {"id": "erc", "nombre": "ERC", "nombreLargo": "Esquerra Republicana de Catalunya", "escanos": 11, "voto": 3.00, "escanos2023": 7, "color": "#F5B400"},
-    {"id": "fa", "nombre": "Frente Amplio", "nombreLargo": "Frente Amplio", "escanos": 10, "voto": 5.07, "escanos2023": null, "color": "#B5246E"},
-    {"id": "bildu", "nombre": "EH Bildu", "nombreLargo": "Euskal Herria Bildu", "escanos": 7, "voto": 1.81, "escanos2023": 6, "color": "#00A39A"},
-    {"id": "junts", "nombre": "Junts", "nombreLargo": "Junts per Catalunya", "escanos": 5, "voto": 1.51, "escanos2023": 7, "color": "#20C0B2"},
-    {"id": "adelante", "nombre": "Adelante Andalucía", "nombreLargo": "Adelante Andalucía", "escanos": 4, "voto": 1.91, "escanos2023": 0, "color": "#2E8B57"},
-    {"id": "compromis", "nombre": "Compromís", "nombreLargo": "Compromís", "escanos": 3, "voto": 1.39, "escanos2023": null, "color": "#E8701A"},
-    {"id": "bng", "nombre": "BNG", "nombreLargo": "Bloque Nacionalista Galego", "escanos": 3, "voto": 1.01, "escanos2023": 1, "color": "#76B5E0"},
-    {"id": "pnv", "nombre": "PNV", "nombreLargo": "Partido Nacionalista Vasco (EAJ-PNV)", "escanos": 3, "voto": 0.90, "escanos2023": 5, "color": "#2F8F3E"},
-    {"id": "cc", "nombre": "Coalición Canaria", "nombreLargo": "Coalición Canaria", "escanos": 2, "voto": 0.45, "escanos2023": 1, "color": "#F2D31B"},
-    {"id": "upn", "nombre": "UPN-PP", "nombreLargo": "Unión del Pueblo Navarro (en coalición con el PP)", "escanos": 2, "voto": 0.41, "escanos2023": 1, "color": "#3C5DAA"}
+    {
+      "id": "pp",
+      "nombre": "PP",
+      "nombreLargo": "Partido Popular",
+      "escanos": 132,
+      "voto": 32.53,
+      "escanos2023": 137,
+      "color": "#1D84CE",
+      "votos": 9203551
+    },
+    {
+      "id": "psoe",
+      "nombre": "PSOE",
+      "nombreLargo": "Partido Socialista Obrero Español",
+      "escanos": 116,
+      "voto": 28.87,
+      "escanos2023": 121,
+      "color": "#E1001A"
+    },
+    {
+      "id": "vox",
+      "nombre": "Vox",
+      "nombreLargo": "Vox",
+      "escanos": 52,
+      "voto": 16.1,
+      "escanos2023": 33,
+      "color": "#5AC035"
+    },
+    {
+      "id": "erc",
+      "nombre": "ERC",
+      "nombreLargo": "Esquerra Republicana de Catalunya",
+      "escanos": 11,
+      "voto": 3.0,
+      "escanos2023": 7,
+      "color": "#F5B400"
+    },
+    {
+      "id": "fa",
+      "nombre": "Frente Amplio",
+      "nombreLargo": "Frente Amplio",
+      "escanos": 10,
+      "voto": 5.07,
+      "escanos2023": null,
+      "color": "#B5246E",
+      "votos": 1434767
+    },
+    {
+      "id": "bildu",
+      "nombre": "EH Bildu",
+      "nombreLargo": "Euskal Herria Bildu",
+      "escanos": 7,
+      "voto": 1.81,
+      "escanos2023": 6,
+      "color": "#00A39A"
+    },
+    {
+      "id": "junts",
+      "nombre": "Junts",
+      "nombreLargo": "Junts per Catalunya",
+      "escanos": 5,
+      "voto": 1.51,
+      "escanos2023": 7,
+      "color": "#20C0B2"
+    },
+    {
+      "id": "adelante",
+      "nombre": "Adelante Andalucía",
+      "nombreLargo": "Adelante Andalucía",
+      "escanos": 4,
+      "voto": 1.91,
+      "escanos2023": 0,
+      "color": "#2E8B57"
+    },
+    {
+      "id": "compromis",
+      "nombre": "Compromís",
+      "nombreLargo": "Compromís",
+      "escanos": 3,
+      "voto": 1.39,
+      "escanos2023": null,
+      "color": "#E8701A"
+    },
+    {
+      "id": "bng",
+      "nombre": "BNG",
+      "nombreLargo": "Bloque Nacionalista Galego",
+      "escanos": 3,
+      "voto": 1.01,
+      "escanos2023": 1,
+      "color": "#76B5E0"
+    },
+    {
+      "id": "pnv",
+      "nombre": "PNV",
+      "nombreLargo": "Partido Nacionalista Vasco (EAJ-PNV)",
+      "escanos": 3,
+      "voto": 0.9,
+      "escanos2023": 5,
+      "color": "#2F8F3E"
+    },
+    {
+      "id": "cc",
+      "nombre": "Coalición Canaria",
+      "nombreLargo": "Coalición Canaria",
+      "escanos": 2,
+      "voto": 0.45,
+      "escanos2023": 1,
+      "color": "#F2D31B"
+    },
+    {
+      "id": "upn",
+      "nombre": "UPN-PP",
+      "nombreLargo": "Unión del Pueblo Navarro (en coalición con el PP)",
+      "escanos": 2,
+      "voto": 0.41,
+      "escanos2023": 1,
+      "color": "#3C5DAA"
+    },
+    {
+      "id": "salf",
+      "nombre": "SALF",
+      "nombreLargo": "Se Acabó La Fiesta",
+      "escanos": 0,
+      "votos": 462618,
+      "voto": 1.64,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        },
+        {
+          "nombre": "Benavente Digital: votos sin escaño de SALF y Podemos",
+          "url": "https://www.benaventedigital.es/elecciones-29n-2026-votos-sin-escano-salf-podemos-reparto-congreso/",
+          "tipo": "prensa"
+        },
+        {
+          "nombre": "Política Electoral: resultados del 29-N por partido",
+          "url": "https://politicaelectoral.com/es/espana/generales-2026/nacional",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "podemos",
+      "nombre": "Podemos",
+      "nombreLargo": "Podemos",
+      "escanos": 0,
+      "votos": 91891,
+      "voto": 0.32,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        },
+        {
+          "nombre": "Benavente Digital: votos sin escaño de SALF y Podemos",
+          "url": "https://www.benaventedigital.es/elecciones-29n-2026-votos-sin-escano-salf-podemos-reparto-congreso/",
+          "tipo": "prensa"
+        }
+      ],
+      "descripcion": "Se presentó con lista propia y no obtuvo escaño. Según El Folio, dos de sus miembros fueron elegidas diputadas en listas de otros partidos: una con ERC (Barcelona) y otra con Compromís (Alicante)."
+    },
+    {
+      "id": "fo",
+      "nombre": "Frente Obrero",
+      "nombreLargo": "Frente Obrero",
+      "escanos": 0,
+      "votos": 89676,
+      "voto": 0.32,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "pacma",
+      "nombre": "PACMA",
+      "nombreLargo": "Partido Animalista con el Medio Ambiente",
+      "escanos": 0,
+      "votos": 83764,
+      "voto": 0.3,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ],
+      "descripcion": "En 2023 obtuvo 169.237 votos."
+    },
+    {
+      "id": "upc",
+      "nombre": "UPC",
+      "nombreLargo": "Unidad del Pueblo Canario",
+      "escanos": 0,
+      "votos": 77357,
+      "voto": 0.27,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "alhora",
+      "nombre": "Alhora",
+      "nombreLargo": "Alhora",
+      "escanos": 0,
+      "votos": 54128,
+      "voto": 0.19,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "d21",
+      "nombre": "D21",
+      "nombreLargo": "Democracia 21",
+      "escanos": 0,
+      "votos": 53262,
+      "voto": 0.19,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "pcte",
+      "nombre": "PCTE",
+      "nombreLargo": "Partido Comunista de los Trabajadores de España",
+      "escanos": 0,
+      "votos": 31586,
+      "voto": 0.11,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "mundojusto",
+      "nombre": "Por Un Mundo Más Justo",
+      "nombreLargo": "Por Un Mundo Más Justo",
+      "escanos": 0,
+      "votos": 21420,
+      "voto": 0.08,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "escanosenblanco",
+      "nombre": "Escaños en Blanco",
+      "nombreLargo": "Escaños en Blanco",
+      "escanos": 0,
+      "votos": 14097,
+      "voto": 0.05,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ],
+      "descripcion": "Es una candidatura, no el voto en blanco. El voto en blanco (359.232 votos) no cuenta para ningún partido."
+    },
+    {
+      "id": "fe",
+      "nombre": "FE de las JONS",
+      "nombreLargo": "Falange Española de las JONS",
+      "escanos": 0,
+      "votos": 7853,
+      "voto": 0.03,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "drg",
+      "nombre": "D.R.G.",
+      "nombreLargo": "D.R.G.",
+      "escanos": 0,
+      "votos": 7298,
+      "voto": 0.03,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "teruel",
+      "nombre": "Teruel Existe",
+      "nombreLargo": "Teruel Existe",
+      "escanos": 0,
+      "votos": 6865,
+      "voto": 0.02,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "iustitia",
+      "nombre": "Iustitia Europa",
+      "nombreLargo": "Iustitia Europa",
+      "escanos": 0,
+      "votos": 6686,
+      "voto": 0.02,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "geroabai",
+      "nombre": "Geroa Bai",
+      "nombreLargo": "Geroa Bai",
+      "escanos": 0,
+      "votos": 6090,
+      "voto": 0.02,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "nex",
+      "nombre": "NEX",
+      "nombreLargo": "NEX",
+      "escanos": 0,
+      "votos": 4646,
+      "voto": 0.02,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "soriaya",
+      "nombre": "Soria ¡Ya!",
+      "nombreLargo": "Soria ¡Ya!",
+      "escanos": 0,
+      "votos": 4248,
+      "voto": 0.02,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "prepal",
+      "nombre": "PREPAL",
+      "nombreLargo": "Partido Regionalista del País Leonés",
+      "escanos": 0,
+      "votos": 3102,
+      "voto": 0.01,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "vlc",
+      "nombre": "VLC",
+      "nombreLargo": "VLC",
+      "escanos": 0,
+      "votos": 2953,
+      "voto": 0.01,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "autonomos",
+      "nombre": "Partido Autónomos",
+      "nombreLargo": "Partido Autónomos",
+      "escanos": 0,
+      "votos": 2655,
+      "voto": 0.01,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "humanista",
+      "nombre": "Partido Humanista",
+      "nombreLargo": "Partido Humanista",
+      "escanos": 0,
+      "votos": 2307,
+      "voto": 0.01,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "agendavalenciana",
+      "nombre": "Agenda Valenciana",
+      "nombreLargo": "Agenda Valenciana",
+      "escanos": 0,
+      "votos": 2214,
+      "voto": 0.01,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "lib",
+      "nombre": "LIB",
+      "nombreLargo": "LIB",
+      "escanos": 0,
+      "votos": 2045,
+      "voto": 0.01,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "3e",
+      "nombre": "3e",
+      "nombreLargo": "3e",
+      "escanos": 0,
+      "votos": 1648,
+      "voto": 0.01,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "nombre": "29",
+      "nombreLargo": "29",
+      "escanos": 0,
+      "votos": 1501,
+      "voto": 0.01,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "fia",
+      "nombre": "FIA",
+      "nombreLargo": "FIA",
+      "escanos": 0,
+      "votos": 1199,
+      "voto": 0.0,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "pcpc",
+      "nombre": "PCPC",
+      "nombreLargo": "PCPC",
+      "escanos": 0,
+      "votos": 963,
+      "voto": 0.0,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "alantre",
+      "nombre": "Partido Alantre",
+      "nombreLargo": "Partido Alantre",
+      "escanos": 0,
+      "votos": 728,
+      "voto": 0.0,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "rrb",
+      "nombre": "RRB",
+      "nombreLargo": "RRB",
+      "escanos": 0,
+      "votos": 634,
+      "voto": 0.0,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "pancal",
+      "nombre": "PANCAL-URCI",
+      "nombreLargo": "PANCAL-URCI",
+      "escanos": 0,
+      "votos": 497,
+      "voto": 0.0,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "eguzkilore",
+      "nombre": "Eguzkilore",
+      "nombreLargo": "Eguzkilore",
+      "escanos": 0,
+      "votos": 412,
+      "voto": 0.0,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "puede",
+      "nombre": "PUEDE",
+      "nombreLargo": "PUEDE",
+      "escanos": 0,
+      "votos": 338,
+      "voto": 0.0,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "cnv",
+      "nombre": "CNV",
+      "nombreLargo": "CNV",
+      "escanos": 0,
+      "votos": 256,
+      "voto": 0.0,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "pfac",
+      "nombre": "PFAC",
+      "nombreLargo": "PFAC",
+      "escanos": 0,
+      "votos": 150,
+      "voto": 0.0,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    },
+    {
+      "id": "pdsje",
+      "nombre": "P.D.S.J.E.",
+      "nombreLargo": "P.D.S.J.E.",
+      "escanos": 0,
+      "votos": 141,
+      "voto": 0.0,
+      "escanos2023": null,
+      "color": "#8A8F98",
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+          "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+          "tipo": "prensa"
+        }
+      ]
+    }
   ],
   "fuentes": [
-    {"nombre": "Estrella Digital: así cambia el Congreso tras el 29-N (datos de Interior)", "url": "https://www.estrelladigital.es/espana/asi-cambia-congreso-29-n-partidos-que-ganan-pierden-escanos-respecto-2023/20261130170040454381.html", "tipo": "prensa"},
-    {"nombre": "Jerez Sin Fronteras: resultados del 29-N", "url": "https://jerezsinfronteras.es/esultados-elecciones-generales-29n-2026/", "tipo": "prensa"},
-    {"nombre": "The Objective: resultados y participación", "url": "https://theobjective.com/espana/politica/2026-11-30/pp-victoria-senado-tres-quintos-camara-vox/", "tipo": "prensa"}
-  ]
+    {
+      "nombre": "Estrella Digital: así cambia el Congreso tras el 29-N (datos de Interior)",
+      "url": "https://www.estrelladigital.es/espana/asi-cambia-congreso-29-n-partidos-que-ganan-pierden-escanos-respecto-2023/20261130170040454381.html",
+      "tipo": "prensa"
+    },
+    {
+      "nombre": "Jerez Sin Fronteras: resultados del 29-N",
+      "url": "https://jerezsinfronteras.es/esultados-elecciones-generales-29n-2026/",
+      "tipo": "prensa"
+    },
+    {
+      "nombre": "The Objective: resultados y participación",
+      "url": "https://theobjective.com/espana/politica/2026-11-30/pp-victoria-senado-tres-quintos-camara-vox/",
+      "tipo": "prensa"
+    },
+    {
+      "nombre": "Política Electoral: resultados del 29-N por partido",
+      "url": "https://politicaelectoral.com/es/espana/generales-2026/nacional",
+      "tipo": "prensa"
+    },
+    {
+      "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
+      "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+      "tipo": "prensa"
+    }
+  ],
+  "votosValidos": 28290539,
+  "votosBlanco": 359232
 }
