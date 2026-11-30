@@ -172,8 +172,28 @@ def bng():
                    "web oficial del BNG, en gallego", ms)
 
 
+def _cola_adelante(texto):
+    """Quita restos de maquetación (cabeceras de sección, «NUEVA», trozos de
+    otras fichas) que el PDF deja pegados tras la frase «Porque…». Respeta
+    las líneas «También en este programa…» de las fichas provinciales."""
+    primera, _, resto = texto.partition("\n")
+    i = primera.rfind("Porque ")
+    j = primera.find(". ", i) if i >= 0 else -1
+    if j >= 0:
+        cola = primera[j + 2:]
+        primera = primera[:j + 1]
+        k = cola.find("También en este programa")
+        if k >= 0 and not resto:
+            resto = cola[k:]
+    if resto and not resto.startswith("También en este programa"):
+        resto = ""
+    return primera + ("\n" + resto if resto else "")
+
+
 def adelante_():
     ms = adelante(leer("adelante.bbox.html"))
+    for m in ms:
+        m["texto"] = _cola_adelante(m["texto"])
     return guardar("adelante", "Un programa para frenar a las derechas. Elecciones generales 2026",
                    "https://programa.adelanteandalucia.org/programa-29n-adelante-andalucia.pdf",
                    "web oficial de Adelante Andalucía", ms)
