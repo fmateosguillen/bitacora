@@ -77,7 +77,7 @@ class BienvenidaScreen extends StatelessWidget {
                   ))
                     FilterChip(
                       avatar: PuntoPartido(p),
-                      label: Text(p.nombre),
+                      label: Text(p.nombreCompleto),
                       selected: st.partidosSeguidos.contains(p.id),
                       onSelected: (_) => st.alternarPartido(p.id),
                     ),

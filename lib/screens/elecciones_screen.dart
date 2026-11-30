@@ -292,7 +292,7 @@ class ProvinciaScreen extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            c.partido(x.partido)?.nombre ?? x.nombre,
+                            c.partido(x.partido)?.nombreCompleto ?? x.nombre,
                             style: const TextStyle(
                               fontSize: 16,
                               fontWeight: FontWeight.w700,

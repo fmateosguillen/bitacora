@@ -113,7 +113,7 @@ class _FilaPartido extends StatelessWidget {
       leading: PuntoPartido(p, size: 14),
       minLeadingWidth: 16,
       title: Text(
-        p.nombreLargo == p.nombre ? p.nombre : '${p.nombre} · ${p.nombreLargo}',
+        p.nombreCompleto,
         style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
       ),
       subtitle: Text(
@@ -181,7 +181,7 @@ class PartidoScreen extends StatelessWidget {
             children: [
               PuntoPartido(p, size: 16),
               const SizedBox(width: 10),
-              Expanded(child: Text(p.nombreLargo, style: tt.headlineSmall)),
+              Expanded(child: Text(p.nombreCompleto, style: tt.headlineSmall)),
             ],
           ),
           const SizedBox(height: 12),

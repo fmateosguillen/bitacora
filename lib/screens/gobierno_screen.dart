@@ -292,7 +292,7 @@ class _FilaPartido extends StatelessWidget {
             const SizedBox(width: 10),
             Expanded(
               child: Text(
-                p.nombre,
+                p.nombreCompleto,
                 style: const TextStyle(
                   fontSize: 16,
                   fontWeight: FontWeight.w700,

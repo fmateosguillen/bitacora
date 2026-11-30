@@ -155,7 +155,7 @@ class _TarjetaPartido extends StatelessWidget {
         contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
         leading: PuntoPartido(p, size: 16),
         title: Text(
-          p?.nombreLargo ?? pp.partido,
+          p?.nombreCompleto ?? pp.partido,
           style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700),
         ),
         subtitle: Text(

@@ -87,6 +87,14 @@ class Partido {
 
   bool get conEscano => escanos > 0;
 
+  /// Nombre completo con las siglas al lado, p. ej. «Partido Popular (PP)».
+  /// Ayuda a quien conoce el partido solo por sus siglas o solo por su nombre.
+  String get nombreCompleto =>
+      nombre.isEmpty ||
+          nombreLargo.toLowerCase().contains(nombre.toLowerCase())
+          ? nombreLargo
+          : '$nombreLargo ($nombre)';
+
   Partido({
     required this.id,
     required this.nombre,
