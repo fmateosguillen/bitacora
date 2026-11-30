@@ -463,7 +463,105 @@ class Temas {
   );
 }
 
+class ResultadoPartido {
+  final String partido; // id de congreso.json
+  final String nombre; // por si el partido no está en congreso.json
+  final int votos;
+  final double voto; // % sobre votos válidos
+  final int escanos;
+
+  ResultadoPartido({
+    required this.partido,
+    required this.nombre,
+    required this.votos,
+    required this.voto,
+    required this.escanos,
+  });
+
+  factory ResultadoPartido.fromJson(Map<String, dynamic> j) => ResultadoPartido(
+    partido: j['partido'] as String,
+    nombre: (j['nombre'] as String?) ?? j['partido'] as String,
+    votos: j['votos'] as int,
+    voto: (j['voto'] as num).toDouble(),
+    escanos: j['escanos'] as int,
+  );
+}
+
+class ResultadoProvincia {
+  final String id; // id de territorios.dart
+  final int escanos;
+  final double? escrutado;
+  final double? participacion;
+  final int? votosValidos;
+  final List<ResultadoPartido> resultados;
+
+  ResultadoProvincia({
+    required this.id,
+    required this.escanos,
+    required this.escrutado,
+    required this.participacion,
+    required this.votosValidos,
+    required this.resultados,
+  });
+
+  factory ResultadoProvincia.fromJson(Map<String, dynamic> j) =>
+      ResultadoProvincia(
+        id: j['id'] as String,
+        escanos: j['escanos'] as int,
+        escrutado: (j['escrutado'] as num?)?.toDouble(),
+        participacion: (j['participacion'] as num?)?.toDouble(),
+        votosValidos: j['votosValidos'] as int?,
+        resultados:
+            ((j['resultados'] as List?) ?? const [])
+                .map(
+                  (e) => ResultadoPartido.fromJson(e as Map<String, dynamic>),
+                )
+                .toList()
+              ..sort((a, b) => b.votos.compareTo(a.votos)),
+      );
+}
+
+class Eleccion {
+  final String id;
+  final String titulo;
+  final String fecha;
+  final String tipo; // generales | autonomicas
+  final String estado; // provisional | definitivo
+  final String nota;
+  final List<ResultadoProvincia> provincias;
+  final List<Fuente> fuentes;
+
+  bool get provisional => estado != 'definitivo';
+  ResultadoProvincia? provincia(String id) =>
+      provincias.where((p) => p.id == id).firstOrNull;
+
+  Eleccion({
+    required this.id,
+    required this.titulo,
+    required this.fecha,
+    required this.tipo,
+    required this.estado,
+    required this.nota,
+    required this.provincias,
+    required this.fuentes,
+  });
+
+  factory Eleccion.fromJson(Map<String, dynamic> j) => Eleccion(
+    id: j['id'] as String,
+    titulo: j['titulo'] as String,
+    fecha: j['fecha'] as String,
+    tipo: j['tipo'] as String,
+    estado: j['estado'] as String,
+    nota: (j['nota'] as String?) ?? '',
+    provincias: ((j['provincias'] as List?) ?? const [])
+        .map((e) => ResultadoProvincia.fromJson(e as Map<String, dynamic>))
+        .toList(),
+    fuentes: _fuentes(j['fuentes']),
+  );
+}
+
 class Datos {
+  final List<Eleccion> elecciones;
   final Temas temas;
   final Gobierno gobierno;
   final Congreso congreso;
@@ -472,6 +570,7 @@ class Datos {
   final Promesas promesas;
 
   Datos({
+    this.elecciones = const [],
     required this.temas,
     required this.gobierno,
     required this.congreso,

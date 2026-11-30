@@ -107,6 +107,34 @@ void main() {
       }
     }
   });
+
+  test('Resultados por provincia: 52 circunscripciones y 350 escaños', () {
+    final d = cargarDatos();
+    final e = d.elecciones.first;
+    expect(e.provincias.length, 52);
+    final ids = {
+      for (final c in comunidades)
+        for (final p in c.provincias) p.id,
+    };
+    var total = 0;
+    final porPartido = <String, int>{};
+    for (final p in e.provincias) {
+      expect(ids, contains(p.id));
+      total += p.escanos;
+      var reparto = 0;
+      for (final r in p.resultados) {
+        expect(d.congreso.partido(r.partido), isNotNull, reason: r.partido);
+        reparto += r.escanos;
+        porPartido[r.partido] = (porPartido[r.partido] ?? 0) + r.escanos;
+      }
+      expect(reparto, p.escanos, reason: p.id);
+    }
+    expect(total, 350);
+    // Coincide con el total nacional de congreso.json.
+    for (final p in d.congreso.partidos) {
+      expect(porPartido[p.id] ?? 0, p.escanos, reason: p.id);
+    }
+  });
 }
 
 Datos cargarDatos() {
@@ -117,6 +145,9 @@ Datos cargarDatos() {
       ) as Map<String, dynamic>,
   };
   return Datos(
+    elecciones: (m['elecciones']!['elecciones'] as List)
+        .map((e) => Eleccion.fromJson(e as Map<String, dynamic>))
+        .toList(),
     temas: Temas.fromJson(m['temas']!),
     gobierno: Gobierno.fromJson(m['gobierno']!),
     congreso: Congreso.fromJson(m['congreso']!),
