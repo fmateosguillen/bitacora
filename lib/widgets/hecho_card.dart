@@ -60,6 +60,8 @@ class HechoCard extends StatelessWidget {
                   children: [for (final p in hecho.partidos) PartidoMarca(p)],
                 ),
               ],
+              const SizedBox(height: 10),
+              EtiquetasTema(hecho),
               const SizedBox(height: 12),
               Row(
                 children: [

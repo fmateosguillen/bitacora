@@ -37,6 +37,8 @@ class HechoScreen extends StatelessWidget {
               children: [for (final p in hecho.partidos) PartidoMarca(p)],
             ),
           ],
+          const SizedBox(height: 12),
+          EtiquetasTema(hecho, conEtiquetas: true),
           const TituloSeccion('Qué ha pasado'),
           Text(hecho.resumen, style: tt.bodyLarge),
           const TituloSeccion('¿Y esto qué significa?'),

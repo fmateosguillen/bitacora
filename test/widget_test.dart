@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:bitacora/busqueda.dart';
 import 'package:bitacora/data_repo.dart';
 import 'package:bitacora/models.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -9,7 +10,9 @@ void main() {
   test('Los JSON de data/ se leen sin errores', () {
     final m = {
       for (final a in DataRepo.archivos)
-        a: jsonDecode(File('data/$a.json').readAsStringSync()) as Map<String, dynamic>,
+        a: jsonDecode(
+          File('data/$a.json').readAsStringSync(),
+        ) as Map<String, dynamic>,
     };
     final g = Gobierno.fromJson(m['gobierno']!);
     final c = Congreso.fromJson(m['congreso']!);
@@ -26,9 +29,63 @@ void main() {
       for (final h in e.hechos) {
         expect(h.fuentes, isNotEmpty, reason: '${h.id} sin fuentes');
         for (final p in h.partidos) {
-          expect(c.partido(p), isNotNull, reason: '${h.id}: partido $p desconocido');
+          expect(
+            c.partido(p),
+            isNotNull,
+            reason: '${h.id}: partido $p desconocido',
+          );
         }
       }
     }
   });
+
+  test('El buscador entiende partido, tema y época', () {
+    final d = cargarDatos();
+    final b = Buscador(d);
+    final i = b.interpretar(
+      'Qué medidas feministas implementó el PP antes de Pedro Sánchez',
+    );
+    expect(i.filtros.partidos, {'pp'});
+    expect(i.filtros.temas, {'igualdad'});
+    expect(i.filtros.hasta, DateTime(2018, 6, 1));
+
+    final s = b.interpretar('dimisión del PSOE');
+    expect(s.filtros.partidos, {'psoe'});
+    expect(b.buscar(s.filtros, s.palabras).first.id, startsWith('2026-11-30'));
+
+    final senado = b.interpretar('Senado');
+    expect(
+      b.buscar(senado.filtros, senado.palabras).map((h) => h.id),
+      contains('2026-11-29-senado'),
+    );
+
+    // Todos los temas usados en los hechos existen en temas.json.
+    for (final e in d.entradas) {
+      for (final h in e.hechos) {
+        for (final t in [...h.temas, ...h.subtemas]) {
+          expect(d.temas.tema(t), isNotNull, reason: '${h.id}: tema $t');
+        }
+        expect(h.temas, isNotEmpty, reason: '${h.id} sin temas');
+      }
+    }
+  });
+}
+
+Datos cargarDatos() {
+  final m = {
+    for (final a in DataRepo.archivos)
+      a: jsonDecode(
+        File('data/$a.json').readAsStringSync(),
+      ) as Map<String, dynamic>,
+  };
+  return Datos(
+    temas: Temas.fromJson(m['temas']!),
+    gobierno: Gobierno.fromJson(m['gobierno']!),
+    congreso: Congreso.fromJson(m['congreso']!),
+    entradas: (m['bitacora']!['entradas'] as List)
+        .map((e) => Entrada.fromJson(e as Map<String, dynamic>))
+        .toList(),
+    leyes: Leyes.fromJson(m['leyes']!),
+    promesas: Promesas.fromJson(m['promesas']!),
+  );
 }

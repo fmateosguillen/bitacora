@@ -23,6 +23,7 @@ const nombresTipo = <String, String>{
   'partidos': 'Partidos',
   'ley': 'Leyes',
   'boe': 'BOE',
+  'votacion': 'Votaciones',
 };
 
 const iconosTipo = <String, IconData>{
@@ -31,6 +32,7 @@ const iconosTipo = <String, IconData>{
   'partidos': Icons.groups_outlined,
   'ley': Icons.gavel_outlined,
   'boe': Icons.description_outlined,
+  'votacion': Icons.how_to_reg_outlined,
 };
 
 /// Sello de origen, como un tampón de tinta.
@@ -263,6 +265,40 @@ class Vacio extends StatelessWidget {
           ],
         ),
       ),
+    );
+  }
+}
+
+/// Etiquetas de tema de un hecho (temas, subtemas y palabras clave).
+class EtiquetasTema extends StatelessWidget {
+  final Hecho hecho;
+  final bool conEtiquetas;
+  const EtiquetasTema(this.hecho, {super.key, this.conEtiquetas = false});
+
+  @override
+  Widget build(BuildContext context) {
+    final d = AppScope.of(context).datos;
+    final t = Tinta.of(context);
+    final nombres = [
+      for (final id in [...hecho.temas, ...hecho.subtemas])
+        d?.temas.tema(id)?.nombre ?? id,
+      if (conEtiquetas) ...hecho.etiquetas,
+    ];
+    if (nombres.isEmpty) return const SizedBox.shrink();
+    return Wrap(
+      spacing: 6,
+      runSpacing: 6,
+      children: [
+        for (final n in nombres)
+          Container(
+            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+            decoration: BoxDecoration(
+              color: t.linea.withValues(alpha: 0.35),
+              borderRadius: BorderRadius.circular(4),
+            ),
+            child: Text('#$n', style: TextStyle(fontSize: 13, color: t.texto)),
+          ),
+      ],
     );
   }
 }

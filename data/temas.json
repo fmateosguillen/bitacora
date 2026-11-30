@@ -1,0 +1,500 @@
+{
+  "actualizado": "2026-11-30T18:00:00+01:00",
+  "nota": "Lista cerrada de temas para clasificar cada hecho. Los sinónimos sirven para que el buscador entienda otras formas de decir lo mismo.",
+  "temas": [
+    {
+      "id": "elecciones",
+      "nombre": "Elecciones",
+      "sinonimos": [
+        "electoral",
+        "votacion general",
+        "comicios",
+        "escrutinio",
+        "urnas",
+        "resultados",
+        "escanos",
+        "participacion"
+      ],
+      "subtemas": [
+        {
+          "id": "resultados",
+          "nombre": "Resultados",
+          "sinonimos": [
+            "escanos",
+            "votos",
+            "recuento"
+          ]
+        },
+        {
+          "id": "participacion",
+          "nombre": "Participación",
+          "sinonimos": [
+            "abstencion",
+            "votantes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gobierno",
+      "nombre": "Gobierno",
+      "sinonimos": [
+        "ejecutivo",
+        "ministros",
+        "consejo de ministros",
+        "investidura",
+        "presidente",
+        "moncloa",
+        "en funciones",
+        "coalicion",
+        "pacto"
+      ],
+      "subtemas": [
+        {
+          "id": "investidura",
+          "nombre": "Investidura",
+          "sinonimos": [
+            "investir",
+            "candidato",
+            "rey",
+            "consultas"
+          ]
+        },
+        {
+          "id": "pactos",
+          "nombre": "Pactos y acuerdos",
+          "sinonimos": [
+            "acuerdo",
+            "coalicion",
+            "pacto",
+            "negociacion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "partidos",
+      "nombre": "Vida de los partidos",
+      "sinonimos": [
+        "lider",
+        "liderazgo",
+        "secretario general",
+        "dimision",
+        "renuncia",
+        "gestora",
+        "congreso del partido",
+        "primarias"
+      ],
+      "subtemas": [
+        {
+          "id": "liderazgo",
+          "nombre": "Liderazgo",
+          "sinonimos": [
+            "lider",
+            "secretario general",
+            "dimite",
+            "dimision",
+            "renuncia",
+            "gestora"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cortes",
+      "nombre": "Congreso y Senado",
+      "sinonimos": [
+        "parlamento",
+        "cortes",
+        "diputados",
+        "senadores",
+        "escano",
+        "pleno",
+        "camara"
+      ],
+      "subtemas": [
+        {
+          "id": "senado",
+          "nombre": "Senado",
+          "sinonimos": [
+            "senadores",
+            "camara alta"
+          ]
+        },
+        {
+          "id": "congreso",
+          "nombre": "Congreso",
+          "sinonimos": [
+            "diputados",
+            "camara baja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igualdad",
+      "nombre": "Igualdad y mujer",
+      "sinonimos": [
+        "mujer",
+        "mujeres",
+        "feminista",
+        "feminismo",
+        "genero",
+        "violencia de genero",
+        "violencia machista",
+        "machismo",
+        "brecha salarial",
+        "paridad",
+        "lgtbi",
+        "lgtb",
+        "trans",
+        "conciliacion",
+        "maternidad",
+        "madres"
+      ],
+      "subtemas": [
+        {
+          "id": "violencia_genero",
+          "nombre": "Violencia de género",
+          "sinonimos": [
+            "violencia machista",
+            "maltrato",
+            "machismo"
+          ]
+        },
+        {
+          "id": "brecha",
+          "nombre": "Brecha salarial y empleo femenino",
+          "sinonimos": [
+            "brecha salarial",
+            "paridad"
+          ]
+        },
+        {
+          "id": "conciliacion",
+          "nombre": "Conciliación y permisos",
+          "sinonimos": [
+            "permiso de maternidad",
+            "permiso de paternidad",
+            "nacimiento",
+            "crianza",
+            "madres",
+            "padres"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vivienda",
+      "nombre": "Vivienda",
+      "sinonimos": [
+        "alquiler",
+        "alquileres",
+        "pisos",
+        "casa",
+        "casas",
+        "hipoteca",
+        "hipotecas",
+        "desahucio",
+        "okupacion",
+        "vivienda publica"
+      ],
+      "subtemas": [
+        {
+          "id": "alquiler",
+          "nombre": "Alquiler",
+          "sinonimos": [
+            "alquilar",
+            "inquilinos",
+            "renta"
+          ]
+        },
+        {
+          "id": "compra",
+          "nombre": "Compra e hipotecas",
+          "sinonimos": [
+            "hipoteca",
+            "comprar casa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "empleo",
+      "nombre": "Empleo y trabajo",
+      "sinonimos": [
+        "trabajo",
+        "paro",
+        "desempleo",
+        "salario",
+        "sueldo",
+        "salario minimo",
+        "smi",
+        "reforma laboral",
+        "autonomos",
+        "contratos",
+        "jornada"
+      ],
+      "subtemas": [
+        {
+          "id": "salarios",
+          "nombre": "Salarios",
+          "sinonimos": [
+            "sueldo",
+            "salario minimo",
+            "smi"
+          ]
+        },
+        {
+          "id": "autonomos",
+          "nombre": "Autónomos",
+          "sinonimos": [
+            "autonomo",
+            "cuota"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pensiones",
+      "nombre": "Pensiones",
+      "sinonimos": [
+        "jubilacion",
+        "jubilados",
+        "pensionistas",
+        "seguridad social"
+      ],
+      "subtemas": []
+    },
+    {
+      "id": "impuestos",
+      "nombre": "Impuestos y economía",
+      "sinonimos": [
+        "iva",
+        "irpf",
+        "hacienda",
+        "fiscal",
+        "presupuestos",
+        "deuda",
+        "deficit",
+        "inflacion",
+        "precios",
+        "economia"
+      ],
+      "subtemas": [
+        {
+          "id": "presupuestos",
+          "nombre": "Presupuestos",
+          "sinonimos": [
+            "presupuesto",
+            "pge",
+            "gasto publico"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sanidad",
+      "nombre": "Sanidad",
+      "sinonimos": [
+        "salud",
+        "hospitales",
+        "medicos",
+        "listas de espera",
+        "atencion primaria",
+        "farmacia"
+      ],
+      "subtemas": []
+    },
+    {
+      "id": "educacion",
+      "nombre": "Educación",
+      "sinonimos": [
+        "colegios",
+        "escuela",
+        "universidad",
+        "becas",
+        "profesores",
+        "ley educativa"
+      ],
+      "subtemas": []
+    },
+    {
+      "id": "inmigracion",
+      "nombre": "Inmigración",
+      "sinonimos": [
+        "inmigrantes",
+        "migrantes",
+        "fronteras",
+        "regularizacion",
+        "asilo",
+        "refugiados"
+      ],
+      "subtemas": []
+    },
+    {
+      "id": "justicia",
+      "nombre": "Justicia",
+      "sinonimos": [
+        "tribunales",
+        "jueces",
+        "poder judicial",
+        "cgpj",
+        "constitucional",
+        "fiscalia",
+        "amnistia",
+        "indulto"
+      ],
+      "subtemas": []
+    },
+    {
+      "id": "territorial",
+      "nombre": "Organización territorial",
+      "sinonimos": [
+        "autonomias",
+        "comunidades autonomas",
+        "financiacion autonomica",
+        "independencia",
+        "cataluna",
+        "pais vasco",
+        "estatuto"
+      ],
+      "subtemas": []
+    },
+    {
+      "id": "europa",
+      "nombre": "Europa y exterior",
+      "sinonimos": [
+        "union europea",
+        "ue",
+        "bruselas",
+        "fondos europeos",
+        "otan",
+        "exteriores",
+        "internacional"
+      ],
+      "subtemas": []
+    },
+    {
+      "id": "medio_ambiente",
+      "nombre": "Medio ambiente y energía",
+      "sinonimos": [
+        "clima",
+        "cambio climatico",
+        "energia",
+        "luz",
+        "renovables",
+        "agua",
+        "sequia",
+        "animales",
+        "bienestar animal"
+      ],
+      "subtemas": []
+    },
+    {
+      "id": "seguridad",
+      "nombre": "Seguridad y defensa",
+      "sinonimos": [
+        "policia",
+        "guardia civil",
+        "ejercito",
+        "defensa",
+        "terrorismo",
+        "delincuencia"
+      ],
+      "subtemas": []
+    },
+    {
+      "id": "corrupcion",
+      "nombre": "Corrupción y transparencia",
+      "sinonimos": [
+        "corrupcion",
+        "transparencia",
+        "financiacion ilegal",
+        "sumario",
+        "investigacion judicial"
+      ],
+      "subtemas": []
+    }
+  ],
+  "periodos": [
+    {
+      "id": "suarez",
+      "nombre": "Gobierno de Adolfo Suárez",
+      "presidente": "Adolfo Suárez",
+      "desde": "1976-07-03",
+      "hasta": "1981-02-25",
+      "alias": [
+        "suarez",
+        "adolfo suarez"
+      ]
+    },
+    {
+      "id": "calvo_sotelo",
+      "nombre": "Gobierno de Leopoldo Calvo-Sotelo",
+      "presidente": "Leopoldo Calvo-Sotelo",
+      "desde": "1981-02-26",
+      "hasta": "1982-12-01",
+      "alias": [
+        "calvo sotelo",
+        "calvo-sotelo"
+      ]
+    },
+    {
+      "id": "gonzalez",
+      "nombre": "Gobierno de Felipe González",
+      "presidente": "Felipe González",
+      "desde": "1982-12-02",
+      "hasta": "1996-05-04",
+      "alias": [
+        "felipe gonzalez",
+        "felipe"
+      ]
+    },
+    {
+      "id": "aznar",
+      "nombre": "Gobierno de José María Aznar",
+      "presidente": "José María Aznar",
+      "desde": "1996-05-05",
+      "hasta": "2004-04-16",
+      "alias": [
+        "aznar",
+        "jose maria aznar"
+      ]
+    },
+    {
+      "id": "zapatero",
+      "nombre": "Gobierno de José Luis Rodríguez Zapatero",
+      "presidente": "José Luis Rodríguez Zapatero",
+      "desde": "2004-04-17",
+      "hasta": "2011-12-20",
+      "alias": [
+        "zapatero",
+        "rodriguez zapatero",
+        "jose luis rodriguez zapatero"
+      ]
+    },
+    {
+      "id": "rajoy",
+      "nombre": "Gobierno de Mariano Rajoy",
+      "presidente": "Mariano Rajoy",
+      "desde": "2011-12-21",
+      "hasta": "2018-06-01",
+      "alias": [
+        "rajoy",
+        "mariano rajoy"
+      ]
+    },
+    {
+      "id": "sanchez",
+      "nombre": "Gobierno de Pedro Sánchez",
+      "presidente": "Pedro Sánchez",
+      "desde": "2018-06-02",
+      "hasta": null,
+      "alias": [
+        "sanchez",
+        "pedro sanchez"
+      ]
+    }
+  ]
+}
