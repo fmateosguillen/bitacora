@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:bitacora/busqueda.dart';
+import 'package:bitacora/territorios.dart';
 import 'package:bitacora/data_repo.dart';
 import 'package:bitacora/models.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -58,6 +59,20 @@ void main() {
       b.buscar(senado.filtros, senado.palabras).map((h) => h.id),
       contains('2026-11-29-senado'),
     );
+
+    // Zonas: provincia, comunidad y que no se confunda con un partido.
+    final sev = b.interpretar('vivienda en Sevilla');
+    expect(sev.filtros.territorios, {'sevilla'});
+    expect(sev.filtros.temas, {'vivienda'});
+    expect(b.interpretar('Castilla y León').filtros.territorios, {
+      'castilla-y-leon',
+    });
+    expect(afectaEnConcreto(['andalucia'], {'sevilla'}), isTrue);
+    expect(afectaEnConcreto(['cadiz'], {'andalucia'}), isTrue);
+    expect(afectaEnConcreto(['cadiz'], {'sevilla'}), isFalse);
+    expect(interesa(['estado'], {'sevilla'}), isTrue);
+    expect(interesa(['lugo'], {'sevilla'}), isFalse);
+    expect(comunidades.expand((c) => c.provincias).length, 52);
 
     // Todos los temas usados en los hechos existen en temas.json.
     for (final e in d.entradas) {

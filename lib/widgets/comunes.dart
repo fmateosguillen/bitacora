@@ -5,6 +5,7 @@ import 'package:url_launcher/url_launcher.dart';
 import '../app_state.dart';
 import '../models.dart';
 import '../screens/partidos_screen.dart';
+import '../territorios.dart';
 import '../theme.dart';
 
 String fechaLarga(DateTime d) {
@@ -284,11 +285,26 @@ class EtiquetasTema extends StatelessWidget {
         d?.temas.tema(id)?.nombre ?? id,
       if (conEtiquetas) ...hecho.etiquetas,
     ];
-    if (nombres.isEmpty) return const SizedBox.shrink();
+    final zona = hecho.territorios.map(nombreTerritorio).join(', ');
     return Wrap(
       spacing: 6,
       runSpacing: 6,
       children: [
+        Container(
+          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+          decoration: BoxDecoration(
+            border: Border.all(color: t.linea),
+            borderRadius: BorderRadius.circular(4),
+          ),
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Icon(Icons.place_outlined, size: 14, color: t.suave),
+              const SizedBox(width: 3),
+              Text(zona, style: TextStyle(fontSize: 13, color: t.texto)),
+            ],
+          ),
+        ),
         for (final n in nombres)
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
