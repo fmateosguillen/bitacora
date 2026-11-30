@@ -6,6 +6,7 @@ import 'package:bitacora/territorios.dart';
 import 'package:bitacora/data_repo.dart';
 import 'package:bitacora/models.dart';
 import 'package:bitacora/programas.dart';
+import 'package:bitacora/version_nueva.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
@@ -168,6 +169,18 @@ void main() {
         expect(['gris', 'amarillo', 'verde'], contains(m['estado']));
       }
     }
+  });
+
+  test('Aviso de APK nueva solo si el número es mayor', () {
+    final j = {
+      'tag_name': 'v0.1.0-30',
+      'assets': [
+        {'browser_download_url': 'https://github.com/x/Bitacora-0.1.0-30.apk'},
+      ],
+    };
+    expect(versionDe(j, 27)?.compilacion, 30);
+    expect(versionDe(j, 30), isNull);
+    expect(versionDe({'tag_name': 'v0.1.0-31', 'assets': []}, 27), isNull);
   });
 
   test('Buscar en el programa ignora mayúsculas y tildes', () {
