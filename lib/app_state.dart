@@ -21,6 +21,9 @@ class AppState extends ChangeNotifier {
   late SharedPreferences _prefs;
   Datos? datos;
   bool actualizando = false;
+
+  /// Modo daltonismo: colores que se distinguen y separaciones en las barras.
+  bool daltonismo = false;
   DateTime? ultimaActualizacion;
 
   bool bienvenidaVista = false;
@@ -36,6 +39,7 @@ class AppState extends ChangeNotifier {
     _prefs = await SharedPreferences.getInstance();
     bienvenidaVista = _prefs.getBool('bienvenida') ?? false;
     escalaTexto = _prefs.getDouble('escala') ?? 1.0;
+    daltonismo = _prefs.getBool('daltonismo') ?? false;
     modo = ThemeMode.values[_prefs.getInt('modo') ?? ThemeMode.system.index];
     partidosSeguidos = (_prefs.getStringList('partidos') ?? []).toSet();
     territoriosSeguidos = (_prefs.getStringList('territorios') ?? []).toSet();
@@ -63,6 +67,12 @@ class AppState extends ChangeNotifier {
   void terminarBienvenida() {
     bienvenidaVista = true;
     _prefs.setBool('bienvenida', true);
+    notifyListeners();
+  }
+
+  void setDaltonismo(bool v) {
+    daltonismo = v;
+    _prefs.setBool('daltonismo', v);
     notifyListeners();
   }
 

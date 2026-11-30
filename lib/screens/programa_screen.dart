@@ -157,7 +157,7 @@ class _TarjetaMedida extends StatelessWidget {
     return Card(
       child: ListTile(
         contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
-        leading: Icon(e.icono, color: e.color, size: 26),
+        leading: Icon(e.icono, color: e.colorPara(context), size: 26),
         title: Text(
           m.titulo.isNotEmpty ? m.titulo : m.texto,
           maxLines: 3,
@@ -192,11 +192,14 @@ class MedidaScreen extends StatelessWidget {
             children: [
               PartidoMarca(partido),
               const Spacer(),
-              Icon(e.icono, color: e.color),
+              Icon(e.icono, color: e.colorPara(context)),
               const SizedBox(width: 6),
               Text(
                 e.texto,
-                style: TextStyle(color: e.color, fontWeight: FontWeight.w800),
+                style: TextStyle(
+                  color: e.colorPara(context),
+                  fontWeight: FontWeight.w800,
+                ),
               ),
             ],
           ),

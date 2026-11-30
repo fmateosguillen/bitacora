@@ -159,6 +159,7 @@ class _BarraProvincia extends StatelessWidget {
     final c = AppScope.of(context).datos!.congreso;
     final t = Tinta.of(context);
     final asignados = r.resultados.fold<int>(0, (s, x) => s + x.escanos);
+    final daltonismo = AppScope.of(context).daltonismo;
     return ClipRRect(
       borderRadius: BorderRadius.circular(3),
       child: SizedBox(
@@ -169,7 +170,10 @@ class _BarraProvincia extends StatelessWidget {
               for (var i = 0; i < x.escanos; i++)
                 Expanded(
                   child: Container(
-                    margin: const EdgeInsets.only(right: 1),
+                    // Modo daltonismo: hueco más ancho entre partidos.
+                    margin: EdgeInsets.only(
+                      right: daltonismo && i == x.escanos - 1 ? 4 : 1,
+                    ),
                     color: colorHex(c.partido(x.partido)?.color ?? ''),
                   ),
                 ),

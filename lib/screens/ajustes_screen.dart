@@ -49,6 +49,16 @@ class AjustesScreen extends StatelessWidget {
           selected: {st.modo},
           onSelectionChanged: (s) => st.setModo(s.first),
         ),
+        SwitchListTile(
+          contentPadding: EdgeInsets.zero,
+          title: const Text('Modo daltonismo'),
+          subtitle: const Text(
+            'Cambia el verde y el amarillo de las promesas por azul y naranja, '
+            'y separa a cada partido en las barras de escaños.',
+          ),
+          value: st.daltonismo,
+          onChanged: st.setDaltonismo,
+        ),
         const TituloSeccion('Tu zona'),
         Text(
           'Elige si quieres verlo todo o solo lo de tu provincia, tu '
