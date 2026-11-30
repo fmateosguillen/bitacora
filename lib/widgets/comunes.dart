@@ -7,6 +7,7 @@ import '../models.dart';
 import '../screens/partidos_screen.dart';
 import '../territorios.dart';
 import '../theme.dart';
+import '../textos.dart';
 
 String fechaLarga(DateTime d) {
   final s = DateFormat("EEEE d 'de' MMMM 'de' y", 'es').format(d);
@@ -44,12 +45,12 @@ class PuntoPartido extends StatelessWidget {
 }
 
 const nombresTipo = <String, String>{
-  'elecciones': 'Elecciones',
-  'gobierno': 'Gobierno',
-  'partidos': 'Partidos',
-  'ley': 'Leyes',
+  'elecciones': tr('Elecciones'),
+  'gobierno': tr('Gobierno'),
+  'partidos': tr('Partidos'),
+  'ley': tr('Leyes'),
   'boe': 'BOE',
-  'votacion': 'Votaciones',
+  'votacion': tr('Votaciones'),
 };
 
 const iconosTipo = <String, IconData>{
@@ -77,7 +78,7 @@ class Sello extends StatelessWidget {
     final texto = oficial ? 'OFICIAL' : 'CONTRASTADO';
     final icono = oficial ? Icons.verified_outlined : Icons.fact_check_outlined;
     return Semantics(
-      label: oficial ? 'Dato oficial' : 'Dato contrastado en varios medios',
+      label: oficial ? tr('Dato oficial') : tr('Dato contrastado en varios medios'),
       child: Transform.rotate(
         angle: inclinado ? -0.07 : 0,
         child: Container(
@@ -161,7 +162,7 @@ Future<void> abrirEnlace(BuildContext context, String url) async {
   );
   if (!ok && context.mounted) {
     ScaffoldMessenger.of(context).showSnackBar(
-      const SnackBar(content: Text('No se ha podido abrir el enlace')),
+      const SnackBar(content: Text(tr('No se ha podido abrir el enlace'))),
     );
   }
 }

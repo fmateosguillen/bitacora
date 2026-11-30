@@ -4,6 +4,7 @@ import '../app_state.dart';
 import '../models.dart';
 import '../theme.dart';
 import '../widgets/comunes.dart';
+import '../textos.dart';
 
 class EstadoPromesa {
   final String texto;
@@ -14,12 +15,12 @@ class EstadoPromesa {
 
 const estadosPromesa = {
   'gris': EstadoPromesa(
-    'Sin cumplir',
+    tr('Sin cumplir'),
     Icons.radio_button_unchecked,
     Paleta.gris,
   ),
-  'amarillo': EstadoPromesa('A medias', Icons.contrast, Paleta.amarillo),
-  'verde': EstadoPromesa('Cumplida', Icons.check_circle, Paleta.verde),
+  'amarillo': EstadoPromesa(tr('A medias'), Icons.contrast, Paleta.amarillo),
+  'verde': EstadoPromesa(tr('Cumplida'), Icons.check_circle, Paleta.verde),
 };
 
 class RumboScreen extends StatelessWidget {
@@ -34,10 +35,10 @@ class RumboScreen extends StatelessWidget {
     return ListView(
       padding: margenLista(context),
       children: [
-        Text('Rumbo', style: tt.headlineMedium),
+        Text(tr('Rumbo'), style: tt.headlineMedium),
         const SizedBox(height: 4),
         Text(
-          'Lo que prometió cada partido en campaña y si lo cumple.',
+          tr('Lo que prometió cada partido en campaña y si lo cumple.'),
           style: TextStyle(color: t.suave, fontSize: 16),
         ),
         const SizedBox(height: 12),
@@ -62,10 +63,10 @@ class RumboScreen extends StatelessWidget {
         const SizedBox(height: 16),
         Vacio(
           icono: Icons.explore_outlined,
-          titulo: 'Preparando las promesas',
+          titulo: tr('Preparando las promesas'),
           texto: d.promesas.aviso,
         ),
-        const TituloSeccion('Partidos con escaño'),
+        const TituloSeccion(tr('Partidos con escaño')),
         for (final p in d.congreso.partidos.where((p) => p.conEscano)) ...[
           _TarjetaPartido(_promesasDe(d, p.id)),
           const SizedBox(height: 10),
@@ -88,10 +89,10 @@ class RumboScreen extends StatelessWidget {
                   color: t.hoja,
                 ),
                 child: Text(
-                  'Estos partidos no tienen diputados en el Congreso, así que no '
+                  tr('Estos partidos no tienen diputados en el Congreso, así que no '
                   'pueden votar leyes ni aprobar lo que prometieron. Guardamos su '
                   'programa para que puedas consultarlo y compararlo, pero no '
-                  'medimos si lo cumplen.',
+                  'medimos si lo cumplen.'),
                   style: tt.bodyMedium,
                 ),
               ),
@@ -104,7 +105,7 @@ class RumboScreen extends StatelessWidget {
             ],
           ),
         ),
-        const TituloSeccion('Cómo lo medimos'),
+        const TituloSeccion(tr('Cómo lo medimos')),
         Text(d.promesas.criterio, style: tt.bodyMedium),
       ],
     );
@@ -135,10 +136,10 @@ class _TarjetaPartido extends StatelessWidget {
         subtitle: Text(
           p != null && !p.conEscano
               ? (total == 0
-                    ? 'Programa en revisión · sin escaño'
+                    ? tr('Programa en revisión · sin escaño')
                     : '$total propuestas · sin escaño')
               : total == 0
-              ? 'Programa en revisión'
+              ? tr('Programa en revisión')
               : '${n('verde')} cumplidas · ${n('amarillo')} a medias · ${n('gris')} sin cumplir',
         ),
         trailing: total == 0 ? null : const Icon(Icons.chevron_right),
@@ -207,7 +208,7 @@ class PromesaScreen extends StatelessWidget {
     final tt = Theme.of(context).textTheme;
     final e = estadosPromesa[promesa.estado]!;
     return Scaffold(
-      appBar: AppBar(title: const Text('Promesa')),
+      appBar: AppBar(title: const Text(tr('Promesa'))),
       body: ListView(
         padding: margenLista(context, 20, 8, 20),
         children: [
@@ -225,16 +226,16 @@ class PromesaScreen extends StatelessWidget {
           ),
           const SizedBox(height: 12),
           Text(promesa.titulo, style: tt.headlineSmall),
-          const TituloSeccion('Lo que dice el programa'),
+          const TituloSeccion(tr('Lo que dice el programa')),
           Text(
             '«${promesa.textoPrograma}»',
             style: tt.bodyLarge?.copyWith(fontStyle: FontStyle.italic),
           ),
-          const TituloSeccion('Cómo va'),
+          const TituloSeccion(tr('Cómo va')),
           Text(promesa.situacion, style: tt.bodyLarge),
-          const TituloSeccion('Qué supone'),
+          const TituloSeccion(tr('Qué supone')),
           Text(promesa.queSupone, style: tt.bodyLarge),
-          const TituloSeccion('Fuentes'),
+          const TituloSeccion(tr('Fuentes')),
           ListaFuentes(promesa.fuentes),
         ],
       ),

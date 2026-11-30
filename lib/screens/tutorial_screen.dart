@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../theme.dart';
 import '../widgets/comunes.dart';
+import '../textos.dart';
 
 class _Paso {
   final IconData icono;
@@ -29,16 +30,16 @@ class _TutorialScreenState extends State<TutorialScreen> {
   static final _pasos = <_Paso>[
     const _Paso(
       Icons.today_outlined,
-      'Hoy',
-      'Cada mañana, lo importante de la política en pocas tarjetas. Toca una '
-          'para leer «¿Qué significa?»: a quién afecta y cómo, en tu día a día.',
+      tr('Hoy'),
+      tr('Cada mañana, lo importante de la política en pocas tarjetas. Toca una '
+          'para leer «¿Qué significa?»: a quién afecta y cómo, en tu día a día.'),
     ),
     _Paso(
       Icons.verified_outlined,
-      'Los sellos',
-      'Cada noticia lleva un sello. «Oficial» si sale de un documento oficial, '
+      tr('Los sellos'),
+      tr('Cada noticia lleva un sello. «Oficial» si sale de un documento oficial, '
           'como el BOE. «Contrastado» si lo confirman varios medios de líneas '
-          'distintas y el propio protagonista. Nada de rumores.',
+          'distintas y el propio protagonista. Nada de rumores.'),
       Wrap(
         spacing: 12,
         alignment: WrapAlignment.center,
@@ -47,28 +48,28 @@ class _TutorialScreenState extends State<TutorialScreen> {
     ),
     const _Paso(
       Icons.account_balance_outlined,
-      'La cabecera',
-      'Arriba ves quién gobierna y en qué paso estamos: recuento, Cortes, '
-          'investidura… Tócala para ver qué significa cada paso.',
+      tr('La cabecera'),
+      tr('Arriba ves quién gobierna y en qué paso estamos: recuento, Cortes, '
+          'investidura… Tócala para ver qué significa cada paso.'),
     ),
     const _Paso(
       Icons.menu_book_outlined,
       'Bitácora',
-      'Todo lo ocurrido, día a día. Busca como lo dirías: «vivienda en '
+      tr('Todo lo ocurrido, día a día. Busca como lo dirías: «vivienda en '
           'Sevilla», «qué pasó con el PSOE» o «leyes con Rajoy». También hay '
-          'filtros por tema, partido, zona y fechas.',
+          'filtros por tema, partido, zona y fechas.'),
     ),
     const _Paso(
       Icons.explore_outlined,
-      'Rumbo',
-      'Lo que prometió cada partido y si lo cumple: verde si está cumplido, '
-          'amarillo si va a medias y gris si no se ha cumplido.',
+      tr('Rumbo'),
+      tr('Lo que prometió cada partido y si lo cumple: verde si está cumplido, '
+          'amarillo si va a medias y gris si no se ha cumplido.'),
     ),
     const _Paso(
       Icons.tune,
-      'Ajustes',
-      'Agranda la letra, elige tu zona y los partidos que quieres seguir, y '
-          'avísanos si ves algún fallo. Puedes volver a ver esta guía desde ahí.',
+      tr('Ajustes'),
+      tr('Agranda la letra, elige tu zona y los partidos que quieres seguir, y '
+          'avísanos si ves algún fallo. Puedes volver a ver esta guía desde ahí.'),
     ),
   ];
 
@@ -103,7 +104,7 @@ class _TutorialScreenState extends State<TutorialScreen> {
               alignment: Alignment.centerRight,
               child: TextButton(
                 onPressed: widget.alTerminar,
-                child: const Text('Saltar'),
+                child: const Text(tr('Saltar')),
               ),
             ),
             Expanded(
@@ -177,7 +178,7 @@ class _TutorialScreenState extends State<TutorialScreen> {
                   ),
                 ),
                 onPressed: _siguiente,
-                child: Text(_ultimo ? 'Empezar' : 'Siguiente'),
+                child: Text(_ultimo ? tr('Empezar') : tr('Siguiente')),
               ),
             ),
           ],

@@ -4,13 +4,14 @@ import '../app_state.dart';
 import '../models.dart';
 import '../theme.dart';
 import '../widgets/comunes.dart';
+import '../textos.dart';
 
 const _estadosLey = {
-  'tramite': 'En trámite',
-  'aprobada': 'Aprobada',
+  'tramite': tr('En trámite'),
+  'aprobada': tr('Aprobada'),
   'publicada': 'En el BOE',
 };
-const _votos = {'si': 'A favor', 'no': 'En contra', 'abst': 'Abstención'};
+const _votos = {'si': tr('A favor'), 'no': tr('En contra'), 'abst': tr('Abstención')};
 
 class LeyesScreen extends StatelessWidget {
   const LeyesScreen({super.key});
@@ -22,17 +23,17 @@ class LeyesScreen extends StatelessWidget {
     return ListView(
       padding: margenLista(context),
       children: [
-        Text('Leyes', style: Theme.of(context).textTheme.headlineMedium),
+        Text(tr('Leyes'), style: Theme.of(context).textTheme.headlineMedium),
         const SizedBox(height: 4),
         Text(
-          'Lo que se vota y se aprueba, explicado en español normal.',
+          tr('Lo que se vota y se aprueba, explicado en español normal.'),
           style: TextStyle(color: Tinta.of(context).suave, fontSize: 16),
         ),
         const SizedBox(height: 16),
         if (leyes.leyes.isEmpty)
           Vacio(
             icono: Icons.gavel_outlined,
-            titulo: 'Aún no hay leyes nuevas',
+            titulo: tr('Aún no hay leyes nuevas'),
             texto: leyes.vacio,
           )
         else
@@ -70,17 +71,17 @@ class LeyScreen extends StatelessWidget {
     final tt = Theme.of(context).textTheme;
     final v = ley.votacion;
     return Scaffold(
-      appBar: AppBar(title: const Text('Ley')),
+      appBar: AppBar(title: const Text(tr('Ley'))),
       body: ListView(
         padding: margenLista(context, 20, 8, 20),
         children: [
           Text(ley.titulo, style: tt.headlineSmall),
-          const TituloSeccion('El BOE en español normal'),
+          const TituloSeccion(tr('El BOE en español normal')),
           Text(ley.enEspanolNormal, style: tt.bodyLarge),
-          const TituloSeccion('A quién afecta'),
+          const TituloSeccion(tr('A quién afecta')),
           Text(ley.aQuienAfecta, style: tt.bodyLarge),
           if (v != null) ...[
-            const TituloSeccion('Cómo se votó'),
+            const TituloSeccion(tr('Cómo se votó')),
             Text(
               '${v.aFavor} a favor · ${v.enContra} en contra · '
               '${v.abstencion} abstenciones',
@@ -100,7 +101,7 @@ class LeyScreen extends StatelessWidget {
               ),
           ],
           if (ley.posturas.isNotEmpty) ...[
-            const TituloSeccion('Por qué votó así cada partido'),
+            const TituloSeccion(tr('Por qué votó así cada partido')),
             for (final p in ley.posturas) ...[
               Row(
                 children: [
@@ -114,7 +115,7 @@ class LeyScreen extends StatelessWidget {
               const SizedBox(height: 14),
             ],
           ],
-          const TituloSeccion('Fuentes'),
+          const TituloSeccion(tr('Fuentes')),
           ListaFuentes(ley.fuentes),
         ],
       ),

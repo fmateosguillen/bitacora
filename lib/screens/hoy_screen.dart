@@ -6,6 +6,7 @@ import '../theme.dart';
 import 'territorios_screen.dart';
 import '../widgets/comunes.dart';
 import '../widgets/hecho_card.dart';
+import '../textos.dart';
 
 class HoyScreen extends StatelessWidget {
   const HoyScreen({super.key});
@@ -68,14 +69,14 @@ class HoyScreen extends StatelessWidget {
                   Expanded(
                     child: Text(
                       zonas.isEmpty
-                          ? 'Viendo: todo el país'
+                          ? tr('Viendo: todo el país')
                           : 'Viendo: todo el país y '
                                 '${zonas.map(nombreTerritorio).join(', ')}',
                       style: TextStyle(color: t.suave, fontSize: 14),
                     ),
                   ),
                   Text(
-                    'Cambiar',
+                    tr('Cambiar'),
                     style: TextStyle(
                       color: t.acento,
                       fontWeight: FontWeight.w800,
@@ -90,8 +91,8 @@ class HoyScreen extends StatelessWidget {
           for (final h in hechos) ...[HechoCard(h), const SizedBox(height: 12)],
           const SizedBox(height: 8),
           Text(
-            'Solo publicamos hechos oficiales o confirmados por varios medios '
-            'de distintas líneas. Nada de rumores.',
+            tr('Solo publicamos hechos oficiales o confirmados por varios medios '
+            'de distintas líneas. Nada de rumores.'),
             textAlign: TextAlign.center,
             style: TextStyle(color: t.suave, fontSize: 14),
           ),

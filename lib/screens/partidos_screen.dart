@@ -5,6 +5,7 @@ import '../models.dart';
 import '../theme.dart';
 import '../widgets/comunes.dart';
 import '../widgets/hecho_card.dart';
+import '../textos.dart';
 
 /// Todos los partidos que se presentaron, con buscador.
 class PartidosScreen extends StatefulWidget {
@@ -36,7 +37,7 @@ class _PartidosScreenState extends State<PartidosScreen> {
       ..sort((a, b) => (b.votos ?? 0).compareTo(a.votos ?? 0));
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Partidos')),
+      appBar: AppBar(title: const Text(tr('Partidos'))),
       body: ListView(
         padding: margenLista(context, 16, 4, 16),
         children: [
@@ -48,7 +49,7 @@ class _PartidosScreenState extends State<PartidosScreen> {
           const SizedBox(height: 12),
           TextField(
             decoration: InputDecoration(
-              hintText: 'Buscar partido',
+              hintText: tr('Buscar partido'),
               prefixIcon: const Icon(Icons.search),
               filled: true,
               fillColor: t.hoja,
@@ -71,7 +72,7 @@ class _PartidosScreenState extends State<PartidosScreen> {
             Padding(
               padding: const EdgeInsets.only(top: 24),
               child: Text(
-                'No hay ningún partido con ese nombre.',
+                tr('No hay ningún partido con ese nombre.'),
                 textAlign: TextAlign.center,
                 style: TextStyle(color: t.suave),
               ),
@@ -109,7 +110,7 @@ class _FilaPartido extends StatelessWidget {
         style: TextStyle(color: t.suave),
       ),
       trailing: IconButton(
-        tooltip: sigue ? 'Dejar de seguir' : 'Seguir',
+        tooltip: sigue ? tr('Dejar de seguir') : tr('Seguir'),
         icon: Icon(
           sigue ? Icons.star : Icons.star_border,
           color: sigue ? t.acento : t.suave,
@@ -171,11 +172,11 @@ class PartidoScreen extends StatelessWidget {
           OutlinedButton.icon(
             icon: Icon(sigue ? Icons.star : Icons.star_border),
             label: Text(
-              sigue ? 'Sigues a este partido' : 'Seguir a este partido',
+              sigue ? tr('Sigues a este partido') : tr('Seguir a este partido'),
             ),
             onPressed: () => st.alternarPartido(p.id),
           ),
-          const TituloSeccion('Elecciones del 29-N'),
+          const TituloSeccion(tr('Elecciones del 29-N')),
           Card(
             child: Padding(
               padding: const EdgeInsets.all(16),
@@ -183,7 +184,7 @@ class PartidoScreen extends StatelessWidget {
                 children: [
                   dato('${p.escanos}', p.escanos == 1 ? 'escaño' : 'escaños'),
                   if (p.votos != null) dato(numero(p.votos!), 'votos'),
-                  dato(porcentaje(p.voto), 'del voto'),
+                  dato(porcentaje(p.voto), tr('del voto')),
                 ],
               ),
             ),
@@ -193,12 +194,12 @@ class PartidoScreen extends StatelessWidget {
             [
               if (dif != null)
                 dif == 0
-                    ? 'Los mismos escaños que en 2023.'
+                    ? tr('Los mismos escaños que en 2023.')
                     : dif > 0
                     ? '$dif ${dif == 1 ? 'escaño' : 'escaños'} más que en 2023.'
                     : '${-dif} ${dif == -1 ? 'escaño' : 'escaños'} menos que en 2023.',
-              if (!p.conEscano) 'No obtuvo ningún diputado.',
-              if (d.congreso.provisional) 'Datos provisionales.',
+              if (!p.conEscano) tr('No obtuvo ningún diputado.'),
+              if (d.congreso.provisional) tr('Datos provisionales.'),
             ].join(' '),
             style: TextStyle(color: t.suave),
           ),
@@ -206,11 +207,11 @@ class PartidoScreen extends StatelessWidget {
             const SizedBox(height: 12),
             Text(p.descripcion!, style: tt.bodyLarge),
           ],
-          const TituloSeccion('Noticias'),
+          const TituloSeccion(tr('Noticias')),
           if (hechos.isEmpty)
             Text(
-              'Todavía no hay noticias verificadas de este partido. '
-              'Aparecerán aquí en cuanto las haya.',
+              tr('Todavía no hay noticias verificadas de este partido. '
+              'Aparecerán aquí en cuanto las haya.'),
               style: TextStyle(color: t.suave),
             )
           else
@@ -218,16 +219,16 @@ class PartidoScreen extends StatelessWidget {
               HechoCard(h, mostrarFecha: true),
               const SizedBox(height: 10),
             ],
-          const TituloSeccion('Promesas'),
+          const TituloSeccion(tr('Promesas')),
           Text(
             promesas == null || promesas.promesas.isEmpty
-                ? 'Estamos pasando a limpio su programa electoral. Solo publicaremos '
-                      'promesas que podamos citar del programa oficial.'
+                ? tr('Estamos pasando a limpio su programa electoral. Solo publicaremos '
+                      'promesas que podamos citar del programa oficial.')
                 : '${promesas.promesas.length} promesas en seguimiento. Míralas en la pestaña Rumbo.',
             style: TextStyle(color: t.suave),
           ),
           if (p.fuentes.isNotEmpty || d.congreso.fuentes.isNotEmpty) ...[
-            const TituloSeccion('Fuentes'),
+            const TituloSeccion(tr('Fuentes')),
             ListaFuentes(p.fuentes.isNotEmpty ? p.fuentes : d.congreso.fuentes),
           ],
         ],

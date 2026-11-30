@@ -5,6 +5,7 @@ import '../theme.dart';
 import '../widgets/comunes.dart';
 import 'partidos_screen.dart';
 import 'tutorial_screen.dart';
+import '../textos.dart';
 
 class BienvenidaScreen extends StatelessWidget {
   const BienvenidaScreen({super.key});
@@ -40,30 +41,30 @@ class BienvenidaScreen extends StatelessWidget {
               style: estiloLogo(context, size: 48),
             ),
             Text(
-              'El diario de a bordo de la política española',
+              tr('El diario de a bordo de la política española'),
               textAlign: TextAlign.center,
               style: tt.titleMedium?.copyWith(color: t.suave),
             ),
             const SizedBox(height: 28),
             punto(
               Icons.today_outlined,
-              'Cada día, lo que ha pasado en política explicado en español normal.',
+              tr('Cada día, lo que ha pasado en política explicado en español normal.'),
             ),
             punto(
               Icons.verified_outlined,
-              'Solo hechos oficiales o confirmados por varios medios. Nada de rumores.',
+              tr('Solo hechos oficiales o confirmados por varios medios. Nada de rumores.'),
             ),
             punto(
               Icons.balance_outlined,
-              'Todos los partidos por igual. No opinamos: explicamos.',
+              tr('Todos los partidos por igual. No opinamos: explicamos.'),
             ),
             punto(
               Icons.link,
-              'Siempre con fuentes, para que puedas comprobarlo tú.',
+              tr('Siempre con fuentes, para que puedas comprobarlo tú.'),
             ),
-            const TituloSeccion('¿Quieres seguir a algún partido?'),
+            const TituloSeccion(tr('¿Quieres seguir a algún partido?')),
             Text(
-              'Es opcional y puedes cambiarlo cuando quieras en Ajustes.',
+              tr('Es opcional y puedes cambiarlo cuando quieras en Ajustes.'),
               style: TextStyle(color: t.suave),
             ),
             const SizedBox(height: 10),
@@ -113,7 +114,7 @@ class BienvenidaScreen extends StatelessWidget {
                   ),
                 ),
               ),
-              child: const Text('Empezar'),
+              child: const Text(tr('Empezar')),
             ),
           ],
         ),

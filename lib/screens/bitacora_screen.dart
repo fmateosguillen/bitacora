@@ -7,6 +7,7 @@ import '../territorios.dart';
 import '../theme.dart';
 import '../widgets/comunes.dart';
 import '../widgets/hecho_card.dart';
+import '../textos.dart';
 
 /// Histórico con buscador: entiende frases, temas, partidos y épocas, y
 /// tiene filtros y subfiltros a mano.
@@ -57,9 +58,9 @@ class _BitacoraScreenState extends State<BitacoraScreen> {
         Text('Bitácora', style: tt.headlineMedium),
         const SizedBox(height: 4),
         Text(
-          'Todo lo ocurrido desde las elecciones del 29 de noviembre de 2026. '
+          tr('Todo lo ocurrido desde las elecciones del 29 de noviembre de 2026. '
           'Pregunta como lo dirías: «qué pasó con el PSOE», «Senado», '
-          '«vivienda con Rajoy».',
+          '«vivienda con Rajoy».'),
           style: TextStyle(color: t.suave, fontSize: 16),
         ),
         const SizedBox(height: 12),
@@ -70,12 +71,12 @@ class _BitacoraScreenState extends State<BitacoraScreen> {
                 controller: _ctrl,
                 textInputAction: TextInputAction.search,
                 decoration: InputDecoration(
-                  hintText: 'Buscar en la Bitácora',
+                  hintText: tr('Buscar en la Bitácora'),
                   prefixIcon: const Icon(Icons.search),
                   suffixIcon: _frase.isEmpty
                       ? null
                       : IconButton(
-                          tooltip: 'Borrar',
+                          tooltip: tr('Borrar'),
                           icon: const Icon(Icons.close),
                           onPressed: () => setState(() {
                             _ctrl.clear();
@@ -96,7 +97,7 @@ class _BitacoraScreenState extends State<BitacoraScreen> {
             Badge(
               isLabelVisible: !_manual.vacios,
               child: IconButton.filledTonal(
-                tooltip: 'Filtros',
+                tooltip: tr('Filtros'),
                 iconSize: 26,
                 icon: const Icon(Icons.tune),
                 onPressed: () async {
@@ -146,10 +147,10 @@ class _BitacoraScreenState extends State<BitacoraScreen> {
           if (resultados.isEmpty)
             Vacio(
               icono: Icons.search_off,
-              titulo: 'No hay nada con esa búsqueda',
+              titulo: tr('No hay nada con esa búsqueda'),
               texto:
-                  'De momento la Bitácora empieza el 29 de noviembre de 2026. '
-                  'Iremos añadiendo legislaturas anteriores.',
+                  tr('De momento la Bitácora empieza el 29 de noviembre de 2026. '
+                  'Iremos añadiendo legislaturas anteriores.'),
             ),
           for (final h in resultados) ...[
             HechoCard(h, mostrarFecha: true),
@@ -171,7 +172,7 @@ class _BitacoraScreenState extends State<BitacoraScreen> {
       ('En ${nombreTerritorio(x)}', () => _manual.territorios.remove(x)),
     if (_manual.sello != null)
       (
-        _manual.sello == 'oficial' ? 'Solo oficial' : 'Solo contrastado',
+        _manual.sello == 'oficial' ? tr('Solo oficial') : tr('Solo contrastado'),
         () => _manual.sello = null,
       ),
     if (_manual.desde != null || _manual.hasta != null)
@@ -237,13 +238,13 @@ class _HojaFiltrosState extends State<_HojaFiltros> {
             child: Row(
               children: [
                 Text(
-                  'Filtros',
+                  tr('Filtros'),
                   style: Theme.of(context).textTheme.headlineSmall,
                 ),
                 const Spacer(),
                 TextButton(
                   onPressed: () => setState(() => f = Filtros()),
-                  child: const Text('Quitar todos'),
+                  child: const Text(tr('Quitar todos')),
                 ),
               ],
             ),
@@ -253,7 +254,7 @@ class _HojaFiltrosState extends State<_HojaFiltros> {
               controller: scroll,
               padding: margenLista(context, 16, 0, 16),
               children: [
-                const TituloSeccion('Tipo'),
+                const TituloSeccion(tr('Tipo')),
                 Wrap(
                   spacing: 6,
                   runSpacing: 6,
@@ -268,7 +269,7 @@ class _HojaFiltrosState extends State<_HojaFiltros> {
                       ),
                   ],
                 ),
-                const TituloSeccion('Tema'),
+                const TituloSeccion(tr('Tema')),
                 Wrap(
                   spacing: 6,
                   runSpacing: 6,
@@ -314,7 +315,7 @@ class _HojaFiltrosState extends State<_HojaFiltros> {
                     ],
                   ),
                 ],
-                TituloSeccion('Partido'),
+                TituloSeccion(tr('Partido')),
                 Wrap(
                   spacing: 6,
                   runSpacing: 6,
@@ -337,10 +338,10 @@ class _HojaFiltrosState extends State<_HojaFiltros> {
                       'Ver también los ${d.congreso.partidos.where((p) => !p.conEscano).length} sin escaño',
                     ),
                   ),
-                const TituloSeccion('Zona afectada'),
+                const TituloSeccion(tr('Zona afectada')),
                 Text(
-                  'Solo lo que afecta en concreto a esa zona. Lo que afecta a '
-                  'todo el país sale sin este filtro.',
+                  tr('Solo lo que afecta en concreto a esa zona. Lo que afecta a '
+                  'todo el país sale sin este filtro.'),
                   style: TextStyle(color: t.suave),
                 ),
                 const SizedBox(height: 8),
@@ -391,7 +392,7 @@ class _HojaFiltrosState extends State<_HojaFiltros> {
                     ],
                   ),
                 ],
-                const TituloSeccion('Época'),
+                const TituloSeccion(tr('Época')),
                 Wrap(
                   spacing: 6,
                   runSpacing: 6,
@@ -415,7 +416,7 @@ class _HojaFiltrosState extends State<_HojaFiltros> {
                   icon: const Icon(Icons.date_range),
                   label: Text(
                     f.desde == null && f.hasta == null
-                        ? 'Elegir fechas'
+                        ? tr('Elegir fechas')
                         : '${f.desde == null ? '…' : fechaCorta(f.desde!)} – '
                               '${f.hasta == null ? 'hoy' : fechaCorta(f.hasta!)}',
                   ),
@@ -435,17 +436,17 @@ class _HojaFiltrosState extends State<_HojaFiltros> {
                     }
                   },
                 ),
-                const TituloSeccion('Origen'),
+                const TituloSeccion(tr('Origen')),
                 Wrap(
                   spacing: 6,
                   children: [
                     chip(
-                      'Solo oficial',
+                      tr('Solo oficial'),
                       f.sello == 'oficial',
                       () => f.sello = f.sello == 'oficial' ? null : 'oficial',
                     ),
                     chip(
-                      'Solo contrastado',
+                      tr('Solo contrastado'),
                       f.sello == 'contrastado',
                       () => f.sello = f.sello == 'contrastado'
                           ? null
@@ -455,7 +456,7 @@ class _HojaFiltrosState extends State<_HojaFiltros> {
                 ),
                 const SizedBox(height: 8),
                 Text(
-                  'Los filtros se suman a lo que escribas en el buscador.',
+                  tr('Los filtros se suman a lo que escribas en el buscador.'),
                   style: TextStyle(color: t.suave),
                 ),
               ],
@@ -470,7 +471,7 @@ class _HojaFiltrosState extends State<_HojaFiltros> {
                   minimumSize: const Size.fromHeight(52),
                 ),
                 onPressed: () => Navigator.of(context).pop(f),
-                child: const Text('Aplicar'),
+                child: const Text(tr('Aplicar')),
               ),
             ),
           ),

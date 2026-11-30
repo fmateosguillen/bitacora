@@ -6,6 +6,7 @@ import '../theme.dart';
 import '../widgets/comunes.dart';
 import 'elecciones_screen.dart';
 import 'partidos_screen.dart';
+import '../textos.dart';
 
 class GobiernoScreen extends StatelessWidget {
   const GobiernoScreen({super.key});
@@ -18,7 +19,7 @@ class GobiernoScreen extends StatelessWidget {
     final tt = Theme.of(context).textTheme;
     final t = Tinta.of(context);
     return Scaffold(
-      appBar: AppBar(title: const Text('Gobierno')),
+      appBar: AppBar(title: const Text(tr('Gobierno'))),
       body: ListView(
         padding: margenLista(context, 20, 8, 20),
         children: [
@@ -26,10 +27,10 @@ class GobiernoScreen extends StatelessWidget {
           Text(g.presidente, style: tt.titleMedium?.copyWith(color: t.suave)),
           const SizedBox(height: 12),
           Text(g.explicacion, style: tt.bodyLarge),
-          const TituloSeccion('Hasta el nuevo Gobierno'),
+          const TituloSeccion(tr('Hasta el nuevo Gobierno')),
           for (var i = 0; i < g.fases.length; i++)
             _PasoFase(g.fases[i], ultimo: i == g.fases.length - 1),
-          const TituloSeccion('Así queda el Congreso'),
+          const TituloSeccion(tr('Así queda el Congreso')),
           _BarraEscanos(c),
           const SizedBox(height: 8),
           Text(c.nota, style: tt.bodyMedium?.copyWith(color: t.suave)),
@@ -48,7 +49,7 @@ class GobiernoScreen extends StatelessWidget {
                   minimumSize: const Size.fromHeight(48),
                 ),
                 icon: const Icon(Icons.map_outlined),
-                label: const Text('Resultados por provincia'),
+                label: const Text(tr('Resultados por provincia')),
                 onPressed: () => Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => ProvinciasScreen(d.elecciones.first),
@@ -56,7 +57,7 @@ class GobiernoScreen extends StatelessWidget {
                 ),
               ),
             ),
-          const TituloSeccion('Sin escaño'),
+          const TituloSeccion(tr('Sin escaño')),
           Text(
             '${c.partidos.where((p) => !p.conEscano).length} candidaturas no lograron '
             'ningún diputado. Las que más votos sacaron:',
@@ -78,7 +79,7 @@ class GobiernoScreen extends StatelessWidget {
               ).push(MaterialPageRoute(builder: (_) => const PartidosScreen())),
             ),
           ),
-          const TituloSeccion('Fuentes'),
+          const TituloSeccion(tr('Fuentes')),
           ListaFuentes([...g.fuentes, ...c.fuentes]),
         ],
       ),

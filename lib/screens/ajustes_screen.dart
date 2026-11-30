@@ -8,6 +8,7 @@ import 'reportar_screen.dart';
 import 'territorios_screen.dart';
 import 'tutorial_screen.dart';
 import '../territorios.dart';
+import '../textos.dart';
 
 class AjustesScreen extends StatelessWidget {
   const AjustesScreen({super.key});
@@ -21,8 +22,8 @@ class AjustesScreen extends StatelessWidget {
     return ListView(
       padding: margenLista(context),
       children: [
-        Text('Ajustes', style: tt.headlineMedium),
-        const TituloSeccion('Tamaño de letra'),
+        Text(tr('Ajustes'), style: tt.headlineMedium),
+        const TituloSeccion(tr('Tamaño de letra')),
         Row(
           children: [
             const Text('A', style: TextStyle(fontSize: 14)),
@@ -39,20 +40,20 @@ class AjustesScreen extends StatelessWidget {
             const Text('A', style: TextStyle(fontSize: 26)),
           ],
         ),
-        const TituloSeccion('Apariencia'),
+        const TituloSeccion(tr('Apariencia')),
         SegmentedButton<ThemeMode>(
           segments: const [
-            ButtonSegment(value: ThemeMode.system, label: Text('Auto')),
-            ButtonSegment(value: ThemeMode.light, label: Text('Día')),
-            ButtonSegment(value: ThemeMode.dark, label: Text('Noche')),
+            ButtonSegment(value: ThemeMode.system, label: Text(tr('Auto'))),
+            ButtonSegment(value: ThemeMode.light, label: Text(tr('Día'))),
+            ButtonSegment(value: ThemeMode.dark, label: Text(tr('Noche'))),
           ],
           selected: {st.modo},
           onSelectionChanged: (s) => st.setModo(s.first),
         ),
-        const TituloSeccion('Tu zona'),
+        const TituloSeccion(tr('Tu zona')),
         Text(
-          'Lo que afecta a todo el país te llega siempre. Elige además las '
-          'provincias o comunidades que te interesan.',
+          tr('Lo que afecta a todo el país te llega siempre. Elige además las '
+          'provincias o comunidades que te interesan.'),
           style: TextStyle(color: t.suave),
         ),
         const SizedBox(height: 8),
@@ -61,18 +62,18 @@ class AjustesScreen extends StatelessWidget {
           leading: const Icon(Icons.place_outlined),
           title: Text(
             st.territoriosSeguidos.isEmpty
-                ? 'Todo el país'
+                ? tr('Todo el país')
                 : st.territoriosSeguidos.map(nombreTerritorio).join(', '),
           ),
-          subtitle: const Text('Una provincia, varias o todo el país'),
+          subtitle: const Text(tr('Una provincia, varias o todo el país')),
           trailing: const Icon(Icons.chevron_right),
           onTap: () => Navigator.of(context).push(
             MaterialPageRoute<void>(builder: (_) => const TerritoriosScreen()),
           ),
         ),
-        const TituloSeccion('Partidos que sigues'),
+        const TituloSeccion(tr('Partidos que sigues')),
         Text(
-          'Recibirás avisos de lo que les afecte. Puedes no elegir ninguno.',
+          tr('Recibirás avisos de lo que les afecte. Puedes no elegir ninguno.'),
           style: TextStyle(color: t.suave),
         ),
         const SizedBox(height: 8),
@@ -94,7 +95,7 @@ class AjustesScreen extends StatelessWidget {
           onPressed: () => Navigator.of(context)
               .push(MaterialPageRoute(builder: (_) => const PartidosScreen())),
         ),
-        const TituloSeccion('Avisos'),
+        const TituloSeccion(tr('Avisos')),
         for (final e in tiposAviso.entries)
           SwitchListTile(
             contentPadding: EdgeInsets.zero,
@@ -103,15 +104,15 @@ class AjustesScreen extends StatelessWidget {
             onChanged: (_) => st.alternarAviso(e.key),
           ),
         Text(
-          'Las notificaciones llegarán en una próxima versión. Tus preferencias '
-          'ya quedan guardadas.',
+          tr('Las notificaciones llegarán en una próxima versión. Tus preferencias '
+          'ya quedan guardadas.'),
           style: TextStyle(color: t.suave, fontSize: 14),
         ),
-        const TituloSeccion('Sobre Bitácora'),
+        const TituloSeccion(tr('Sobre Bitácora')),
         ListTile(
           contentPadding: EdgeInsets.zero,
           leading: const Icon(Icons.fact_check_outlined),
-          title: const Text('Cómo verificamos la información'),
+          title: const Text(tr('Cómo verificamos la información')),
           trailing: const Icon(Icons.chevron_right),
           onTap: () => Navigator.of(
             context,
@@ -120,7 +121,7 @@ class AjustesScreen extends StatelessWidget {
         ListTile(
           contentPadding: EdgeInsets.zero,
           leading: const Icon(Icons.school_outlined),
-          title: const Text('Ver la guía de la app'),
+          title: const Text(tr('Ver la guía de la app')),
           trailing: const Icon(Icons.chevron_right),
           onTap: () => Navigator.of(context).push(
             MaterialPageRoute<void>(
@@ -132,8 +133,8 @@ class AjustesScreen extends StatelessWidget {
         ListTile(
           contentPadding: EdgeInsets.zero,
           leading: const Icon(Icons.flag_outlined),
-          title: const Text('Reportar un fallo'),
-          subtitle: const Text('Un dato mal, algo que falta o la app falla'),
+          title: const Text(tr('Reportar un fallo')),
+          subtitle: const Text(tr('Un dato mal, algo que falta o la app falla')),
           trailing: const Icon(Icons.chevron_right),
           onTap: () => Navigator.of(context).push(
             MaterialPageRoute<void>(builder: (_) => const ReportarScreen()),
@@ -142,7 +143,7 @@ class AjustesScreen extends StatelessWidget {
         ListTile(
           contentPadding: EdgeInsets.zero,
           leading: const Icon(Icons.code),
-          title: const Text('Código abierto'),
+          title: const Text(tr('Código abierto')),
           subtitle: const Text('github.com/fmateosguillen/bitacora'),
           trailing: const Icon(Icons.open_in_new),
           onTap: () => abrirEnlace(context, repoUrl),
@@ -152,7 +153,7 @@ class AjustesScreen extends StatelessWidget {
           leading: Icon(
             st.actualizando ? Icons.sync : Icons.cloud_done_outlined,
           ),
-          title: Text(st.actualizando ? 'Actualizando…' : 'Buscar novedades'),
+          title: Text(st.actualizando ? 'Actualizando…' : tr('Buscar novedades')),
           subtitle: st.ultimaActualizacion == null
               ? null
               : Text(
@@ -165,8 +166,8 @@ class AjustesScreen extends StatelessWidget {
                 SnackBar(
                   content: Text(
                     ok
-                        ? 'Datos al día'
-                        : 'Sin conexión. Mostramos lo último guardado.',
+                        ? tr('Datos al día')
+                        : tr('Sin conexión. Mostramos lo último guardado.'),
                   ),
                 ),
               );
@@ -197,50 +198,50 @@ class MetodologiaScreen extends StatelessWidget {
       child: Text(s, style: tt.bodyLarge),
     );
     return Scaffold(
-      appBar: AppBar(title: const Text('Cómo verificamos')),
+      appBar: AppBar(title: const Text(tr('Cómo verificamos'))),
       body: ListView(
         padding: margenLista(context, 20, 8, 20),
         children: [
-          const TituloSeccion('La regla de oro'),
+          const TituloSeccion(tr('La regla de oro')),
           p(
-            'Un hecho entra en Bitácora solo si lo respalda un documento oficial '
+            tr('Un hecho entra en Bitácora solo si lo respalda un documento oficial '
             '(BOE, Congreso, Senado, Moncloa, Ministerio del Interior, Casa Real) '
             'o si lo confirman al menos tres medios de líneas editoriales distintas '
-            'y el propio protagonista.',
+            'y el propio protagonista.'),
           ),
-          p('Los rumores, las fuentes anónimas y las encuestas nunca entran.'),
-          const TituloSeccion('Los sellos'),
+          p(tr('Los rumores, las fuentes anónimas y las encuestas nunca entran.')),
+          const TituloSeccion(tr('Los sellos')),
           Row(children: const [Sello('oficial')]),
           const SizedBox(height: 6),
-          p('El dato sale de un documento oficial, que enlazamos.'),
+          p(tr('El dato sale de un documento oficial, que enlazamos.')),
           Row(children: const [Sello('contrastado')]),
           const SizedBox(height: 6),
           p(
-            'El dato está confirmado por varios medios. En cuanto se publique el '
-            'documento oficial, lo cambiamos por ese.',
+            tr('El dato está confirmado por varios medios. En cuanto se publique el '
+            'documento oficial, lo cambiamos por ese.'),
           ),
-          const TituloSeccion('Neutralidad'),
+          const TituloSeccion(tr('Neutralidad')),
           p(
-            'Todos los partidos tienen el mismo espacio, la misma plantilla y el '
-            'mismo tamaño. Los ordenamos por número de escaños.',
-          ),
-          p(
-            'No opinamos si algo es bueno o malo. Explicamos qué hace y qué dicen '
-            'quienes lo defienden y quienes lo critican, con sus propias palabras.',
+            tr('Todos los partidos tienen el mismo espacio, la misma plantilla y el '
+            'mismo tamaño. Los ordenamos por número de escaños.'),
           ),
           p(
-            'Contrastamos con prensa de distintas líneas: El País, elDiario.es, '
+            tr('No opinamos si algo es bueno o malo. Explicamos qué hace y qué dicen '
+            'quienes lo defienden y quienes lo critican, con sus propias palabras.'),
+          ),
+          p(
+            tr('Contrastamos con prensa de distintas líneas: El País, elDiario.es, '
             'Público, El Confidencial, La Vanguardia, 20minutos, El Mundo, ABC, '
-            'La Razón y El Español, además de las agencias EFE y Europa Press.',
+            'La Razón y El Español, además de las agencias EFE y Europa Press.'),
           ),
-          const TituloSeccion('Errores'),
+          const TituloSeccion(tr('Errores')),
           p(
-            'Si nos equivocamos, lo corregimos y lo dejamos anotado con la fecha y '
-            'el motivo. Todo el historial de cambios es público en GitHub.',
+            tr('Si nos equivocamos, lo corregimos y lo dejamos anotado con la fecha y '
+            'el motivo. Todo el historial de cambios es público en GitHub.'),
           ),
           p(
-            '¿Has visto un dato mal, algo que falta o un fallo de la app? '
-            'Cuéntanoslo y lo revisamos.',
+            tr('¿Has visto un dato mal, algo que falta o un fallo de la app? '
+            'Cuéntanoslo y lo revisamos.'),
           ),
           Align(
             alignment: Alignment.centerLeft,
@@ -249,21 +250,21 @@ class MetodologiaScreen extends StatelessWidget {
                 MaterialPageRoute<void>(builder: (_) => const ReportarScreen()),
               ),
               icon: const Icon(Icons.flag_outlined),
-              label: const Text('Reportar un fallo'),
+              label: const Text(tr('Reportar un fallo')),
             ),
           ),
-          const TituloSeccion('Código abierto'),
+          const TituloSeccion(tr('Código abierto')),
           p(
-            'Bitácora es de código abierto: todo lo que hace la app, y todos los '
+            tr('Bitácora es de código abierto: todo lo que hace la app, y todos los '
             'datos que muestra, se pueden leer, revisar y copiar libremente. '
-            'Así cualquiera puede comprobar que no escondemos nada.',
+            'Así cualquiera puede comprobar que no escondemos nada.'),
           ),
           Align(
             alignment: Alignment.centerLeft,
             child: OutlinedButton.icon(
               onPressed: () => abrirEnlace(context, repoUrl),
               icon: const Icon(Icons.code),
-              label: const Text('Ver el código en GitHub'),
+              label: const Text(tr('Ver el código en GitHub')),
             ),
           ),
         ],

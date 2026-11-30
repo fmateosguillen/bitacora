@@ -5,6 +5,7 @@ import '../models.dart';
 import '../territorios.dart';
 import '../theme.dart';
 import '../widgets/comunes.dart';
+import '../textos.dart';
 
 String _miles(int n) {
   final s = n.toString();
@@ -41,7 +42,7 @@ class ProvinciasScreen extends StatelessWidget {
               .map((p) => p.id),
     };
     return Scaffold(
-      appBar: AppBar(title: const Text('Resultados por provincia')),
+      appBar: AppBar(title: const Text(tr('Resultados por provincia'))),
       body: ListView(
         padding: margenLista(context, 16, 8, 16),
         children: [
@@ -52,12 +53,12 @@ class ProvinciasScreen extends StatelessWidget {
           ],
           const SizedBox(height: 8),
           Text(
-            'Cada provincia elige un número fijo de diputados según su '
-            'población. Toca una para ver cuántos votos sacó cada partido.',
+            tr('Cada provincia elige un número fijo de diputados según su '
+            'población. Toca una para ver cuántos votos sacó cada partido.'),
             style: tt.bodyLarge,
           ),
           if (mias.isNotEmpty) ...[
-            const TituloSeccion('Tu zona'),
+            const TituloSeccion(tr('Tu zona')),
             for (final id in mias) _FilaProvincia(e, id),
           ],
           for (final c in comunidades) ...[
@@ -66,7 +67,7 @@ class ProvinciasScreen extends StatelessWidget {
               if (e.provincia(p.id) != null) _FilaProvincia(e, p.id),
           ],
           if (e.fuentes.isNotEmpty) ...[
-            const TituloSeccion('Fuentes'),
+            const TituloSeccion(tr('Fuentes')),
             ListaFuentes(e.fuentes),
           ],
         ],
@@ -87,7 +88,7 @@ class _FilaProvincia extends StatelessWidget {
     final t = Tinta.of(context);
     final conEscano = r.resultados.where((x) => x.escanos > 0).toList();
     final resumen = conEscano.isEmpty
-        ? 'Sin datos todavía'
+        ? tr('Sin datos todavía')
         : conEscano
               .map(
                 (x) =>
@@ -222,12 +223,12 @@ class ProvinciaScreen extends StatelessWidget {
           if (e.provisional) ...[
             const SizedBox(height: 8),
             Text(
-              'Datos provisionales del recuento. Cuando la Junta Electoral '
-              'publique los definitivos en el BOE, se actualizan solos.',
+              tr('Datos provisionales del recuento. Cuando la Junta Electoral '
+              'publique los definitivos en el BOE, se actualizan solos.'),
               style: tt.bodyMedium?.copyWith(color: t.suave),
             ),
           ],
-          const TituloSeccion('Votos por partido'),
+          const TituloSeccion(tr('Votos por partido')),
           Padding(
             padding: const EdgeInsets.only(bottom: 4),
             child: Row(
@@ -236,7 +237,7 @@ class ProvinciaScreen extends StatelessWidget {
                 SizedBox(
                   width: 52,
                   child: Text(
-                    'Escaños',
+                    tr('Escaños'),
                     textAlign: TextAlign.right,
                     style: TextStyle(color: t.suave, fontSize: 12),
                   ),
@@ -244,7 +245,7 @@ class ProvinciaScreen extends StatelessWidget {
                 SizedBox(
                   width: 72,
                   child: Text(
-                    '% voto',
+                    tr('% voto'),
                     textAlign: TextAlign.right,
                     style: TextStyle(color: t.suave, fontSize: 12),
                   ),
@@ -314,7 +315,7 @@ class ProvinciaScreen extends StatelessWidget {
               ),
             ),
           if (e.fuentes.isNotEmpty) ...[
-            const TituloSeccion('Fuentes'),
+            const TituloSeccion(tr('Fuentes')),
             ListaFuentes(e.fuentes),
           ],
         ],

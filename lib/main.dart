@@ -14,6 +14,7 @@ import 'screens/partidos_screen.dart';
 import 'screens/rumbo_screen.dart';
 import 'theme.dart';
 import 'widgets/gobierno_banner.dart';
+import 'textos.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -90,7 +91,7 @@ class _InicioState extends State<Inicio> {
         toolbarHeight: 64,
         actions: [
           IconButton(
-            tooltip: 'Partidos',
+            tooltip: tr('Partidos'),
             icon: const Icon(Icons.groups_outlined),
             onPressed: () => Navigator.of(
               context,
@@ -106,7 +107,7 @@ class _InicioState extends State<Inicio> {
               children: [
                 Text('Bitácora', style: estiloLogo(context, size: 28)),
                 Text(
-                  'El diario de a bordo de la política española',
+                  tr('El diario de a bordo de la política española'),
                   style: TextStyle(
                     fontSize: 12,
                     color: t.suave,
@@ -131,17 +132,17 @@ class _InicioState extends State<Inicio> {
           NavigationDestination(
             icon: Icon(Icons.today_outlined),
             selectedIcon: Icon(Icons.today),
-            label: 'Hoy',
+            label: tr('Hoy'),
           ),
           NavigationDestination(
             icon: Icon(Icons.gavel_outlined),
             selectedIcon: Icon(Icons.gavel),
-            label: 'Leyes',
+            label: tr('Leyes'),
           ),
           NavigationDestination(
             icon: Icon(Icons.explore_outlined),
             selectedIcon: Icon(Icons.explore),
-            label: 'Rumbo',
+            label: tr('Rumbo'),
           ),
           NavigationDestination(
             icon: Icon(Icons.menu_book_outlined),
@@ -151,7 +152,7 @@ class _InicioState extends State<Inicio> {
           NavigationDestination(
             icon: Icon(Icons.tune_outlined),
             selectedIcon: Icon(Icons.tune),
-            label: 'Ajustes',
+            label: tr('Ajustes'),
           ),
         ],
       ),

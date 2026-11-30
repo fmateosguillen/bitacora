@@ -4,6 +4,7 @@ import '../app_state.dart';
 import '../territorios.dart';
 import '../theme.dart';
 import '../widgets/comunes.dart';
+import '../textos.dart';
 
 /// Elegir de qué zonas quieres noticias y avisos: todo el país, una
 /// provincia, varias o comunidades enteras.
@@ -17,14 +18,14 @@ class TerritoriosScreen extends StatelessWidget {
     final t = Tinta.of(context);
     final tt = Theme.of(context).textTheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('Tu zona')),
+      appBar: AppBar(title: const Text(tr('Tu zona'))),
       body: ListView(
         padding: margenLista(context, 16, 8, 16),
         children: [
           Text(
-            'Lo que afecta a todo el país te llega siempre. Si eliges zonas, '
+            tr('Lo que afecta a todo el país te llega siempre. Si eliges zonas, '
             'verás además lo que les afecta solo a ellas, y nada de otras '
-            'zonas.',
+            'zonas.'),
             style: tt.bodyLarge,
           ),
           const SizedBox(height: 12),
@@ -32,8 +33,8 @@ class TerritoriosScreen extends StatelessWidget {
             contentPadding: EdgeInsets.zero,
             value: sel.isEmpty,
             onChanged: (_) => st.seguirTodoElPais(),
-            title: const Text('Todo el país'),
-            subtitle: const Text('Ves lo de todas las provincias'),
+            title: const Text(tr('Todo el país')),
+            subtitle: const Text(tr('Ves lo de todas las provincias')),
           ),
           if (sel.isNotEmpty) ...[
             const SizedBox(height: 4),
@@ -49,7 +50,7 @@ class TerritoriosScreen extends StatelessWidget {
               ],
             ),
           ],
-          const TituloSeccion('Elige provincias o comunidades'),
+          const TituloSeccion(tr('Elige provincias o comunidades')),
           for (final c in comunidades)
             if (c.uniprovincial)
               CheckboxListTile(
@@ -86,7 +87,7 @@ class TerritoriosScreen extends StatelessWidget {
               ),
           const SizedBox(height: 12),
           Text(
-            'Los avisos al móvil usarán esta misma elección cuando lleguen.',
+            tr('Los avisos al móvil usarán esta misma elección cuando lleguen.'),
             style: TextStyle(color: t.suave),
           ),
         ],
@@ -95,9 +96,9 @@ class TerritoriosScreen extends StatelessWidget {
   }
 
   String? _resumen(Comunidad c, Set<String> sel) {
-    if (sel.contains(c.id)) return 'Toda la comunidad';
+    if (sel.contains(c.id)) return tr('Toda la comunidad');
     final n = c.provincias.where((p) => sel.contains(p.id)).length;
     if (n == 0) return null;
-    return n == 1 ? '1 provincia' : '$n provincias';
+    return n == 1 ? tr('1 provincia') : '$n provincias';
   }
 }

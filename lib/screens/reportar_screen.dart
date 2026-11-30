@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../theme.dart';
 import '../widgets/comunes.dart';
+import '../textos.dart';
 
 /// Formulario sencillo para avisar de un fallo o de un dato equivocado.
 /// Prepara el aviso y lo abre en GitHub ya rellenado. Si la persona no
@@ -17,9 +18,9 @@ class ReportarScreen extends StatefulWidget {
 }
 
 const _tipos = <String, String>{
-  'dato': 'Un dato está mal o falta',
-  'app': 'La app falla o se ve mal',
-  'idea': 'Tengo una idea',
+  'dato': tr('Un dato está mal o falta'),
+  'app': tr('La app falla o se ve mal'),
+  'idea': tr('Tengo una idea'),
 };
 
 class _ReportarScreenState extends State<ReportarScreen> {
@@ -81,7 +82,7 @@ class _ReportarScreenState extends State<ReportarScreen> {
     await Clipboard.setData(ClipboardData(text: '$_titulo\n\n$_cuerpo'));
     if (mounted) {
       ScaffoldMessenger.of(context)
-          .showSnackBar(const SnackBar(content: Text('Texto copiado')));
+          .showSnackBar(const SnackBar(content: Text(tr('Texto copiado'))));
     }
   }
 
@@ -96,16 +97,16 @@ class _ReportarScreenState extends State<ReportarScreen> {
       alignLabelWithHint: true,
     );
     return Scaffold(
-      appBar: AppBar(title: const Text('Reportar un fallo')),
+      appBar: AppBar(title: const Text(tr('Reportar un fallo'))),
       body: ListView(
         padding: margenLista(context, 20, 8, 20),
         children: [
           Text(
-            'Gracias por ayudarnos a que Bitácora sea fiable. Cuéntanos qué has '
-            'visto con tus palabras: no hace falta saber de informática.',
+            tr('Gracias por ayudarnos a que Bitácora sea fiable. Cuéntanos qué has '
+            'visto con tus palabras: no hace falta saber de informática.'),
             style: tt.bodyLarge,
           ),
-          const TituloSeccion('¿Qué quieres contarnos?'),
+          const TituloSeccion(tr('¿Qué quieres contarnos?')),
           Wrap(
             spacing: 8,
             runSpacing: 8,
@@ -126,7 +127,7 @@ class _ReportarScreenState extends State<ReportarScreen> {
             textCapitalization: TextCapitalization.sentences,
             onChanged: (_) => setState(() {}),
             decoration: deco(
-              'Qué pasa',
+              tr('Qué pasa'),
               'Ej.: «Pone que Compromís tiene 3 escaños y el BOE dice 2»',
             ),
           ),
@@ -135,7 +136,7 @@ class _ReportarScreenState extends State<ReportarScreen> {
             controller: _donde,
             textCapitalization: TextCapitalization.sentences,
             decoration: deco(
-              'Dónde lo has visto (opcional)',
+              tr('Dónde lo has visto (opcional)'),
               'Ej.: Rumbo › Compromís',
             ),
           ),
@@ -145,8 +146,8 @@ class _ReportarScreenState extends State<ReportarScreen> {
               controller: _fuente,
               keyboardType: TextInputType.url,
               decoration: deco(
-                'Enlace a una fuente (opcional)',
-                'Ej.: la página del BOE o de un periódico',
+                tr('Enlace a una fuente (opcional)'),
+                tr('Ej.: la página del BOE o de un periódico'),
               ),
             ),
           ],
@@ -154,25 +155,25 @@ class _ReportarScreenState extends State<ReportarScreen> {
           FilledButton.icon(
             onPressed: _listo ? _enviar : null,
             icon: const Icon(Icons.send_outlined),
-            label: const Text('Enviar'),
+            label: const Text(tr('Enviar')),
           ),
           const SizedBox(height: 8),
           OutlinedButton.icon(
             onPressed: _listo ? _copiar : null,
             icon: const Icon(Icons.copy_outlined),
-            label: const Text('Copiar el texto'),
+            label: const Text(tr('Copiar el texto')),
           ),
           const SizedBox(height: 16),
           Text(
-            'Al pulsar «Enviar» se abre GitHub, la web donde está el código de '
+            tr('Al pulsar «Enviar» se abre GitHub, la web donde está el código de '
             'la app, con tu aviso ya escrito. Allí se publica y cualquiera puede '
             'ver cómo se resuelve. Hace falta una cuenta gratuita de GitHub. Si '
-            'no la tienes, copia el texto y compártelo por donde prefieras.',
+            'no la tienes, copia el texto y compártelo por donde prefieras.'),
             style: TextStyle(color: t.suave, fontSize: 14),
           ),
           const SizedBox(height: 8),
           Text(
-            'No escribas datos personales: el aviso es público.',
+            tr('No escribas datos personales: el aviso es público.'),
             style: TextStyle(color: t.suave, fontSize: 14),
           ),
         ],
