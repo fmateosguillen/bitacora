@@ -36,6 +36,9 @@ def pp():
         m["pagina"] += off
         m["texto"] = re.sub(r"\s*\d+ ‘‘.*$", "", m["texto"])
         m["texto"] = re.sub(r"\s*EL CAMBIO NECESARIO EL PROGRAMA.*$", "", m["texto"])
+        # Entradilla del capítulo siguiente mezclada al final (pp-106, pp-110)
+        m["texto"] = re.sub(r"\s+(Reconstruiremos|Fortaleceremos) Una (sociedad|comunidad) .*$", "",
+                            m["texto"])
         m["titulo"] = capitalizar(m["titulo"])
         a = re.match(r"^(\d\.\d+) (.*)$", m["apartado"])
         m["apartado"] = a.group(1) + " " + capitalizar(a.group(2))
