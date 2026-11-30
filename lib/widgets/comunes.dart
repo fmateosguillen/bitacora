@@ -291,7 +291,7 @@ class PartidoMarca extends StatelessWidget {
     if (p == null) return marca;
     return Semantics(
       button: true,
-      label: 'Ver ficha de ${p.nombreLargo}',
+      label: 'Ver ficha de ${p.nombreCompleto}',
       child: InkWell(
         borderRadius: BorderRadius.circular(20),
         onTap: () =>

@@ -321,7 +321,7 @@ class _HojaFiltrosState extends State<_HojaFiltros> {
                   children: [
                     for (final p in partidos)
                       chip(
-                        p.nombre,
+                        p.nombreCompleto,
                         f.partidos.contains(p.id),
                         () => f.partidos.contains(p.id)
                             ? f.partidos.remove(p.id)
