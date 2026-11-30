@@ -351,17 +351,53 @@ class Promesa {
   );
 }
 
+/// Lo justo del programa electoral para la lista de Rumbo. El programa
+/// entero está en `data/programas/ID.json`.
+class ResumenPrograma {
+  final String titulo;
+  final int medidas;
+  final int verde;
+  final int amarillo;
+
+  ResumenPrograma({
+    required this.titulo,
+    required this.medidas,
+    required this.verde,
+    required this.amarillo,
+  });
+
+  int get gris => medidas - verde - amarillo;
+
+  factory ResumenPrograma.fromJson(Map<String, dynamic> j) => ResumenPrograma(
+    titulo: j['titulo'] as String,
+    medidas: j['medidas'] as int,
+    verde: (j['verde'] as int?) ?? 0,
+    amarillo: (j['amarillo'] as int?) ?? 0,
+  );
+}
+
 class PromesasPartido {
   final String partido;
   final List<Promesa> promesas;
+  final ResumenPrograma? programa;
+  final String nota;
 
-  PromesasPartido({required this.partido, required this.promesas});
+  PromesasPartido({
+    required this.partido,
+    required this.promesas,
+    this.programa,
+    this.nota = '',
+  });
 
   factory PromesasPartido.fromJson(Map<String, dynamic> j) => PromesasPartido(
     partido: j['id'] as String,
     promesas: ((j['promesas'] as List?) ?? const [])
         .map((e) => Promesa.fromJson(e as Map<String, dynamic>))
         .toList(),
+    nota: (j['nota'] as String?) ?? '',
+    programa: j['programa'] == null
+        ? null
+        : ResumenPrograma.fromJson(j['programa'] as Map<String, dynamic>),
   );
 }
 

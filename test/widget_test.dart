@@ -5,6 +5,7 @@ import 'package:bitacora/busqueda.dart';
 import 'package:bitacora/territorios.dart';
 import 'package:bitacora/data_repo.dart';
 import 'package:bitacora/models.dart';
+import 'package:bitacora/programas.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
@@ -150,6 +151,34 @@ void main() {
         expect(extranjero.hasMatch(m.group(1)!), isFalse, reason: m.group(1));
       }
     }
+  });
+
+  test('Programas: cada medida tiene texto y el resumen cuadra', () {
+    final d = cargarDatos();
+    for (final pp in d.promesas.partidos.where((x) => x.programa != null)) {
+      final f = File('data/programas/${pp.partido}.json');
+      expect(f.existsSync(), isTrue, reason: pp.partido);
+      final j = jsonDecode(f.readAsStringSync()) as Map<String, dynamic>;
+      final medidas = j['medidas'] as List;
+      expect(medidas.length, pp.programa!.medidas, reason: pp.partido);
+      final ids = <String>{};
+      for (final m in medidas.cast<Map<String, dynamic>>()) {
+        expect((m['texto'] as String).length, greaterThan(5), reason: m['id']);
+        expect(ids.add(m['id'] as String), isTrue, reason: 'id repetido');
+        expect(['gris', 'amarillo', 'verde'], contains(m['estado']));
+      }
+    }
+  });
+
+  test('Buscar en el programa ignora mayúsculas y tildes', () {
+    final m = Medida.fromJson({
+      'id': 'x',
+      'texto': 'Construiremos un millón de VIVIENDAS en España',
+    });
+    expect(m.coincide(palabrasBusqueda('vivienda espana')), isTrue);
+    expect(m.coincide(palabrasBusqueda('Millón')), isTrue);
+    expect(m.coincide(palabrasBusqueda('vivienda pensiones')), isFalse);
+    expect(m.coincide(palabrasBusqueda('ill')), isFalse);
   });
 }
 
