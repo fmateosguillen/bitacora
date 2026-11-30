@@ -74,6 +74,29 @@ void main() {
     expect(interesa(['lugo'], {'sevilla'}), isFalse);
     expect(comunidades.expand((c) => c.provincias).length, 52);
 
+    // Cada partido nombrado en un hecho lleva su etiqueta.
+    for (final e in d.entradas) {
+      for (final h in e.hechos) {
+        final txt = '${h.titulo} ${h.resumen} ${h.queSignifica}';
+        for (final p in d.congreso.partidos) {
+          for (final n in {p.nombre, p.nombreLargo}) {
+            if (n.length < 2) continue;
+            final re = RegExp(
+              '(?<![\\w-])${RegExp.escape(n)}(?![\\w-])',
+              unicode: true,
+            );
+            if (re.hasMatch(txt)) {
+              expect(
+                h.partidos,
+                contains(p.id),
+                reason: '${h.id} nombra a ${p.nombre} sin etiquetarlo',
+              );
+            }
+          }
+        }
+      }
+    }
+
     // Todos los temas usados en los hechos existen en temas.json.
     for (final e in d.entradas) {
       for (final h in e.hechos) {

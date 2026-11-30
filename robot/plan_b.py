@@ -215,6 +215,19 @@ def main():
         }
         if not (hecho["titulo"] and hecho["resumen"] and hecho["queSignifica"]):
             continue
+        # Etiqueta todos los partidos que se nombran (lo exige un test).
+        congreso = leer("data/congreso.json")["partidos"]
+        txt = " ".join([hecho["titulo"], hecho["resumen"], hecho["queSignifica"]])
+        for x in congreso:
+            for n in {x["nombre"], x.get("nombreLargo", "")}:
+                if len(n) >= 2 and re.search(
+                    r"(?<![\w-])" + re.escape(n) + r"(?![\w-])", txt
+                ):
+                    if x["id"] not in hecho["partidos"]:
+                        hecho["partidos"].append(x["id"])
+                    break
+        orden = [x["id"] for x in congreso]
+        hecho["partidos"].sort(key=orden.index)
         if not hecho["id"].startswith(dia):
             hecho["id"] = f"{dia}-{hecho['id']}"
         hechos.append(hecho)

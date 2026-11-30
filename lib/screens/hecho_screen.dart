@@ -17,16 +17,13 @@ class HechoScreen extends StatelessWidget {
       body: ListView(
         padding: margenLista(context, 20, 8, 20),
         children: [
-          Row(
-            children: [
-              Text(
-                fechaLarga(hecho.fecha),
-                style: TextStyle(color: t.suave, fontWeight: FontWeight.w700),
-              ),
-              const Spacer(),
-              Sello(hecho.sello),
-            ],
+          Text(
+            fechaLarga(hecho.fecha),
+            textAlign: TextAlign.center,
+            style: TextStyle(color: t.suave, fontWeight: FontWeight.w700),
           ),
+          const SizedBox(height: 8),
+          Center(child: Sello(hecho.sello, inclinado: false)),
           const SizedBox(height: 12),
           Text(hecho.titulo, style: tt.headlineSmall),
           if (hecho.partidos.isNotEmpty) ...[

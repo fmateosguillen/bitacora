@@ -64,8 +64,10 @@ la primera, sin buscar nada.
   `data/temas.json`. De 1 a 3 temas.
 - `etiquetas`: de 3 a 8 palabras con las que alguien lo buscaría: personas,
   lugares, nombres de la norma, palabras de la calle («paro», «alquiler»).
-- `partidos`: identificadores de `data/congreso.json` solo si el hecho es de un
-  partido o lo protagoniza. Una norma del Gobierno no lleva partido.
+- `partidos`: identificadores de `data/congreso.json` de **todos** los partidos
+  que se nombran en el título, el resumen o «qué significa», en el orden de la
+  lista oficial. Una norma del Gobierno que no nombra partidos no lleva ninguno.
+  (Un test lo comprueba: si nombras un partido sin etiquetarlo, falla.)
 - `territorios`: `estado` si afecta a todo el país; si no, el identificador de la
   comunidad o de la provincia (ver `lib/territorios.dart`).
 - `id`: `AAAA-MM-DD-palabra-clave`, en minúsculas y sin tildes.
