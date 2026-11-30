@@ -127,6 +127,10 @@ def guardar(id_, titulo, url, fuente, medidas):
     for m in medidas:  # «ﬁ» de una sola letra no la encuentra el buscador
         for k in ("apartado", "titulo", "texto"):
             m[k] = m[k].translate(LIGADURAS)
+    ruta = RAIZ / "data" / "programas" / f"{id_}.json"
+    antes = {}
+    if ruta.exists():  # se conservan resúmenes, palabras clave y estado
+        antes = {m["id"]: m for m in json.loads(ruta.read_text(encoding="utf-8"))["medidas"]}
     datos = {
         "partido": id_, "titulo": titulo, "url": url, "fuente": fuente,
         "medidas": [
@@ -136,6 +140,12 @@ def guardar(id_, titulo, url, fuente, medidas):
             for m in medidas
         ],
     }
+    for m in datos["medidas"]:
+        a = antes.get(m["id"])
+        if a and a["texto"] == m["texto"]:
+            for k in ("resumen", "claves", "estado", "situacion", "fuentes"):
+                if k in a:
+                    m[k] = a[k]
     (RAIZ / "data" / "programas" / f"{id_}.json").write_text(
         json.dumps(datos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return datos

@@ -14,6 +14,12 @@ class Medida {
   final String apartado;
   final String titulo;
   final String texto;
+
+  /// Lo mismo en palabras sencillas, sin añadir ni quitar nada.
+  final String resumen;
+
+  /// Palabras difíciles del texto con su explicación: [palabra, explicación].
+  final List<(String, String)> claves;
   final int? pagina;
   final String estado; // gris | amarillo | verde
   final String situacion;
@@ -25,6 +31,8 @@ class Medida {
     required this.apartado,
     required this.titulo,
     required this.texto,
+    this.resumen = '',
+    this.claves = const [],
     required this.pagina,
     required this.estado,
     required this.situacion,
@@ -36,6 +44,10 @@ class Medida {
     apartado: (j['apartado'] as String?) ?? '',
     titulo: (j['titulo'] as String?) ?? '',
     texto: j['texto'] as String,
+    resumen: (j['resumen'] as String?) ?? '',
+    claves: ((j['claves'] as List?) ?? const [])
+        .map((e) => ((e as List)[0] as String, e[1] as String))
+        .toList(),
     pagina: j['pagina'] as int?,
     estado: (j['estado'] as String?) ?? 'gris',
     situacion: (j['situacion'] as String?) ?? '',

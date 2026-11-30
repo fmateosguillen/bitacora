@@ -10,7 +10,26 @@
    "titulo": "En cien días, los españoles lo sabrán todo",
    "texto": "Realizaremos una auditoría de todo el gasto que se ha hecho estos años y del funcionamiento de la Administración, de los organismos y de las empresas del Estado. Explicaremos en qué se ha gastado cada euro, para qué ha servido, qué criterios se han utilizado para la dotación de personal e inversión y el grado de mantenimiento en el que se encuentran los servicios públicos. Revisaremos las ayudas, los contratos públicos y las subvenciones otorgadas: los fraudulentos serán denunciados y los que no estén cumpliendo su objetivo serán corregidos o eliminados. El primer presupuesto tendrá en cuenta las conclusiones de esta auditoría: qué gastos se suprimen, qué estructuras se reducen y qué servicios necesitan más recursos.",
    "pagina": 12,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "En sus primeros cien días, el PP revisaría todo el dinero que ha gastado el Estado estos años y explicaría en qué se fue cada euro. Denunciaría las ayudas y contratos fraudulentos, corregiría o quitaría los que no sirvan y usaría esa revisión para hacer su primer presupuesto.",
+   "claves": [
+    [
+     "Auditoría",
+     "Revisión a fondo de las cuentas y del funcionamiento de una organización para comprobar en qué se gasta el dinero y si se gasta bien."
+    ],
+    [
+     "Dotación",
+     "Cantidad de personas, dinero o medios que se asignan a un servicio."
+    ],
+    [
+     "Subvención",
+     "Dinero público que se da a una persona, empresa o entidad para una actividad concreta, sin que tenga que devolverlo."
+    ],
+    [
+     "Presupuesto",
+     "El plan de ingresos y gastos del Estado para un año, que aprueban las Cortes."
+    ]
+   ]
   },
   {
    "id": "pp-2",
@@ -18,7 +37,14 @@
    "titulo": "Los servicios públicos y las infraestructuras esenciales irán primero",
    "texto": "Tenemos grandes proyectos para España, pero no vamos a prometer que todo puede hacerse a la vez. Daremos prioridad a recuperar la calidad de los servicios públicos y a garantizar la seguridad y el mantenimiento de las redes de transporte, agua, energía y comunicaciones. La conservación irá por delante de las obras nuevas, y acometeremos las inversiones que generan empleo y riqueza conforme dispongamos de recursos para financiarlas. Diremos la verdad a los españoles: qué haremos primero, qué tendrá que esperar y cómo se pagará.",
    "pagina": 13,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP dice que no lo hará todo a la vez: primero mejoraría los servicios públicos y el mantenimiento de transportes, agua, energía y comunicaciones. Las obras nuevas irían después, según haya dinero, y explicaría qué se hace primero y cómo se paga.",
+   "claves": [
+    [
+     "Infraestructuras",
+     "Obras y redes básicas de un país: carreteras, vías de tren, conducciones de agua, redes eléctricas o de telecomunicaciones."
+    ]
+   ]
   },
   {
    "id": "pp-3",
@@ -26,7 +52,22 @@
    "titulo": "Reduciremos la estructura política",
    "texto": "Habrá menos ministerios, altos cargos y asesores. Fusionaremos organismos con funciones duplicadas, eliminando estructuras y gastos administrativos innecesarios. Cerraremos los organismos que hayan perdido su finalidad, incluidos los creados para proyectos temporales ya concluidos. Cada nuevo organismo, agencia o fundación del Estado tendrá fecha de caducidad y sólo podrá prorrogarse cuando las Cortes voten mantenerlo. Los gestores de las empresas públicas serán elegidos por su experiencia, mérito y capacidad, no por afinidad política. Revisaremos todas las participaciones empresariales del Estado y venderemos aquellas que no respondan a un interés público o estratégico acreditado.",
    "pagina": 13,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP reduciría el número de ministerios, altos cargos y asesores, juntaría organismos que hacen lo mismo y cerraría los que ya no sirvan. Los nuevos organismos tendrían fecha de fin salvo que las Cortes voten mantenerlos, y el Estado vendería sus participaciones en empresas que no sean de interés público.",
+   "claves": [
+    [
+     "Alto cargo",
+     "Puesto de mando en la Administración nombrado por el Gobierno, como un secretario de Estado o un director general."
+    ],
+    [
+     "Participación empresarial",
+     "Parte de una empresa (acciones) que es propiedad del Estado."
+    ],
+    [
+     "Cortes",
+     "El Congreso y el Senado, que hacen las leyes."
+    ]
+   ]
   },
   {
    "id": "pp-4",
@@ -34,7 +75,22 @@
    "titulo": "Dejaremos un país mejor, no una factura mayor",
    "texto": "Gobernar no da derecho a comprometer el dinero de mañana para resolver los problemas políticos de hoy. Por eso, reduciremos la deuda con objetivos para los próximos años conforme a las reglas europeas. Ningún gasto nuevo se aprobará sin garantizar cómo se financiará, también en el futuro. Además, ampliaremos las competencias de la AIReF para evaluar el gasto y la sostenibilidad de la deuda y reforzar su papel de control en el cumplimiento de las reglas fiscales en todas las administraciones.",
    "pagina": 13,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP bajaría la deuda pública siguiendo las reglas europeas y no aprobaría ningún gasto nuevo sin decir cómo se pagará. Además daría más poder a la AIReF para vigilar el gasto y la deuda de todas las administraciones.",
+   "claves": [
+    [
+     "Deuda pública",
+     "Dinero que el Estado debe porque lo ha pedido prestado para pagar sus gastos."
+    ],
+    [
+     "AIReF",
+     "Autoridad Independiente de Responsabilidad Fiscal: organismo público que vigila si las cuentas de las administraciones cumplen las reglas."
+    ],
+    [
+     "Reglas fiscales",
+     "Límites de déficit y de deuda que deben respetar las administraciones."
+    ]
+   ]
   },
   {
    "id": "pp-5",
@@ -42,7 +98,18 @@
    "titulo": "Ningún gasto se renovará por inercia",
    "texto": "La revisión del gasto no terminará con la auditoría. Cada año, antes de aprobar el presupuesto, se evaluará con criterios independientes un conjunto de programas de gasto, con un calendario que cubra todo el presupuesto a lo largo de la legislatura. Los programas que no cumplan su objetivo perderán sus recursos en favor de los que sí lo cumplen. Las conclusiones se publicarán con el proyecto de presupuestos, para que los españoles sepan qué se financia, qué no y por qué.",
    "pagina": 13,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Cada año, antes del presupuesto, expertos independientes revisarían una parte de los gastos del Estado hasta cubrirlos todos en la legislatura. Lo que no funcione perdería el dinero en favor de lo que sí, y los resultados se publicarían.",
+   "claves": [
+    [
+     "Por inercia",
+     "Porque siempre se ha hecho así, sin comprobar si sigue siendo útil."
+    ],
+    [
+     "Legislatura",
+     "Periodo de hasta cuatro años entre unas elecciones generales y las siguientes."
+    ]
+   ]
   },
   {
    "id": "pp-6",
@@ -50,7 +117,18 @@
    "titulo": "El Estado tendrá los empleados públicos que necesita",
    "texto": "Casi la mitad de los empleados de la Administración General del Estado se jubilará en los próximos diez años. Tenemos la oportunidad de repensar qué debemos hacer con cada servicio, cómo reforzar su neutralidad e imparcialidad y cómo cubrir cada vacante con el perfil que hace falta hoy. Mantendremos las oposiciones como vía única de acceso al empleo público en condiciones de igualdad, mérito y capacidad. Protegeremos a los funcionarios en el ejercicio legítimo de sus funciones y preservaremos su estabilidad e independencia. La tecnología liberará a los empleados públicos de tareas repetitivas para que dediquen su tiempo a atender a las personas en la prestación de servicios públicos.",
    "pagina": 13,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Como casi la mitad de los empleados del Estado se jubilará en diez años, el PP repensaría cada servicio y cubriría las plazas con los perfiles que hacen falta. Mantendría las oposiciones como única forma de entrar y usaría la tecnología para quitar tareas repetitivas.",
+   "claves": [
+    [
+     "Administración General del Estado",
+     "El conjunto de ministerios y oficinas que dependen del Gobierno central (no de comunidades autónomas ni ayuntamientos)."
+    ],
+    [
+     "Oposiciones",
+     "Exámenes públicos para conseguir una plaza de funcionario."
+    ]
+   ]
   },
   {
    "id": "pp-7",
@@ -58,7 +136,22 @@
    "titulo": "Para aprobar una norma nueva, eliminaremos tres vigentes",
    "texto": "Cada nueva regulación irá acompañada de la supresión de tres normas innecesarias, obsoletas o duplicadas. Aprobaremos un decreto de simplificación para eliminar la burocracia que hace perder tiempo y dinero a ciudadanos y empresas. Antes de 2029 reduciremos las cargas administrativas generales un 25% y un 35% para las pymes. Nos sumaremos a la petición de varios países europeos de hacer una pausa de un año para que la Unión no genere nuevas normas hasta revisar todas las existentes.",
    "pagina": 13,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Por cada norma nueva, el PP quitaría tres que sobren. Aprobaría un decreto para reducir papeleo: un 25 % menos para todos y un 35 % menos para las pequeñas y medianas empresas antes de 2029. También apoyaría que la Unión Europea pare un año de hacer normas nuevas.",
+   "claves": [
+    [
+     "Decreto",
+     "Norma que aprueba el Gobierno sin pasar antes por las Cortes."
+    ],
+    [
+     "Cargas administrativas",
+     "Trámites, papeles y permisos que hay que hacer ante la Administración."
+    ],
+    [
+     "Pymes",
+     "Pequeñas y medianas empresas."
+    ]
+   ]
   },
   {
    "id": "pp-8",
@@ -66,7 +159,22 @@
    "titulo": "La Administración confiará en el ciudadano",
    "texto": "Reformaremos la normativa estatal para que más actividades de bajo riesgo puedan iniciarse mediante declaración responsable. Ampliaremos los supuestos de silencio administrativo positivo en colaboración con las Comunidades Autónomas y las entidades locales, para que más solicitudes se entiendan aprobadas cuando venza el plazo sin que se haya notificado una resolución expresa, preservando las garantías de seguridad. Facilitaremos la subsanación de errores de buena fe. La Administración ayudará a corregir las equivocaciones y perseguirá a quien actúe fraudulentamente.",
    "pagina": 14,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Para más actividades de poco riesgo bastaría con declarar que se cumplen los requisitos, sin esperar permiso. Más solicitudes se darían por aprobadas si la Administración no contesta a tiempo, y sería más fácil corregir errores cometidos de buena fe.",
+   "claves": [
+    [
+     "Declaración responsable",
+     "Documento en el que la persona afirma que cumple los requisitos y puede empezar la actividad sin esperar una autorización."
+    ],
+    [
+     "Silencio administrativo positivo",
+     "Cuando la Administración no responde en el plazo, la petición se considera aprobada."
+    ],
+    [
+     "Subsanación",
+     "Corregir un error o completar un dato que faltaba en un trámite."
+    ]
+   ]
   },
   {
    "id": "pp-9",
@@ -74,7 +182,14 @@
    "titulo": "El ciudadano será atendido y decidirá cómo",
    "texto": "Garantizaremos atención presencial, telefónica y digital. La cita previa servirá para organizar la atención, no para impedirla. Se extenderá la asistencia digital las 24 horas a todos los servicios para resolver las consultas más habituales. Las personas mayores, con discapacidad o sin medios digitales tendrán más ayuda para completar sus gestiones.",
    "pagina": 14,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La Administración atendería en persona, por teléfono y por internet. La cita previa no podría usarse para no atender, habría ayuda digital las 24 horas para las consultas habituales y más apoyo para mayores, personas con discapacidad o sin medios digitales.",
+   "claves": [
+    [
+     "Cita previa",
+     "Turno que hay que pedir antes de ir a una oficina pública."
+    ]
+   ]
   },
   {
    "id": "pp-10",
@@ -82,7 +197,18 @@
    "titulo": "Se le reconocerá de oficio lo que corresponde",
    "texto": "Revisaremos uno a uno los procedimientos de la Administración del Estado para suprimir los que no hagan falta y automatizar de principio a fin los repetitivos, con inteligencia artificial y con supervisión humana en toda decisión que afecte a derechos. Cuando la Administración ya tenga los datos, las ayudas y prestaciones a las que un ciudadano tenga derecho se le reconocerán sin que tenga que pedirlas.",
    "pagina": 14,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP revisaría todos los trámites del Estado para quitar los que sobren y automatizar los repetitivos, con inteligencia artificial pero siempre con una persona revisando lo que afecte a derechos. Si la Administración ya tiene tus datos, te daría las ayudas que te correspondan sin que las pidas.",
+   "claves": [
+    [
+     "De oficio",
+     "Por iniciativa de la propia Administración, sin que el ciudadano tenga que pedirlo."
+    ],
+    [
+     "Prestación",
+     "Dinero o servicio público al que se tiene derecho, como el paro o una pensión."
+    ]
+   ]
   },
   {
    "id": "pp-11",
