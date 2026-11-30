@@ -151,7 +151,14 @@ ThemeData _tema({required bool oscuro}) {
     chipTheme: ChipThemeData(
       backgroundColor: hoja,
       side: BorderSide(color: linea),
-      labelStyle: cuerpo.labelLarge?.copyWith(fontSize: 15, color: texto),
+      labelStyle: cuerpo.labelLarge?.copyWith(
+        fontSize: 15,
+        height: 1.25,
+        color: texto,
+      ),
+      // Aire arriba y abajo para que el texto no se recorte al agrandar la letra.
+      padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 6),
+      labelPadding: const EdgeInsets.symmetric(horizontal: 6),
     ),
     extensions: [
       Tinta(

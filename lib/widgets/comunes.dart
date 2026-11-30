@@ -15,8 +15,33 @@ String fechaLarga(DateTime d) {
 
 String fechaCorta(DateTime d) => DateFormat("d MMM y", 'es').format(d);
 
-Color colorHex(String hex) =>
-    Color(int.parse(hex.replaceFirst('#', ''), radix: 16) | 0xFF000000);
+Color colorHex(String hex) => hex.isEmpty
+    ? const Color(0x00000000)
+    : Color(int.parse(hex.replaceFirst('#', ''), radix: 16) | 0xFF000000);
+
+/// Punto de color de un partido. Si aún no hemos verificado su color
+/// oficial, se dibuja solo el borde (nunca gris: el gris es de las promesas).
+class PuntoPartido extends StatelessWidget {
+  final Partido? partido;
+  final double size;
+  const PuntoPartido(this.partido, {super.key, this.size = 12});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = partido?.color ?? '';
+    return Container(
+      width: size,
+      height: size,
+      decoration: BoxDecoration(
+        color: c.isEmpty ? null : colorHex(c),
+        shape: BoxShape.circle,
+        border: c.isEmpty
+            ? Border.all(color: Tinta.of(context).suave, width: 1.5)
+            : null,
+      ),
+    );
+  }
+}
 
 const nombresTipo = <String, String>{
   'elecciones': 'Elecciones',
@@ -97,14 +122,7 @@ class PartidoMarca extends StatelessWidget {
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Container(
-            width: 10,
-            height: 10,
-            decoration: BoxDecoration(
-              color: p == null ? Paleta.gris : colorHex(p.color),
-              shape: BoxShape.circle,
-            ),
-          ),
+          PuntoPartido(p, size: 10),
           const SizedBox(width: 6),
           Text(
             p?.nombre ?? id.toUpperCase(),

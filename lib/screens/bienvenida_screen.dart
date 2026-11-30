@@ -75,10 +75,7 @@ class BienvenidaScreen extends StatelessWidget {
                     (p) => p.conEscano,
                   ))
                     FilterChip(
-                      avatar: CircleAvatar(
-                        backgroundColor: colorHex(p.color),
-                        radius: 6,
-                      ),
+                      avatar: PuntoPartido(p),
                       label: Text(p.nombre),
                       selected: st.partidosSeguidos.contains(p.id),
                       onSelected: (_) => st.alternarPartido(p.id),

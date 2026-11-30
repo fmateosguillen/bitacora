@@ -220,14 +220,7 @@ class _FilaPartido extends StatelessWidget {
         padding: const EdgeInsets.symmetric(vertical: 6),
         child: Row(
           children: [
-            Container(
-              width: 12,
-              height: 12,
-              decoration: BoxDecoration(
-                color: colorHex(p.color),
-                shape: BoxShape.circle,
-              ),
-            ),
+            PuntoPartido(p),
             const SizedBox(width: 10),
             Expanded(
               child: Text(
