@@ -822,7 +822,18 @@
    "titulo": "Readmisión o nada",
    "texto": "Ni un euro, ni un visado, ni una preferencia comercial a Marruecos, Argelia, Senegal o Mauritania si no readmiten a sus nacionales en 72 horas. Veto español a cualquier acuerdo europeo que no lo exija.",
    "pagina": 17,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se Acabó La Fiesta propone no dar dinero, visados ni ventajas comerciales a Marruecos, Argelia, Senegal o Mauritania si no aceptan en 72 horas la vuelta de sus ciudadanos expulsados de España. España vetaría cualquier acuerdo europeo que no exija esa condición.",
+   "claves": [
+    [
+     "Readmisión",
+     "Que un país acepte de vuelta a sus ciudadanos expulsados de otro."
+    ],
+    [
+     "Preferencia comercial",
+     "Rebaja de aranceles que la UE da a ciertos países."
+    ]
+   ]
   },
   {
    "id": "salf-42",
@@ -830,7 +841,22 @@
    "titulo": "Paralización total de inmigración de países no colaboradores contra las mafias de trata de personas",
    "texto": "Moratoria total, durante toda la legislatura, a la inmigración procedente de países que no colaboran contra las mafias de trata de personas ni readmiten a sus nacionales. Para el resto, solo visados con contrato previo y cupo anual votado en el Congreso. Primero integramos a los que ya están.",
    "pagina": 18,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Durante toda la legislatura pararía la inmigración desde países que, según el programa, no colaboran contra las mafias de trata ni readmiten a sus ciudadanos. Para el resto, solo habría visados con contrato de trabajo previo y un cupo anual votado en el Congreso. Según el programa, primero hay que integrar a quienes ya están.",
+   "claves": [
+    [
+     "Moratoria",
+     "Suspensión temporal de algo."
+    ],
+    [
+     "Trata de personas",
+     "Captar y trasladar personas para explotarlas."
+    ],
+    [
+     "Cupo migratorio",
+     "Número máximo de permisos de entrada al año."
+    ]
+   ]
   },
   {
    "id": "salf-43",
@@ -838,7 +864,18 @@
    "titulo": "Prioridad hispanoamericana. Nacionalidad que se gana",
    "texto": "Cupos preferentes para Hispanoamérica. Nacionalidad: diez años de residencia legal, examen de cultura y Constitución, sin antecedentes y sin depender de ayudas. Revisión de todas las obtenidas con fraude.",
    "pagina": 18,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Daría preferencia en los cupos de inmigración a personas de Hispanoamérica. La nacionalidad exigiría diez años de residencia legal, examen de cultura y Constitución, no tener antecedentes y no depender de ayudas. Revisaría todas las nacionalidades obtenidas con fraude.",
+   "claves": [
+    [
+     "Nacionalidad por residencia",
+     "Hacerse español tras vivir legalmente en España un tiempo; hoy, en general, 10 años y 2 para iberoamericanos."
+    ],
+    [
+     "Examen CCSE",
+     "Prueba actual de conocimientos de la Constitución y la sociedad española para obtener la nacionalidad."
+    ]
+   ]
   },
   {
    "id": "salf-44",
@@ -846,7 +883,18 @@
    "titulo": "Residencia y nacionalidad revocables",
    "texto": "Condena de más de un año: pérdida de la residencia. Terrorismo, crimen organizado o delitos sexuales graves: pérdida de la nacionalidad para dobles nacionales.",
    "pagina": 18,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los extranjeros condenados a más de un año de cárcel perderían la residencia. Quienes tengan doble nacionalidad perderían la española si son condenados por terrorismo, crimen organizado o delitos sexuales graves.",
+   "claves": [
+    [
+     "Doble nacionalidad",
+     "Tener a la vez la nacionalidad de dos países."
+    ],
+    [
+     "Revocación",
+     "Retirada de un permiso o derecho ya concedido."
+    ]
+   ]
   },
   {
    "id": "salf-45",
@@ -854,7 +902,18 @@
    "titulo": "Menores: prueba de edad antes, no después",
    "texto": "Prueba radiológica y dental obligatoria antes de entrar en un centro de menores. Repatriación con la familia como primera opción. Ni un adulto en un centro con niños.",
    "pagina": 18,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Haría obligatorias pruebas de radiografía y dentales para comprobar la edad antes de que un joven migrante entre en un centro de menores. La primera opción sería devolverlo con su familia, y ningún adulto podría estar en un centro con niños.",
+   "claves": [
+    [
+     "Prueba de determinación de edad",
+     "Pruebas médicas para estimar la edad de quien dice ser menor y no tiene documentos fiables."
+    ],
+    [
+     "Repatriación",
+     "Devolución de una persona a su país de origen."
+    ]
+   ]
   },
   {
    "id": "salf-46",
@@ -862,7 +921,18 @@
    "titulo": "Hermanos Musulmanes: ilegalizados. Mezquitas sin dinero extranjero",
    "texto": "Ilegalización e inclusión en la lista terrorista: Hamás, su rama, ya está. Prohibición de la financiación extranjera del culto, registro público de donaciones y cierre de quien no cumpla. Imanes que prediquen contra la Constitución, expulsados.",
    "pagina": 19,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Ilegalizaría los Hermanos Musulmanes y los incluiría en la lista de organizaciones terroristas; el programa señala que Hamás, a la que considera su rama, ya lo está. Prohibiría que el culto religioso se financie desde el extranjero, crearía un registro público de donaciones y cerraría a quien incumpla. Expulsaría a los imanes que prediquen contra la Constitución.",
+   "claves": [
+    [
+     "Hermanos Musulmanes",
+     "Movimiento islamista fundado en Egipto en 1928, prohibido en varios países árabes."
+    ],
+    [
+     "Imán",
+     "Persona que dirige la oración en una mezquita."
+    ]
+   ]
   },
   {
    "id": "salf-47",
@@ -870,7 +940,18 @@
    "titulo": "Velo integral prohibido",
    "texto": "Burka y niqab fuera del espacio público, como en Francia, Bélgica, Austria, Dinamarca, Países Bajos y Suiza. Una mujer sin rostro no es diversidad: es sumisión.",
    "pagina": 19,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Prohibiría el burka y el niqab en los espacios públicos, como han hecho Francia, Bélgica, Austria, Dinamarca, Países Bajos y Suiza. Según el programa, cubrir el rostro de una mujer es sumisión y no diversidad.",
+   "claves": [
+    [
+     "Burka",
+     "Prenda que cubre todo el cuerpo y la cara, con una rejilla para los ojos."
+    ],
+    [
+     "Niqab",
+     "Velo que cubre la cara y deja solo los ojos a la vista."
+    ]
+   ]
   },
   {
    "id": "salf-48",
@@ -878,7 +959,18 @@
    "titulo": "Sin papeles, sin ayudas",
    "texto": "Ninguna prestación no contributiva, ayuda al alquiler ni vivienda pública sin cinco años de residencia legal y cotización. Tasa del 2 % a las remesas hacia países que no readmiten. Ahorro: ≈ 1.000 M€/año.",
    "pagina": 19,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Nadie podría recibir prestaciones no contributivas, ayudas al alquiler ni vivienda pública sin cinco años de residencia legal y cotizando. Pondría una tasa del 2 % al dinero que se envía a países que no readmiten a sus ciudadanos. Calcula un ahorro de unos 1.000 millones al año.",
+   "claves": [
+    [
+     "Prestación no contributiva",
+     "Ayuda pública que se cobra sin haber cotizado antes, como el ingreso mínimo vital."
+    ],
+    [
+     "Remesas",
+     "Dinero que los emigrantes envían a sus familias en su país de origen."
+    ]
+   ]
   },
   {
    "id": "salf-49",
@@ -886,7 +978,18 @@
    "titulo": "Las pensiones de hoy, blindadas en la Constitución",
    "texto": "Revalorización con el IPC y prohibición de recortes, con rango constitucional. A quien ya cobra no se le toca un euro.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Pondría en la Constitución que las pensiones suban cada año con el IPC y que no se puedan recortar. A quien ya cobra pensión no se le quitaría nada.",
+   "claves": [
+    [
+     "Revalorización",
+     "Subida anual de las pensiones; hoy la ley la liga al IPC."
+    ],
+    [
+     "Rango constitucional",
+     "Que una norma esté en la Constitución y sea más difícil de cambiar."
+    ]
+   ]
   },
   {
    "id": "salf-50",
@@ -894,7 +997,14 @@
    "titulo": "El sobre naranja: la verdad por ley",
    "texto": "Cada año recibes tu pensión estimada y el saldo de tu cuenta individual. Fin de la mentira institucional: sabrás lo que vas a cobrar y quién se lo está gastando.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Cada año se enviaría a cada trabajador una estimación de su pensión futura y el saldo de su cuenta individual. Según el programa, así se acabaría lo que llama mentira institucional y cada uno sabría lo que va a cobrar.",
+   "claves": [
+    [
+     "Sobre naranja",
+     "Carta anual que en Suecia informa a cada trabajador de su pensión estimada; en España está prevista por ley desde 2011 pero no se envía."
+    ]
+   ]
   },
   {
    "id": "salf-51",
@@ -902,7 +1012,22 @@
    "titulo": "Sistema mixto: tu cuenta, a tu nombre, heredable",
    "texto": "Menores de 45 años: el 2 % del salario a una cuenta individual obligatoria, tuya, heredable, con comisión máxima del 0,3 %. El 0,9 % ya lo pagas y hoy va a una hucha común. Coste de transición: ≈ 6.000 M€/año hasta 2030.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Crearía un sistema de pensiones mixto: los menores de 45 años destinarían el 2 % de su sueldo a una cuenta individual obligatoria a su nombre, heredable, con una comisión máxima del 0,3 %. Según el programa, el 0,9 % ya se paga hoy y va a un fondo común. El cambio costaría unos 6.000 millones al año hasta 2030.",
+   "claves": [
+    [
+     "Sistema de reparto",
+     "El actual: las cotizaciones de hoy pagan las pensiones de hoy."
+    ],
+    [
+     "Capitalización",
+     "Cada trabajador ahorra en su propia cuenta para su pensión futura."
+    ],
+    [
+     "MEI",
+     "Mecanismo de Equidad Intergeneracional: cotización extra (0,9 % en 2026) que va al Fondo de Reserva."
+    ]
+   ]
   },
   {
    "id": "salf-52",
@@ -910,7 +1035,14 @@
    "titulo": "Mochila austriaca",
    "texto": "El 1,53 % del salario, a cargo de la empresa, a tu cuenta desde el primer día. Te la llevas al cambiar de trabajo y la cobras al jubilarte si no la usas.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La empresa pondría el 1,53 % del sueldo en una cuenta del trabajador desde el primer día. El trabajador se la llevaría al cambiar de empleo y, si no la usa, la cobraría al jubilarse.",
+   "claves": [
+    [
+     "Mochila austriaca",
+     "Fondo individual que la empresa va llenando y que el trabajador usa si lo despiden o al jubilarse; existe en Austria."
+    ]
+   ]
   },
   {
    "id": "salf-53",
@@ -918,7 +1050,18 @@
    "titulo": "Jubilación activa total",
    "texto": "Cobra el 100 % de la pensión y sigue trabajando sin recortes ni cotizaciones extra. Con 40 años cotizados te jubilas cuando quieras, sin penalización.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Permitiría cobrar el 100 % de la pensión y seguir trabajando sin recortes ni cotizaciones extra. Con 40 años cotizados, cada uno podría jubilarse cuando quisiera, sin penalización.",
+   "claves": [
+    [
+     "Jubilación activa",
+     "Compatibilizar pensión y trabajo; hoy se cobra en general el 50 % de la pensión."
+    ],
+    [
+     "Penalización por jubilación anticipada",
+     "Recorte de la pensión por jubilarse antes de la edad legal."
+    ]
+   ]
   },
   {
    "id": "salf-54",
@@ -926,7 +1069,14 @@
    "titulo": "Pensión mínima de 1.000 euros con 35 años cotizados",
    "texto": "Nadie que haya cotizado 35 años cobrará menos de 1.000 euros en 14 pagas. Coste: ≈ 2.000 M€/año.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Nadie con 35 años cotizados cobraría menos de 1.000 euros de pensión en 14 pagas. Calcula un coste de unos 2.000 millones al año.",
+   "claves": [
+    [
+     "Pensión mínima",
+     "Complemento que paga el Estado para que ninguna pensión contributiva baje de cierta cantidad."
+    ]
+   ]
   },
   {
    "id": "salf-55",
@@ -934,7 +1084,18 @@
    "titulo": "Pensiones de políticos: fuera",
    "texto": "Sin complemento parlamentario (la pensión máxima con siete años de escaño), sin cesantías, sin oficinas, coches y escoltas vitalicios para expresidentes.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Eliminaría los privilegios de pensión de los políticos: el complemento que da la pensión máxima con siete años de diputado, las cesantías y las oficinas, coches y escoltas de por vida para expresidentes.",
+   "claves": [
+    [
+     "Cesantía",
+     "Indemnización que cobran los cargos públicos al dejar el puesto."
+    ],
+    [
+     "Complemento parlamentario",
+     "Ayuda del Congreso y el Senado que completa la pensión de quienes fueron parlamentarios."
+    ]
+   ]
   },
   {
    "id": "salf-56",
@@ -942,7 +1103,18 @@
    "titulo": "Fondo de Reserva fuera del Gobierno",
    "texto": "Fondo soberano con gestión profesional independiente y mandato de rentabilidad. Ningún ministro vuelve a usar la hucha para cuadrar un presupuesto.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Convertiría el Fondo de Reserva de las pensiones en un fondo soberano gestionado por profesionales independientes y con objetivo de rentabilidad, para que ningún ministro lo use para cuadrar los presupuestos.",
+   "claves": [
+    [
+     "Fondo de Reserva",
+     "«Hucha de las pensiones»: ahorro de la Seguridad Social para pagar pensiones en años malos."
+    ],
+    [
+     "Fondo soberano",
+     "Fondo de inversión propiedad del Estado, como el noruego."
+    ]
+   ]
   },
   {
    "id": "salf-57",
@@ -950,7 +1122,18 @@
    "titulo": "Autónomos: cotiza por lo que ganas, elige lo que cobrarás",
    "texto": "Libertad de base de cotización. Quien quiera más pensión, cotiza más, sin tramos impuestos.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Cada autónomo elegiría libremente su base de cotización, sin tramos obligatorios por ingresos: quien quiera más pensión cotizaría más.",
+   "claves": [
+    [
+     "Base de cotización",
+     "Cantidad sobre la que se calcula lo que se paga a la Seguridad Social y, después, la pensión."
+    ],
+    [
+     "Cotización por ingresos reales",
+     "Sistema actual de autónomos, con cuotas según tramos de rendimientos."
+    ]
+   ]
   },
   {
    "id": "salf-58",
@@ -958,7 +1141,18 @@
    "titulo": "Cuentas claras cada mes",
    "texto": "Cotizaciones por un lado, transferencias del Estado por otro, publicadas con cada nómina. La deuda de la Seguridad Social, reconocida y con calendario de pago.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Cada mes se publicarían por separado las cotizaciones y el dinero que el Estado transfiere a la Seguridad Social. La deuda de la Seguridad Social se reconocería oficialmente con un calendario de pago.",
+   "claves": [
+    [
+     "Transferencias del Estado",
+     "Dinero de los impuestos que el Estado da a la Seguridad Social para cubrir parte de sus gastos."
+    ],
+    [
+     "Deuda de la Seguridad Social",
+     "Préstamos que el Estado ha hecho a la Seguridad Social para pagar pensiones."
+    ]
+   ]
   },
   {
    "id": "salf-59",
@@ -966,7 +1160,18 @@
    "titulo": "Una sola central de compras, no diecisiete",
    "texto": "El 40 % del gasto sanitario son compras: 41.000 millones. Diecisiete servicios compran lo mismo a precios distintos. Central única obligatoria con precios netos públicos: 15 % de ahorro, íntegro para sueldos y plazas.",
    "pagina": 22,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Según el programa, el 40 % del gasto sanitario son compras, unos 41.000 millones, y diecisiete servicios autonómicos compran lo mismo a precios distintos. Crearía una central de compras única y obligatoria con precios públicos, que según calcula ahorraría un 15 % para sueldos y plazas.",
+   "claves": [
+    [
+     "Central de compras",
+     "Organismo que compra para varias administraciones a la vez y consigue mejores precios."
+    ],
+    [
+     "Servicio de salud autonómico",
+     "Cada comunidad gestiona su propia sanidad pública."
+    ]
+   ]
   },
   {
    "id": "salf-60",
@@ -974,7 +1179,18 @@
    "titulo": "60 días para operarte. Si no, donde tú elijas y paga el Sistema",
    "texto": "60 días para cirugía, 30 para especialista, 7 para pruebas prioritarias. Superado el plazo, eliges centro, público o privado, y lo paga la sanidad pública. Coste: ≈ 1.500 M€/año.",
    "pagina": 22,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Fijaría plazos máximos: 60 días para operarse, 30 para ver al especialista y 7 para pruebas prioritarias. Si se superan, el paciente elegiría centro, público o privado, y lo pagaría la sanidad pública. Calcula un coste de unos 1.500 millones al año.",
+   "claves": [
+    [
+     "Lista de espera",
+     "Tiempo que se espera en la sanidad pública para una operación, consulta o prueba."
+    ],
+    [
+     "Garantía de tiempos máximos",
+     "Derecho a ser atendido en un plazo fijado; ya existe en algunas comunidades."
+    ]
+   ]
   },
   {
    "id": "salf-61",
@@ -982,7 +1198,18 @@
    "titulo": "+20 % / +10 %",
    "texto": "Médicos y profesionales de la salud pagados como en Europa. médicos / resto de profesionales Un médico de familia cobra aquí 79.000 euros; en Países Bajos, 135.000. Subida del 20 % a médicos y del 10 % a enfermería y al resto de profesionales sanitarios en cuatro años, 30.000 euros de complemento en plazas rurales y contratos estables desde el primer día. Coste: ≈ 5.500 M€/año; lo paga la central de compras.",
    "pagina": 22,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Según el programa, un médico de familia cobra en España 79.000 euros y en Países Bajos 135.000. Subiría en cuatro años un 20 % el sueldo de los médicos y un 10 % el de enfermería y demás sanitarios, daría 30.000 euros extra en plazas rurales y contratos estables desde el primer día. Calcula unos 5.500 millones al año, pagados con el ahorro de la central de compras.",
+   "claves": [
+    [
+     "Médico de familia",
+     "Médico de atención primaria, en el centro de salud."
+    ],
+    [
+     "Plaza de difícil cobertura",
+     "Puesto, a menudo rural, que cuesta cubrir porque pocos profesionales lo piden."
+    ]
+   ]
   },
   {
    "id": "salf-62",
@@ -990,7 +1217,18 @@
    "titulo": "Una tarjeta, una historia clínica, una receta",
    "texto": "Válidas en toda España. Tu analítica de Sevilla se ve en Bilbao. Coste: 300 M€, una sola vez.",
    "pagina": 23,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Crearía una tarjeta sanitaria, una historia clínica y una receta válidas en toda España, para que por ejemplo un análisis hecho en Sevilla se pueda ver en Bilbao. Costaría unos 300 millones una sola vez.",
+   "claves": [
+    [
+     "Historia clínica",
+     "Expediente con toda la información médica de un paciente."
+    ],
+    [
+     "Interoperabilidad",
+     "Que los sistemas de distintas comunidades puedan compartir datos."
+    ]
+   ]
   },
   {
    "id": "salf-63",
@@ -998,7 +1236,14 @@
    "titulo": "10.000 camas y 1.500 UCI más",
    "texto": "España tiene 2,8 camas por cada 1.000 habitantes; Europa, 5,1. Inversión: ≈ 3.000 M€ en la legislatura.",
    "pagina": 23,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Según el programa, España tiene 2,8 camas de hospital por cada 1.000 habitantes y la media europea es de 5,1. Añadiría 10.000 camas y 1.500 de UCI, con una inversión de unos 3.000 millones en la legislatura.",
+   "claves": [
+    [
+     "UCI",
+     "Unidad de Cuidados Intensivos, para pacientes muy graves."
+    ]
+   ]
   },
   {
    "id": "salf-64",
@@ -1006,7 +1251,18 @@
    "titulo": "Cita con tu médico en 48 horas",
    "texto": "Si no la hay, consulta privada pagada por el Sistema. Telemedicina para crónicos, enfermería que prescribe y administrativos para que el médico no rellene papeles. Coste: ≈ 800 M€/año.",
    "pagina": 23,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Garantizaría cita con el médico de cabecera en 48 horas; si no la hay, el paciente iría a una consulta privada pagada por la sanidad pública. Añadiría telemedicina para enfermos crónicos, enfermeras que puedan recetar y personal administrativo para quitar papeleo a los médicos. Calcula un coste de unos 800 millones al año.",
+   "claves": [
+    [
+     "Telemedicina",
+     "Consulta médica a distancia, por teléfono o vídeo."
+    ],
+    [
+     "Prescripción enfermera",
+     "Que enfermeras puedan indicar ciertos medicamentos y productos."
+    ]
+   ]
   },
   {
    "id": "salf-65",
@@ -1014,7 +1270,18 @@
    "titulo": "La sanidad española es para los españoles",
    "texto": "Tarjeta para españoles y residentes legales con cotización o cobertura. Urgencias para todos, siempre. Facturación real a los países y aseguradoras de terceros.",
    "pagina": 23,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La tarjeta sanitaria sería solo para españoles y residentes legales que coticen o tengan cobertura, aunque las urgencias seguirían siendo para todos. Se cobraría de verdad la atención a los países y aseguradoras de pacientes extranjeros.",
+   "claves": [
+    [
+     "Cobertura sanitaria",
+     "Derecho a usar la sanidad pública; desde 2018 incluye a extranjeros sin papeles."
+    ],
+    [
+     "Facturación a terceros",
+     "Cobrar la atención prestada al país o seguro del que depende el paciente."
+    ]
+   ]
   },
   {
    "id": "salf-66",
@@ -1022,7 +1289,22 @@
    "titulo": "Medicamentos: precios netos públicos y copago cero para quien no puede",
    "texto": "Subasta nacional de genéricos y biosimilares. Copago cero para pensiones mínimas y enfermos crónicos. Coste: ≈ 200 M€/año.",
    "pagina": 23,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Haría una subasta nacional de medicamentos genéricos y biosimilares con precios públicos, y eliminaría el copago farmacéutico para quienes cobran pensiones mínimas y para enfermos crónicos. Calcula un coste de unos 200 millones al año.",
+   "claves": [
+    [
+     "Genérico",
+     "Medicamento igual a uno de marca cuya patente ha caducado, más barato."
+    ],
+    [
+     "Biosimilar",
+     "Versión equivalente de un medicamento biológico."
+    ],
+    [
+     "Copago",
+     "Parte del precio del medicamento que paga el paciente en la farmacia."
+    ]
+   ]
   },
   {
    "id": "salf-67",
@@ -1030,7 +1312,14 @@
    "titulo": "Medicamentos gratis para los niños menores de 3 años",
    "texto": "Copago cero en farmacia para todos los menores de 3 años, en toda España. Hoy, en muchas comunidades, la gratuidad se acaba al cumplir un año. Un niño enfermo no es un hecho imponible.",
    "pagina": 23,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los medicamentos serían gratis en farmacia para todos los menores de 3 años en toda España. Según el programa, en muchas comunidades la gratuidad acaba al cumplir un año.",
+   "claves": [
+    [
+     "Copago farmacéutico",
+     "Porcentaje del precio de las medicinas que paga el usuario según su renta."
+    ]
+   ]
   },
   {
    "id": "salf-68",
@@ -1038,7 +1327,14 @@
    "titulo": "Salud mental sin lista de espera",
    "texto": "Un psicólogo clínico por cada 10.000 habitantes en los centros de salud y atención en 15 días. Coste: ≈ 500 M€/año.",
    "pagina": 24,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Pondría un psicólogo clínico por cada 10.000 habitantes en los centros de salud y garantizaría atención en 15 días. Calcula un coste de unos 500 millones al año.",
+   "claves": [
+    [
+     "Psicólogo clínico",
+     "Psicólogo especializado en sanidad, formado por la vía PIR."
+    ]
+   ]
   },
   {
    "id": "salf-69",
@@ -1046,7 +1342,14 @@
    "titulo": "Gerentes por concurso, no por carné",
    "texto": "Dirección de hospitales por méritos con mandato de cinco años. Cuentas, listas de espera y resultados de cada hospital, públicos en tiempo real.",
    "pagina": 24,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los gerentes de hospitales se elegirían por méritos en concurso, con mandatos de cinco años, y no por afinidad política. Las cuentas, listas de espera y resultados de cada hospital serían públicos en tiempo real.",
+   "claves": [
+    [
+     "Gerente hospitalario",
+     "Persona que dirige la gestión de un hospital, hoy nombrada por cada gobierno autonómico."
+    ]
+   ]
   },
   {
    "id": "salf-70",
@@ -1054,7 +1357,14 @@
    "titulo": "Test de paternidad gratuito e inmediato en el hospital",
    "texto": "Derecho a una prueba de paternidad gratuita e inmediata en el propio hospital, al nacer, salvo renuncia expresa de ambos progenitores. Coste: ≈ 30 M€/año.",
    "pagina": 24,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Daría derecho a una prueba de paternidad gratuita en el hospital al nacer el bebé, salvo que padre y madre renuncien expresamente. Calcula un coste de unos 30 millones al año.",
+   "claves": [
+    [
+     "Prueba de paternidad",
+     "Análisis de ADN que confirma si un hombre es el padre biológico."
+    ]
+   ]
   },
   {
    "id": "salf-71",
@@ -1062,7 +1372,26 @@
    "titulo": "La corrupción no prescribe",
    "texto": "Cohecho, malversación, prevaricación, tráfico de influencias y financiación ilegal cometidos por cargos públicos: imprescriptibles. Hoy prescriben entre 5 y 15 años: el ladrón solo tiene que esperar.",
    "pagina": 25,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los delitos de corrupción de cargos públicos, como cohecho, malversación, prevaricación, tráfico de influencias y financiación ilegal, no prescribirían nunca. Según el programa, hoy prescriben entre 5 y 15 años.",
+   "claves": [
+    [
+     "Cohecho",
+     "Aceptar o pedir un soborno a cambio de un acto del cargo."
+    ],
+    [
+     "Malversación",
+     "Usar dinero público para fines indebidos."
+    ],
+    [
+     "Prevaricación",
+     "Que una autoridad dicte una decisión injusta sabiendo que lo es."
+    ],
+    [
+     "Imprescriptible",
+     "Que se puede juzgar sin importar el tiempo pasado."
+    ]
+   ]
   },
   {
    "id": "salf-72",
@@ -1070,7 +1399,18 @@
    "titulo": "Sin tercer grado, sin indulto, sin permisos",
    "texto": "Cumplimiento íntegro para condenados por corrupción y prohibición legal de indulto. El poder no puede perdonar a los que robaron para el poder.",
    "pagina": 25,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los condenados por corrupción cumplirían la pena completa, sin tercer grado ni permisos, y la ley prohibiría indultarlos.",
+   "claves": [
+    [
+     "Indulto",
+     "Perdón total o parcial de una pena que concede el Gobierno."
+    ],
+    [
+     "Tercer grado",
+     "Régimen de semilibertad en prisión."
+    ]
+   ]
   },
   {
    "id": "salf-73",
@@ -1078,7 +1418,22 @@
    "titulo": "Amnistías prohibidas en la Constitución. Indultos, nunca por política",
    "texto": "Reforma de la Constitución para prohibir expresamente las amnistías y condicionar los indultos a requisitos que impidan su utilización política: solicitud por el órgano jurisdiccional en la misma sentencia condenatoria e informe favorable del CGPJ o de un órgano ad hoc sin influencia política en su composición. Prohibición, en todo caso, de los indultos a políticos corruptos, sin excepciones. La propia Constitución exigirá tipos penales que castiguen la aprobación de amnistías o indultos generales y la utilización política del indulto, con pena mínima de prisión. Antes de esta reforma, una única excepción: indultaremos a José Manuel Lomas, el librero de 82 años condenado por defender su finca, y le concederemos la Orden del Mérito Civil.",
    "pagina": 26,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Reformaría la Constitución para prohibir las amnistías y limitar los indultos: solo podría pedirlos el tribunal en la sentencia y con informe favorable del CGPJ u otro órgano sin influencia política, y nunca para políticos corruptos. Aprobar amnistías o usar políticamente el indulto sería delito. Como única excepción previa, el programa dice que indultaría a José Manuel Lomas, librero de 82 años condenado por defender su finca, y le daría la Orden del Mérito Civil.",
+   "claves": [
+    [
+     "Amnistía",
+     "Ley que borra delitos ya cometidos, como si no hubieran existido."
+    ],
+    [
+     "CGPJ",
+     "Consejo General del Poder Judicial, órgano de gobierno de los jueces."
+    ],
+    [
+     "Orden del Mérito Civil",
+     "Condecoración que concede el Estado por servicios a la sociedad."
+    ]
+   ]
   },
   {
    "id": "salf-74",
@@ -1086,7 +1441,18 @@
    "titulo": "Devuelves el triple o no sales",
    "texto": "Responsabilidad civil del triple, decomiso de todo patrimonio no justificado y ningún beneficio hasta restituir. El funcionario condenado pierde la plaza para siempre; la empresa corruptora, quince años sin contratar con el Estado.",
    "pagina": 26,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los condenados por corrupción tendrían que devolver el triple de lo robado, se les quitaría todo el patrimonio que no puedan justificar y no tendrían beneficios en prisión hasta devolverlo. El funcionario condenado perdería su plaza para siempre y la empresa que soborne no podría contratar con el Estado durante quince años.",
+   "claves": [
+    [
+     "Responsabilidad civil",
+     "Obligación de reparar económicamente el daño causado por un delito."
+    ],
+    [
+     "Patrimonio no justificado",
+     "Bienes cuyo origen legal no se puede demostrar."
+    ]
+   ]
   },
   {
    "id": "salf-75",
@@ -1094,7 +1460,14 @@
    "titulo": "El que denuncia cobra el 15 %",
    "texto": "El 15 % de lo recuperado, libre de impuestos, con anonimato, protección laboral y una autoridad independiente con capacidad de sancionar.",
    "pagina": 26,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Quien denuncie corrupción recibiría el 15 % de lo recuperado, libre de impuestos, con anonimato y protección en su trabajo. Habría una autoridad independiente con poder para sancionar.",
+   "claves": [
+    [
+     "Denunciante (whistleblower)",
+     "Persona que informa de irregularidades en su organización; en España existe una ley de protección desde 2023."
+    ]
+   ]
   },
   {
    "id": "salf-76",
@@ -1102,7 +1475,18 @@
    "titulo": "Fiscal General independiente",
    "texto": "Elegido por tres quintos del Congreso entre fiscales con 25 años de carrera, mandato de seis años no coincidente con la legislatura. El último nombrado por el Gobierno acabó condenado por el Supremo.",
    "pagina": 27,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El Fiscal General del Estado lo elegirían tres quintos del Congreso entre fiscales con 25 años de carrera, por seis años y sin coincidir con la legislatura. El programa recuerda que, según dice, el último nombrado por el Gobierno acabó condenado por el Supremo.",
+   "claves": [
+    [
+     "Fiscal General del Estado",
+     "Jefe de la Fiscalía; hoy lo propone el Gobierno."
+    ],
+    [
+     "Mayoría de tres quintos",
+     "210 de los 350 diputados del Congreso."
+    ]
+   ]
   },
   {
    "id": "salf-77",
@@ -1110,7 +1494,22 @@
    "titulo": "Anticorrupción con 100 fiscales. Vigilancia Aduanera y SEPBLAC al completo",
    "texto": "La Fiscalía Anticorrupción tiene 29 fiscales y 31 funcionarios para toda España; la Antidroga, 15; Vigilancia Aduanera tiene el 54 % de sus plazas sin cubrir y el SEPBLAC recibió un 76 % más de alertas con la misma plantilla. Anticorrupción pasa a 100 fiscales con unidad propia de peritos y auditores; Antidroga, a 40; Vigilancia Aduanera cubre todas sus vacantes en dos años y el SEPBLAC duplica su plantilla. Presupuesto propio por ley, fuera del alcance del ministro. Coste: ≈ 120 M€/año, dentro del fondo de 400 M€ de la UCO, la UDEF y la UDYCO.",
    "pagina": 27,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Según el programa, la Fiscalía Anticorrupción tiene 29 fiscales y Vigilancia Aduanera más de la mitad de plazas vacías. Subiría Anticorrupción a 100 fiscales con peritos y auditores propios, Antidroga a 40, cubriría las vacantes de Vigilancia Aduanera en dos años y duplicaría la plantilla del SEPBLAC. Tendrían presupuesto propio por ley y costaría unos 120 millones al año.",
+   "claves": [
+    [
+     "Fiscalía Anticorrupción",
+     "Fiscalía especial que investiga delitos económicos y de corrupción."
+    ],
+    [
+     "SEPBLAC",
+     "Servicio del Banco de España que vigila el blanqueo de capitales."
+    ],
+    [
+     "Vigilancia Aduanera",
+     "Servicio de Hacienda que persigue el contrabando y el narcotráfico."
+    ]
+   ]
   },
   {
    "id": "salf-78",
@@ -1118,7 +1517,18 @@
    "titulo": "Fuera el Tribunal Constitucional: el control pasa a una sala del Supremo elegida por los jueces",
    "texto": "Reforma de la Constitución para suprimir el Tribunal Constitucional y atribuir la potestad de control de constitucionalidad de las leyes y de las actuaciones de los poderes públicos a una sala especial del Tribunal Supremo. Su composición vendrá determinada por criterios estrictamente excluyentes de cualquier influencia política: elección por jueces y magistrados, antigüedad y/o sorteo.",
    "pagina": 27,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Reformaría la Constitución para suprimir el Tribunal Constitucional y pasar el control de las leyes a una sala especial del Tribunal Supremo. Sus miembros se elegirían entre jueces, por antigüedad o por sorteo, sin influencia política.",
+   "claves": [
+    [
+     "Tribunal Constitucional",
+     "Órgano que decide si las leyes respetan la Constitución; sus miembros los proponen Congreso, Senado, Gobierno y CGPJ."
+    ],
+    [
+     "Control de constitucionalidad",
+     "Comprobar si una ley o acto es conforme a la Constitución."
+    ]
+   ]
   },
   {
    "id": "salf-79",
@@ -1126,7 +1536,18 @@
    "titulo": "Jueces independientes: CGPJ sin políticos y cárcel para quien dé instrucciones a un juez",
    "texto": "Reforma de la Constitución para garantizar la independencia del Consejo General del Poder Judicial, con composición determinada por criterios excluyentes de cualquier influencia política: elección por jueces y magistrados, antigüedad y/o sorteo. Tipos penales específicos, y endurecimiento de los existentes, para cualquier actuación política o judicial que comprometa la independencia judicial, como transmitir o recibir instrucciones. Las becas públicas para preparar oposiciones se concederán únicamente por mérito y capacidad.",
    "pagina": 28,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Reformaría la Constitución para que los miembros del CGPJ se elijan entre jueces, por antigüedad o por sorteo, sin influencia política. Crearía o endurecería delitos contra quien dé o reciba instrucciones que comprometan la independencia judicial. Las becas para preparar oposiciones se darían solo por mérito.",
+   "claves": [
+    [
+     "CGPJ",
+     "Consejo General del Poder Judicial: nombra jueces y gobierna la carrera judicial; hoy sus vocales los eligen Congreso y Senado."
+    ],
+    [
+     "Independencia judicial",
+     "Que los jueces decidan sin presiones del poder político."
+    ]
+   ]
   },
   {
    "id": "salf-80",
@@ -1134,7 +1555,18 @@
    "titulo": "Acción popular blindada en la Constitución",
    "texto": "La ley no podrá vetar ni restringir el ejercicio de la acción popular a ninguna persona física o jurídica, y podrá extender la posibilidad de ejercerla a entes sin personalidad. Nadie volverá a cerrar la puerta de los tribunales a quien denuncia a un corrupto.",
    "pagina": 28,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Pondría en la Constitución que la ley no pueda impedir ni limitar a nadie ejercer la acción popular, e incluso podría ampliarla a colectivos sin personalidad jurídica. Según el programa, así nadie podría cerrar los tribunales a quien denuncia a un corrupto.",
+   "claves": [
+    [
+     "Acción popular",
+     "Derecho de cualquier ciudadano o asociación a ser acusación en un juicio penal aunque no sea víctima."
+    ],
+    [
+     "Personalidad jurídica",
+     "Condición de ser sujeto de derechos, como una persona o una empresa."
+    ]
+   ]
   },
   {
    "id": "salf-81",
