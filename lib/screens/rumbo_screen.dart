@@ -1,0 +1,166 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../app_state.dart';
+import '../models.dart';
+import '../theme.dart';
+import '../widgets/comunes.dart';
+
+class EstadoPromesa {
+  final String texto;
+  final IconData icono;
+  final Color color;
+  const EstadoPromesa(this.texto, this.icono, this.color);
+}
+
+const estadosPromesa = {
+  'gris': EstadoPromesa('Sin cumplir', Icons.radio_button_unchecked, Paleta.gris),
+  'amarillo': EstadoPromesa('A medias', Icons.contrast, Paleta.amarillo),
+  'verde': EstadoPromesa('Cumplida', Icons.check_circle, Paleta.verde),
+};
+
+class RumboScreen extends StatelessWidget {
+  const RumboScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final d = AppScope.of(context).datos;
+    if (d == null) return const SizedBox.shrink();
+    final t = Tinta.of(context);
+    final tt = Theme.of(context).textTheme;
+    return ListView(
+      padding: const EdgeInsets.all(16),
+      children: [
+        Text('Rumbo', style: tt.headlineMedium),
+        const SizedBox(height: 4),
+        Text('Lo que prometió cada partido en campaña y si lo cumple.',
+            style: TextStyle(color: t.suave, fontSize: 16)),
+        const SizedBox(height: 12),
+        Wrap(spacing: 14, runSpacing: 6, children: [
+          for (final e in estadosPromesa.values)
+            Row(mainAxisSize: MainAxisSize.min, children: [
+              Icon(e.icono, color: e.color, size: 20),
+              const SizedBox(width: 4),
+              Text(e.texto, style: const TextStyle(fontWeight: FontWeight.w700)),
+            ]),
+        ]),
+        const SizedBox(height: 16),
+        Vacio(
+          icono: Icons.explore_outlined,
+          titulo: 'Preparando las promesas',
+          texto: d.promesas.aviso,
+        ),
+        const TituloSeccion('Partidos'),
+        for (final pp in d.promesas.partidos) ...[
+          _TarjetaPartido(pp),
+          const SizedBox(height: 10),
+        ],
+        const TituloSeccion('Cómo lo medimos'),
+        Text(d.promesas.criterio, style: tt.bodyMedium),
+      ],
+    );
+  }
+}
+
+class _TarjetaPartido extends StatelessWidget {
+  final PromesasPartido pp;
+  const _TarjetaPartido(this.pp);
+
+  @override
+  Widget build(BuildContext context) {
+    final p = AppScope.of(context).datos!.congreso.partido(pp.partido);
+    final total = pp.promesas.length;
+    int n(String e) => pp.promesas.where((x) => x.estado == e).length;
+    return Card(
+      child: ListTile(
+        contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+        leading: CircleAvatar(
+          radius: 8,
+          backgroundColor: p == null ? Paleta.gris : colorHex(p.color),
+        ),
+        title: Text(p?.nombreLargo ?? pp.partido,
+            style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700)),
+        subtitle: Text(total == 0
+            ? 'Programa en revisión'
+            : '${n('verde')} cumplidas · ${n('amarillo')} a medias · ${n('gris')} sin cumplir'),
+        trailing: total == 0 ? null : const Icon(Icons.chevron_right),
+        onTap: total == 0
+            ? null
+            : () => Navigator.of(context).push(MaterialPageRoute(
+                  builder: (_) => PromesasPartidoScreen(pp),
+                )),
+      ),
+    );
+  }
+}
+
+class PromesasPartidoScreen extends StatelessWidget {
+  final PromesasPartido pp;
+  const PromesasPartidoScreen(this.pp, {super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final p = AppScope.of(context).datos!.congreso.partido(pp.partido);
+    return Scaffold(
+      appBar: AppBar(title: Text(p?.nombre ?? pp.partido)),
+      body: ListView(
+        padding: const EdgeInsets.all(16),
+        children: [
+          for (final pr in pp.promesas) ...[
+            Card(
+              child: ListTile(
+                contentPadding: const EdgeInsets.all(14),
+                leading: Icon(estadosPromesa[pr.estado]!.icono,
+                    color: estadosPromesa[pr.estado]!.color, size: 28),
+                title: Text(pr.titulo, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700)),
+                subtitle: Text(estadosPromesa[pr.estado]!.texto),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => Navigator.of(context).push(
+                  MaterialPageRoute(builder: (_) => PromesaScreen(pr, pp.partido)),
+                ),
+              ),
+            ),
+            const SizedBox(height: 10),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+class PromesaScreen extends StatelessWidget {
+  final Promesa promesa;
+  final String partido;
+  const PromesaScreen(this.promesa, this.partido, {super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final tt = Theme.of(context).textTheme;
+    final e = estadosPromesa[promesa.estado]!;
+    return Scaffold(
+      appBar: AppBar(title: const Text('Promesa')),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
+        children: [
+          Row(children: [
+            PartidoMarca(partido),
+            const Spacer(),
+            Icon(e.icono, color: e.color),
+            const SizedBox(width: 6),
+            Text(e.texto, style: TextStyle(color: e.color, fontWeight: FontWeight.w800)),
+          ]),
+          const SizedBox(height: 12),
+          Text(promesa.titulo, style: tt.headlineSmall),
+          const TituloSeccion('Lo que dice el programa'),
+          Text('«${promesa.textoPrograma}»',
+              style: tt.bodyLarge?.copyWith(fontStyle: FontStyle.italic)),
+          const TituloSeccion('Cómo va'),
+          Text(promesa.situacion, style: tt.bodyLarge),
+          const TituloSeccion('Qué supone'),
+          Text(promesa.queSupone, style: tt.bodyLarge),
+          const TituloSeccion('Fuentes'),
+          ListaFuentes(promesa.fuentes),
+        ],
+      ),
+    );
+  }
+}

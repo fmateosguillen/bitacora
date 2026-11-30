@@ -1,0 +1,63 @@
+{
+  "actualizado": "2026-11-30T17:00:00+01:00",
+  "estado": "en_funciones",
+  "titulo": "Gobierno en funciones",
+  "presidente": "Pedro Sánchez (PSOE)",
+  "explicacion": "Tras unas elecciones, el Gobierno anterior sigue trabajando «en funciones» hasta que el Congreso elige a un nuevo presidente. En funciones solo puede encargarse del día a día: no puede presentar presupuestos ni proyectos de ley.",
+  "fases": [
+    {
+      "id": "elecciones",
+      "nombre": "Elecciones",
+      "estado": "hecho",
+      "fecha": "2026-11-29",
+      "explicacion": "Se votó el domingo 29 de noviembre."
+    },
+    {
+      "id": "escrutinio",
+      "nombre": "Recuento oficial",
+      "estado": "actual",
+      "fecha": "2026-12-04",
+      "explicacion": "El escrutinio general (recuento oficial, con el voto desde el extranjero) empieza el 4 de diciembre. Hasta entonces los resultados son provisionales."
+    },
+    {
+      "id": "cortes",
+      "nombre": "Se forman las Cortes",
+      "estado": "pendiente",
+      "fecha": null,
+      "explicacion": "Los diputados y senadores elegidos toman posesión. Será en diciembre; la fecha exacta aún no está confirmada."
+    },
+    {
+      "id": "consultas",
+      "nombre": "El Rey consulta a los partidos",
+      "estado": "pendiente",
+      "fecha": null,
+      "explicacion": "El Rey habla con cada partido y propone un candidato a presidente."
+    },
+    {
+      "id": "investidura",
+      "nombre": "Investidura",
+      "estado": "pendiente",
+      "fecha": null,
+      "explicacion": "El Congreso vota al candidato. Necesita mayoría absoluta (176 votos) en la primera votación o más síes que noes en la segunda."
+    },
+    {
+      "id": "gobierno",
+      "nombre": "Nuevo Gobierno",
+      "estado": "pendiente",
+      "fecha": null,
+      "explicacion": "El nuevo presidente nombra a sus ministros y se publica en el BOE."
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "Tribuna: Sánchez seguirá en funciones hasta la investidura",
+      "url": "https://tribuna.com.mx/mundo/2026/11/30/pedro-sanchez-renuncia-como-lider-del-psoe-y-a-su-escano-tras-derrota-electoral-en-espana_730066/",
+      "tipo": "prensa"
+    },
+    {
+      "nombre": "Estrella Digital: el escrutinio general empieza el 4 de diciembre",
+      "url": "https://www.estrelladigital.es/espana/asi-cambia-congreso-29-n-partidos-que-ganan-pierden-escanos-respecto-2023/20261130170040454381.html",
+      "tipo": "prensa"
+    }
+  ]
+}
