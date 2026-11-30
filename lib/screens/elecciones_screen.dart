@@ -5,6 +5,7 @@ import '../models.dart';
 import '../territorios.dart';
 import '../theme.dart';
 import '../widgets/comunes.dart';
+import 'gobierno_screen.dart';
 
 String _miles(int n) {
   final s = n.toString();
@@ -55,6 +56,17 @@ class ProvinciasScreen extends StatelessWidget {
             'Cada provincia elige un número fijo de diputados según su '
             'población. Toca una para ver cuántos votos sacó cada partido.',
             style: tt.bodyLarge,
+          ),
+          const SizedBox(height: 8),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: TextButton.icon(
+              icon: const Icon(Icons.account_balance_outlined),
+              label: const Text('Ver el resultado de toda España'),
+              onPressed: () => Navigator.of(
+                context,
+              ).push(MaterialPageRoute(builder: (_) => const GobiernoScreen())),
+            ),
           ),
           if (mias.isNotEmpty) ...[
             const TituloSeccion('Tu zona'),

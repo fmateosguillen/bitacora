@@ -59,6 +59,23 @@ class _PartidosScreenState extends State<PartidosScreen> {
             ),
             onChanged: (v) => setState(() => _q = v),
           ),
+          const SizedBox(height: 8),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: TextButton.icon(
+              icon: Icon(
+                todos.every((p) => st.partidosSeguidos.contains(p.id))
+                    ? Icons.star
+                    : Icons.star_border,
+              ),
+              label: Text(
+                todos.every((p) => st.partidosSeguidos.contains(p.id))
+                    ? 'Dejar de seguir a todos'
+                    : 'Seguir a todos',
+              ),
+              onPressed: () => st.alternarTodos(todos.map((p) => p.id)),
+            ),
+          ),
           if (con.isNotEmpty) ...[
             TituloSeccion('Con escaño en el Congreso (${con.length})'),
             for (final p in con) _FilaPartido(p),

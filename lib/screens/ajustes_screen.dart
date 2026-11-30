@@ -51,8 +51,8 @@ class AjustesScreen extends StatelessWidget {
         ),
         const TituloSeccion('Tu zona'),
         Text(
-          'Lo que afecta a todo el país te llega siempre. Elige además las '
-          'provincias o comunidades que te interesan.',
+          'Elige si quieres verlo todo o solo lo de tu provincia, tu '
+          'comunidad o lo que afecta a toda España.',
           style: TextStyle(color: t.suave),
         ),
         const SizedBox(height: 8),
@@ -61,7 +61,7 @@ class AjustesScreen extends StatelessWidget {
           leading: const Icon(Icons.place_outlined),
           title: Text(
             st.territoriosSeguidos.isEmpty
-                ? 'Todo el país'
+                ? 'Verlo todo'
                 : st.territoriosSeguidos.map(nombreTerritorio).join(', '),
           ),
           subtitle: const Text('Una provincia, varias o todo el país'),

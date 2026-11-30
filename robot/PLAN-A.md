@@ -20,7 +20,8 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
      cargos.
    - Partidos y actualidad política: busca en prensa de líneas distintas (El
      País, elDiario.es, Público, El Confidencial, La Vanguardia, 20minutos, El
-     Mundo, ABC, La Razón, El Español, EFE, Europa Press).
+     Mundo, ABC, La Razón, El Español, EFE, Europa Press). Solo medios
+   españoles: nunca enlaces a medios de otros países (.mx, .ar, .co…).
 5. Aplica la regla de oro: solo entra lo que tenga documento oficial, o tres
    medios de líneas distintas más el propio protagonista. Nada de rumores ni
    encuestas. Ante la duda, fuera.

@@ -86,6 +86,16 @@ class BienvenidaScreen extends StatelessWidget {
             const SizedBox(height: 8),
             if (st.datos != null)
               TextButton.icon(
+                icon: const Icon(Icons.star_border),
+                label: const Text('Seguir a todos los que tienen escaño'),
+                onPressed: () => st.alternarTodos(
+                  st.datos!.congreso.partidos
+                      .where((p) => p.conEscano)
+                      .map((p) => p.id),
+                ),
+              ),
+            if (st.datos != null)
+              TextButton.icon(
                 icon: const Icon(Icons.groups_outlined),
                 label: Text(
                   'Ver los ${st.datos!.congreso.partidos.length} partidos, también los que no tienen escaño',

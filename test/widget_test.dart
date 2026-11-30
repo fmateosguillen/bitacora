@@ -70,7 +70,11 @@ void main() {
     expect(afectaEnConcreto(['andalucia'], {'sevilla'}), isTrue);
     expect(afectaEnConcreto(['cadiz'], {'andalucia'}), isTrue);
     expect(afectaEnConcreto(['cadiz'], {'sevilla'}), isFalse);
-    expect(interesa(['estado'], {'sevilla'}), isTrue);
+    // Si eliges solo Sevilla, ves solo Sevilla.
+    expect(interesa(['estado'], {'sevilla'}), isFalse);
+    expect(interesa(['estado'], {'sevilla', 'estado'}), isTrue);
+    expect(interesa(['andalucia'], {'sevilla'}), isTrue);
+    expect(interesa(['estado'], {}), isTrue);
     expect(interesa(['lugo'], {'sevilla'}), isFalse);
     expect(comunidades.expand((c) => c.provincias).length, 52);
 
@@ -133,6 +137,18 @@ void main() {
     // Coincide con el total nacional de congreso.json.
     for (final p in d.congreso.partidos) {
       expect(porPartido[p.id] ?? 0, p.escanos, reason: p.id);
+    }
+  });
+
+  test('Solo fuentes españolas', () {
+    final extranjero = RegExp(
+      r'^https?://[^/]+\.(mx|ar|co|cl|pe|ve|uy|ec|bo|py|cr|do|gt|hn|ni|pa|sv|cu|us|uk|fr|it|de|pt|be)(/|$)',
+    );
+    for (final a in DataRepo.archivos) {
+      final texto = File('data/$a.json').readAsStringSync();
+      for (final m in RegExp(r'"url":\s*"([^"]+)"').allMatches(texto)) {
+        expect(extranjero.hasMatch(m.group(1)!), isFalse, reason: m.group(1));
+      }
     }
   });
 }
