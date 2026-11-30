@@ -1,0 +1,9 @@
+name: Temporal candidaturas
+on:
+  workflow_dispatch:
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 robot/tmp_candidaturas.py
