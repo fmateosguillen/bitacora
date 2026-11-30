@@ -208,6 +208,10 @@ class MedidaScreen extends StatelessWidget {
             const SizedBox(height: 8),
             Text(m.titulo, style: tt.headlineSmall),
           ],
+          if (m.resumen.isNotEmpty) ...[
+            const TituloSeccion('En resumen'),
+            Text(m.resumen, style: tt.bodyLarge),
+          ],
           const TituloSeccion('Lo que dice el programa'),
           Text(
             '«${m.texto}»',
@@ -219,6 +223,25 @@ class MedidaScreen extends StatelessWidget {
               'Página ${m.pagina} del programa.',
               style: tt.bodyMedium?.copyWith(color: t.suave),
             ),
+          ],
+          if (m.claves.isNotEmpty) ...[
+            const TituloSeccion('Palabras clave'),
+            for (final (palabra, explicacion) in m.claves)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: Text.rich(
+                  TextSpan(
+                    children: [
+                      TextSpan(
+                        text: '$palabra: ',
+                        style: const TextStyle(fontWeight: FontWeight.w800),
+                      ),
+                      TextSpan(text: explicacion),
+                    ],
+                  ),
+                  style: tt.bodyLarge,
+                ),
+              ),
           ],
           const TituloSeccion('Cómo va'),
           Text(

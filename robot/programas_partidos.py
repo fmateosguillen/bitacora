@@ -183,6 +183,15 @@ if __name__ == "__main__":
     elegidos = sys.argv[2:]
     hechos = {f.__name__.rstrip("_"): f() for f in TODOS
               if not elegidos or f.__name__.rstrip("_") in elegidos}
+    # Resúmenes en lenguaje llano y palabras clave (robot/claro/ID.json)
+    for pid, d in hechos.items():
+        claro = RAIZ / "robot" / "claro" / f"{pid}.json"
+        if claro.exists():
+            c = json.loads(claro.read_text(encoding="utf-8"))
+            for m in d["medidas"]:
+                m.update(c.get(m["id"], {}))
+            (RAIZ / "data" / "programas" / f"{pid}.json").write_text(
+                json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     ruta = RAIZ / "data" / "promesas.json"
     prom = json.loads(ruta.read_text(encoding="utf-8"))
     for pid, d in hechos.items():
