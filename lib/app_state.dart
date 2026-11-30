@@ -3,6 +3,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'data_repo.dart';
 import 'models.dart';
+import 'territorios.dart';
 
 /// Tipos de aviso que puede elegir la persona.
 const tiposAviso = <String, String>{
@@ -26,6 +27,9 @@ class AppState extends ChangeNotifier {
   double escalaTexto = 1.0;
   ThemeMode modo = ThemeMode.system;
   Set<String> partidosSeguidos = {};
+
+  /// Provincias o comunidades que sigue. Vacío = todo el país.
+  Set<String> territoriosSeguidos = {};
   Set<String> avisos = {'ley', 'gobierno'};
 
   Future<void> iniciar() async {
@@ -34,6 +38,7 @@ class AppState extends ChangeNotifier {
     escalaTexto = _prefs.getDouble('escala') ?? 1.0;
     modo = ThemeMode.values[_prefs.getInt('modo') ?? ThemeMode.system.index];
     partidosSeguidos = (_prefs.getStringList('partidos') ?? []).toSet();
+    territoriosSeguidos = (_prefs.getStringList('territorios') ?? []).toSet();
     avisos = (_prefs.getStringList('avisos') ?? ['ley', 'gobierno']).toSet();
     datos = await repo.cargarLocal();
     notifyListeners();
@@ -77,6 +82,28 @@ class AppState extends ChangeNotifier {
         ? partidosSeguidos.remove(id)
         : partidosSeguidos.add(id);
     _prefs.setStringList('partidos', partidosSeguidos.toList());
+    notifyListeners();
+  }
+
+  /// Marca o desmarca una provincia o una comunidad entera. Al marcar una
+  /// comunidad se quitan sus provincias sueltas, porque ya van incluidas.
+  void alternarTerritorio(String id) {
+    if (territoriosSeguidos.contains(id)) {
+      territoriosSeguidos.remove(id);
+    } else {
+      final c = comunidadDe(id);
+      if (c != null && c.id == id) {
+        territoriosSeguidos.removeAll(c.provincias.map((p) => p.id));
+      }
+      territoriosSeguidos.add(id);
+    }
+    _prefs.setStringList('territorios', territoriosSeguidos.toList());
+    notifyListeners();
+  }
+
+  void seguirTodoElPais() {
+    territoriosSeguidos.clear();
+    _prefs.setStringList('territorios', const []);
     notifyListeners();
   }
 

@@ -5,6 +5,8 @@ import '../theme.dart';
 import '../widgets/comunes.dart';
 import 'partidos_screen.dart';
 import 'reportar_screen.dart';
+import 'territorios_screen.dart';
+import '../territorios.dart';
 
 class AjustesScreen extends StatelessWidget {
   const AjustesScreen({super.key});
@@ -45,6 +47,27 @@ class AjustesScreen extends StatelessWidget {
           ],
           selected: {st.modo},
           onSelectionChanged: (s) => st.setModo(s.first),
+        ),
+        const TituloSeccion('Tu zona'),
+        Text(
+          'Lo que afecta a todo el país te llega siempre. Elige además las '
+          'provincias o comunidades que te interesan.',
+          style: TextStyle(color: t.suave),
+        ),
+        const SizedBox(height: 8),
+        ListTile(
+          contentPadding: EdgeInsets.zero,
+          leading: const Icon(Icons.place_outlined),
+          title: Text(
+            st.territoriosSeguidos.isEmpty
+                ? 'Todo el país'
+                : st.territoriosSeguidos.map(nombreTerritorio).join(', '),
+          ),
+          subtitle: const Text('Una provincia, varias o todo el país'),
+          trailing: const Icon(Icons.chevron_right),
+          onTap: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(builder: (_) => const TerritoriosScreen()),
+          ),
         ),
         const TituloSeccion('Partidos que sigues'),
         Text(

@@ -1,7 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../app_state.dart';
+import '../territorios.dart';
 import '../theme.dart';
+import 'territorios_screen.dart';
 import '../widgets/comunes.dart';
 import '../widgets/hecho_card.dart';
 
@@ -18,6 +20,11 @@ class HoyScreen extends StatelessWidget {
       return const Center(child: CircularProgressIndicator());
     }
     final e = entradas.first;
+    final zonas = st.territoriosSeguidos;
+    final hechos = [
+      for (final h in e.hechos)
+        if (interesa(h.territorios, zonas)) h,
+    ];
     return RefreshIndicator(
       onRefresh: st.actualizar,
       child: ListView(
@@ -45,11 +52,42 @@ class HoyScreen extends StatelessWidget {
               style: tt.bodyLarge?.copyWith(fontStyle: FontStyle.italic),
             ),
           ),
-          const SizedBox(height: 16),
-          for (final h in e.hechos) ...[
-            HechoCard(h),
-            const SizedBox(height: 12),
-          ],
+          const SizedBox(height: 12),
+          InkWell(
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => const TerritoriosScreen(),
+              ),
+            ),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(vertical: 6),
+              child: Row(
+                children: [
+                  Icon(Icons.place_outlined, size: 18, color: t.suave),
+                  const SizedBox(width: 6),
+                  Expanded(
+                    child: Text(
+                      zonas.isEmpty
+                          ? 'Viendo: todo el país'
+                          : 'Viendo: todo el país y '
+                                '${zonas.map(nombreTerritorio).join(', ')}',
+                      style: TextStyle(color: t.suave, fontSize: 14),
+                    ),
+                  ),
+                  Text(
+                    'Cambiar',
+                    style: TextStyle(
+                      color: t.acento,
+                      fontWeight: FontWeight.w800,
+                      fontSize: 14,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 8),
+          for (final h in hechos) ...[HechoCard(h), const SizedBox(height: 12)],
           const SizedBox(height: 8),
           Text(
             'Solo publicamos hechos oficiales o confirmados por varios medios '

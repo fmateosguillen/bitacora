@@ -160,6 +160,7 @@ class Hecho {
   final List<String> temas;
   final List<String> subtemas;
   final List<String> etiquetas;
+  final List<String> territorios; // «estado», una comunidad o una provincia
   DateTime fecha;
 
   Hecho({
@@ -175,6 +176,7 @@ class Hecho {
     this.temas = const [],
     this.subtemas = const [],
     this.etiquetas = const [],
+    this.territorios = const ['estado'],
   });
 
   factory Hecho.fromJson(Map<String, dynamic> j, DateTime fecha) => Hecho(
@@ -189,6 +191,8 @@ class Hecho {
     fecha: fecha,
     temas: ((j['temas'] as List?) ?? const []).cast<String>(),
     subtemas: ((j['subtemas'] as List?) ?? const []).cast<String>(),
+    territorios: ((j['territorios'] as List?) ?? const ['estado'])
+        .cast<String>(),
     etiquetas: ((j['etiquetas'] as List?) ?? const []).cast<String>(),
   );
 }

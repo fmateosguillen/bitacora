@@ -1,4 +1,5 @@
 import 'models.dart';
+import 'territorios.dart';
 
 /// Quita tildes y pasa a minúsculas, para comparar sin fallos.
 String normalizar(String s) {
@@ -82,6 +83,7 @@ class Filtros {
   Set<String> tipos = {};
   Set<String> temas = {}; // temas o subtemas
   Set<String> partidos = {};
+  Set<String> territorios = {}; // comunidades o provincias
   String? sello;
   DateTime? desde;
   DateTime? hasta;
@@ -91,6 +93,7 @@ class Filtros {
       tipos.isEmpty &&
       temas.isEmpty &&
       partidos.isEmpty &&
+      territorios.isEmpty &&
       sello == null &&
       desde == null &&
       hasta == null;
@@ -99,6 +102,7 @@ class Filtros {
     ..tipos = {...tipos}
     ..temas = {...temas}
     ..partidos = {...partidos}
+    ..territorios = {...territorios}
     ..sello = sello
     ..desde = desde
     ..hasta = hasta
@@ -200,6 +204,15 @@ class Buscador {
       }
     }
 
+    // 2b. Territorios: «vivienda en Sevilla», «Canarias».
+    for (final (nombre, id) in candidatosTerritorio()) {
+      if (nombre.length < 3) continue;
+      if (t.contains(' $nombre ')) {
+        t = quitar(t, nombre);
+        if (f.territorios.add(id)) expl.add('En ${nombreTerritorio(id)}');
+      }
+    }
+
     // 3. Temas y subtemas, por nombre o sinónimo.
     final temasCand = <(String, Tema)>[];
     for (final tm in datos.temas.temas) {
@@ -277,6 +290,10 @@ class Buscador {
           continue;
         }
         if (f.temas.isNotEmpty && !f.temas.every((t) => _encajaTema(h, t))) {
+          continue;
+        }
+        if (f.territorios.isNotEmpty &&
+            !afectaEnConcreto(h.territorios, f.territorios)) {
           continue;
         }
         if (f.sello != null && h.sello != f.sello) continue;

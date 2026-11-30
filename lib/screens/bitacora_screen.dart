@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../app_state.dart';
 import '../busqueda.dart';
 import '../models.dart';
+import '../territorios.dart';
 import '../theme.dart';
 import '../widgets/comunes.dart';
 import '../widgets/hecho_card.dart';
@@ -31,6 +32,7 @@ class _BitacoraScreenState extends State<BitacoraScreen> {
     ..tipos = {...a.tipos, ...b.tipos}
     ..temas = {...a.temas, ...b.temas}
     ..partidos = {...a.partidos, ...b.partidos}
+    ..territorios = {...a.territorios, ...b.territorios}
     ..sello = a.sello ?? b.sello
     ..desde = a.desde ?? b.desde
     ..hasta = a.hasta ?? b.hasta;
@@ -165,6 +167,8 @@ class _BitacoraScreenState extends State<BitacoraScreen> {
       (d.temas.tema(x)?.nombre ?? x, () => _manual.temas.remove(x)),
     for (final x in _manual.partidos)
       (d.congreso.partido(x)?.nombre ?? x, () => _manual.partidos.remove(x)),
+    for (final x in _manual.territorios)
+      ('En ${nombreTerritorio(x)}', () => _manual.territorios.remove(x)),
     if (_manual.sello != null)
       (
         _manual.sello == 'oficial' ? 'Solo oficial' : 'Solo contrastado',
@@ -336,6 +340,60 @@ class _HojaFiltrosState extends State<_HojaFiltros> {
                       'Ver también los ${d.congreso.partidos.where((p) => !p.conEscano).length} sin escaño',
                     ),
                   ),
+                const TituloSeccion('Zona afectada'),
+                Text(
+                  'Solo lo que afecta en concreto a esa zona. Lo que afecta a '
+                  'todo el país sale sin este filtro.',
+                  style: TextStyle(color: t.suave),
+                ),
+                const SizedBox(height: 8),
+                Wrap(
+                  spacing: 6,
+                  runSpacing: 6,
+                  children: [
+                    for (final c in comunidades)
+                      chip(
+                        c.nombre,
+                        f.territorios.contains(c.id),
+                        () => f.territorios.contains(c.id)
+                            ? f.territorios.remove(c.id)
+                            : f.territorios.add(c.id),
+                      ),
+                  ],
+                ),
+                for (final c in comunidades.where(
+                  (c) =>
+                      !c.uniprovincial &&
+                      (f.territorios.contains(c.id) ||
+                          c.provincias.any(
+                            (p) => f.territorios.contains(p.id),
+                          )),
+                )) ...[
+                  Padding(
+                    padding: const EdgeInsets.only(top: 12, bottom: 6),
+                    child: Text(
+                      'Dentro de ${c.nombre}',
+                      style: TextStyle(
+                        color: t.suave,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                  ),
+                  Wrap(
+                    spacing: 6,
+                    runSpacing: 6,
+                    children: [
+                      for (final p in c.provincias)
+                        chip(
+                          p.nombre,
+                          f.territorios.contains(p.id),
+                          () => f.territorios.contains(p.id)
+                              ? f.territorios.remove(p.id)
+                              : f.territorios.add(p.id),
+                        ),
+                    ],
+                  ),
+                ],
                 const TituloSeccion('Época'),
                 Wrap(
                   spacing: 6,
