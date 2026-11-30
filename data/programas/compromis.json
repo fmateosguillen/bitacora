@@ -2678,7 +2678,18 @@
    "titulo": "",
    "texto": "Desenvoluparem una política assenyada de rebaixes i promocions, que limite aquests períodes a determinades èpoques de l'any recuperant l'esperit pel qual van ser creades de donar eixida al sobrant d'estoc de cada temporada.",
    "pagina": 18,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Compromís propone limitar las rebajas y promociones a ciertas épocas del año, para que vuelvan a servir para dar salida a lo que sobra de cada temporada.",
+   "claves": [
+    [
+     "Rebajas",
+     "Periodos en que las tiendas bajan precios para vender lo que les sobra."
+    ],
+    [
+     "Estoc",
+     "Mercancía que una tienda tiene almacenada."
+    ]
+   ]
   },
   {
    "id": "compromis-162",
@@ -2686,7 +2697,14 @@
    "titulo": "",
    "texto": "Promourem la creació d'Escoles Sectorials, com l'escola tècnica de vendes, des de les Administracions Públiques juntament amb les Associacions Empresarials, amb unes infraestructures adequades, dirigides a capacitar a futurs professionals i reforçar els coneixements i habilitats dels actuals.",
    "pagina": 18,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Administraciones y asociaciones de empresarios crearían escuelas de cada sector, como una escuela técnica de ventas, para formar a futuros profesionales y a los actuales.",
+   "claves": [
+    [
+     "Escuela sectorial",
+     "Centro de formación especializado en un sector concreto."
+    ]
+   ]
   },
   {
    "id": "compromis-163",
@@ -2694,7 +2712,22 @@
    "titulo": "",
    "texto": "Impulsarem línies d'ajudes a fons perdut i crèdits blans dirigits al comerç minorista per tal d’afavorir l’accés i la renovació d'elements tecnològics, impulsar el comerç en línia i executar obres d’accessibilitat als locals.",
    "pagina": 19,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría ayudas que no hay que devolver y préstamos baratos para que el pequeño comercio renueve su tecnología, venda por internet y haga obras de accesibilidad.",
+   "claves": [
+    [
+     "Ayuda a fondo perdido",
+     "Subvención que no hay que devolver."
+    ],
+    [
+     "Crédito blando",
+     "Préstamo con condiciones mejores que las del mercado."
+    ],
+    [
+     "Comercio minorista",
+     "Tiendas que venden directamente al público."
+    ]
+   ]
   },
   {
    "id": "compromis-164",
@@ -2702,7 +2735,18 @@
    "titulo": "",
    "texto": "Establirem la participació directa de persones treballadores en els consells d’administració de les grans empreses, incloses les públiques.",
    "pagina": 19,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los trabajadores tendrían representantes directos en los consejos de administración de las grandes empresas, también las públicas.",
+   "claves": [
+    [
+     "Consejo de administración",
+     "Órgano que dirige una empresa y toma sus grandes decisiones."
+    ],
+    [
+     "Cogestión",
+     "Participación de los trabajadores en la dirección de la empresa."
+    ]
+   ]
   },
   {
    "id": "compromis-165",
@@ -2710,7 +2754,22 @@
    "titulo": "",
    "texto": "Crearem una banca pública d’inversió i crèdit per a garantir l’accés al crèdit de les PIMES, les cooperatives, l’economia social i les famílies, i per orientar la inversió cap a la reindustrialització verda, l’habitatge assequible, la innovació i la cohesió territorial. Aquesta banca actuarà amb criteris de transparència, rendició de comptes i compliment dels objectius socials i ambientals, i es coordinarà amb l’ICO i les eines públiques existents per evitar duplicitats.",
    "pagina": 19,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se crearía una banca pública de inversión y crédito para que pymes, cooperativas, economía social y familias accedan a préstamos, y para invertir en industria verde, vivienda asequible, innovación y cohesión territorial, coordinada con el ICO y con transparencia.",
+   "claves": [
+    [
+     "Banca pública",
+     "Entidad financiera propiedad del Estado."
+    ],
+    [
+     "ICO",
+     "Instituto de Crédito Oficial, el banco público estatal que ya existe."
+    ],
+    [
+     "Economía social",
+     "Cooperativas y empresas que priorizan a las personas sobre el beneficio."
+    ]
+   ]
   },
   {
    "id": "compromis-166",
@@ -2718,7 +2777,18 @@
    "titulo": "",
    "texto": "Augmentarem la presència de l’estat en sectors estratègics a través de l’adquisició de participacions i accions en empreses o la creació d’empreses estatals per a la sobirania econòmica, la transició ecològica i la cohesió social amb una governança democràtica, controls de transparència i objectius de servei públic.",
    "pagina": 19,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El Estado entraría en sectores estratégicos comprando acciones de empresas o creando empresas públicas, con control democrático, transparencia y objetivos de servicio público.",
+   "claves": [
+    [
+     "Sector estratégico",
+     "Actividad clave para el país, como la energía o las telecomunicaciones."
+    ],
+    [
+     "Soberanía económica",
+     "Capacidad de un país de decidir sobre su economía sin depender de otros."
+    ]
+   ]
   },
   {
    "id": "compromis-167",
@@ -2726,7 +2796,22 @@
    "titulo": "",
    "texto": "Defensarem una política industrial que perseguisca la reindustrialització del país i la descarbonització de la indústria, com també la reducció de la dependència externa, tan energètica com en el proveïment de productes. Per això crearem fulls de ruta específics amb finançament dedicat per a protegir sectors com la ceràmica, el calcer, les joguines o l’automoció potenciant la seua transició cap a energies verdes, la digitalització i la millora de condicions de treball.",
    "pagina": 19,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría una política industrial para reindustrializar el país, reducir emisiones y depender menos del exterior en energía y suministros, con planes y dinero propios para sectores como la cerámica, el calzado, el juguete o el automóvil.",
+   "claves": [
+    [
+     "Reindustrialización",
+     "Recuperar fábricas e industria en el país."
+    ],
+    [
+     "Descarbonización",
+     "Reducir el uso de combustibles que emiten CO₂."
+    ],
+    [
+     "Hoja de ruta",
+     "Plan con pasos y plazos concretos."
+    ]
+   ]
   },
   {
    "id": "compromis-168",
@@ -2734,7 +2819,14 @@
    "titulo": "",
    "texto": "Crearem les condicions per convertir-nos en un pol punter en la producció de tecnologies netes incloent bateries o dispositius de generació d’energies renovables.",
    "pagina": 19,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se buscaría que España sea líder en fabricar tecnologías limpias como baterías o equipos de energías renovables.",
+   "claves": [
+    [
+     "Tecnologías limpias",
+     "Equipos que permiten producir o usar energía sin contaminar."
+    ]
+   ]
   },
   {
    "id": "compromis-169",
@@ -2742,7 +2834,18 @@
    "titulo": "",
    "texto": "Instarem la redacció d'una nova Llei d'Indústria i Autonomia Estratègica que substituïsca la Llei 21/1992 que no contempla els desafiaments moderns com la descarbonització, la digitalització o l'autonomia estratègica.",
    "pagina": 19,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se pediría una nueva Ley de Industria y Autonomía Estratégica que sustituya a la de 1992, que según el programa no contempla retos como la descarbonización o la digitalización.",
+   "claves": [
+    [
+     "Ley 21/1992",
+     "Ley de Industria vigente, aprobada en 1992."
+    ],
+    [
+     "Autonomía estratégica",
+     "No depender de otros países para lo esencial."
+    ]
+   ]
   },
   {
    "id": "compromis-170",
@@ -2750,7 +2853,18 @@
    "titulo": "",
    "texto": "Modificarem el Pla General de Comptabilitat perquè no sols arreplegue la informació economicofinancera, sinó perquè obligatòriament els comptes anuals arrepleguen informes de sostenibilitat que incloguen informació social i mediambiental.",
    "pagina": 19,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las cuentas anuales de las empresas tendrían que incluir obligatoriamente informes de sostenibilidad con datos sociales y medioambientales.",
+   "claves": [
+    [
+     "Plan General de Contabilidad",
+     "Norma que dice cómo deben llevar las empresas sus cuentas."
+    ],
+    [
+     "Informe de sostenibilidad",
+     "Documento sobre el impacto social y ambiental de una empresa."
+    ]
+   ]
   },
   {
    "id": "compromis-171",
@@ -2758,7 +2872,14 @@
    "titulo": "",
    "texto": "Treballarem per a simplificar i agilitzar els processos de tramitació en les relacions de les pimes amb l’administració, sobretot a través d’eines telemàtiques i digitals.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se simplificarían los trámites de las pymes con la administración, sobre todo por internet.",
+   "claves": [
+    [
+     "Tramitación telemática",
+     "Hacer gestiones con la administración por internet."
+    ]
+   ]
   },
   {
    "id": "compromis-172",
@@ -2766,7 +2887,14 @@
    "titulo": "",
    "texto": "Impulsarem la creació de finestretes úniques per a la realització de gestions i tramitacions empresarials de tipus administratiu.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría ventanillas únicas para hacer en un solo sitio los trámites administrativos de las empresas.",
+   "claves": [
+    [
+     "Ventanilla única",
+     "Punto donde se pueden hacer todos los trámites sin ir de oficina en oficina."
+    ]
+   ]
   },
   {
    "id": "compromis-173",
@@ -2774,7 +2902,18 @@
    "titulo": "",
    "texto": "Ens oposarem a nous processos de concentració bancària, el resultat final de la qual és la pèrdua de llocs de treball, el desproveïment de serveis bancaris en xicotetes poblacions i la minva de la competència en el mercat bancari, i que va en detriment d'empreses i particulars i que provoca la reducció del crèdit.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se opondrían a nuevas fusiones de bancos, que según el programa destruyen empleo, dejan sin oficinas a los pueblos, reducen la competencia y el crédito.",
+   "claves": [
+    [
+     "Concentración bancaria",
+     "Fusión de bancos en entidades más grandes y menos numerosas."
+    ],
+    [
+     "Exclusión financiera",
+     "Quedarse sin acceso a servicios bancarios, por ejemplo sin oficina cerca."
+    ]
+   ]
   },
   {
    "id": "compromis-174",
@@ -2782,7 +2921,18 @@
    "titulo": "",
    "texto": "Potenciarem i protegirem les cooperatives: completarem la reforma de la llei de cooperatives, actualitzarem el seu règim fiscal, ampliarem el diàleg social, reduirem burocràcia, donarem major participació en els processos d’industrialització i prioritzarem empreses que creen arrelament territorial.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se protegerían las cooperativas: completar la reforma de su ley, actualizar sus impuestos, menos burocracia, más diálogo y más papel en la industrialización, priorizando empresas arraigadas en el territorio.",
+   "claves": [
+    [
+     "Cooperativa",
+     "Empresa que pertenece a sus socios, que suelen ser sus trabajadores."
+    ],
+    [
+     "Arraigo territorial",
+     "Vínculo de una empresa con la zona donde está."
+    ]
+   ]
   },
   {
    "id": "compromis-175",
@@ -2790,7 +2940,14 @@
    "titulo": "",
    "texto": "Facilitarem la creació de nous models d’empreses basades en l’economia social i solidària, tot reconeixent societats públic-comunitàries per a desenvolupar activitats empresarials d’interés comú.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se facilitarían nuevos modelos de empresa de economía social y solidaria, reconociendo sociedades público-comunitarias para actividades de interés común.",
+   "claves": [
+    [
+     "Sociedad público-comunitaria",
+     "Empresa gestionada entre administración y vecinos o colectivos."
+    ]
+   ]
   },
   {
    "id": "compromis-176",
@@ -2798,7 +2955,18 @@
    "titulo": "",
    "texto": "Defensarem per als els Projectes de Generació de Coneixement un finançament suficient, estable i sostingut en el temps, que supere per fi el 3% d'inversió del PIB.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La investigación tendría una financiación suficiente y estable que supere por fin el 3 % del PIB.",
+   "claves": [
+    [
+     "PIB",
+     "Valor de todo lo que produce un país en un año."
+    ],
+    [
+     "I+D",
+     "Investigación y desarrollo."
+    ]
+   ]
   },
   {
    "id": "compromis-177",
@@ -2806,7 +2974,18 @@
    "titulo": "",
    "texto": "Impulsarem la instauració de la clàusula de no retrocés, que garantisca que, davant qualsevol escenari de crisi econòmica o reducció de la despesa pública general, les partides destinades a la ciència no patisquen retallades en termes reals.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se fijaría una cláusula para que, aunque haya crisis o recortes, el dinero para ciencia no baje teniendo en cuenta la inflación.",
+   "claves": [
+    [
+     "Cláusula de no retroceso",
+     "Compromiso legal de no reducir una partida."
+    ],
+    [
+     "Términos reales",
+     "Cantidades corregidas por la subida de precios."
+    ]
+   ]
   },
   {
    "id": "compromis-178",
@@ -2814,7 +2993,18 @@
    "titulo": "",
    "texto": "Proposarem la creació d'una carrera pública predictible per a personal científic i investigador, tot eliminant l'actual sistema de contractes precaris concatenats i crearem una ruta professional estable, clara i homologable als països més avançats, que reduïsca l'edat mitjana d'entrada a les places fixes.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría una carrera científica pública previsible que acabe con el encadenamiento de contratos precarios, con un camino estable comparable al de los países más avanzados y plazas fijas a edades más tempranas.",
+   "claves": [
+    [
+     "Contratos concatenados",
+     "Contratos temporales que se enlazan uno tras otro."
+    ],
+    [
+     "Plaza fija",
+     "Puesto de trabajo estable e indefinido."
+    ]
+   ]
   },
   {
    "id": "compromis-179",
@@ -2822,7 +3012,14 @@
    "titulo": "",
    "texto": "Fomentarem un canvi normatiu que disminuisca la càrrega administrativa i burocràtica associada als projectes i centres d'investigació, sempre respectant els principis de transparència i rendició de comptes en l'ús dels recursos.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se cambiarían las normas para reducir el papeleo de los proyectos y centros de investigación, manteniendo la transparencia en el uso del dinero.",
+   "claves": [
+    [
+     "Carga administrativa",
+     "Tiempo y trámites que exige la burocracia."
+    ]
+   ]
   },
   {
    "id": "compromis-180",
@@ -2830,7 +3027,18 @@
    "titulo": "Impulsarem una millora en les condicions laborals del Sistema Espanyol de Ciència, Tecnologia i Innovació",
    "texto": "És necessari revisar les condicions de la carrera científica, amb especial atenció als salaris i determinants laborals dels investigadors i les investigadores, amb el propòsit de retindre talent i recuperar el que hem exportat a altres països en el passat recent.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se revisarían las condiciones de la carrera científica, sobre todo los sueldos, para retener talento y recuperar a los investigadores que se marcharon al extranjero.",
+   "claves": [
+    [
+     "Fuga de cerebros",
+     "Marcha al extranjero de profesionales muy formados."
+    ],
+    [
+     "Sistema Español de Ciencia, Tecnología e Innovación",
+     "Conjunto de organismos públicos y privados que investigan en España."
+    ]
+   ]
   },
   {
    "id": "compromis-181",
@@ -2838,7 +3046,18 @@
    "titulo": "",
    "texto": "Planificarem de manera estratègica l’expansió dels centres de dades amb condicionants socials, energètics i hídrics de forma de utilitzen aigües regenerades, energies renovables i que tributen pels beneficis generats de manera efectiva.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La expansión de los centros de datos se planificaría con condiciones: usar agua regenerada y energías renovables, y pagar de verdad impuestos por sus beneficios.",
+   "claves": [
+    [
+     "Centro de datos",
+     "Nave llena de ordenadores que guardan y procesan datos de internet; gasta mucha luz y agua."
+    ],
+    [
+     "Agua regenerada",
+     "Agua residual depurada para volver a usarla."
+    ]
+   ]
   },
   {
    "id": "compromis-182",
@@ -2846,7 +3065,18 @@
    "titulo": "",
    "texto": "Aprovarem un Estatut de les Persones Llauradores i Ramaderes Professionals que actualitze el marc estatal d’explotacions prioritàries i coordine fiscalitat, protecció social, transmissió, finançament i simplificació.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se aprobaría un Estatuto de los Agricultores y Ganaderos Profesionales que actualice las normas sobre explotaciones prioritarias y coordine impuestos, protección social, relevo, financiación y simplificación de trámites.",
+   "claves": [
+    [
+     "Explotación prioritaria",
+     "Explotación agraria familiar que la ley trata con ventajas."
+    ],
+    [
+     "Relevo generacional",
+     "Que los jóvenes tomen el testigo en el campo."
+    ]
+   ]
   },
   {
    "id": "compromis-183",
@@ -2854,7 +3084,14 @@
    "titulo": "",
    "texto": "Treballarem per la constitució d'una mesa estable amb els ministeris d’Agricultura, Hisenda, Treball i Seguretat Social i les organitzacions agràries representatives.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría una mesa estable entre los ministerios de Agricultura, Hacienda, Trabajo y Seguridad Social y las organizaciones agrarias.",
+   "claves": [
+    [
+     "Organizaciones agrarias",
+     "Asociaciones que representan a agricultores y ganaderos, como Asaja, COAG o UPA."
+    ]
+   ]
   },
   {
    "id": "compromis-184",
@@ -2862,7 +3099,14 @@
    "titulo": "",
    "texto": "Encetarem iniciatives per implantar un sistema estatal estable de representativitat de les organitzacions professionals agràries basat en eleccions professionals, coordinat amb els sistemes autonòmics.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se medirían cuánto representa cada organización agraria con elecciones en el campo, de forma estable y coordinada con las comunidades.",
+   "claves": [
+    [
+     "Representatividad",
+     "Peso que tiene una organización según cuántos la apoyan."
+    ]
+   ]
   },
   {
    "id": "compromis-185",
@@ -2870,7 +3114,14 @@
    "titulo": "",
    "texto": "Crearem un sistema d’etiquetatge on s’indique clarament quina part del preu va destinat al productors.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las etiquetas indicarían claramente qué parte del precio se lleva quien produce.",
+   "claves": [
+    [
+     "Etiquetado",
+     "Información obligatoria que aparece en el envase."
+    ]
+   ]
   },
   {
    "id": "compromis-186",
@@ -2878,7 +3129,14 @@
    "titulo": "",
    "texto": "Perseguirem aquells que etiqueten de forma confusa l’origen dels productes agroalimentaris.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se perseguiría a quien etiquete de forma confusa el origen de los alimentos.",
+   "claves": [
+    [
+     "Origen del producto",
+     "País o zona donde se ha producido un alimento."
+    ]
+   ]
   },
   {
    "id": "compromis-187",
@@ -2886,7 +3144,14 @@
    "titulo": "",
    "texto": "Exigirem accelerar les infraestructures estatals que connecten les comarques amb els mercats, inclòs el Corredor Mediterrani.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se pediría acelerar las obras estatales que conectan las comarcas con los mercados, incluido el Corredor Mediterráneo.",
+   "claves": [
+    [
+     "Comarca",
+     "Conjunto de municipios vecinos con rasgos comunes."
+    ]
+   ]
   },
   {
    "id": "compromis-188",
@@ -2894,7 +3159,14 @@
    "titulo": "",
    "texto": "Impulsarem estratègies estatals de conservació productiva i valorització de cultius i produccions tradicionals minoritàries.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría estrategias estatales para conservar y dar valor a cultivos y producciones tradicionales minoritarias.",
+   "claves": [
+    [
+     "Variedad tradicional",
+     "Planta o raza local cultivada desde hace generaciones."
+    ]
+   ]
   },
   {
    "id": "compromis-189",
@@ -2902,7 +3174,14 @@
    "titulo": "",
    "texto": "Incentivarem fiscalment arrendaments estables de més de cinc anys.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría ventajas fiscales para los arrendamientos de tierras estables de más de cinco años.",
+   "claves": [
+    [
+     "Arrendamiento rústico",
+     "Alquiler de tierras de cultivo."
+    ]
+   ]
   },
   {
    "id": "compromis-190",
@@ -2910,7 +3189,18 @@
    "titulo": "",
    "texto": "Millorarem la cobertura de contingències i del cessament d’activitat del treball autònom agrari facilitant primes assumibles, cobertures adequades i ajudes per a catàstrofes i danys no coberts amb resposta fiscal, social i productiva preparada.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los autónomos del campo tendrían mejor protección ante imprevistos y cese de actividad, con cuotas asumibles, buenas coberturas y ayudas para catástrofes y daños no cubiertos.",
+   "claves": [
+    [
+     "Cese de actividad",
+     "Prestación tipo paro para autónomos."
+    ],
+    [
+     "Contingencia",
+     "Imprevisto como enfermedad, accidente o catástrofe."
+    ]
+   ]
   },
   {
    "id": "compromis-191",
@@ -2918,7 +3208,18 @@
    "titulo": "",
    "texto": "Treballarem per a integrar el pasturatge, els mosaics agraris i la gestió de biomassa en les polítiques estatals de prevenció.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El pastoreo, los mosaicos agrícolas y la gestión de la biomasa formarían parte de las políticas estatales de prevención de incendios.",
+   "claves": [
+    [
+     "Mosaico agrario",
+     "Paisaje que alterna cultivos, pastos y bosque y frena el fuego."
+    ],
+    [
+     "Biomasa",
+     "Restos vegetales que pueden arder o usarse como combustible."
+    ]
+   ]
   },
   {
    "id": "compromis-192",
@@ -2926,7 +3227,14 @@
    "titulo": "",
    "texto": "Facilitarem l’accés de les dones a terra, inversió, formació i representació.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se facilitaría que las mujeres accedan a la tierra, a la inversión, a la formación y a puestos de representación en el campo.",
+   "claves": [
+    [
+     "Titularidad compartida",
+     "Figura que reconoce a la mujer como cotitular de la explotación familiar."
+    ]
+   ]
   },
   {
    "id": "compromis-193",
@@ -2934,7 +3242,22 @@
    "titulo": "",
    "texto": "Revindicarem una PAC adaptada a l’agricultura mediterrània amb pressupost suficient, superació de referències històriques i règims simplificats fins a 5.000€ amb ajudes i ecorègims viables, i prioritzarem per al cobrament de les PAC les persones professionals que assumeixen el risc empresarial, sense excloure qui",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se reclamaría una PAC adaptada a la agricultura mediterránea, con presupuesto suficiente, sin depender de lo cobrado en el pasado, con un régimen simplificado hasta 5.000 euros y ecorregímenes viables, y priorizando a los profesionales que asumen el riesgo de la explotación. El texto del programa aparece cortado al final.",
+   "claves": [
+    [
+     "PAC",
+     "Política Agraria Común: ayudas de la Unión Europea al campo."
+    ],
+    [
+     "Ecorrégimen",
+     "Pago de la PAC por prácticas buenas para el medio ambiente."
+    ],
+    [
+     "Derechos históricos",
+     "Sistema que reparte ayudas según lo que se cobraba años atrás."
+    ]
+   ]
   },
   {
    "id": "compromis-194",
@@ -2942,7 +3265,18 @@
    "titulo": "Reforçarem la Llei de la cadena alimentària perquè els preus cobrisquen els costos efectius de producció",
    "texto": "Impulsarem millores en la capacitat negociadora d'agricultors, ramaders i pescadors i exigirem protecció laboral per als qui treballen en aquestes activitats, incloses les temporeres.",
    "pagina": 22,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se reforzaría la Ley de la Cadena Alimentaria para que los precios cubran los costes reales de producción, con más poder de negociación para agricultores, ganaderos y pescadores y protección laboral, también para los temporeros.",
+   "claves": [
+    [
+     "Ley de la Cadena Alimentaria",
+     "Ley que prohíbe pagar al productor por debajo de lo que le cuesta producir."
+    ],
+    [
+     "Temporero",
+     "Trabajador contratado solo para la campaña de recogida."
+    ]
+   ]
   },
   {
    "id": "compromis-195",
@@ -2950,7 +3284,18 @@
    "titulo": "Establirem canals àgils de denúncia que protegisquen la identitat dels productors davant de represàlies comercials",
    "texto": "Promourem canvis legislatius per tal d’habilitar les organitzacions professionals agràries per a representar les persones afectades i facilitar reclamacions col·lectives front pràctiques abusives repetitives.",
    "pagina": 22,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría vías rápidas de denuncia que protejan la identidad de los productores frente a represalias, y las organizaciones agrarias podrían reclamar en nombre de los afectados ante abusos repetidos.",
+   "claves": [
+    [
+     "Reclamación colectiva",
+     "Demanda presentada en nombre de muchos afectados a la vez."
+    ],
+    [
+     "Represalia",
+     "Castigo por haber denunciado."
+    ]
+   ]
   },
   {
    "id": "compromis-196",
@@ -2958,7 +3303,18 @@
    "titulo": "",
    "texto": "Iniciarem canvis legislatius per tal de perseguir la concertació de preus de compra i evitar les situacions de poder de mercat.",
    "pagina": 22,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se cambiarían las leyes para perseguir los acuerdos entre compradores para fijar precios y evitar abusos de poder de mercado.",
+   "claves": [
+    [
+     "Concertación de precios",
+     "Pacto ilegal entre empresas para fijar precios."
+    ],
+    [
+     "Poder de mercado",
+     "Capacidad de una empresa de imponer precios por su tamaño."
+    ]
+   ]
   },
   {
    "id": "compromis-197",
@@ -2966,7 +3322,18 @@
    "titulo": "",
    "texto": "Reforçarem els controls, incloent en origen, per a assegurar que les importacions de productes extracomunitaris complixen amb les condicions essencials de producció sanitàries, ambientals, laborals i de benestar animal imposades als productors europeus.",
    "pagina": 22,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se reforzarían los controles, también en origen, para que lo importado de fuera de la UE cumpla las mismas normas sanitarias, ambientales, laborales y de bienestar animal que se exigen a los productores europeos.",
+   "claves": [
+    [
+     "Producto extracomunitario",
+     "El que viene de fuera de la Unión Europea."
+    ],
+    [
+     "Cláusula espejo",
+     "Exigir a lo importado las mismas normas que a lo producido aquí."
+    ]
+   ]
   },
   {
    "id": "compromis-198",
@@ -2974,7 +3341,14 @@
    "titulo": "",
    "texto": "Defensarem un IVA reduït als béns i serveis necessaris per a la producció agrària, inclosa la maquinària.",
    "pagina": 22,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se defendería un IVA reducido para los bienes y servicios necesarios para la producción agraria, incluida la maquinaria.",
+   "claves": [
+    [
+     "IVA reducido",
+     "Tipo de IVA más bajo que el general del 21 %."
+    ]
+   ]
   },
   {
    "id": "compromis-199",
@@ -2982,7 +3356,18 @@
    "titulo": "",
    "texto": "Ampliarem el control públic sobre la concentració empresarial i els marges de les grans cadenes de distribució alimentària, tot exigint transparència en els preus i els marges de cada fase de la cadena i actuant contra les pràctiques abusives que perjudiquen les persones productores i consumidores.",
    "pagina": 22,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría más control público sobre la concentración y los márgenes de las grandes cadenas de alimentación, con transparencia en precios y márgenes de cada fase y actuación contra los abusos a productores y consumidores.",
+   "claves": [
+    [
+     "Margen",
+     "Diferencia entre lo que se paga por un producto y por lo que se vende."
+    ],
+    [
+     "Cadena alimentaria",
+     "Recorrido de un alimento del campo a la tienda."
+    ]
+   ]
   },
   {
    "id": "compromis-200",
@@ -2990,7 +3375,18 @@
    "titulo": "",
    "texto": "Exigirem incorporar les necessitats reals de les explotacions a la planificació hidrològica i donar al reg agrari una consideració prioritària després de l’abastiment humà, compatible amb les obligacions ambientals.",
    "pagina": 22,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La planificación del agua incluiría las necesidades reales de las explotaciones y el riego tendría prioridad justo después del consumo humano, respetando las obligaciones ambientales.",
+   "claves": [
+    [
+     "Planificación hidrológica",
+     "Planes que reparten el agua de cada cuenca entre usos."
+    ],
+    [
+     "Abastecimiento",
+     "Agua para el consumo de la población."
+    ]
+   ]
   },
   {
    "id": "compromis-201",
