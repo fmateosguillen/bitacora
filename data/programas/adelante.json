@@ -5630,7 +5630,18 @@
    "titulo": "Tope al olivar superintensivo",
    "texto": "Paralizar su expansión hasta evaluar su consumo de agua e insumos, limitarlo a las zonas de menor valor ecológico y ninguna ayuda pública a las plantaciones de fondos de inversión. Porque el olivar superintensivo consume mucha agua y hunde los precios del olivar tradicional.",
    "pagina": 68,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Adelante Andalucía propone paralizar la expansión del olivar superintensivo hasta evaluar su consumo de agua e insumos, limitarlo a zonas de menor valor ecológico y negar ayudas públicas a las plantaciones de fondos de inversión.",
+   "claves": [
+    [
+     "Olivar superintensivo",
+     "Plantación de olivos muy juntos en seto, con riego y recolección mecanizada. Produce más pero consume más agua."
+    ],
+    [
+     "Insumos",
+     "Materiales que se gastan en la producción, como agua, abonos o fitosanitarios."
+    ]
+   ]
   },
   {
    "id": "adelante-322",
@@ -5638,7 +5649,14 @@
    "titulo": "El aceite dice cómo se hizo",
    "texto": "Etiquetado obligatorio del origen y del modelo de cultivo: tradicional, ecológico o superintensivo. Porque quien compra aceite tiene derecho a saber cómo se ha producido.",
    "pagina": 68,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El aceite tendría que indicar en la etiqueta su origen y el modelo de cultivo: tradicional, ecológico o superintensivo.",
+   "claves": [
+    [
+     "Etiquetado obligatorio",
+     "Información que la ley exige poner en el envase de un producto."
+    ]
+   ]
   },
   {
    "id": "adelante-323",
@@ -5646,7 +5664,18 @@
    "titulo": "Agencia pública de agroecología",
    "texto": "Asesoramiento técnico, formación e investigación para gestionar plagas sin los fitosanitarios retirados, en red con las universidades andaluzas. Porque se retiran productos fitosanitarios sin ofrecer alternativas a quien cultiva.",
    "pagina": 68,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Una agencia pública de agroecología daría asesoramiento, formación e investigación para controlar plagas sin los fitosanitarios retirados, en red con las universidades andaluzas.",
+   "claves": [
+    [
+     "Agroecología",
+     "Forma de cultivar que imita los procesos naturales y reduce los productos químicos."
+    ],
+    [
+     "Fitosanitario",
+     "Producto para proteger los cultivos de plagas, enfermedades o malas hierbas."
+    ]
+   ]
   },
   {
    "id": "adelante-324",
@@ -5654,7 +5683,18 @@
    "titulo": "Venta directa sin trabas",
    "texto": "Norma básica que simplifique la venta directa y la transformación de las pequeñas explotaciones, con obradores y microalmazaras públicos compartidos. Porque vender directamente lo que se produce no debería ser tan difícil.",
    "pagina": 68,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Una norma básica simplificaría la venta directa y la transformación en las pequeñas explotaciones, con obradores y microalmazaras públicos compartidos.",
+   "claves": [
+    [
+     "Venta directa",
+     "Que el productor venda sin intermediarios al consumidor."
+    ],
+    [
+     "Almazara",
+     "Molino donde se extrae el aceite de oliva."
+    ]
+   ]
   },
   {
    "id": "adelante-325",
@@ -5662,7 +5702,14 @@
    "titulo": "Compra pública de producto local",
    "texto": "Comedores, hospitales y residencias públicos con alimentos locales y ecológicos pagados a precio digno, y una opción vegetal diaria en todos ellos. Porque los comedores públicos pueden comprar a la producción de aquí.",
    "pagina": 68,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los comedores, hospitales y residencias públicos comprarían alimentos locales y ecológicos a precio digno y ofrecerían cada día una opción vegetal.",
+   "claves": [
+    [
+     "Compra pública alimentaria",
+     "Alimentos que adquieren las administraciones para sus comedores y centros."
+    ]
+   ]
   },
   {
    "id": "adelante-326",
@@ -5670,7 +5717,18 @@
    "titulo": "Transición ecológica acompañada",
    "texto": "Ayudas durante la conversión, menos burocracia y reconocimiento de los sistemas participativos de garantía. Porque pasar a ecológico cuesta, y los primeros años hay que acompañarlo.",
    "pagina": 68,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se acompañaría el paso a la agricultura ecológica con ayudas durante la conversión, menos burocracia y reconocimiento de los sistemas participativos de garantía.",
+   "claves": [
+    [
+     "Periodo de conversión",
+     "Años en que una finca cultiva en ecológico pero aún no puede venderlo con ese sello."
+    ],
+    [
+     "Sistema participativo de garantía",
+     "Certificación ecológica hecha por productores y consumidores, más barata que la oficial."
+    ]
+   ]
   },
   {
    "id": "adelante-327",
@@ -5678,7 +5736,14 @@
    "titulo": "Relevo en el campo",
    "texto": "Ayudas a la incorporación de jóvenes sin tierra, con prioridad a la agroecología y a la integración de agricultura y ganadería. Porque el campo envejece y faltan jóvenes que tomen el relevo.",
    "pagina": 68,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría ayudas para que jóvenes sin tierra se incorporen al campo, con prioridad para la agroecología y la integración de agricultura y ganadería.",
+   "claves": [
+    [
+     "Relevo generacional",
+     "Que los jóvenes tomen el lugar de quienes se jubilan en una actividad."
+    ]
+   ]
   },
   {
    "id": "adelante-328",
@@ -5686,7 +5751,14 @@
    "titulo": "Agencia pública de temporeras y temporeros",
    "texto": "Intermediación pública entre empresas y personal temporero, con alojamiento, información y asesoramiento sindical. Porque las temporeras y los temporeros llegan sin información y sin protección.",
    "pagina": 69,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Una agencia pública haría de intermediaria entre empresas y temporeros, con alojamiento, información y asesoramiento sindical.",
+   "claves": [
+    [
+     "Intermediación laboral",
+     "Poner en contacto a quien busca trabajadores con quien busca empleo."
+    ]
+   ]
   },
   {
    "id": "adelante-329",
@@ -5694,7 +5766,18 @@
    "titulo": "Vías pecuarias y pastos para quien los trabaja",
    "texto": "Recuperar las vías pecuarias ocupadas y los pastos comunales para la ganadería extensiva y la juventud ganadera, en colaboración con la Junta. Porque las vías pecuarias son de todos y muchas están ocupadas.",
    "pagina": 69,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se recuperarían, junto con la Junta, las vías pecuarias ocupadas y los pastos comunales para la ganadería extensiva y los jóvenes ganaderos.",
+   "claves": [
+    [
+     "Vía pecuaria",
+     "Camino público tradicional para el paso del ganado, como las cañadas reales."
+    ],
+    [
+     "Ganadería extensiva",
+     "La que cría animales en el campo, aprovechando los pastos."
+    ]
+   ]
   },
   {
    "id": "adelante-330",
@@ -5702,7 +5785,14 @@
    "titulo": "Que pague quien más contamina en el campo",
    "texto": "Fiscalidad según la huella ecológica de cada producción, que premie la ecológica en lugar de penalizarla. Porque quien menos contamina hoy paga lo mismo o más que quien más contamina.",
    "pagina": 69,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La fiscalidad del campo dependería de la huella ecológica de cada producción, premiando la ecológica en lugar de penalizarla.",
+   "claves": [
+    [
+     "Huella ecológica",
+     "Impacto que tiene una actividad sobre el medio ambiente."
+    ]
+   ]
   },
   {
    "id": "adelante-331",
@@ -5710,7 +5800,18 @@
    "titulo": "Precio garantizado para las labores del campo",
    "texto": "Un mecanismo que asegure ingresos estables a quien trabaja la tierra frente a la volatilidad del mercado y del clima. Porque nadie puede vivir del campo si no sabe cuánto va a cobrar.",
    "pagina": 69,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Un mecanismo aseguraría ingresos estables a quien trabaja la tierra frente a la volatilidad del mercado y del clima.",
+   "claves": [
+    [
+     "Volatilidad",
+     "Cambios bruscos e imprevisibles, por ejemplo de precios."
+    ],
+    [
+     "Precio mínimo garantizado",
+     "Precio por debajo del cual no se paga a un productor."
+    ]
+   ]
   },
   {
    "id": "adelante-332",
@@ -5718,7 +5819,18 @@
    "titulo": "Ningún contrato a quien abusa de las personas consumidoras",
    "texto": "Fuera de la contratación pública las empresas sancionadas en firme por infracciones graves de consumo o que incumplan laudos arbitrales. Porque quien estafa a las personas consumidoras no puede recibir contratos públicos.",
    "pagina": 69,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las empresas sancionadas en firme por infracciones graves de consumo o que incumplan laudos arbitrales quedarían fuera de la contratación pública.",
+   "claves": [
+    [
+     "Laudo arbitral",
+     "Decisión de un árbitro que resuelve un conflicto, por ejemplo entre consumidor y empresa, sin ir a juicio."
+    ],
+    [
+     "Sanción firme",
+     "Sanción que ya no se puede recurrir."
+    ]
+   ]
   },
   {
    "id": "adelante-333",
@@ -5726,7 +5838,14 @@
    "titulo": "Las mismas reglas para lo que viene de fuera",
    "texto": "Cláusulas espejo en los acuerdos comerciales para que las importaciones cumplan las mismas exigencias laborales, sanitarias y ambientales que nuestro campo. Porque no es justo exigir a nuestro campo lo que no se exige a lo que viene de fuera.",
    "pagina": 69,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los acuerdos comerciales incluirían cláusulas espejo para que las importaciones cumplan las mismas exigencias laborales, sanitarias y ambientales que el campo español.",
+   "claves": [
+    [
+     "Cláusula espejo",
+     "Condición que exige a los productos importados las mismas normas que a los producidos en la UE."
+    ]
+   ]
   },
   {
    "id": "adelante-334",
@@ -5734,7 +5853,18 @@
    "titulo": "Precios a la vista",
    "texto": "Más personal inspector en la Agencia de Información y Control Alimentarios y publicación periódica de los precios en origen y en destino. Porque la diferencia entre el precio en origen y el del supermercado es enorme.",
    "pagina": 69,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La Agencia de Información y Control Alimentarios tendría más inspectores y se publicarían periódicamente los precios en origen y en destino.",
+   "claves": [
+    [
+     "AICA",
+     "Agencia de Información y Control Alimentarios: vigila que se cumpla la ley de la cadena alimentaria."
+    ],
+    [
+     "Precio en destino",
+     "Lo que paga el consumidor en la tienda."
+    ]
+   ]
   },
   {
    "id": "adelante-335",
@@ -5742,7 +5872,14 @@
    "titulo": "Puertos pesqueros modernos",
    "texto": "Plan con fondos europeos y la Junta para lonjas, hielo, frío y comercialización en origen, de Sanlúcar a Garrucha. Porque los puertos pesqueros necesitan medios para vender mejor lo que se pesca.",
    "pagina": 69,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Un plan con fondos europeos y de la Junta modernizaría los puertos pesqueros, de Sanlúcar a Garrucha, con lonjas, hielo, frío y venta en origen.",
+   "claves": [
+    [
+     "Lonja",
+     "Lugar del puerto donde se subasta el pescado al llegar."
+    ]
+   ]
   },
   {
    "id": "adelante-336",
@@ -5750,7 +5887,18 @@
    "titulo": "Almadrabas, marisqueo y mujeres de la pesca",
    "texto": "Apoyo a las artes tradicionales, relevo generacional y reconocimiento profesional y social de las mujeres del sector. Porque la pesca tradicional es parte de nuestra cultura y está en riesgo.",
    "pagina": 69,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se apoyarían las almadrabas, el marisqueo y otras artes tradicionales, el relevo generacional y el reconocimiento de las mujeres de la pesca.",
+   "claves": [
+    [
+     "Almadraba",
+     "Arte de pesca tradicional del atún con redes fijas, típica de la costa de Cádiz."
+    ],
+    [
+     "Marisqueo",
+     "Recogida de mariscos en la costa."
+    ]
+   ]
   },
   {
    "id": "adelante-337",
@@ -5758,7 +5906,14 @@
    "titulo": "No a la ordinalidad",
    "texto": "El nuevo sistema no garantizará a las comunidades más ricas que sigan recibiendo más. Porque la ordinalidad asegura más a quien más tiene y perpetúa la desigualdad entre territorios.",
    "pagina": 72,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El nuevo sistema de financiación autonómica no garantizaría a las comunidades más ricas que sigan recibiendo más. Según el partido, la ordinalidad perpetúa la desigualdad entre territorios.",
+   "claves": [
+    [
+     "Ordinalidad",
+     "Principio de que una comunidad que aporta más que otra no acabe recibiendo menos tras el reparto. Lo defienden, por ejemplo, Cataluña o Madrid."
+    ]
+   ]
   },
   {
    "id": "adelante-338",
@@ -5766,7 +5921,14 @@
    "titulo": "Población ajustada con criterios sociales",
    "texto": "Contar la población de 0 a 18 años, el alumnado universitario, el riesgo de pobreza, el paro y la temporalidad. Porque prestar servicios cuesta más donde hay más población joven, más pobreza y más paro.",
    "pagina": 72,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La población que se usa en el reparto de la financiación se ajustaría contando a los menores de 18 años, el alumnado universitario, el riesgo de pobreza, el paro y la temporalidad.",
+   "claves": [
+    [
+     "Población ajustada",
+     "Población corregida con criterios como la edad o la dispersión, que se usa para repartir la financiación autonómica."
+    ]
+   ]
   },
   {
    "id": "adelante-339",
@@ -5774,7 +5936,18 @@
    "titulo": "Más recursos para los servicios públicos",
    "texto": "Al menos el 55 % del IRPF y el 70 % del IVA y de los impuestos especiales para las comunidades, todo en el fondo de garantía. Porque las comunidades pagan la sanidad y la educación con unos ingresos insuficientes.",
    "pagina": 72,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las comunidades recibirían al menos el 55 % del IRPF y el 70 % del IVA y de los impuestos especiales, todo en el fondo de garantía.",
+   "claves": [
+    [
+     "Impuestos cedidos",
+     "Parte de los impuestos estatales que se entrega a las comunidades. Hoy es el 50 % del IRPF y del IVA y el 58 % de los especiales."
+    ],
+    [
+     "Fondo de garantía",
+     "Parte de la financiación autonómica que asegura los mismos recursos por habitante para los servicios básicos."
+    ]
+   ]
   },
   {
    "id": "adelante-340",
@@ -5782,7 +5955,14 @@
    "titulo": "Fondo transitorio de nivelación",
    "texto": "Recursos inmediatos mientras se aprueba el nuevo sistema, con calendario plurianual. Porque Andalucía no puede esperar años a que se apruebe un nuevo sistema.",
    "pagina": 72,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Mientras se aprueba el nuevo sistema, un fondo transitorio de nivelación daría recursos inmediatos con un calendario de varios años.",
+   "claves": [
+    [
+     "Fondo de nivelación",
+     "Dinero extra para igualar los recursos de las comunidades peor financiadas."
+    ]
+   ]
   },
   {
    "id": "adelante-341",
@@ -5790,7 +5970,22 @@
    "titulo": "La deuda de la infrafinanciación no la paga Andalucía",
    "texto": "Condonación de la parte de la deuda causada por la falta de financiación, quita del FLA e intereses hacia el 0 %. Porque esa deuda se debe a la infrafinanciación, no a una mala gestión.",
    "pagina": 72,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Adelante Andalucía propone perdonar la parte de la deuda andaluza causada, según el partido, por la falta de financiación, con una quita del FLA e intereses cercanos al 0 %.",
+   "claves": [
+    [
+     "Infrafinanciación",
+     "Recibir menos dinero del que corresponde para pagar los servicios públicos."
+    ],
+    [
+     "FLA",
+     "Fondo de Liquidez Autonómico: préstamos del Estado a las comunidades."
+    ],
+    [
+     "Quita",
+     "Reducción de una deuda pactada con el acreedor."
+    ]
+   ]
   },
   {
    "id": "adelante-342",
@@ -5798,7 +5993,18 @@
    "titulo": "Deuda histórica",
    "texto": "Cuantificar y pagar el déficit de inversión con el que Andalucía llegó a la autonomía, como obliga la disposición adicional segunda del Estatuto, y compensar la nueva deuda que ha dejado la infrafinanciación. Porque el Estatuto la reconoce y nadie la ha pagado entera.",
    "pagina": 72,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se cuantificaría y pagaría la deuda histórica, el déficit de inversión con que Andalucía llegó a la autonomía, como obliga la disposición adicional segunda del Estatuto, y se compensaría la nueva deuda que ha dejado la infrafinanciación.",
+   "claves": [
+    [
+     "Deuda histórica",
+     "Dinero que el Estatuto andaluz reconoce que el Estado debe a Andalucía por su atraso en inversiones. Se ha pagado solo en parte."
+    ],
+    [
+     "Disposición adicional",
+     "Artículo al final de una ley que regula cuestiones especiales."
+    ]
+   ]
   },
   {
    "id": "adelante-343",
@@ -5806,7 +6012,14 @@
    "titulo": "Auditoría independiente de la infrafinanciación",
    "texto": "Cálculo contrastado de lo que Andalucía ha dejado de recibir desde 2009: Fedea estima unos 1.634 millones al año, y en 2024 cada persona andaluza recibió 193 euros menos que la media. Porque hace falta un cálculo independiente de lo que Andalucía ha dejado de recibir.",
    "pagina": 72,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Una auditoría independiente calcularía lo que Andalucía ha dejado de recibir desde 2009. El texto cita la estimación de Fedea de unos 1.634 millones al año y que en 2024 cada andaluz recibió 193 euros menos que la media.",
+   "claves": [
+    [
+     "Fedea",
+     "Fundación de Estudios de Economía Aplicada: centro de estudios económicos que publica análisis sobre la financiación autonómica."
+    ]
+   ]
   },
   {
    "id": "adelante-344",
@@ -5814,7 +6027,14 @@
    "titulo": "Fondo de compensación interterritorial real",
    "texto": "Dotación suficiente para que cumpla su función constitucional. Porque el fondo creado para corregir desigualdades apenas tiene dinero.",
    "pagina": 72,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El Fondo de Compensación Interterritorial tendría dinero suficiente para cumplir su función constitucional de corregir desigualdades.",
+   "claves": [
+    [
+     "Fondo de Compensación Interterritorial",
+     "Fondo previsto en la Constitución para financiar inversiones en las comunidades más pobres."
+    ]
+   ]
   },
   {
    "id": "adelante-345",
@@ -5822,7 +6042,18 @@
    "titulo": "Andalucía, nacionalidad histórica",
    "texto": "El máximo nivel de autonomía, competencias y financiación en cualquier reforma constitucional. Porque Andalucía conquistó en 1980 el mismo autogobierno que las nacionalidades históricas.",
    "pagina": 73,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "En cualquier reforma constitucional, Andalucía tendría como nacionalidad histórica el máximo nivel de autonomía, competencias y financiación.",
+   "claves": [
+    [
+     "Nacionalidad histórica",
+     "Término para las comunidades con identidad propia reconocida, como Cataluña, País Vasco o Galicia."
+    ],
+    [
+     "Vía del artículo 151",
+     "Camino rápido a la autonomía que Andalucía logró en el referéndum de 1980."
+    ]
+   ]
   },
   {
    "id": "adelante-346",
@@ -5830,7 +6061,18 @@
    "titulo": "Hacia un modelo confederal",
    "texto": "Un Estado de pueblos libres e iguales como horizonte del andalucismo. Porque los pueblos que forman el Estado deben relacionarse como iguales.",
    "pagina": 73,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El horizonte del andalucismo sería un Estado confederal de pueblos libres e iguales.",
+   "claves": [
+    [
+     "Confederación",
+     "Unión de territorios soberanos que comparten algunas competencias pero pueden separarse."
+    ],
+    [
+     "Andalucismo",
+     "Movimiento político que defiende la identidad y el autogobierno de Andalucía."
+    ]
+   ]
   },
   {
    "id": "adelante-347",
@@ -5838,7 +6080,18 @@
    "titulo": "Auditoría del Estatuto",
    "texto": "Informe público de su cumplimiento y calendario de todos los traspasos pendientes, cada uno con su financiación. Porque hay competencias reconocidas en el Estatuto que todavía no se han traspasado.",
    "pagina": 73,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se haría un informe público sobre el cumplimiento del Estatuto y un calendario de todos los traspasos pendientes, cada uno con su financiación.",
+   "claves": [
+    [
+     "Estatuto de Autonomía",
+     "Norma básica de una comunidad autónoma, que fija sus instituciones y competencias."
+    ],
+    [
+     "Traspaso",
+     "Paso de la gestión de un servicio del Estado a una comunidad, con sus medios."
+    ]
+   ]
   },
   {
    "id": "adelante-348",
@@ -5846,7 +6099,14 @@
    "titulo": "Traspaso de Cercanías y media distancia",
    "texto": "Con su financiación y participación real de Andalucía en la planificación ferroviaria. Porque los trenes que usa la gente cada día deben gestionarse desde Andalucía.",
    "pagina": 73,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se traspasarían a Andalucía los Cercanías y la media distancia con su financiación, y tendría participación real en la planificación ferroviaria.",
+   "claves": [
+    [
+     "Cercanías",
+     "Trenes que unen una ciudad con su área metropolitana."
+    ]
+   ]
   },
   {
    "id": "adelante-349",
@@ -5854,7 +6114,14 @@
    "titulo": "El Guadalquivir, para Andalucía",
    "texto": "Gestión exclusiva de la cuenca por la Junta. Porque el Guadalquivir es un río andaluz y el Estatuto lo reconoce.",
    "pagina": 73,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La Junta gestionaría en exclusiva la cuenca del Guadalquivir.",
+   "claves": [
+    [
+     "Confederación Hidrográfica del Guadalquivir",
+     "Organismo estatal que gestiona el agua del río. El Constitucional anuló en 2011 su traspaso porque la cuenca toca otras comunidades."
+    ]
+   ]
   },
   {
    "id": "adelante-350",
@@ -5862,7 +6129,14 @@
    "titulo": "Policía autonómica andaluza",
    "texto": "Despliegue progresivo, coordinado con el resto de cuerpos. Porque otras comunidades ya tienen su policía autonómica.",
    "pagina": 73,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se desplegaría poco a poco una policía autonómica andaluza, coordinada con el resto de cuerpos.",
+   "claves": [
+    [
+     "Policía autonómica",
+     "Cuerpo policial propio de una comunidad, como los Mossos o la Ertzaintza. Andalucía tiene una unidad adscrita de la Policía Nacional."
+    ]
+   ]
   },
   {
    "id": "adelante-351",
@@ -5870,7 +6144,14 @@
    "titulo": "Justicia más cercana",
    "texto": "Más competencias y medios en justicia y constitución del Consejo de Justicia de Andalucía. Porque la justicia necesita más medios y más cercanía.",
    "pagina": 73,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Andalucía tendría más competencias y medios en justicia y se constituiría el Consejo de Justicia de Andalucía.",
+   "claves": [
+    [
+     "Consejo de Justicia de Andalucía",
+     "Órgano de gobierno del poder judicial en Andalucía previsto en el Estatuto de 2007, nunca creado."
+    ]
+   ]
   },
   {
    "id": "adelante-352",
@@ -5878,7 +6159,14 @@
    "titulo": "Agencia tributaria andaluza fuerte",
    "texto": "Más capacidad sobre los impuestos de competencia autonómica. Porque una agencia tributaria propia mejora la gestión de los impuestos andaluces.",
    "pagina": 73,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La Agencia Tributaria de Andalucía tendría más capacidad sobre los impuestos de competencia autonómica.",
+   "claves": [
+    [
+     "Agencia Tributaria de Andalucía",
+     "Organismo de la Junta que gestiona los impuestos propios y cedidos, como sucesiones o transmisiones."
+    ]
+   ]
   },
   {
    "id": "adelante-353",
@@ -5886,7 +6174,14 @@
    "titulo": "Comisión bilateral con poder real",
    "texto": "Voz andaluza propia en las decisiones estatales que afectan a Andalucía. Porque las decisiones del Estado que afectan a Andalucía se toman sin Andalucía.",
    "pagina": 73,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La comisión bilateral Estado-Andalucía tendría poder real para dar voz propia a Andalucía en las decisiones estatales que le afectan.",
+   "claves": [
+    [
+     "Comisión bilateral",
+     "Órgano de negociación entre el Gobierno central y una comunidad autónoma."
+    ]
+   ]
   },
   {
    "id": "adelante-354",
@@ -5894,7 +6189,14 @@
    "titulo": "Inspección de trabajo andaluza",
    "texto": "Traspaso de la Inspección de Trabajo y Seguridad Social, como ya tienen Cataluña y el País Vasco, coordinada con la estatal. Porque Cataluña y el País Vasco ya la tienen, y aquí el fraude laboral es mayor.",
    "pagina": 73,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se traspasaría a Andalucía la Inspección de Trabajo y Seguridad Social, como ya tienen Cataluña y el País Vasco, coordinada con la estatal.",
+   "claves": [
+    [
+     "Inspección de Trabajo",
+     "Organismo público que vigila que las empresas cumplan las leyes laborales."
+    ]
+   ]
   },
   {
    "id": "adelante-355",
@@ -5902,7 +6204,18 @@
    "titulo": "El paro, gestionado desde Andalucía",
    "texto": "Gestión de las prestaciones por desempleo junto a las políticas activas de empleo que ya lleva la Junta, sin romper la caja única de la Seguridad Social. Porque la Junta ya gestiona el empleo y tiene sentido que gestione también el paro.",
    "pagina": 73,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Andalucía gestionaría las prestaciones por desempleo junto a las políticas activas de empleo, sin romper la caja única de la Seguridad Social.",
+   "claves": [
+    [
+     "Políticas activas de empleo",
+     "Medidas para ayudar a encontrar trabajo, como formación u orientación. Las gestionan las comunidades."
+    ],
+    [
+     "Caja única",
+     "Principio por el que todas las cotizaciones van a un fondo común estatal."
+    ]
+   ]
   },
   {
    "id": "adelante-356",
@@ -5910,7 +6223,14 @@
    "titulo": "Las becas, desde Andalucía",
    "texto": "Gestión de las becas y ayudas al estudio estatales, como ha avalado el Tribunal Constitucional. Porque el Tribunal Constitucional ya ha dicho que las comunidades pueden gestionarlas.",
    "pagina": 73,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Andalucía gestionaría las becas y ayudas al estudio estatales, como ha avalado el Tribunal Constitucional.",
+   "claves": [
+    [
+     "Tribunal Constitucional",
+     "Tribunal que decide si las leyes respetan la Constitución y resuelve conflictos de competencias."
+    ]
+   ]
   },
   {
    "id": "adelante-357",
@@ -5918,7 +6238,18 @@
    "titulo": "Las autovías rescatadas, para Andalucía",
    "texto": "Traspaso de las vías de alta capacidad que discurren solo por Andalucía y vuelven al Estado al acabar su concesión, como la AP-4, con la financiación de su mantenimiento. Porque si la autovía es solo andaluza, su gestión también debe serlo.",
    "pagina": 73,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se traspasarían a Andalucía, con dinero para su mantenimiento, las autovías que discurren solo por su territorio y vuelven al Estado al acabar su concesión, como la AP-4.",
+   "claves": [
+    [
+     "AP-4",
+     "Autopista Sevilla-Cádiz, que dejó de ser de peaje en 2020 al terminar la concesión."
+    ],
+    [
+     "Concesión",
+     "Contrato por el que una empresa construye o gestiona una infraestructura y la explota durante años."
+    ]
+   ]
   },
   {
    "id": "adelante-358",
@@ -5926,7 +6257,18 @@
    "titulo": "Voz en puertos y aeropuertos",
    "texto": "Participación real de Andalucía en la planificación y gestión de los aeropuertos de AENA y de los puertos de interés general de su territorio. Porque los puertos y aeropuertos andaluces se deciden en Madrid.",
    "pagina": 73,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Andalucía participaría de verdad en la planificación y gestión de los aeropuertos de AENA y los puertos de interés general de su territorio.",
+   "claves": [
+    [
+     "AENA",
+     "Empresa pública, con mayoría del Estado, que gestiona los principales aeropuertos españoles."
+    ],
+    [
+     "Puerto de interés general",
+     "Puerto grande que depende del Estado, como Algeciras o Sevilla."
+    ]
+   ]
   },
   {
    "id": "adelante-359",
@@ -5934,7 +6276,18 @@
    "titulo": "Del campo y del mar, con Andalucía",
    "texto": "Participación en la gestión de los seguros agrarios y en la organización del mercado pesquero y acuícola del litoral andaluz. Porque el campo y el mar andaluces necesitan decisiones tomadas desde aquí.",
    "pagina": 73,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Andalucía participaría en la gestión de los seguros agrarios y en la organización del mercado pesquero y acuícola de su litoral.",
+   "claves": [
+    [
+     "Seguro agrario",
+     "Seguro que protege a agricultores y ganaderos frente a daños por clima u otras causas, con ayudas públicas."
+    ],
+    [
+     "Acuicultura",
+     "Cría de peces, moluscos o algas en instalaciones controladas."
+    ]
+   ]
   },
   {
    "id": "adelante-360",
@@ -5942,7 +6295,14 @@
    "titulo": "Fondos de cine territorializados",
    "texto": "Que una parte de las ayudas estatales a la cinematografía se gestione desde Andalucía. Porque el cine andaluz necesita recursos gestionados desde Andalucía.",
    "pagina": 74,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Una parte de las ayudas estatales al cine se gestionaría desde Andalucía.",
+   "claves": [
+    [
+     "ICAA",
+     "Instituto de la Cinematografía y de las Artes Audiovisuales: organismo estatal que reparte las ayudas al cine."
+    ]
+   ]
   },
   {
    "id": "adelante-361",
