@@ -28,7 +28,10 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
    (número = el mayor + 1, `fecha` = `DIA`), con el formato de las entradas que
    ya hay y todos los campos de la guía, incluido `territorios`. Si algo cambia
    la cabecera (gobierno, fases) o los escaños, actualiza también
-   `data/gobierno.json` o `data/congreso.json`. Si no hay nada relevante, no
+   `data/gobierno.json` o `data/congreso.json`. Si el BOE publica los
+   resultados oficiales de las generales (Junta Electoral Central), ponlo en
+   el PR con el enlace: `data/elecciones.json` se rehace desde el PC de Javi
+   con `robot/convertir_resultados.py`. Si no hay nada relevante, no
    crees entrada.
 7. Si hay entrada: ejecuta `flutter test` (Flutter está en /opt/flutter/bin; si
    no está, valida al menos que el JSON se lee), crea la rama `robot/DIA`,

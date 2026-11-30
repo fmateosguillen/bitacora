@@ -1,0 +1,4227 @@
+{
+ "elecciones": [
+  {
+   "id": "2026-generales",
+   "titulo": "Elecciones generales del 29 de noviembre de 2026",
+   "fecha": "2026-11-29",
+   "tipo": "generales",
+   "estado": "provisional",
+   "nota": "Recuento provisional de la noche electoral (Ministerio del Interior). Los resultados oficiales son los que publique la Junta Electoral Central en el BOE.",
+   "fuentes": [
+    {
+     "nombre": "Ministerio del Interior: resultados provisionales",
+     "url": "https://resultados.29neleccionesgenerales.es/",
+     "tipo": "oficial"
+    }
+   ],
+   "provincias": [
+    {
+     "id": "alava",
+     "escanos": 4,
+     "escrutado": 100,
+     "participacion": 79.98,
+     "votosValidos": 203852,
+     "resultados": [
+      {
+       "partido": "psoe",
+       "nombre": "PSE-EE (PSOE)",
+       "votos": 59970,
+       "voto": 29.41,
+       "escanos": 2
+      },
+      {
+       "partido": "bildu",
+       "nombre": "EH BILDU",
+       "votos": 54179,
+       "voto": 26.57,
+       "escanos": 1
+      },
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 40739,
+       "voto": 19.98,
+       "escanos": 1
+      },
+      {
+       "partido": "pnv",
+       "nombre": "EAJ-PNV",
+       "votos": 26726,
+       "voto": 13.11,
+       "escanos": 0
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 10632,
+       "voto": 5.21,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FRENTE AMPLIO-FRONTE ZABALA",
+       "votos": 5062,
+       "voto": 2.48,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 1484,
+       "voto": 0.72,
+       "escanos": 0
+      },
+      {
+       "partido": "escanosenblanco",
+       "nombre": "ESCAÑOS EN BLANCO",
+       "votos": 810,
+       "voto": 0.39,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 676,
+       "voto": 0.33,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 658,
+       "voto": 0.32,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 524,
+       "voto": 0.25,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 309,
+       "voto": 0.15,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE/ELAK",
+       "votos": 156,
+       "voto": 0.07,
+       "escanos": 0
+      },
+      {
+       "partido": "pfac",
+       "nombre": "PFAC",
+       "votos": 150,
+       "voto": 0.07,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "albacete",
+     "escanos": 4,
+     "escrutado": 100,
+     "participacion": 82.12,
+     "votosValidos": 242635,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 98758,
+       "voto": 40.7,
+       "escanos": 2
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 77440,
+       "voto": 31.91,
+       "escanos": 1
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 50556,
+       "voto": 20.83,
+       "escanos": 1
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 5808,
+       "voto": 2.39,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 3318,
+       "voto": 1.36,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 1027,
+       "voto": 0.42,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 705,
+       "voto": 0.29,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 637,
+       "voto": 0.26,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 451,
+       "voto": 0.18,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "alicante",
+     "escanos": 12,
+     "escrutado": 100,
+     "participacion": 79.56,
+     "votosValidos": 1025774,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 372744,
+       "voto": 36.33,
+       "escanos": 5
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 283722,
+       "voto": 27.65,
+       "escanos": 3
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 215610,
+       "voto": 21.01,
+       "escanos": 3
+      },
+      {
+       "partido": "compromis",
+       "nombre": "COMPROMIS-EUPV-PODEM-ERPV",
+       "votos": 101615,
+       "voto": 9.9,
+       "escanos": 1
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 23405,
+       "voto": 2.28,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 6782,
+       "voto": 0.66,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 6133,
+       "voto": 0.59,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 1726,
+       "voto": 0.16,
+       "escanos": 0
+      },
+      {
+       "partido": "autonomos",
+       "nombre": "PARTIDO AUTÓNOMOS",
+       "votos": 1536,
+       "voto": 0.14,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "almeria",
+     "escanos": 6,
+     "escrutado": 100,
+     "participacion": 77.85,
+     "votosValidos": 376992,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 146997,
+       "voto": 38.99,
+       "escanos": 2
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 103836,
+       "voto": 27.54,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 98326,
+       "voto": 26.08,
+       "escanos": 2
+      },
+      {
+       "partido": "adelante",
+       "nombre": "ADELANTE ANDALUCÍA",
+       "votos": 8007,
+       "voto": 2.12,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 7914,
+       "voto": 2.09,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 5128,
+       "voto": 1.36,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 1111,
+       "voto": 0.29,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 747,
+       "voto": 0.19,
+       "escanos": 0
+      },
+      {
+       "partido": "escanosenblanco",
+       "nombre": "ESCAÑOS EN BLANCO",
+       "votos": 744,
+       "voto": 0.19,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 529,
+       "voto": 0.14,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 262,
+       "voto": 0.06,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 233,
+       "voto": 0.06,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "avila",
+     "escanos": 3,
+     "escrutado": 100,
+     "participacion": 81.76,
+     "votosValidos": 102388,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 46088,
+       "voto": 45.01,
+       "escanos": 2
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 29989,
+       "voto": 29.28,
+       "escanos": 1
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 20561,
+       "voto": 20.08,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 1892,
+       "voto": 1.84,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 1213,
+       "voto": 1.18,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 408,
+       "voto": 0.39,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 264,
+       "voto": 0.25,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 196,
+       "voto": 0.19,
+       "escanos": 0
+      },
+      {
+       "partido": "pdsje",
+       "nombre": "P.D.S.J.E.",
+       "votos": 141,
+       "voto": 0.13,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 105,
+       "voto": 0.1,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "badajoz",
+     "escanos": 5,
+     "escrutado": 100,
+     "participacion": 79.79,
+     "votosValidos": 421943,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 164729,
+       "voto": 39.04,
+       "escanos": 2
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 158903,
+       "voto": 37.65,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 70863,
+       "voto": 16.79,
+       "escanos": 1
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 9473,
+       "voto": 2.24,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 6159,
+       "voto": 1.45,
+       "escanos": 0
+      },
+      {
+       "partido": "nex",
+       "nombre": "NEX",
+       "votos": 2636,
+       "voto": 0.62,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 1671,
+       "voto": 0.39,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 872,
+       "voto": 0.2,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 743,
+       "voto": 0.17,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "baleares",
+     "escanos": 8,
+     "escrutado": 100,
+     "participacion": 72.67,
+     "votosValidos": 595456,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 205728,
+       "voto": 34.54,
+       "escanos": 3
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSIB-PSOE",
+       "votos": 163370,
+       "voto": 27.43,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 120627,
+       "voto": 20.25,
+       "escanos": 2
+      },
+      {
+       "partido": "fa",
+       "nombre": "ARAMÉS-EU-MS",
+       "votos": 76139,
+       "voto": 12.78,
+       "escanos": 1
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 16065,
+       "voto": 2.69,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 3030,
+       "voto": 0.5,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 1316,
+       "voto": 0.22,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "barcelona",
+     "escanos": 32,
+     "escrutado": 100,
+     "participacion": 78.25,
+     "votosValidos": 3207147,
+     "resultados": [
+      {
+       "partido": "psoe",
+       "nombre": "PSC",
+       "votos": 951757,
+       "voto": 29.67,
+       "escanos": 10
+      },
+      {
+       "partido": "erc",
+       "nombre": "ERC",
+       "votos": 621012,
+       "voto": 19.36,
+       "escanos": 7
+      },
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 550894,
+       "voto": 17.17,
+       "escanos": 6
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 328180,
+       "voto": 10.23,
+       "escanos": 3
+      },
+      {
+       "partido": "fa",
+       "nombre": "COMUNS-FRONT AMPLI",
+       "votos": 312642,
+       "voto": 9.74,
+       "escanos": 3
+      },
+      {
+       "partido": "junts",
+       "nombre": "JxCat",
+       "votos": 282308,
+       "voto": 8.8,
+       "escanos": 3
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 53423,
+       "voto": 1.66,
+       "escanos": 0
+      },
+      {
+       "partido": "alhora",
+       "nombre": "ALHORA",
+       "votos": 40980,
+       "voto": 1.27,
+       "escanos": 0
+      },
+      {
+       "partido": "d21",
+       "nombre": "D21",
+       "votos": 11384,
+       "voto": 0.35,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 10839,
+       "voto": 0.33,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTC",
+       "votos": 4643,
+       "voto": 0.14,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "burgos",
+     "escanos": 4,
+     "escrutado": 100,
+     "participacion": 80.33,
+     "votosValidos": 220961,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 88831,
+       "voto": 40.2,
+       "escanos": 2
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 77382,
+       "voto": 35.02,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 37819,
+       "voto": 17.11,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 6593,
+       "voto": 2.98,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 2781,
+       "voto": 1.25,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 992,
+       "voto": 0.44,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 965,
+       "voto": 0.43,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 945,
+       "voto": 0.42,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 498,
+       "voto": 0.22,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "caceres",
+     "escanos": 4,
+     "escrutado": 100,
+     "participacion": 79.67,
+     "votosValidos": 251261,
+     "resultados": [
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 96047,
+       "voto": 38.22,
+       "escanos": 2
+      },
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 95708,
+       "voto": 38.09,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 43715,
+       "voto": 17.39,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 5268,
+       "voto": 2.09,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 3176,
+       "voto": 1.26,
+       "escanos": 0
+      },
+      {
+       "partido": "nex",
+       "nombre": "NEX",
+       "votos": 2010,
+       "voto": 0.79,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 1171,
+       "voto": 0.46,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 606,
+       "voto": 0.24,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 240,
+       "voto": 0.09,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "cadiz",
+     "escanos": 8,
+     "escrutado": 100,
+     "participacion": 75.82,
+     "votosValidos": 756604,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 241889,
+       "voto": 31.97,
+       "escanos": 3
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 195205,
+       "voto": 25.8,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 149781,
+       "voto": 19.79,
+       "escanos": 2
+      },
+      {
+       "partido": "adelante",
+       "nombre": "ADELANTE ANDALUCÍA",
+       "votos": 117288,
+       "voto": 15.5,
+       "escanos": 1
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 21244,
+       "voto": 2.8,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 14768,
+       "voto": 1.95,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 3218,
+       "voto": 0.42,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 1594,
+       "voto": 0.21,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 1337,
+       "voto": 0.17,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 799,
+       "voto": 0.1,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 579,
+       "voto": 0.07,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "castellon",
+     "escanos": 5,
+     "escrutado": 100,
+     "participacion": 80.96,
+     "votosValidos": 348174,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 117506,
+       "voto": 33.74,
+       "escanos": 2
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 103030,
+       "voto": 29.59,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 70908,
+       "voto": 20.36,
+       "escanos": 1
+      },
+      {
+       "partido": "compromis",
+       "nombre": "COMPROMIS-EUPV-PODEM-ERPV",
+       "votos": 40258,
+       "voto": 11.56,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 7287,
+       "voto": 2.09,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 1756,
+       "voto": 0.5,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 1456,
+       "voto": 0.41,
+       "escanos": 0
+      },
+      {
+       "partido": "autonomos",
+       "nombre": "PARTIDO AUTÓNOMOS",
+       "votos": 636,
+       "voto": 0.18,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 425,
+       "voto": 0.12,
+       "escanos": 0
+      },
+      {
+       "partido": "fe",
+       "nombre": "FE de las JONS",
+       "votos": 328,
+       "voto": 0.09,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "ciudad-real",
+     "escanos": 5,
+     "escrutado": 100,
+     "participacion": 81.01,
+     "votosValidos": 306955,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 130827,
+       "voto": 42.62,
+       "escanos": 2
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 100872,
+       "voto": 32.86,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 60371,
+       "voto": 19.66,
+       "escanos": 1
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 7259,
+       "voto": 2.36,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 1342,
+       "voto": 0.43,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 975,
+       "voto": 0.31,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "cordoba",
+     "escanos": 6,
+     "escrutado": 100,
+     "participacion": 80.62,
+     "votosValidos": 499549,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 183775,
+       "voto": 36.78,
+       "escanos": 3
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 138949,
+       "voto": 27.81,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 89237,
+       "voto": 17.86,
+       "escanos": 1
+      },
+      {
+       "partido": "adelante",
+       "nombre": "ADELANTE ANDALUCÍA",
+       "votos": 48715,
+       "voto": 9.75,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 17172,
+       "voto": 3.43,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 10362,
+       "voto": 2.07,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 1467,
+       "voto": 0.29,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 1179,
+       "voto": 0.23,
+       "escanos": 0
+      },
+      {
+       "partido": "escanosenblanco",
+       "nombre": "ESCAÑOS EN BLANCO",
+       "votos": 986,
+       "voto": 0.19,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 937,
+       "voto": 0.18,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 678,
+       "voto": 0.13,
+       "escanos": 0
+      },
+      {
+       "partido": "fe",
+       "nombre": "FE de las JONS",
+       "votos": 354,
+       "voto": 0.07,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "a-coruna",
+     "escanos": 8,
+     "escrutado": 100,
+     "participacion": 79.73,
+     "votosValidos": 733009,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 304829,
+       "voto": 41.58,
+       "escanos": 4
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSdeG-PSOE",
+       "votos": 201429,
+       "voto": 27.47,
+       "escanos": 2
+      },
+      {
+       "partido": "bng",
+       "nombre": "B.N.G.",
+       "votos": 135365,
+       "voto": 18.46,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 59774,
+       "voto": 8.15,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FRENTE AMPLIO-FRONTE AMPLA",
+       "votos": 12507,
+       "voto": 1.7,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 5735,
+       "voto": 0.78,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 1651,
+       "voto": 0.22,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 1451,
+       "voto": 0.19,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTG",
+       "votos": 510,
+       "voto": 0.06,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "cuenca",
+     "escanos": 3,
+     "escrutado": 100,
+     "participacion": 82.23,
+     "votosValidos": 119685,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 47174,
+       "voto": 39.41,
+       "escanos": 1
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 41932,
+       "voto": 35.03,
+       "escanos": 1
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 23917,
+       "voto": 19.98,
+       "escanos": 1
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 2187,
+       "voto": 1.82,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 1333,
+       "voto": 1.11,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 408,
+       "voto": 0.34,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 364,
+       "voto": 0.3,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 244,
+       "voto": 0.2,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 163,
+       "voto": 0.13,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 94,
+       "voto": 0.07,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "girona",
+     "escanos": 6,
+     "escrutado": 100,
+     "participacion": 74.03,
+     "votosValidos": 398261,
+     "resultados": [
+      {
+       "partido": "psoe",
+       "nombre": "PSC",
+       "votos": 113122,
+       "voto": 28.4,
+       "escanos": 2
+      },
+      {
+       "partido": "erc",
+       "nombre": "ERC",
+       "votos": 81338,
+       "voto": 20.42,
+       "escanos": 1
+      },
+      {
+       "partido": "junts",
+       "nombre": "JxCat",
+       "votos": 70905,
+       "voto": 17.8,
+       "escanos": 1
+      },
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 49878,
+       "voto": 12.52,
+       "escanos": 1
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 49119,
+       "voto": 12.33,
+       "escanos": 1
+      },
+      {
+       "partido": "fa",
+       "nombre": "COMUNS-FRONT AMPLI",
+       "votos": 16773,
+       "voto": 4.21,
+       "escanos": 0
+      },
+      {
+       "partido": "alhora",
+       "nombre": "ALHORA",
+       "votos": 6959,
+       "voto": 1.74,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 3377,
+       "voto": 0.84,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 1243,
+       "voto": 0.31,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTC",
+       "votos": 653,
+       "voto": 0.16,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "granada",
+     "escanos": 7,
+     "escrutado": 100,
+     "participacion": 80.22,
+     "votosValidos": 578347,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 201709,
+       "voto": 34.87,
+       "escanos": 3
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 172788,
+       "voto": 29.87,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 121281,
+       "voto": 20.97,
+       "escanos": 2
+      },
+      {
+       "partido": "adelante",
+       "nombre": "ADELANTE ANDALUCÍA",
+       "votos": 46051,
+       "voto": 7.96,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 13363,
+       "voto": 2.31,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 11504,
+       "voto": 1.98,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 1802,
+       "voto": 0.31,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 1653,
+       "voto": 0.28,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 966,
+       "voto": 0.16,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 668,
+       "voto": 0.11,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 587,
+       "voto": 0.1,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "guadalajara",
+     "escanos": 3,
+     "escrutado": 100,
+     "participacion": 82.34,
+     "votosValidos": 164375,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 59291,
+       "voto": 36.07,
+       "escanos": 1
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 52797,
+       "voto": 32.11,
+       "escanos": 1
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 37405,
+       "voto": 22.75,
+       "escanos": 1
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 6020,
+       "voto": 3.66,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 3721,
+       "voto": 2.26,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 846,
+       "voto": 0.51,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 596,
+       "voto": 0.36,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 525,
+       "voto": 0.31,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 288,
+       "voto": 0.17,
+       "escanos": 0
+      },
+      {
+       "partido": "fe",
+       "nombre": "FE de las JONS",
+       "votos": 259,
+       "voto": 0.15,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "gipuzkoa",
+     "escanos": 6,
+     "escrutado": 100,
+     "participacion": 79.08,
+     "votosValidos": 442035,
+     "resultados": [
+      {
+       "partido": "bildu",
+       "nombre": "EH BILDU",
+       "votos": 170527,
+       "voto": 38.57,
+       "escanos": 3
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSE-EE (PSOE)",
+       "votos": 111646,
+       "voto": 25.25,
+       "escanos": 2
+      },
+      {
+       "partido": "pnv",
+       "nombre": "EAJ-PNV",
+       "votos": 80427,
+       "voto": 18.19,
+       "escanos": 1
+      },
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 48664,
+       "voto": 11,
+       "escanos": 0
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 11602,
+       "voto": 2.62,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 9497,
+       "voto": 2.14,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 1668,
+       "voto": 0.37,
+       "escanos": 0
+      },
+      {
+       "partido": "escanosenblanco",
+       "nombre": "ESCAÑOS EN BLANCO",
+       "votos": 1600,
+       "voto": 0.36,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 1460,
+       "voto": 0.33,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 1153,
+       "voto": 0.26,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "ELAK/PCTE",
+       "votos": 362,
+       "voto": 0.08,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "huelva",
+     "escanos": 5,
+     "escrutado": 100,
+     "participacion": 77.15,
+     "votosValidos": 303873,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 103287,
+       "voto": 33.99,
+       "escanos": 2
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 97525,
+       "voto": 32.09,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 61988,
+       "voto": 20.39,
+       "escanos": 1
+      },
+      {
+       "partido": "adelante",
+       "nombre": "ADELANTE ANDALUCÍA",
+       "votos": 21972,
+       "voto": 7.23,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 7620,
+       "voto": 2.5,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 5188,
+       "voto": 1.7,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 1102,
+       "voto": 0.36,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 771,
+       "voto": 0.25,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 477,
+       "voto": 0.15,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 234,
+       "voto": 0.07,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "huesca",
+     "escanos": 3,
+     "escrutado": 100,
+     "participacion": 78.67,
+     "votosValidos": 129270,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 49058,
+       "voto": 37.95,
+       "escanos": 2
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 44357,
+       "voto": 34.31,
+       "escanos": 1
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 21930,
+       "voto": 16.96,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "CHA-IU-MS-FRENTE AMPLIO",
+       "votos": 7844,
+       "voto": 6.06,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 1684,
+       "voto": 1.3,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 522,
+       "voto": 0.4,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 509,
+       "voto": 0.39,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 483,
+       "voto": 0.37,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 228,
+       "voto": 0.17,
+       "escanos": 0
+      },
+      {
+       "partido": "fia",
+       "nombre": "FIA",
+       "votos": 179,
+       "voto": 0.13,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 168,
+       "voto": 0.12,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "jaen",
+     "escanos": 5,
+     "escrutado": 100,
+     "participacion": 81.04,
+     "votosValidos": 400275,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 145634,
+       "voto": 36.38,
+       "escanos": 2
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 136908,
+       "voto": 34.2,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 80313,
+       "voto": 20.06,
+       "escanos": 1
+      },
+      {
+       "partido": "adelante",
+       "nombre": "ADELANTE ANDALUCÍA",
+       "votos": 14798,
+       "voto": 3.69,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 8009,
+       "voto": 2,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 6429,
+       "voto": 1.6,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 1329,
+       "voto": 0.33,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 1178,
+       "voto": 0.29,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 623,
+       "voto": 0.15,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 462,
+       "voto": 0.11,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 341,
+       "voto": 0.08,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "leon",
+     "escanos": 4,
+     "escrutado": 100,
+     "participacion": 79.25,
+     "votosValidos": 290425,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 115155,
+       "voto": 39.65,
+       "escanos": 2
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 106084,
+       "voto": 36.52,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 49233,
+       "voto": 16.95,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 6045,
+       "voto": 2.08,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 3053,
+       "voto": 1.05,
+       "escanos": 0
+      },
+      {
+       "partido": "prepal",
+       "nombre": "PREPAL",
+       "votos": 1749,
+       "voto": 0.6,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 1000,
+       "voto": 0.34,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 865,
+       "voto": 0.29,
+       "escanos": 0
+      },
+      {
+       "partido": "escanosenblanco",
+       "nombre": "ESCAÑOS EN BLANCO",
+       "votos": 856,
+       "voto": 0.29,
+       "escanos": 0
+      },
+      {
+       "partido": "alantre",
+       "nombre": "P. ALANTRE",
+       "votos": 728,
+       "voto": 0.25,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 689,
+       "voto": 0.23,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 442,
+       "voto": 0.15,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "lleida",
+     "escanos": 4,
+     "escrutado": 99.82,
+     "participacion": 73.19,
+     "votosValidos": 219963,
+     "resultados": [
+      {
+       "partido": "psoe",
+       "nombre": "PSC",
+       "votos": 60244,
+       "voto": 27.38,
+       "escanos": 1
+      },
+      {
+       "partido": "erc",
+       "nombre": "ERC",
+       "votos": 51467,
+       "voto": 23.39,
+       "escanos": 1
+      },
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 37510,
+       "voto": 17.05,
+       "escanos": 1
+      },
+      {
+       "partido": "junts",
+       "nombre": "JxCat",
+       "votos": 34823,
+       "voto": 15.83,
+       "escanos": 1
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 22493,
+       "voto": 10.22,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "COMUNS-FRONT AMPLI",
+       "votos": 5517,
+       "voto": 2.5,
+       "escanos": 0
+      },
+      {
+       "partido": "alhora",
+       "nombre": "ALHORA",
+       "votos": 2632,
+       "voto": 1.19,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 1343,
+       "voto": 0.61,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 636,
+       "voto": 0.28,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTC",
+       "votos": 340,
+       "voto": 0.15,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "la-rioja",
+     "escanos": 4,
+     "escrutado": 100,
+     "participacion": 81.99,
+     "votosValidos": 193011,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 75654,
+       "voto": 39.19,
+       "escanos": 2
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 71070,
+       "voto": 36.82,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 34072,
+       "voto": 17.65,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 4387,
+       "voto": 2.27,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 1901,
+       "voto": 0.98,
+       "escanos": 0
+      },
+      {
+       "partido": "escanosenblanco",
+       "nombre": "ESCAÑOS EN BLANCO",
+       "votos": 917,
+       "voto": 0.47,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 698,
+       "voto": 0.36,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 602,
+       "voto": 0.31,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 473,
+       "voto": 0.24,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 298,
+       "voto": 0.15,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "lugo",
+     "escanos": 4,
+     "escrutado": 100,
+     "participacion": 78.97,
+     "votosValidos": 205879,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 102807,
+       "voto": 49.93,
+       "escanos": 3
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSdeG-PSOE",
+       "votos": 61268,
+       "voto": 29.75,
+       "escanos": 1
+      },
+      {
+       "partido": "bng",
+       "nombre": "BNG",
+       "votos": 24284,
+       "voto": 11.79,
+       "escanos": 0
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 11447,
+       "voto": 5.56,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FRENTE AMPLIO-FRONTE AMPLA",
+       "votos": 1550,
+       "voto": 0.75,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 1311,
+       "voto": 0.63,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 396,
+       "voto": 0.19,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 313,
+       "voto": 0.15,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "madrid",
+     "escanos": 38,
+     "escrutado": 100,
+     "participacion": 83.03,
+     "votosValidos": 4146288,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 1660453,
+       "voto": 40.04,
+       "escanos": 17
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 1044641,
+       "voto": 25.19,
+       "escanos": 10
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 669480,
+       "voto": 16.14,
+       "escanos": 6
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 513897,
+       "voto": 12.39,
+       "escanos": 5
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 62033,
+       "voto": 1.49,
+       "escanos": 0
+      },
+      {
+       "partido": "d21",
+       "nombre": "D21",
+       "votos": 41878,
+       "voto": 1.01,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 41526,
+       "voto": 1,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 18265,
+       "voto": 0.44,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 15559,
+       "voto": 0.37,
+       "escanos": 0
+      },
+      {
+       "partido": "iustitia",
+       "nombre": "IE",
+       "votos": 6686,
+       "voto": 0.16,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 5254,
+       "voto": 0.12,
+       "escanos": 0
+      },
+      {
+       "partido": "fe",
+       "nombre": "FE de las JONS",
+       "votos": 4453,
+       "voto": 0.1,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 3958,
+       "voto": 0.09,
+       "escanos": 0
+      },
+      {
+       "partido": "humanista",
+       "nombre": "PH",
+       "votos": 2307,
+       "voto": 0.05,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "malaga",
+     "escanos": 11,
+     "escrutado": 100,
+     "participacion": 77.45,
+     "votosValidos": 934443,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 332746,
+       "voto": 35.6,
+       "escanos": 4
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 219759,
+       "voto": 23.51,
+       "escanos": 3
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 204825,
+       "voto": 21.91,
+       "escanos": 3
+      },
+      {
+       "partido": "adelante",
+       "nombre": "ADELANTE ANDALUCÍA",
+       "votos": 103562,
+       "voto": 11.08,
+       "escanos": 1
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 26617,
+       "voto": 2.84,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 25630,
+       "voto": 2.74,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 4850,
+       "voto": 0.51,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 2273,
+       "voto": 0.24,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 1568,
+       "voto": 0.16,
+       "escanos": 0
+      },
+      {
+       "partido": "29",
+       "nombre": "29",
+       "votos": 1501,
+       "voto": 0.16,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 756,
+       "voto": 0.08,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "murcia",
+     "escanos": 10,
+     "escrutado": 100,
+     "participacion": 80.23,
+     "votosValidos": 872788,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 352523,
+       "voto": 40.39,
+       "escanos": 4
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 229612,
+       "voto": 26.3,
+       "escanos": 3
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 217539,
+       "voto": 24.92,
+       "escanos": 3
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 32263,
+       "voto": 3.69,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 18881,
+       "voto": 2.16,
+       "escanos": 0
+      },
+      {
+       "partido": "escanosenblanco",
+       "nombre": "ESCAÑOS EN BLANCO",
+       "votos": 3901,
+       "voto": 0.44,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 3228,
+       "voto": 0.36,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 2577,
+       "voto": 0.29,
+       "escanos": 0
+      },
+      {
+       "partido": "3e",
+       "nombre": "3e",
+       "votos": 1648,
+       "voto": 0.18,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 963,
+       "voto": 0.11,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "navarra",
+     "escanos": 5,
+     "escrutado": 100,
+     "participacion": 79.96,
+     "votosValidos": 396061,
+     "resultados": [
+      {
+       "partido": "psoe",
+       "nombre": "PSN-PSOE",
+       "votos": 125518,
+       "voto": 31.69,
+       "escanos": 2
+      },
+      {
+       "partido": "upn",
+       "nombre": "UPN-PP",
+       "votos": 118540,
+       "voto": 29.92,
+       "escanos": 2
+      },
+      {
+       "partido": "bildu",
+       "nombre": "EH BILDU",
+       "votos": 85558,
+       "voto": 21.6,
+       "escanos": 1
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 32022,
+       "voto": 8.08,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FRENTE AMPLIO-FRONTE ZABALA",
+       "votos": 13789,
+       "voto": 3.48,
+       "escanos": 0
+      },
+      {
+       "partido": "geroabai",
+       "nombre": "GBAI",
+       "votos": 6090,
+       "voto": 1.53,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 3019,
+       "voto": 0.76,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 1457,
+       "voto": 0.36,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 1275,
+       "voto": 0.32,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 1199,
+       "voto": 0.3,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 962,
+       "voto": 0.24,
+       "escanos": 0
+      },
+      {
+       "partido": "eguzkilore",
+       "nombre": "EGUZKILORE",
+       "votos": 412,
+       "voto": 0.1,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 379,
+       "voto": 0.09,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "ourense",
+     "escanos": 4,
+     "escrutado": 100,
+     "participacion": 78.05,
+     "votosValidos": 192385,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 96775,
+       "voto": 50.3,
+       "escanos": 3
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSdeG-PSOE",
+       "votos": 56507,
+       "voto": 29.37,
+       "escanos": 1
+      },
+      {
+       "partido": "bng",
+       "nombre": "BNG",
+       "votos": 22282,
+       "voto": 11.58,
+       "escanos": 0
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 11065,
+       "voto": 5.75,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FRENTE AMPLIO-FRONTE AMPLA",
+       "votos": 1312,
+       "voto": 0.68,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 1249,
+       "voto": 0.64,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 313,
+       "voto": 0.16,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 253,
+       "voto": 0.13,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 187,
+       "voto": 0.09,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTG",
+       "votos": 87,
+       "voto": 0.04,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "asturias",
+     "escanos": 7,
+     "escrutado": 100,
+     "participacion": 78.91,
+     "votosValidos": 652181,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 220870,
+       "voto": 33.86,
+       "escanos": 3
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 214851,
+       "voto": 32.94,
+       "escanos": 3
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 115804,
+       "voto": 17.75,
+       "escanos": 1
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 71496,
+       "voto": 10.96,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 6208,
+       "voto": 0.95,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 3931,
+       "voto": 0.6,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 2647,
+       "voto": 0.4,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 2630,
+       "voto": 0.4,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 1417,
+       "voto": 0.21,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 1145,
+       "voto": 0.17,
+       "escanos": 0
+      },
+      {
+       "partido": "puede",
+       "nombre": "PUEDE",
+       "votos": 338,
+       "voto": 0.05,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "palencia",
+     "escanos": 3,
+     "escrutado": 100,
+     "participacion": 81.1,
+     "votosValidos": 103062,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 43753,
+       "voto": 42.45,
+       "escanos": 2
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 35412,
+       "voto": 34.35,
+       "escanos": 1
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 17426,
+       "voto": 16.9,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 2102,
+       "voto": 2.03,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 1157,
+       "voto": 1.12,
+       "escanos": 0
+      },
+      {
+       "partido": "escanosenblanco",
+       "nombre": "ESCAÑOS EN BLANCO",
+       "votos": 373,
+       "voto": 0.36,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 344,
+       "voto": 0.33,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 285,
+       "voto": 0.27,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 227,
+       "voto": 0.22,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 114,
+       "voto": 0.11,
+       "escanos": 0
+      },
+      {
+       "partido": "fe",
+       "nombre": "FE de las JONS",
+       "votos": 108,
+       "voto": 0.1,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "las-palmas",
+     "escanos": 8,
+     "escrutado": 100,
+     "participacion": 73.38,
+     "votosValidos": 634288,
+     "resultados": [
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 183235,
+       "voto": 28.88,
+       "escanos": 3
+      },
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 178195,
+       "voto": 28.09,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 121091,
+       "voto": 19.09,
+       "escanos": 2
+      },
+      {
+       "partido": "cc",
+       "nombre": "1.ºCAN-CCa",
+       "votos": 69624,
+       "voto": 10.97,
+       "escanos": 1
+      },
+      {
+       "partido": "upc",
+       "nombre": "NC-BC, PODEMOS, IU, SUMAR",
+       "votos": 47309,
+       "voto": 7.45,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 18102,
+       "voto": 2.85,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 2885,
+       "voto": 0.45,
+       "escanos": 0
+      },
+      {
+       "partido": "drg",
+       "nombre": "D.R.G",
+       "votos": 2636,
+       "voto": 0.41,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 1836,
+       "voto": 0.28,
+       "escanos": 0
+      },
+      {
+       "partido": "escanosenblanco",
+       "nombre": "ESCAÑOS EN BLANCO",
+       "votos": 1168,
+       "voto": 0.18,
+       "escanos": 0
+      },
+      {
+       "partido": "lib",
+       "nombre": "LIB",
+       "votos": 1132,
+       "voto": 0.17,
+       "escanos": 0
+      },
+      {
+       "partido": "pcpc",
+       "nombre": "PCPC",
+       "votos": 963,
+       "voto": 0.15,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 675,
+       "voto": 0.1,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 457,
+       "voto": 0.07,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "pontevedra",
+     "escanos": 7,
+     "escrutado": 100,
+     "participacion": 80.19,
+     "votosValidos": 615373,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 240551,
+       "voto": 39.09,
+       "escanos": 3
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSdeG-PSOE",
+       "votos": 195824,
+       "voto": 31.82,
+       "escanos": 3
+      },
+      {
+       "partido": "bng",
+       "nombre": "BNG",
+       "votos": 105141,
+       "voto": 17.08,
+       "escanos": 1
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 42628,
+       "voto": 6.92,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FRENTE AMPLIO - FRONTE AMPLA",
+       "votos": 13161,
+       "voto": 2.13,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 6114,
+       "voto": 0.99,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 1635,
+       "voto": 0.26,
+       "escanos": 0
+      },
+      {
+       "partido": "escanosenblanco",
+       "nombre": "ESCAÑOS EN BLANCO",
+       "votos": 1448,
+       "voto": 0.23,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 1360,
+       "voto": 0.22,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTG",
+       "votos": 433,
+       "voto": 0.07,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "salamanca",
+     "escanos": 4,
+     "escrutado": 100,
+     "participacion": 80.94,
+     "votosValidos": 214495,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 101267,
+       "voto": 47.21,
+       "escanos": 2
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 64277,
+       "voto": 29.96,
+       "escanos": 1
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 37424,
+       "voto": 17.44,
+       "escanos": 1
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 3843,
+       "voto": 1.79,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 2100,
+       "voto": 0.97,
+       "escanos": 0
+      },
+      {
+       "partido": "prepal",
+       "nombre": "PREPAL",
+       "votos": 742,
+       "voto": 0.34,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 698,
+       "voto": 0.32,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 455,
+       "voto": 0.21,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 294,
+       "voto": 0.13,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "santa-cruz-de-tenerife",
+     "escanos": 7,
+     "escrutado": 100,
+     "participacion": 74.03,
+     "votosValidos": 588253,
+     "resultados": [
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 176703,
+       "voto": 30.03,
+       "escanos": 3
+      },
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 175015,
+       "voto": 29.75,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 114649,
+       "voto": 19.48,
+       "escanos": 1
+      },
+      {
+       "partido": "cc",
+       "nombre": "CCa-1ºCAN",
+       "votos": 59442,
+       "voto": 10.1,
+       "escanos": 1
+      },
+      {
+       "partido": "upc",
+       "nombre": "NC-BC, PODEMOS, IU, SUMAR",
+       "votos": 30048,
+       "voto": 5.1,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 16137,
+       "voto": 2.74,
+       "escanos": 0
+      },
+      {
+       "partido": "drg",
+       "nombre": "D.R.G",
+       "votos": 4662,
+       "voto": 0.79,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 3258,
+       "voto": 0.55,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 1524,
+       "voto": 0.25,
+       "escanos": 0
+      },
+      {
+       "partido": "lib",
+       "nombre": "LIB",
+       "votos": 913,
+       "voto": 0.15,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 505,
+       "voto": 0.08,
+       "escanos": 0
+      },
+      {
+       "partido": "autonomos",
+       "nombre": "PARTIDO AUTÓNOMOS",
+       "votos": 483,
+       "voto": 0.08,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "cantabria",
+     "escanos": 5,
+     "escrutado": 100,
+     "participacion": 81.19,
+     "votosValidos": 378554,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 164195,
+       "voto": 43.37,
+       "escanos": 2
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 131289,
+       "voto": 34.68,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 62788,
+       "voto": 16.58,
+       "escanos": 1
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 9612,
+       "voto": 2.53,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 1754,
+       "voto": 0.46,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 1738,
+       "voto": 0.45,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 883,
+       "voto": 0.23,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "segovia",
+     "escanos": 3,
+     "escrutado": 100,
+     "participacion": 82.55,
+     "votosValidos": 95291,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 41541,
+       "voto": 43.59,
+       "escanos": 2
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 30262,
+       "voto": 31.75,
+       "escanos": 1
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 16867,
+       "voto": 17.7,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 2636,
+       "voto": 2.76,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 1108,
+       "voto": 1.16,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 429,
+       "voto": 0.45,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 293,
+       "voto": 0.3,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 277,
+       "voto": 0.29,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 230,
+       "voto": 0.24,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 120,
+       "voto": 0.12,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "sevilla",
+     "escanos": 12,
+     "escrutado": 99.96,
+     "participacion": 80.79,
+     "votosValidos": 1248144,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 398405,
+       "voto": 31.91,
+       "escanos": 4
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 359476,
+       "voto": 28.8,
+       "escanos": 4
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 209966,
+       "voto": 16.82,
+       "escanos": 2
+      },
+      {
+       "partido": "adelante",
+       "nombre": "ADELANTE ANDALUCÍA",
+       "votos": 181034,
+       "voto": 14.5,
+       "escanos": 2
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 38043,
+       "voto": 3.04,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 32498,
+       "voto": 2.6,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 5059,
+       "voto": 0.4,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 4477,
+       "voto": 0.35,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 2318,
+       "voto": 0.18,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 1150,
+       "voto": 0.09,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 993,
+       "voto": 0.07,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "soria",
+     "escanos": 2,
+     "escrutado": 100,
+     "participacion": 79.49,
+     "votosValidos": 53569,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 23794,
+       "voto": 44.41,
+       "escanos": 1
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 17191,
+       "voto": 32.09,
+       "escanos": 1
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 6107,
+       "voto": 11.4,
+       "escanos": 0
+      },
+      {
+       "partido": "soriaya",
+       "nombre": "SY",
+       "votos": 4248,
+       "voto": 7.92,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 753,
+       "voto": 1.4,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 357,
+       "voto": 0.66,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 175,
+       "voto": 0.32,
+       "escanos": 0
+      },
+      {
+       "partido": "escanosenblanco",
+       "nombre": "ESCAÑOS EN BLANCO",
+       "votos": 93,
+       "voto": 0.17,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 74,
+       "voto": 0.13,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 65,
+       "voto": 0.12,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 20,
+       "voto": 0.03,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "tarragona",
+     "escanos": 6,
+     "escrutado": 100,
+     "participacion": 75.31,
+     "votosValidos": 446589,
+     "resultados": [
+      {
+       "partido": "psoe",
+       "nombre": "PSC",
+       "votos": 131612,
+       "voto": 29.47,
+       "escanos": 2
+      },
+      {
+       "partido": "erc",
+       "nombre": "ERC",
+       "votos": 95703,
+       "voto": 21.42,
+       "escanos": 2
+      },
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 69946,
+       "voto": 15.66,
+       "escanos": 1
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 65835,
+       "voto": 14.74,
+       "escanos": 1
+      },
+      {
+       "partido": "junts",
+       "nombre": "JxCat",
+       "votos": 40859,
+       "voto": 9.14,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "COMUNS-FRONT AMPLI",
+       "votos": 19167,
+       "voto": 4.29,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 9321,
+       "voto": 2.08,
+       "escanos": 0
+      },
+      {
+       "partido": "alhora",
+       "nombre": "ALHORA",
+       "votos": 3557,
+       "voto": 0.79,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 2994,
+       "voto": 0.67,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 1234,
+       "voto": 0.27,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTC",
+       "votos": 515,
+       "voto": 0.11,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 462,
+       "voto": 0.1,
+       "escanos": 0
+      },
+      {
+       "partido": "cnv",
+       "nombre": "CNV",
+       "votos": 256,
+       "voto": 0.05,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "teruel",
+     "escanos": 3,
+     "escrutado": 100,
+     "participacion": 80.88,
+     "votosValidos": 80190,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 28983,
+       "voto": 36.14,
+       "escanos": 1
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 26138,
+       "voto": 32.59,
+       "escanos": 1
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 15196,
+       "voto": 18.94,
+       "escanos": 1
+      },
+      {
+       "partido": "teruel",
+       "nombre": "TERUEL EXISTE",
+       "votos": 6865,
+       "voto": 8.56,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 947,
+       "voto": 1.18,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 402,
+       "voto": 0.5,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 270,
+       "voto": 0.33,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 194,
+       "voto": 0.24,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 158,
+       "voto": 0.19,
+       "escanos": 0
+      },
+      {
+       "partido": "fe",
+       "nombre": "FE de las JONS",
+       "votos": 81,
+       "voto": 0.1,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "toledo",
+     "escanos": 6,
+     "escrutado": 100,
+     "participacion": 81.21,
+     "votosValidos": 442221,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 166392,
+       "voto": 37.62,
+       "escanos": 3
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 140454,
+       "voto": 31.76,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 104622,
+       "voto": 23.65,
+       "escanos": 1
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 12093,
+       "voto": 2.73,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 8103,
+       "voto": 1.83,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 1721,
+       "voto": 0.38,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 1519,
+       "voto": 0.34,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 753,
+       "voto": 0.17,
+       "escanos": 0
+      },
+      {
+       "partido": "fe",
+       "nombre": "FE de las JONS",
+       "votos": 571,
+       "voto": 0.12,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "valencia",
+     "escanos": 16,
+     "escrutado": 100,
+     "participacion": 82.05,
+     "votosValidos": 1611059,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 531535,
+       "voto": 32.99,
+       "escanos": 6
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 425685,
+       "voto": 26.42,
+       "escanos": 5
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 317072,
+       "voto": 19.68,
+       "escanos": 3
+      },
+      {
+       "partido": "compromis",
+       "nombre": "COMPROMIS-EUPV-PODEM-ERPV",
+       "votos": 253854,
+       "voto": 15.75,
+       "escanos": 2
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 33280,
+       "voto": 2.06,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 9567,
+       "voto": 0.59,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 7509,
+       "voto": 0.46,
+       "escanos": 0
+      },
+      {
+       "partido": "vlc",
+       "nombre": "VLC",
+       "votos": 2953,
+       "voto": 0.18,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 2554,
+       "voto": 0.15,
+       "escanos": 0
+      },
+      {
+       "partido": "agendavalenciana",
+       "nombre": "AGENDA VALENCIANA",
+       "votos": 2214,
+       "voto": 0.13,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 1760,
+       "voto": 0.1,
+       "escanos": 0
+      },
+      {
+       "partido": "fe",
+       "nombre": "FE de las JONS",
+       "votos": 1282,
+       "voto": 0.07,
+       "escanos": 0
+      },
+      {
+       "partido": "rrb",
+       "nombre": "RRB",
+       "votos": 634,
+       "voto": 0.03,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "valladolid",
+     "escanos": 5,
+     "escrutado": 100,
+     "participacion": 83.07,
+     "votosValidos": 347263,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 151515,
+       "voto": 43.63,
+       "escanos": 2
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 114075,
+       "voto": 32.84,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 55915,
+       "voto": 16.1,
+       "escanos": 1
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 9669,
+       "voto": 2.78,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 3778,
+       "voto": 1.08,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 1394,
+       "voto": 0.4,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 1282,
+       "voto": 0.36,
+       "escanos": 0
+      },
+      {
+       "partido": "escanosenblanco",
+       "nombre": "ESCAÑOS EN BLANCO",
+       "votos": 1201,
+       "voto": 0.34,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 965,
+       "voto": 0.27,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 566,
+       "voto": 0.16,
+       "escanos": 0
+      },
+      {
+       "partido": "pancal",
+       "nombre": "PANCAL-URCI",
+       "votos": 497,
+       "voto": 0.14,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 461,
+       "voto": 0.13,
+       "escanos": 0
+      },
+      {
+       "partido": "fe",
+       "nombre": "FE de las JONS",
+       "votos": 417,
+       "voto": 0.12,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "bizkaia",
+     "escanos": 8,
+     "escrutado": 100,
+     "participacion": 80.04,
+     "votosValidos": 722818,
+     "resultados": [
+      {
+       "partido": "psoe",
+       "nombre": "PSE-EE (PSOE)",
+       "votos": 205995,
+       "voto": 28.49,
+       "escanos": 3
+      },
+      {
+       "partido": "bildu",
+       "nombre": "EH Bildu",
+       "votos": 204017,
+       "voto": 28.22,
+       "escanos": 2
+      },
+      {
+       "partido": "pnv",
+       "nombre": "EAJ-PNV",
+       "votos": 149914,
+       "voto": 20.74,
+       "escanos": 2
+      },
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 103256,
+       "voto": 14.28,
+       "escanos": 1
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 25208,
+       "voto": 3.48,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 19310,
+       "voto": 2.67,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 2725,
+       "voto": 0.37,
+       "escanos": 0
+      },
+      {
+       "partido": "pacma",
+       "nombre": "PACMA",
+       "votos": 2386,
+       "voto": 0.33,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 1856,
+       "voto": 0.25,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 1137,
+       "voto": 0.15,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE/ELAK",
+       "votos": 676,
+       "voto": 0.09,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "zamora",
+     "escanos": 3,
+     "escrutado": 100,
+     "participacion": 78.74,
+     "votosValidos": 107311,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 47724,
+       "voto": 44.47,
+       "escanos": 2
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 35018,
+       "voto": 32.63,
+       "escanos": 1
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 18601,
+       "voto": 17.33,
+       "escanos": 0
+      },
+      {
+       "partido": "fa",
+       "nombre": "FA",
+       "votos": 1830,
+       "voto": 1.7,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 1166,
+       "voto": 1.08,
+       "escanos": 0
+      },
+      {
+       "partido": "prepal",
+       "nombre": "PREPAL",
+       "votos": 611,
+       "voto": 0.56,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 334,
+       "voto": 0.31,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 274,
+       "voto": 0.25,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 110,
+       "voto": 0.1,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "zaragoza",
+     "escanos": 7,
+     "escrutado": 100,
+     "participacion": 80.78,
+     "votosValidos": 584141,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 212539,
+       "voto": 36.38,
+       "escanos": 3
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 156554,
+       "voto": 26.8,
+       "escanos": 2
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 110733,
+       "voto": 18.95,
+       "escanos": 1
+      },
+      {
+       "partido": "fa",
+       "nombre": "CHA-IU-MS-FRENTE AMPLIO",
+       "votos": 77083,
+       "voto": 13.19,
+       "escanos": 1
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 8584,
+       "voto": 1.46,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 3054,
+       "voto": 0.52,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PODEMOS",
+       "votos": 2232,
+       "voto": 0.38,
+       "escanos": 0
+      },
+      {
+       "partido": "mundojusto",
+       "nombre": "MUNDO+JUSTO",
+       "votos": 1201,
+       "voto": 0.2,
+       "escanos": 0
+      },
+      {
+       "partido": "fia",
+       "nombre": "F.I.A.",
+       "votos": 1020,
+       "voto": 0.17,
+       "escanos": 0
+      },
+      {
+       "partido": "pcte",
+       "nombre": "PCTE",
+       "votos": 692,
+       "voto": 0.11,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "ceuta",
+     "escanos": 1,
+     "escrutado": 100,
+     "participacion": 74.03,
+     "votosValidos": 45701,
+     "resultados": [
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 20407,
+       "voto": 44.65,
+       "escanos": 1
+      },
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 17221,
+       "voto": 37.68,
+       "escanos": 0
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 6921,
+       "voto": 15.14,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 301,
+       "voto": 0.65,
+       "escanos": 0
+      },
+      {
+       "partido": "podemos",
+       "nombre": "PAZ,CASA Y TRABAJO",
+       "votos": 220,
+       "voto": 0.48,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FRENTE OBRERO",
+       "votos": 164,
+       "voto": 0.35,
+       "escanos": 0
+      }
+     ]
+    },
+    {
+     "id": "melilla",
+     "escanos": 1,
+     "escrutado": 100,
+     "participacion": 70.61,
+     "votosValidos": 39972,
+     "resultados": [
+      {
+       "partido": "psoe",
+       "nombre": "PSOE",
+       "votos": 19990,
+       "voto": 50.01,
+       "escanos": 1
+      },
+      {
+       "partido": "pp",
+       "nombre": "PP",
+       "votos": 15308,
+       "voto": 38.29,
+       "escanos": 0
+      },
+      {
+       "partido": "vox",
+       "nombre": "VOX",
+       "votos": 3681,
+       "voto": 9.2,
+       "escanos": 0
+      },
+      {
+       "partido": "salf",
+       "nombre": "SALF",
+       "votos": 423,
+       "voto": 1.05,
+       "escanos": 0
+      },
+      {
+       "partido": "fo",
+       "nombre": "FO",
+       "votos": 131,
+       "voto": 0.32,
+       "escanos": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

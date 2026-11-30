@@ -4,6 +4,7 @@ import '../app_state.dart';
 import '../models.dart';
 import '../theme.dart';
 import '../widgets/comunes.dart';
+import 'elecciones_screen.dart';
 import 'partidos_screen.dart';
 
 class GobiernoScreen extends StatelessWidget {
@@ -39,6 +40,22 @@ class GobiernoScreen extends StatelessWidget {
           ),
           const SizedBox(height: 12),
           for (final p in c.partidos.where((p) => p.conEscano)) _FilaPartido(p),
+          if (d.elecciones.isNotEmpty)
+            Padding(
+              padding: const EdgeInsets.only(top: 8),
+              child: OutlinedButton.icon(
+                style: OutlinedButton.styleFrom(
+                  minimumSize: const Size.fromHeight(48),
+                ),
+                icon: const Icon(Icons.map_outlined),
+                label: const Text('Resultados por provincia'),
+                onPressed: () => Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => ProvinciasScreen(d.elecciones.first),
+                  ),
+                ),
+              ),
+            ),
           const TituloSeccion('Sin escaño'),
           Text(
             '${c.partidos.where((p) => !p.conEscano).length} candidaturas no lograron '

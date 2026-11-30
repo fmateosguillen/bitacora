@@ -22,28 +22,40 @@ class DataRepo {
     'leyes',
     'promesas',
     'temas',
+    'elecciones',
   ];
+
+  /// Ficheros que una versión antigua de los datos puede no tener todavía.
+  static const opcionales = {'temas', 'elecciones'};
 
   final http.Client _client;
   DataRepo({http.Client? client}) : _client = client ?? http.Client();
 
   Future<Datos> cargarLocal() async {
-    final prefs = await SharedPreferences.getInstance();
     final mapas = <String, Map<String, dynamic>>{};
     for (final a in archivos) {
-      final cache = prefs.getString('cache_$a');
-      Map<String, dynamic>? m;
-      if (cache != null) {
-        try {
-          m = jsonDecode(cache) as Map<String, dynamic>;
-        } catch (_) {}
-      }
-      m ??= jsonDecode(
-        await rootBundle.loadString('data/$a.json'),
-      ) as Map<String, dynamic>;
-      mapas[a] = m;
+      final m = await _local(a);
+      if (m != null) mapas[a] = m;
     }
     return _construir(mapas);
+  }
+
+  /// La última copia descargada o, si no hay, la que va dentro de la app.
+  Future<Map<String, dynamic>?> _local(String a) async {
+    final prefs = await SharedPreferences.getInstance();
+    final cache = prefs.getString('cache_$a');
+    if (cache != null) {
+      try {
+        return jsonDecode(cache) as Map<String, dynamic>;
+      } catch (_) {}
+    }
+    try {
+      return jsonDecode(await rootBundle.loadString('data/$a.json'))
+          as Map<String, dynamic>;
+    } catch (_) {
+      if (!opcionales.contains(a)) rethrow;
+      return null;
+    }
   }
 
   /// Descarga la última versión. Devuelve null si no hay conexión o si algún
@@ -56,7 +68,13 @@ class DataRepo {
         final r = await _client
             .get(Uri.parse('$remoteBase$a.json'))
             .timeout(const Duration(seconds: 8));
-        if (r.statusCode != 200) return null;
+        if (r.statusCode != 200) {
+          if (!opcionales.contains(a)) return null;
+          // Aún no publicado: se queda la copia que ya hay.
+          final local = await _local(a);
+          if (local != null) mapas[a] = local;
+          continue;
+        }
         final texto = utf8.decode(r.bodyBytes);
         mapas[a] = jsonDecode(texto) as Map<String, dynamic>;
         textos[a] = texto;
@@ -79,6 +97,11 @@ class DataRepo {
             .toList()
           ..sort((a, b) => b.fecha.compareTo(a.fecha));
     return Datos(
+      elecciones: m['elecciones'] == null
+          ? const []
+          : (m['elecciones']!['elecciones'] as List)
+                .map((e) => Eleccion.fromJson(e as Map<String, dynamic>))
+                .toList(),
       temas: m['temas'] == null ? Temas.vacio : Temas.fromJson(m['temas']!),
       gobierno: Gobierno.fromJson(m['gobierno']!),
       congreso: Congreso.fromJson(m['congreso']!),
