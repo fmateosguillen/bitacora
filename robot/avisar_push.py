@@ -30,6 +30,42 @@ import sys
 TIPOS = {"ley", "boe", "gobierno", "elecciones", "votacion", "promesa", "partidos"}
 MAX_AVISOS = 5  # por ejecución, para no saturar
 DIAS_RECIENTE = 2
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+# Canal de Android de cada tipo (los crea MainActivity.kt) y etiqueta corta
+# que va delante del título para saber de un vistazo de qué va el aviso.
+CANAL = {"ley": "leyes", "votacion": "leyes", "boe": "boe", "gobierno": "gobierno",
+         "elecciones": "gobierno", "promesa": "promesas", "partidos": "partidos"}
+ETIQUETA = {"ley": "Ley", "votacion": "Votación", "boe": "BOE", "gobierno": "Gobierno",
+            "elecciones": "Elecciones", "promesa": "Promesa", "partidos": "Partidos"}
+
+
+def _siglas():
+    try:
+        with open(os.path.join(RAIZ, "data", "congreso.json"), encoding="utf-8") as f:
+            return {p["id"]: p["nombre"] for p in json.load(f)["partidos"]}
+    except (OSError, ValueError, KeyError):
+        return {}
+
+
+def _territorios():
+    try:
+        with open(os.path.join(RAIZ, "lib", "territorios.dart"), encoding="utf-8") as f:
+            txt = f.read()
+    except OSError:
+        return {}
+    return dict(re.findall(r"(?:Comunidad|Territorio)\('([^']+)', '([^']+)'", txt))
+
+
+SIGLAS = _siglas()
+ZONAS = _territorios()
+
+
+def contexto(h):
+    """«PSOE, PP · Andalucía»: partidos y zona, si los hay."""
+    ps = [SIGLAS.get(p, p.upper()) for p in h.get("partidos", [])[:3]]
+    zs = [ZONAS.get(z, z) for z in (h.get("territorios") or []) if z != "estado"][:2]
+    return " · ".join(x for x in (", ".join(ps), ", ".join(zs)) if x)
 
 
 def limpio(s):
@@ -74,18 +110,33 @@ def corto(s, n):
     return s if len(s) <= n else s[: n - 1].rstrip() + "…"
 
 
-def mensaje(cond, titulo, cuerpo, id_):
+def mensaje(cond, titulo, cuerpo, id_, canal="app"):
     return {
         "message": {
             "condition": cond,
-            "notification": {"title": corto(titulo, 90), "body": corto(cuerpo, 220)},
+            "notification": {"title": corto(titulo, 90), "body": corto(cuerpo, 240)},
             "data": {"id": id_},
             "android": {
                 "priority": "high",
-                "notification": {"color": "#C9A227", "tag": id_},
+                "ttl": "86400s",  # si el móvil está apagado más de un día, ya no avisa
+                "notification": {
+                    "icon": "ic_aviso",
+                    "color": "#C9A227",
+                    "channel_id": canal,
+                    "tag": id_,
+                    "visibility": "PUBLIC",
+                },
             },
         }
     }
+
+
+def mensaje_hecho(cond, h):
+    tipo = h.get("tipo", "")
+    titulo = f"{ETIQUETA.get(tipo, 'Bitácora')}: {h.get('titulo', '')}"
+    ctx = contexto(h)
+    cuerpo = f"{ctx}. {h.get('resumen', '')}" if ctx else h.get("resumen", "")
+    return mensaje(cond, titulo, cuerpo, h["id"], CANAL.get(tipo, "app"))
 
 
 def enviar(mensajes, seco):
@@ -141,7 +192,7 @@ def main():
     for h in candidatos[:MAX_AVISOS]:
         c = condicion(h)
         if c:
-            mensajes.append(mensaje(c, h.get("titulo", ""), h.get("resumen", ""), h["id"]))
+            mensajes.append(mensaje_hecho(c, h))
     print(f"{len(candidatos)} hechos nuevos recientes, {len(mensajes)} avisos.")
     if mensajes:
         enviar(mensajes, seco)

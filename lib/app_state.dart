@@ -76,8 +76,20 @@ class AppState extends ChangeNotifier {
     notifyListeners();
     actualizar();
     _mirarVersion();
-    AvisosPush.iniciar(alLlegar: actualizar).then((_) => _push());
+    AvisosPush.iniciar(
+      alLlegar: actualizar,
+      buscar: _buscarHecho,
+    ).then((_) => _push());
     WidgetsBinding.instance.addObserver(_AlVolver(this));
+  }
+
+  Hecho? _buscarHecho(String id) {
+    for (final e in datos?.entradas ?? const <Entrada>[]) {
+      for (final h in e.hechos) {
+        if (h.id == id) return h;
+      }
+    }
+    return null;
   }
 
   Future<bool> actualizar() async {

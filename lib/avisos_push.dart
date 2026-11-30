@@ -17,8 +17,11 @@ library;
 
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'models.dart';
+import 'screens/hecho_screen.dart';
 import 'territorios.dart';
 
 /// Tipo de aviso de Ajustes → tipos de entrada que lo disparan.
@@ -61,20 +64,51 @@ String _limpio(String s) => s.replaceAll(RegExp(r'[^a-zA-Z0-9_.~-]'), '_');
 class AvisosPush {
   static bool _listo = false;
   static Future<void> Function()? _alLlegar;
+  static Hecho? Function(String id)? _buscar;
+
+  /// Para abrir la noticia al tocar el aviso (va en el MaterialApp).
+  static final navegador = GlobalKey<NavigatorState>();
 
   /// Arranca Firebase. Si falla (app sin configurar), los avisos quedan
   /// desactivados sin molestar.
-  static Future<void> iniciar({Future<void> Function()? alLlegar}) async {
+  static Future<void> iniciar({
+    Future<void> Function()? alLlegar,
+    Hecho? Function(String id)? buscar,
+  }) async {
     _alLlegar = alLlegar;
+    _buscar = buscar;
     try {
       await Firebase.initializeApp();
       _listo = true;
       // Con la app abierta Android no enseña el aviso: refrescamos los datos.
       FirebaseMessaging.onMessage.listen((_) => _alLlegar?.call());
-      FirebaseMessaging.onMessageOpenedApp.listen((_) => _alLlegar?.call());
+      // Al tocar el aviso, abrimos esa noticia.
+      FirebaseMessaging.onMessageOpenedApp.listen(_abrir);
+      final inicial = await FirebaseMessaging.instance.getInitialMessage();
+      if (inicial != null) _abrir(inicial);
     } catch (_) {
       _listo = false;
     }
+  }
+
+  static Future<void> _abrir(RemoteMessage m) async {
+    final id = m.data['id'];
+    if (id is! String || id.isEmpty || id == 'prueba') return;
+    var h = _buscar?.call(id);
+    if (h == null) {
+      // La noticia es nueva: bajamos los datos antes de abrirla.
+      await _alLlegar?.call();
+      h = _buscar?.call(id);
+    }
+    if (h == null) return;
+    final hecho = h;
+    // Si la app se está abriendo, esperamos a que haya pantalla.
+    for (var i = 0; i < 50 && navegador.currentState == null; i++) {
+      await Future<void>.delayed(const Duration(milliseconds: 100));
+    }
+    navegador.currentState?.push(
+      MaterialPageRoute(builder: (_) => HechoScreen(hecho)),
+    );
   }
 
   static bool get disponible => _listo;
