@@ -64,7 +64,11 @@ const iconosTipo = <String, IconData>{
 /// Sello de origen, como un tampón de tinta.
 class Sello extends StatelessWidget {
   final String sello;
-  const Sello(this.sello, {super.key});
+
+  /// En las tarjetas va un poco torcido, como un tampón de tinta; en el
+  /// detalle de la noticia, recto.
+  final bool inclinado;
+  const Sello(this.sello, {super.key, this.inclinado = true});
 
   @override
   Widget build(BuildContext context) {
@@ -75,7 +79,7 @@ class Sello extends StatelessWidget {
     return Semantics(
       label: oficial ? 'Dato oficial' : 'Dato contrastado en varios medios',
       child: Transform.rotate(
-        angle: -0.03,
+        angle: inclinado ? -0.07 : 0,
         child: Container(
           padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
           decoration: BoxDecoration(
