@@ -10,7 +10,18 @@
    "titulo": "",
    "texto": "Prohibirem que societats especulatives i fons voltor puguen comprar habitatges al nostre País i impedirem que eludisquen aquesta prohibició mitjançant societats instrumentals o interposades.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Compromís propone prohibir que sociedades especulativas y fondos buitre compren viviendas en el País Valenciano, e impedir que se salten la prohibición usando sociedades instrumentales o interpuestas.",
+   "claves": [
+    [
+     "Fondo buitre",
+     "Nombre crítico para los fondos que compran activos baratos, como viviendas o deudas, para obtener grandes beneficios."
+    ],
+    [
+     "Sociedad instrumental",
+     "Empresa creada solo para hacer una operación concreta o esconder al verdadero dueño."
+    ]
+   ]
   },
   {
    "id": "compromis-2",
@@ -18,7 +29,14 @@
    "titulo": "",
    "texto": "Promourem el lloguer indefinit com a règim ordinari, garantint el dret a recuperar la possessió per motius d’ús personal o familiar.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El alquiler indefinido sería el régimen normal, garantizando al propietario el derecho a recuperar la vivienda para uso personal o familiar.",
+   "claves": [
+    [
+     "Alquiler indefinido",
+     "Contrato de alquiler sin fecha de fin."
+    ]
+   ]
   },
   {
    "id": "compromis-3",
@@ -26,7 +44,18 @@
    "titulo": "",
    "texto": "Aprovarem una nova Llei d’Expropiació de Grans Fons i Societat Tenidores per a ampliar el parc públic d’habitatge, començant per fons que tinguen més de 1000 habitatges baixant fins als 50 immobles.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Una nueva ley permitiría expropiar viviendas a grandes fondos y sociedades tenedoras para ampliar el parque público, empezando por los que tengan más de 1.000 viviendas y bajando hasta los 50 inmuebles.",
+   "claves": [
+    [
+     "Expropiación",
+     "Cuando la administración se queda con un bien privado por interés público, pagando una indemnización."
+    ],
+    [
+     "Gran tenedor",
+     "Propietario de muchas viviendas."
+    ]
+   ]
   },
   {
    "id": "compromis-4",
@@ -34,7 +63,18 @@
    "titulo": "",
    "texto": "Destinarem l’ 1% del PIB anual a programes d’adquisició d’habitatges o de promoció d’habitatge protegit, de titularitat pública o en col·laboració amb cooperatives, empreses del tercer sector i d’altres societats privades sense ànim especulatiu, en col·laboració amb comunitats autònomes i ajuntaments.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se destinaría el 1 % del PIB al año a comprar viviendas o promover vivienda protegida, pública o con cooperativas, empresas del tercer sector y otras sociedades sin ánimo especulativo, junto con comunidades y ayuntamientos.",
+   "claves": [
+    [
+     "Tercer sector",
+     "Entidades sin ánimo de lucro, como fundaciones, asociaciones o cooperativas sociales."
+    ],
+    [
+     "Vivienda protegida",
+     "Vivienda con precio limitado para personas con ingresos bajos o medios."
+    ]
+   ]
   },
   {
    "id": "compromis-5",
@@ -42,7 +82,18 @@
    "titulo": "",
    "texto": "Prohibirem temporalment la compravenda d’habitatges a població no-resident en les zones tensionades.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se prohibiría temporalmente la compraventa de viviendas a personas no residentes en las zonas tensionadas.",
+   "claves": [
+    [
+     "No residente",
+     "Persona que no vive en España la mayor parte del año."
+    ],
+    [
+     "Zona tensionada",
+     "Área con alquileres muy caros respecto a los ingresos, donde se pueden limitar los precios."
+    ]
+   ]
   },
   {
    "id": "compromis-6",
@@ -50,7 +101,14 @@
    "titulo": "",
    "texto": "Limitarem les compres d'habitatges destinades a l'acumulació especulativa de propietats, tant per part de persones físiques com jurídiques, mitjançant criteris objectius de concentració de la propietat i garantint la protecció de l'habitatge habitual.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se limitarían las compras de viviendas para acumular propiedades con fines especulativos, tanto de personas como de empresas, con criterios objetivos de concentración y protegiendo la vivienda habitual.",
+   "claves": [
+    [
+     "Especulación inmobiliaria",
+     "Comprar viviendas para venderlas o alquilarlas más caras aprovechando la subida de precios."
+    ]
+   ]
   },
   {
    "id": "compromis-7",
@@ -58,7 +116,14 @@
    "titulo": "",
    "texto": "Impedirem el desenvolupament i ús d’algoritmes immobiliaris i programaris de fixació de preus i d’IA que coordinen o determinen els preus de lloguer mitjançant dades compartides entre propietaris i immobiliàries. Les empreses infractores seran sancionades amb multes de fins al 10% dels seus beneficis mundials.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se impedirían los algoritmos y programas de inteligencia artificial que coordinan o fijan los precios del alquiler con datos compartidos entre propietarios e inmobiliarias, con multas de hasta el 10 % de los beneficios mundiales.",
+   "claves": [
+    [
+     "Algoritmo de precios",
+     "Programa que recomienda o fija precios usando datos de muchos competidores, lo que puede funcionar como un pacto de precios."
+    ]
+   ]
   },
   {
    "id": "compromis-8",
@@ -66,7 +131,14 @@
    "titulo": "",
    "texto": "Donarem competències als ajuntaments perquè puguen declarar zones tensionades als municipis, d’acord amb la Llei estatal de Vivienda, per impulsar el control efectiu de preus de lloguer.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los ayuntamientos podrían declarar zonas tensionadas, de acuerdo con la Ley estatal de Vivienda, para controlar los precios del alquiler.",
+   "claves": [
+    [
+     "Ley de Vivienda",
+     "Ley estatal de 2023. Hoy son las comunidades las que declaran las zonas tensionadas."
+    ]
+   ]
   },
   {
    "id": "compromis-9",
@@ -74,7 +146,18 @@
    "titulo": "",
    "texto": "Exercirem el dret de tanteig en cas de venda de promocions antigues d’habitatges de protecció oficial, i a través de les Administracions competents, tret que la transmissió siga entre particulars per a finalitat exclusiva d’habitatge habitual.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las administraciones ejercerían el derecho de tanteo cuando se vendan promociones antiguas de vivienda protegida, salvo ventas entre particulares para vivir en ellas.",
+   "claves": [
+    [
+     "Derecho de tanteo",
+     "Derecho de la administración a comprar con preferencia un bien que se vende, al mismo precio."
+    ],
+    [
+     "VPO",
+     "Vivienda de protección oficial."
+    ]
+   ]
   },
   {
    "id": "compromis-10",
@@ -82,7 +165,18 @@
    "titulo": "",
    "texto": "Abolirem els privilegis fiscals de les SOCIMIS i les EDAV com a vehicles d’especulació financera.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se eliminarían los privilegios fiscales de las SOCIMI y las EDAV, que el texto considera vehículos de especulación financiera.",
+   "claves": [
+    [
+     "SOCIMI",
+     "Sociedad que alquila inmuebles y apenas paga impuesto de sociedades si reparte sus beneficios."
+    ],
+    [
+     "EDAV",
+     "Entidades dedicadas al arrendamiento de viviendas, con una bonificación en el impuesto de sociedades."
+    ]
+   ]
   },
   {
    "id": "compromis-11",
@@ -90,7 +184,14 @@
    "titulo": "",
    "texto": "Crearem el Registre Estatal d’Arrendaments Urbans obligatori que permeta controlar en temps real els preus i detectar pràctiques fraudulentes, incloent-hi els lloguers de temporada i d’habitacions.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se crearía un Registro Estatal de Arrendamientos Urbanos obligatorio para controlar los precios en tiempo real y detectar fraudes, incluidos los alquileres de temporada y de habitaciones.",
+   "claves": [
+    [
+     "Arrendamiento urbano",
+     "Alquiler de una vivienda o local en una ciudad o pueblo."
+    ]
+   ]
   },
   {
    "id": "compromis-12",
@@ -98,7 +199,14 @@
    "titulo": "",
    "texto": "Reforçarem els requisits d’habitabilitat per a poder llogar una vivenda amb millors condicions de confort, espai i temperatura.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se reforzarían los requisitos de habitabilidad para alquilar una vivienda, con mejores condiciones de confort, espacio y temperatura.",
+   "claves": [
+    [
+     "Habitabilidad",
+     "Condiciones mínimas que debe reunir una vivienda para vivir en ella."
+    ]
+   ]
   },
   {
    "id": "compromis-13",
@@ -106,7 +214,14 @@
    "titulo": "Atorgarem exempcions de l’Impost sobre Transmissions Patrimonials per a l’adquisició de la primera vivenda valorada en menys de 350.000€",
    "texto": "A partir de la tercera propietat s’augmentarà un 200%.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La compra de la primera vivienda de menos de 350.000 euros no pagaría el impuesto de transmisiones patrimoniales, que subiría un 200 % a partir de la tercera propiedad.",
+   "claves": [
+    [
+     "Impuesto de transmisiones patrimoniales",
+     "Impuesto que se paga al comprar una vivienda de segunda mano. Lo gestionan las comunidades."
+    ]
+   ]
   },
   {
    "id": "compromis-14",
@@ -114,7 +229,14 @@
    "titulo": "",
    "texto": "Augmentarem l’Impost de Béns Immobles a aquells propietaris que tinguen més de dos habitatges, i de manera progressiva a partir del tercer habitatge, per a penalitzar l’acaparament d’habitatges en poques mans i per a millorar el finançament dels ajuntaments.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El IBI subiría a los propietarios de más de dos viviendas, de forma progresiva desde la tercera, para penalizar el acaparamiento y mejorar la financiación de los ayuntamientos.",
+   "claves": [
+    [
+     "IBI",
+     "Impuesto sobre bienes inmuebles: el impuesto municipal sobre la propiedad."
+    ]
+   ]
   },
   {
    "id": "compromis-15",
@@ -122,7 +244,14 @@
    "titulo": "",
    "texto": "Impulsarem la mobilització d’estalvis privats per a augmentar la inversió en habitatge a través de la creació d’un Fons d’Inversió Estatal que capte 18.000M€ destinats a programes d’habitatge assequible, tot donant remuneració a xicotets estalviadors.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Un fondo de inversión estatal captaría 18.000 millones de euros de ahorro privado para vivienda asequible, dando una rentabilidad a los pequeños ahorradores.",
+   "claves": [
+    [
+     "Fondo de inversión",
+     "Instrumento que reúne el dinero de muchos ahorradores para invertirlo."
+    ]
+   ]
   },
   {
    "id": "compromis-16",
@@ -130,7 +259,14 @@
    "titulo": "",
    "texto": "Desenvoluparem una enquesta que determine el nombre real d'habitatges buits, de manera que es permeta aplicar als ajuntaments recàrrecs de l'IBI.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Una encuesta determinaría el número real de viviendas vacías, para que los ayuntamientos puedan aplicarles recargos en el IBI.",
+   "claves": [
+    [
+     "Recargo del IBI",
+     "La ley permite a los ayuntamientos cobrar hasta un 150 % más de IBI a las viviendas vacías."
+    ]
+   ]
   },
   {
    "id": "compromis-17",
@@ -138,7 +274,14 @@
    "titulo": "",
    "texto": "Mobilitzarem habitatges buits fent que Casa 47 i les empreses públiques d’àmbit autonòmic actuen d’intermediàries entre propietàries i demandants d’habitatge, assegurant a la propietat el cobrament puntual de rendes i el bon manteniment dels immobles i garantint a les demandants d’habitatge el pagament d’unes rendes justes.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Casa 47 y las empresas públicas autonómicas harían de intermediarias entre propietarios de viviendas vacías y quienes buscan casa, garantizando al propietario el cobro y el mantenimiento y a los inquilinos un alquiler justo.",
+   "claves": [
+    [
+     "Casa 47",
+     "Nueva entidad pública estatal de vivienda."
+    ]
+   ]
   },
   {
    "id": "compromis-18",
@@ -146,7 +289,14 @@
    "titulo": "",
    "texto": "Crearem un gravamen específic del 10% sobre el valor cadastral dels habitatges addicionals a partir del tercer immoble en mans de persones físiques o jurídiques, incloent-hi els que es troben en règim d’arrendament o desocupats. Quedaran excloses les persones que justifiquen que els habitatges estan destinats a ús habitual, a cooperatives sense ànim de lucre o a programes públics d’habitatge social.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría un gravamen del 10 % sobre el valor catastral de las viviendas a partir de la tercera, de personas o empresas, alquiladas o vacías, salvo las de uso habitual, cooperativas sin ánimo de lucro o programas públicos de vivienda social.",
+   "claves": [
+    [
+     "Valor catastral",
+     "Valor administrativo de un inmueble que fija el Catastro. Suele ser menor que el de mercado."
+    ]
+   ]
   },
   {
    "id": "compromis-19",
@@ -154,7 +304,14 @@
    "titulo": "",
    "texto": "Prohibirem legalment els desnonaments sense alternativa habitacional, especialment als desnonaments promoguts per grans tenidors i fons d’inversió.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se prohibirían por ley los desahucios sin alternativa habitacional, sobre todo los promovidos por grandes tenedores y fondos de inversión.",
+   "claves": [
+    [
+     "Alternativa habitacional",
+     "Otra vivienda o alojamiento para quien es desahuciado."
+    ]
+   ]
   },
   {
    "id": "compromis-20",
@@ -162,7 +319,14 @@
    "titulo": "",
    "texto": "Reduirem la jornada laboral a quatre dies (trenta-dues hores) setmanals, sense disminució del sou.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La jornada laboral bajaría a cuatro días (32 horas) semanales sin rebaja de sueldo.",
+   "claves": [
+    [
+     "Semana de cuatro días",
+     "Trabajar cuatro días a la semana en lugar de cinco."
+    ]
+   ]
   },
   {
    "id": "compromis-21",
@@ -170,7 +334,18 @@
    "titulo": "",
    "texto": "Garantirem per llei que l’SMI arribe al 60% del salari mitjà, sense que l’augment puga absorbir els complements retributius, i impulsarem mesures per a augmentar el salari mitjà.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Compromís propone garantizar por ley que el salario mínimo llegue al 60 % del salario medio, sin que la subida pueda comerse los complementos, e impulsar medidas para subir el salario medio.",
+   "claves": [
+    [
+     "SMI",
+     "Salario mínimo interprofesional: el sueldo más bajo que se puede pagar por ley."
+    ],
+    [
+     "Absorción de complementos",
+     "Cuando una subida del sueldo base se compensa quitando pluses, de modo que el total no sube."
+    ]
+   ]
   },
   {
    "id": "compromis-22",
@@ -178,7 +353,18 @@
    "titulo": "",
    "texto": "Introduirem en la legislació laboral clàusules d’actualització salarial automàtiques durant la ultraactivitat dels convenis.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La ley laboral incluiría cláusulas de actualización automática de los salarios mientras un convenio esté en ultraactividad.",
+   "claves": [
+    [
+     "Ultraactividad",
+     "Prórroga de un convenio caducado mientras se negocia uno nuevo."
+    ],
+    [
+     "Cláusula de revisión salarial",
+     "Regla que sube los sueldos automáticamente si sube la inflación."
+    ]
+   ]
   },
   {
    "id": "compromis-23",
@@ -186,7 +372,18 @@
    "titulo": "",
    "texto": "Reduirem un 50% els diumenges o festius laborables i restringirem les Zones de Gran Afluència Turística, tot reformant la Llei d’horaris comercials.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se reduciría un 50 % el número de domingos y festivos de apertura comercial y se restringirían las Zonas de Gran Afluencia Turística, reformando la Ley de horarios comerciales.",
+   "claves": [
+    [
+     "Zona de Gran Afluencia Turística",
+     "Área donde los comercios pueden abrir todos los domingos y festivos."
+    ],
+    [
+     "Ley de horarios comerciales",
+     "Ley estatal que fija cuántos domingos y festivos pueden abrir las tiendas."
+    ]
+   ]
   },
   {
    "id": "compromis-24",
@@ -194,7 +391,18 @@
    "titulo": "",
    "texto": "Modificarem la normativa laboral sobre acomiadaments per recuperar els salaris de tramitació (en el cas d’acomiadament improcedent indemnitzat) i la indemnització de 45 dies per any treballat.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se recuperarían los salarios de tramitación en el despido improcedente indemnizado y la indemnización de 45 días por año trabajado.",
+   "claves": [
+    [
+     "Salarios de tramitación",
+     "Sueldos que la empresa debe pagar desde el despido hasta la sentencia si el despido es improcedente."
+    ],
+    [
+     "Despido improcedente",
+     "Despido que un juez considera injustificado. Hoy se indemniza con 33 días por año."
+    ]
+   ]
   },
   {
    "id": "compromis-25",
@@ -202,7 +410,14 @@
    "titulo": "",
    "texto": "Aprofundirem en la flexibilitat horària, el teletreball i la desconnexió digital, ferramentes essencials per a la conciliació i l'equilibri entre el treball i la vida personal.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se ampliarían la flexibilidad horaria, el teletrabajo y la desconexión digital para conciliar trabajo y vida personal.",
+   "claves": [
+    [
+     "Desconexión digital",
+     "Derecho a no responder correos ni mensajes del trabajo fuera del horario laboral."
+    ]
+   ]
   },
   {
    "id": "compromis-26",
@@ -210,7 +425,14 @@
    "titulo": "",
    "texto": "Proposarem un pla de desenvolupament de les cures i de l'equilibri vida-treball, amb finançament del Fons Social Europeu Plus (FSE+).",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se propondría un plan de cuidados y equilibrio entre vida y trabajo financiado con el Fondo Social Europeo Plus.",
+   "claves": [
+    [
+     "FSE+",
+     "Fondo Social Europeo Plus: dinero de la UE para empleo, formación e inclusión social."
+    ]
+   ]
   },
   {
    "id": "compromis-27",
@@ -218,7 +440,14 @@
    "titulo": "Proposarem garanties perquè les pràctiques formatives no substituisquen llocs de plantilla i compten amb remuneració i protecció adequades",
    "texto": "Defensarem programes de primera experiència laboral amb contracte, formació i possibilitats de continuïtat.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las prácticas formativas no podrían sustituir puestos de plantilla y tendrían sueldo y protección adecuados; se defenderían programas de primera experiencia laboral con contrato, formación y posibilidad de continuar.",
+   "claves": [
+    [
+     "Prácticas no laborales",
+     "Prácticas en empresa que no son un contrato de trabajo."
+    ]
+   ]
   },
   {
    "id": "compromis-28",
@@ -226,7 +455,14 @@
    "titulo": "",
    "texto": "Condicionarem la concessió d'ajudes, bonificacions i contractes públics al compliment de la normativa laboral, al manteniment de l'ocupació i a la qualitat dels llocs de treball.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las ayudas, bonificaciones y contratos públicos dependerían de cumplir la normativa laboral, mantener el empleo y ofrecer puestos de calidad.",
+   "claves": [
+    [
+     "Condicionalidad",
+     "Exigir el cumplimiento de requisitos para recibir una ayuda."
+    ]
+   ]
   },
   {
    "id": "compromis-29",
@@ -234,7 +470,14 @@
    "titulo": "",
    "texto": "Reforçarem la Inspecció de Treball per a detectar i sancionar el frau en la contractació, les hores extraordinàries no declarades i els incompliments de la jornada laboral màxima.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se reforzaría la Inspección de Trabajo para detectar y sancionar el fraude en la contratación, las horas extra no declaradas y el incumplimiento de la jornada máxima.",
+   "claves": [
+    [
+     "Inspección de Trabajo",
+     "Organismo público que vigila que las empresas cumplan las leyes laborales."
+    ]
+   ]
   },
   {
    "id": "compromis-30",
@@ -242,7 +485,14 @@
    "titulo": "",
    "texto": "Millorarem la protecció social de les persones autònomes, de manera que per accedir a la prestació per cessament d’activitat només hagen d’acreditar un any de pèrdues.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Para cobrar el cese de actividad, los autónomos solo tendrían que acreditar un año de pérdidas.",
+   "claves": [
+    [
+     "Cese de actividad",
+     "Prestación parecida al paro para los autónomos que tienen que cerrar su negocio."
+    ]
+   ]
   },
   {
    "id": "compromis-31",
@@ -250,7 +500,18 @@
    "titulo": "",
    "texto": "Transposarem immediatament la directiva sobre l’IVA franquiciat a aquelles persones autònomes que facturen menys de 85.000€ anuals i eliminarem càrrega burocràtica a xicotets autònoms.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se trasladaría de inmediato la directiva europea del IVA franquiciado para los autónomos que facturen menos de 85.000 euros al año y se reduciría la burocracia de los pequeños autónomos.",
+   "claves": [
+    [
+     "IVA franquiciado",
+     "Régimen que permite a negocios pequeños no cobrar ni declarar IVA."
+    ],
+    [
+     "Transposición",
+     "Incorporación de una directiva europea a la ley de un país."
+    ]
+   ]
   },
   {
    "id": "compromis-32",
@@ -258,7 +519,14 @@
    "titulo": "",
    "texto": "Bonificarem la totalitat de la quota de la Seguretat Social des del primer dia de baixa per malalties greus, i no a partir dels 60 dies, com succeeix actualment.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los autónomos con enfermedades graves no pagarían cuota de la Seguridad Social desde el primer día de baja, y no a partir de los 60 días como ahora.",
+   "claves": [
+    [
+     "Cuota de autónomos",
+     "Lo que paga cada mes un autónomo a la Seguridad Social."
+    ]
+   ]
   },
   {
    "id": "compromis-33",
@@ -266,7 +534,14 @@
    "titulo": "",
    "texto": "Impulsarem una baixa flexible per a malalties greus o cròniques, amb reincorporació progressiva o intermitent.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se impulsaría una baja flexible para enfermedades graves o crónicas, con vuelta al trabajo progresiva o intermitente.",
+   "claves": [
+    [
+     "Baja flexible",
+     "Baja médica que permite volver al trabajo poco a poco, con jornada parcial."
+    ]
+   ]
   },
   {
    "id": "compromis-34",
@@ -274,7 +549,18 @@
    "titulo": "",
    "texto": "Defensarem l'eliminació progressiva del sistema d'estimació objectiva (sistema de mòduls), tot implantant un període transitori, durant el qual aquest model s'anirà substituint progressivament per un nou règim fiscal d'Estimació Directa Especial, fins la seua eliminació definitiva en un període de 3 anys.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se eliminaría en tres años el sistema de módulos, sustituyéndolo poco a poco por un nuevo régimen de estimación directa especial.",
+   "claves": [
+    [
+     "Estimación objetiva (módulos)",
+     "Sistema en que el IRPF de algunos autónomos se calcula con índices fijos, no con lo que ganan de verdad."
+    ],
+    [
+     "Estimación directa",
+     "Sistema en que el autónomo tributa por sus ingresos menos sus gastos reales."
+    ]
+   ]
   },
   {
    "id": "compromis-35",
@@ -282,7 +568,14 @@
    "titulo": "",
    "texto": "Impulsarem una reducció dels tràmits administratius, que poden arribar a llastrar el funcionament de micropimes i persones treballadores i autonòmes pel que fa a notificacions i el canvi de declaracions trimestrals a semestrals.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se reducirían los trámites de micropymes y autónomos, por ejemplo en notificaciones, y las declaraciones trimestrales pasarían a ser semestrales.",
+   "claves": [
+    [
+     "Declaración trimestral",
+     "Declaración de IVA e IRPF que los autónomos presentan cada tres meses."
+    ]
+   ]
   },
   {
    "id": "compromis-36",
@@ -290,7 +583,14 @@
    "titulo": "Impulsarem millores en la protecció social d'autònoms i mesures enfront d'impagaments i abusos de grans clients",
    "texto": "Defensarem atenció bancària presencial, comissions transparents i garanties enfront de crèdits d'alt cost, amb atenció a persones majors i municipis sense serveis pròxims.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se mejoraría la protección social de los autónomos frente a impagos y abusos de grandes clientes, y se defendería la atención bancaria presencial, comisiones transparentes y garantías frente a los créditos caros, atendiendo a mayores y a municipios sin servicios cercanos.",
+   "claves": [
+    [
+     "Crédito rápido",
+     "Préstamo pequeño y fácil de conseguir pero con intereses muy altos."
+    ]
+   ]
   },
   {
    "id": "compromis-37",
@@ -298,7 +598,14 @@
    "titulo": "",
    "texto": "Retornarem l'edat de jubilació als 65 anys.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La edad de jubilación volvería a los 65 años.",
+   "claves": [
+    [
+     "Edad ordinaria de jubilación",
+     "Edad a la que se puede cobrar la pensión completa. Está subiendo hasta los 67 años en 2027."
+    ]
+   ]
   },
   {
    "id": "compromis-38",
@@ -306,7 +613,14 @@
    "titulo": "",
    "texto": "Eliminarem el coeficients reductors que penalitzen aquells treballadors i treballadores que malgrat haver treballat 40 anys veuen penalitzada la seua pensió quan es jubilen anticipadament de forma voluntària.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se eliminarían los coeficientes reductores para quien, tras 40 años trabajados, se jubile anticipadamente de forma voluntaria.",
+   "claves": [
+    [
+     "Coeficiente reductor",
+     "Porcentaje que se descuenta de la pensión por jubilarse antes de la edad ordinaria."
+    ]
+   ]
   },
   {
    "id": "compromis-39",
@@ -314,7 +628,14 @@
    "titulo": "",
    "texto": "Acabarem amb el topall a la base màxima de cotització, perquè les nòmines més altes cotitzen íntegrament a la Seguretat Social.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se eliminaría el tope de la base máxima de cotización, para que los sueldos más altos coticen por todo lo que ganan.",
+   "claves": [
+    [
+     "Base máxima de cotización",
+     "Sueldo a partir del cual ya no se cotiza más a la Seguridad Social."
+    ]
+   ]
   },
   {
    "id": "compromis-40",
@@ -322,7 +643,14 @@
    "titulo": "",
    "texto": "Assegurarem el manteniment del poder adquisitiu de les pensions, garantint constitucionalment la seua revaloració conforme al cost de la vida.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La Constitución garantizaría que las pensiones suban según el coste de la vida.",
+   "claves": [
+    [
+     "Revalorización",
+     "Subida anual de las pensiones."
+    ]
+   ]
   },
   {
    "id": "compromis-41",
