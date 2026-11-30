@@ -46,7 +46,7 @@ jobs:
           git add robot/bruto
           if ! git diff --cached --quiet; then
             git commit -m "BOE del $DIA para el robot"
-            git push
+            git pull --rebase -q origin main && git push
           fi
 
   plan-b:
@@ -92,5 +92,5 @@ jobs:
           git add robot/gasto.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -m "Gasto del robot ($DIA)"
-            git push origin main
+            git pull --rebase -q origin main && git push origin main
           fi
