@@ -79,6 +79,22 @@ class RumboScreen extends StatelessWidget {
               style: const TextStyle(fontWeight: FontWeight.w800),
             ),
             children: [
+              Container(
+                width: double.infinity,
+                margin: const EdgeInsets.only(bottom: 12),
+                padding: const EdgeInsets.all(14),
+                decoration: BoxDecoration(
+                  border: Border(left: BorderSide(color: t.acento, width: 3)),
+                  color: t.hoja,
+                ),
+                child: Text(
+                  'Estos partidos no tienen diputados en el Congreso, así que no '
+                  'pueden votar leyes ni aprobar lo que prometieron. Guardamos su '
+                  'programa para que puedas consultarlo y compararlo, pero no '
+                  'medimos si lo cumplen.',
+                  style: tt.bodyMedium,
+                ),
+              ),
               for (final p in d.congreso.partidos.where(
                 (p) => !p.conEscano,
               )) ...[
@@ -111,16 +127,17 @@ class _TarjetaPartido extends StatelessWidget {
     return Card(
       child: ListTile(
         contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-        leading: CircleAvatar(
-          radius: 8,
-          backgroundColor: p == null ? Paleta.gris : colorHex(p.color),
-        ),
+        leading: PuntoPartido(p, size: 16),
         title: Text(
           p?.nombreLargo ?? pp.partido,
           style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700),
         ),
         subtitle: Text(
-          total == 0
+          p != null && !p.conEscano
+              ? (total == 0
+                    ? 'Programa en revisión · sin escaño'
+                    : '$total propuestas · sin escaño')
+              : total == 0
               ? 'Programa en revisión'
               : '${n('verde')} cumplidas · ${n('amarillo')} a medias · ${n('gris')} sin cumplir',
         ),

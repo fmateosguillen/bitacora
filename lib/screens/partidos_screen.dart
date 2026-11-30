@@ -93,7 +93,7 @@ class _FilaPartido extends StatelessWidget {
     final sigue = st.partidosSeguidos.contains(p.id);
     return ListTile(
       contentPadding: EdgeInsets.zero,
-      leading: CircleAvatar(radius: 7, backgroundColor: colorHex(p.color)),
+      leading: PuntoPartido(p, size: 14),
       minLeadingWidth: 16,
       title: Text(
         p.nombreLargo == p.nombre ? p.nombre : '${p.nombre} · ${p.nombreLargo}',
@@ -162,14 +162,7 @@ class PartidoScreen extends StatelessWidget {
         children: [
           Row(
             children: [
-              Container(
-                width: 16,
-                height: 16,
-                decoration: BoxDecoration(
-                  color: colorHex(p.color),
-                  shape: BoxShape.circle,
-                ),
-              ),
+              PuntoPartido(p, size: 16),
               const SizedBox(width: 10),
               Expanded(child: Text(p.nombreLargo, style: tt.headlineSmall)),
             ],

@@ -326,10 +326,7 @@ class _HojaFiltrosState extends State<_HojaFiltros> {
                         () => f.partidos.contains(p.id)
                             ? f.partidos.remove(p.id)
                             : f.partidos.add(p.id),
-                        avatar: CircleAvatar(
-                          backgroundColor: colorHex(p.color),
-                          radius: 6,
-                        ),
+                        avatar: PuntoPartido(p),
                       ),
                   ],
                 ),
