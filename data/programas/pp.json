@@ -216,7 +216,22 @@
    "titulo": "Y la Administración cumplirá sus plazos como cumplimos todos",
    "texto": "Acortaremos los plazos legales de devolución de impuestos, optimizaremos la diferencia entre retención y recaudación y agilizaremos el pago de las ayudas reconocidas. El Estado será tan diligente para devolver y pagar como para cobrar. Integraremos en un mismo expediente la tramitación de todas las autorizaciones o informes que necesite un proyecto o prestación (estatales, autonómicos y locales) y los que no dependan unos de otros se solicitarán simultáneamente. Reformaremos las reglas de suspensión para que los informes no vinculantes dejen de paralizar los expedientes cuando llegan tarde.",
    "pagina": 14,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP propone que Hacienda devuelva antes los impuestos y que las ayudas se paguen más rápido. Los permisos que necesita un proyecto se tramitarían en un solo expediente y a la vez, y los informes que no son obligatorios dejarían de frenarlo cuando lleguen tarde.",
+   "claves": [
+    [
+     "Retención",
+     "Parte del sueldo que la empresa descuenta cada mes y entrega a Hacienda a cuenta del IRPF."
+    ],
+    [
+     "Expediente",
+     "El conjunto de papeles de un trámite ante la Administración."
+    ],
+    [
+     "Informe no vinculante",
+     "Opinión de un organismo que la Administración puede tener en cuenta, pero no está obligada a seguir."
+    ]
+   ]
   },
   {
    "id": "pp-12",
@@ -224,7 +239,22 @@
    "titulo": "Ninguna subvención se prorrogará sin demostrar resultados",
    "texto": "Las subvenciones sólo se prorrogarán tras una evaluación positiva de sus resultados. Las ayudas se repartirán con baremos públicos y objetivos, y las de mayor importe incorporarán indicadores obligatorios de resultado. Reforzaremos con más recursos aquellas que son útiles y eliminaremos las que no lo son. Sustituiremos las ayudas directas por procesos competitivos siempre que sea posible, para eliminar la discrecionalidad. También priorizaremos las reducciones, exenciones o créditos fiscales sobre la subvención, para incentivar que el beneficiario se haga responsable de su éxito.",
    "pagina": 14,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las subvenciones solo seguirían si demuestran que funcionan; las útiles recibirían más dinero y las demás se quitarían. Se repartirían con reglas públicas, por concurso siempre que se pueda, y el PP preferiría las rebajas de impuestos a las ayudas directas.",
+   "claves": [
+    [
+     "Baremo",
+     "Tabla de puntos o criterios para decidir a quién se da algo."
+    ],
+    [
+     "Discrecionalidad",
+     "Margen para decidir a gusto de quien reparte, sin reglas fijas."
+    ],
+    [
+     "Exención",
+     "Librar a alguien de pagar un impuesto."
+    ]
+   ]
   },
   {
    "id": "pp-13",
@@ -232,7 +262,14 @@
    "titulo": "Recuperaremos la normalidad en Ceuta y aseguraremos su futuro",
    "texto": "Resolver la crisis de Ceuta será una prioridad desde el primer Consejo de Ministros. Procederemos a las devoluciones de quienes entraron ilegalmente y no tengan derecho a permanecer en España. Fortaleceremos físicamente la frontera y reclamaremos la cooperación de Marruecos en las readmisiones. Aprobaremos el Plan de Reactivación de Ceuta para que el respaldo del Estado continúe después de la emergencia. Reforzaremos la plantilla del hospital público e impulsaremos la construcción de nuevas viviendas para atender las necesidades de la población ceutí. Construiremos nuevas dependencias para la Policía Nacional y la Guardia Civil y desarrollaremos una base militar única.",
    "pagina": 14,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP haría de la crisis de Ceuta una prioridad: devolvería a quienes entraron ilegalmente y no pueden quedarse, reforzaría la frontera y pediría a Marruecos que los readmita. También aprobaría un plan para la ciudad con más personal en el hospital, viviendas, nuevas instalaciones para Policía y Guardia Civil y una base militar única.",
+   "claves": [
+    [
+     "Readmisión",
+     "Que un país acepte de vuelta a las personas que salieron de su territorio y entraron sin permiso en otro."
+    ]
+   ]
   },
   {
    "id": "pp-14",
@@ -240,7 +277,18 @@
    "titulo": "Defenderemos la españolidad de Ceuta y Melilla con respaldo y recursos",
    "texto": "Aprobaremos un nuevo modelo de financiación para ambas ciudades, blindando su marco fiscal e inversor y las bonificaciones en las cotizaciones de las actividades esenciales. Fortaleceremos los servicios estatales y sus plantillas. Una nueva ley permitirá adaptar la normativa urbanística y de suelo a las necesidades de Ceuta y Melilla. Impulsaremos su incorporación al Comité Europeo de las Regiones, para que las dos ciudades tengan voz propia en Europa.",
    "pagina": 15,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Ceuta y Melilla tendrían una nueva forma de financiación que protegería sus ventajas fiscales y las rebajas en las cotizaciones. Habría más personal del Estado, una ley de urbanismo adaptada a ellas y el PP pediría que entren en el Comité Europeo de las Regiones.",
+   "claves": [
+    [
+     "Cotizaciones",
+     "Lo que pagan empresas y trabajadores a la Seguridad Social."
+    ],
+    [
+     "Comité Europeo de las Regiones",
+     "Órgano de la Unión Europea donde están representadas las regiones y ciudades."
+    ]
+   ]
   },
   {
    "id": "pp-15",
@@ -248,7 +296,18 @@
    "titulo": "Auditaremos dónde ha desaparecido la Administración general del Estado y restableceremos su presencia",
    "texto": "En los primeros seis meses revisaremos oficinas, plantillas e instalaciones por Comunidad Autónoma, provincia, isla y ciudad autónoma, y con ese diagnóstico aprobaremos un Plan Nacional de Presencia del Estado con recursos y calendario. Actuaremos primero donde esa presencia se haya debilitado, con especial atención al País Vasco, Navarra y Cataluña. Cubriremos vacantes, incentivaremos los destinos de difícil cobertura, rehabilitaremos oficinas, comisarías y cuarteles y reforzaremos delegaciones y subdelegaciones del Gobierno.",
    "pagina": 15,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "En seis meses el PP revisaría dónde faltan oficinas y personal del Estado y aprobaría un plan con dinero y fechas. Empezaría por donde más se ha debilitado, sobre todo País Vasco, Navarra y Cataluña, cubriendo vacantes y arreglando oficinas, comisarías y cuarteles.",
+   "claves": [
+    [
+     "Delegación del Gobierno",
+     "Oficina que representa al Gobierno de España en cada comunidad autónoma (la subdelegación, en cada provincia)."
+    ],
+    [
+     "Vacante",
+     "Puesto de trabajo que está sin cubrir."
+    ]
+   ]
   },
   {
    "id": "pp-16",
@@ -256,7 +315,18 @@
    "titulo": "La Administración general del Estado ejercerá sus competencias en toda España",
    "texto": "Defendemos el Estado de las Autonomías y el autogobierno de las Comunidades Autónomas en el marco de la Constitución. Cada Administración debe ejercer sus competencias y responder por ellas. El Estado ejercerá por sí mismo, en todo el territorio, las competencias exclusivas que la Constitución le atribuye. En las competencias que ya gestionan las Comunidades Autónomas, impulsaremos estándares comunes y sistemas digitales que se comuniquen entre sí.",
    "pagina": 15,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP dice que respeta las autonomías, pero que el Estado ejercería por sí mismo en toda España lo que la Constitución le da en exclusiva. En lo que gestionan las comunidades, impulsaría normas comunes y sistemas informáticos que se entiendan entre sí.",
+   "claves": [
+    [
+     "Competencias",
+     "Los asuntos de los que se encarga cada administración (Estado, comunidades, ayuntamientos)."
+    ],
+    [
+     "Estado de las Autonomías",
+     "La organización de España en comunidades autónomas con gobierno propio."
+    ]
+   ]
   },
   {
    "id": "pp-17",
@@ -264,7 +334,18 @@
    "titulo": "Defenderemos la unidad de España y el orden constitucional",
    "texto": "Recuperaremos en el Código Penal el delito de sedición, adaptado a la legislación contemporánea, y el de convocatoria de referéndum ilegal. Las ideas pueden defenderse democráticamente, pero ningún proyecto político está por encima de la ley.",
    "pagina": 15,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP volvería a poner en el Código Penal el delito de sedición, actualizado, y el de convocar un referéndum ilegal.",
+   "claves": [
+    [
+     "Sedición",
+     "Delito de alzarse de forma pública y tumultuosa para impedir que se cumplan las leyes o las decisiones de las autoridades."
+    ],
+    [
+     "Código Penal",
+     "La ley que dice qué es delito y qué castigo tiene."
+    ]
+   ]
   },
   {
    "id": "pp-18",
@@ -272,7 +353,18 @@
    "titulo": "Blindaremos la unidad de la agencia tributaria y la caja única de la Seguridad Social",
    "texto": "La gestión de los tributos del Estado no se fragmentará más. Reforzaremos la participación de las Comunidades Autónomas en los órganos de dirección de la Agencia Tributaria para hacer más transparentes sus decisiones, preservando su unidad. Blindaremos legalmente la caja única de la Seguridad Social: las cotizaciones seguirán financiando las pensiones y prestaciones en toda España, sin dividir los recursos por territorios.",
    "pagina": 15,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La Agencia Tributaria no se dividiría por territorios, aunque las comunidades tendrían más voz en su dirección. Una ley aseguraría que el dinero de la Seguridad Social siga siendo uno solo para pagar las pensiones en toda España.",
+   "claves": [
+    [
+     "Agencia Tributaria",
+     "El organismo que cobra los impuestos del Estado (Hacienda)."
+    ],
+    [
+     "Caja única de la Seguridad Social",
+     "Que todas las cotizaciones van a un fondo común que paga las pensiones de toda España, sin separar por territorios."
+    ]
+   ]
   },
   {
    "id": "pp-19",
@@ -280,7 +372,26 @@
    "titulo": "El crimen organizado no campará a sus anchas en ningún territorio de España",
    "texto": "Reforzaremos las unidades contra el crimen organizado, con una unidad central permanente en la frontera sur. Renovaremos y mejoraremos la calidad de la flota marítima y aumentaremos el número de helicópteros de patrulla nocturna y drones. Los agentes tendrán protección jurídica y medios para detener narcolanchas sin poner en riesgo sus vidas. Invertiremos en equipos de inspección más avanzados para escanear los contenedores de las rutas de mayor riesgo en Algeciras, Valencia, Barcelona y Vigo, y para reforzar el control de mercancías en los puertos pesqueros andaluces. Utilizaremos georradar para localizar los túneles del narco. Declararemos zona de especial singularidad el litoral andaluz, con refuerzos de plantilla e incentivos para los agentes. Haremos las reformas legales precisas para asfixiar económicamente al crimen organizado. Impulsaremos, con las administraciones competentes, un plan de empleo, formación y vivienda con un horizonte mínimo de diez años para frenar el reclutamiento de jóvenes por las mafias. Los medios que sean aprehendidos a las mafias serán destinados a reforzar las capacidades de las Fuerzas y Cuerpos de Seguridad del Estado y a fines de rehabilitación de personas.",
    "pagina": 15,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP reforzaría la lucha contra el narcotráfico: una unidad fija en la frontera sur, más barcos, helicópteros y drones, escáneres de contenedores en los grandes puertos y protección legal a los agentes. Declararía el litoral andaluz zona especial, quitaría el dinero a las mafias y haría un plan de empleo y vivienda de al menos diez años para que no capten a jóvenes.",
+   "claves": [
+    [
+     "Narcolancha",
+     "Lancha rápida que usan los narcotraficantes para pasar droga."
+    ],
+    [
+     "Georradar",
+     "Aparato que detecta lo que hay bajo tierra, como túneles."
+    ],
+    [
+     "Aprehendido",
+     "Requisado por la policía."
+    ],
+    [
+     "Zona de especial singularidad",
+     "Lugar con problemas especiales que recibe más agentes y ventajas para quienes trabajan allí."
+    ]
+   ]
   },
   {
    "id": "pp-20",
@@ -288,7 +399,22 @@
    "titulo": "La multirreincidencia tendrá una respuesta penal más rápida y eficaz",
    "texto": "Impediremos que nadie haga del hurto y la ocupación un modo de vida. Impulsaremos los juicios rápidos, facilitaremos la tramitación conjunta de delitos leves relacionados y mejoraremos el acceso policial a los antecedentes necesarios para investigar, con las garantías legales.",
    "pagina": 16,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Para quien comete pequeños delitos una y otra vez, el PP propone más juicios rápidos, juzgar juntos los delitos leves relacionados y que la policía acceda mejor a los antecedentes.",
+   "claves": [
+    [
+     "Multirreincidencia",
+     "Cometer el mismo tipo de delito muchas veces."
+    ],
+    [
+     "Hurto",
+     "Robo sin violencia ni fuerza, por ejemplo de un objeto en una tienda."
+    ],
+    [
+     "Antecedentes",
+     "Registro de los delitos que ha cometido una persona."
+    ]
+   ]
   },
   {
    "id": "pp-21",
@@ -296,7 +422,18 @@
    "titulo": "Endureceremos la respuesta frente a disturbios violentos y organizados",
    "texto": "Manifestarse es un derecho; sembrar el caos, participar en disturbios violentos y atacar a las Fuerzas y Cuerpos de Seguridad es un delito. Reformaremos el delito de desórdenes públicos para ampliar las conductas castigadas y endurecer las penas por participar en disturbios violentos que atenten contra las personas, los agentes de la autoridad y el patrimonio público y privado. Fortaleceremos la cobertura legal y la seguridad jurídica de la actuación policial preventiva ante indicios objetivos de violencia organizada, con reglas claras que protejan los derechos y libertades individuales, y regulen la incautación anticipada de instrumentos peligrosos, la identificación de quienes ocultan su rostro y la disolución de concentraciones violentas.",
    "pagina": 16,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP castigaría más los disturbios violentos y los ataques a la policía, ampliando el delito de desórdenes públicos. Daría más respaldo legal a la policía para actuar antes ante indicios de violencia organizada: requisar objetos peligrosos, identificar a quien se tape la cara y disolver concentraciones violentas.",
+   "claves": [
+    [
+     "Desórdenes públicos",
+     "Delito de alterar gravemente la paz en la calle con violencia."
+    ],
+    [
+     "Incautación",
+     "Quitar algo por orden de la autoridad."
+    ]
+   ]
   },
   {
    "id": "pp-22",
@@ -304,7 +441,14 @@
    "titulo": "Ocultar el rostro para cometer actos violentos agravará la responsabilidad",
    "texto": "Actuar con el rostro cubierto para evitar la identificación durante la comisión de actos violentos, vandálicos o delictivos tendrá consecuencias más graves. Esta circunstancia agravará la responsabilidad penal, recuperando la agravante que el Gobierno eliminó del Código Penal en 2022.",
    "pagina": 16,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Taparse la cara para no ser identificado al cometer actos violentos o delitos haría que la pena fuera mayor, como antes de que el Gobierno lo quitara en 2022.",
+   "claves": [
+    [
+     "Agravante",
+     "Circunstancia que hace que la pena de un delito sea mayor."
+    ]
+   ]
   },
   {
    "id": "pp-23",
@@ -312,7 +456,18 @@
    "titulo": "Organizar la violencia tendrá más consecuencias",
    "texto": "Ampliaremos el castigo de la provocación, la conspiración y la proposición para que alcance a todas las modalidades de desórdenes públicos violentos, así como a quienes preparen incendios o daños graves en el marco de estos disturbios. Recuperaremos y ampliaremos el castigo específico de la difusión pública de mensajes o consignas que inciten a cometer actos violentos o refuercen la decisión de hacerlo. Cuando se utilicen redes sociales, plataformas digitales o páginas web para incitar, convocar, organizar o coordinar estos actos, la pena será mayor. También elevaremos las penas ya previstas para las multitudes organizadas capaces de alterar gravemente el orden público.",
    "pagina": 16,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se castigaría también a quien prepare, proponga o anime a otros a cometer disturbios violentos o incendios, y a quien difunda mensajes que inciten a la violencia. La pena sería mayor si se usan redes sociales o webs para organizarlos, y subiría para los grupos organizados que alteren gravemente el orden.",
+   "claves": [
+    [
+     "Conspiración",
+     "Que dos o más personas se pongan de acuerdo para cometer un delito."
+    ],
+    [
+     "Proposición",
+     "Invitar a otros a cometer un delito."
+    ]
+   ]
   },
   {
    "id": "pp-24",
@@ -320,7 +475,18 @@
    "titulo": "Vandalizar el espacio público no puede salir gratis",
    "texto": "Elevaremos la multa mínima a 3.000 euros para quienes participen activamente en actos de vandalismo contra bienes públicos o privados durante desórdenes multitudinarios que alteren gravemente la seguridad ciudadana, cuando su conducta no constituya delito. Agilizaremos la valoración de los daños y el pago de las indemnizaciones que correspondan a los comerciantes afectados, reforzando la coordinación entre el Consorcio de Compensación de Seguros y las entidades aseguradoras.",
    "pagina": 16,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Quien participe en destrozos durante disturbios graves, sin que llegue a ser delito, pagaría una multa de al menos 3.000 euros. Los comercios dañados cobrarían antes sus indemnizaciones.",
+   "claves": [
+    [
+     "Consorcio de Compensación de Seguros",
+     "Organismo público que paga daños de situaciones extraordinarias, como disturbios o catástrofes."
+    ],
+    [
+     "Indemnización",
+     "Dinero que se paga para compensar un daño."
+    ]
+   ]
   },
   {
    "id": "pp-25",
@@ -328,7 +494,18 @@
    "titulo": "Los tutores serán parte de la respuesta cuando haya menores implicados en actos violentos",
    "texto": "Además de la responsabilidad civil que ya corresponda por los daños causados, estableceremos consecuencias para los padres o tutores que, con conocimiento de la participación reiterada del menor en actos violentos y pudiendo razonablemente impedirla, incumplan de forma grave sus deberes de guarda y vigilancia.",
    "pagina": 16,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los padres o tutores tendrían consecuencias si saben que su hijo menor participa una y otra vez en actos violentos, pudieron evitarlo y no lo hicieron, además de pagar los daños como ya ocurre.",
+   "claves": [
+    [
+     "Responsabilidad civil",
+     "Obligación de pagar los daños causados a otros."
+    ],
+    [
+     "Deber de guarda",
+     "Obligación de los padres de cuidar y vigilar a sus hijos menores."
+    ]
+   ]
   },
   {
    "id": "pp-26",
@@ -336,7 +513,22 @@
    "titulo": "Impediremos que las bandas utilicen a menores para delinquir",
    "texto": "Castigaremos como delito propio la captación y utilización de menores para cometer delitos. Aprobaremos un plan contra las bandas juveniles y las armas blancas. Reformaremos la Ley del Menor para que en delitos graves cometidos con violencia, armas o en el seno de bandas o grupos organizados se incremente el tiempo de internamiento en centros cerrados, acompañado de formación y educación.",
    "pagina": 16,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Usar a menores para cometer delitos sería un delito en sí mismo. Habría un plan contra las bandas juveniles y las navajas, y los menores que cometan delitos graves con violencia, armas o en banda pasarían más tiempo en centros cerrados, con formación.",
+   "claves": [
+    [
+     "Ley del Menor",
+     "La ley que regula qué pasa cuando un menor de 18 años comete un delito."
+    ],
+    [
+     "Arma blanca",
+     "Arma con filo o punta, como un cuchillo o una navaja."
+    ],
+    [
+     "Internamiento",
+     "Estancia obligatoria en un centro de menores."
+    ]
+   ]
   },
   {
    "id": "pp-27",
@@ -344,7 +536,18 @@
    "titulo": "Recuperaremos la tranquilidad en los barrios donde la inseguridad se ha convertido en la principal preocupación de los vecinos",
    "texto": "Lo haremos con una presencia policial visible y sostenida y con las reformas legales necesarias para luchar contra la ocupación y para el desalojo inmediato y la eliminación de los narcopisos. Ayudaremos a los ayuntamientos, especialmente a los medianos y pequeños, a financiar videovigilancia en los espacios de mayor riesgo. Actuaremos también para prevenir la degradación del espacio público. Pondremos en marcha un programa de prevención en los colegios frente a las drogas y las bandas. Impulsaremos la formación profesional para los jóvenes en riesgo.",
    "pagina": 17,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "En los barrios más inseguros habría más policía a la vista y leyes para desalojar enseguida las casas ocupadas y los narcopisos. El PP ayudaría a los ayuntamientos pequeños y medianos a pagar cámaras, y haría programas en colegios contra las drogas y las bandas y de formación profesional para jóvenes en riesgo.",
+   "claves": [
+    [
+     "Narcopiso",
+     "Vivienda usada para vender o consumir droga."
+    ],
+    [
+     "Videovigilancia",
+     "Cámaras de seguridad en la calle."
+    ]
+   ]
   },
   {
    "id": "pp-28",
@@ -352,7 +555,22 @@
    "titulo": "Las mujeres no quedarán desprotegidas por el caos administrativo",
    "texto": "Garantizaremos la fiabilidad de los dispositivos que vigilan las órdenes de alejamiento. El sistema pasará a depender del Ministerio del Interior, con supervisión continua de las fuerzas de seguridad, y conservaremos íntegros sus datos para que sirvan como prueba. Dotaremos de más medios a las unidades especializadas de Policía Nacional y Guardia Civil y reforzaremos la valoración del riesgo y los planes individuales de seguridad, con protección también para los hijos de las víctimas de violencia de género. Integraremos los servicios asistenciales autonómicos y municipales en VioGen para que Policía, Justicia y asistencia actúen sin dejar espacios de desprotección. Cada año rendiremos cuentas del cumplimiento del Pacto de Estado contra la Violencia de Género. Dotaremos de más medios y mayor especialización a las secciones de violencia sobre la mujer de los tribunales.",
    "pagina": 17,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las pulseras que vigilan las órdenes de alejamiento pasarían a depender de Interior, con control continuo y guardando sus datos como prueba. Habría más medios para las unidades de violencia de género, más protección también para los hijos y todos los servicios conectados en VioGen, y cada año se rendirían cuentas del Pacto de Estado.",
+   "claves": [
+    [
+     "Orden de alejamiento",
+     "Prohibición judicial de acercarse a una persona."
+    ],
+    [
+     "VioGen",
+     "El sistema informático del Ministerio del Interior que sigue los casos de violencia de género y el riesgo de cada víctima."
+    ],
+    [
+     "Pacto de Estado contra la Violencia de Género",
+     "Acuerdo de los partidos en 2017 con medidas y dinero contra la violencia machista."
+    ]
+   ]
   },
   {
    "id": "pp-29",
@@ -360,7 +578,22 @@
    "titulo": "Se protegerá a las mujeres y a las niñas frente a la trata, la mutilación genital y los matrimonios forzados",
    "texto": "Aprobaremos una ley integral contra la trata de seres humanos para proteger a las víctimas y perseguir a las redes que se lucran con ellas. Fijaremos criterios comunes en toda España para detectar, prevenir y actuar ante la mutilación genital femenina y los matrimonios forzados, y puertos, aeropuertos y fronteras dispondrán de un protocolo para identificar los viajes de riesgo.",
    "pagina": 17,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP aprobaría una ley contra la trata de personas para proteger a las víctimas y perseguir a las redes. Habría criterios comunes en toda España contra la mutilación genital y los matrimonios forzados, y un protocolo en puertos, aeropuertos y fronteras para detectar viajes de riesgo.",
+   "claves": [
+    [
+     "Trata de seres humanos",
+     "Captar o trasladar a personas con engaño o fuerza para explotarlas, por ejemplo sexualmente o en el trabajo."
+    ],
+    [
+     "Mutilación genital femenina",
+     "Cortar o dañar los genitales de niñas o mujeres sin motivo médico."
+    ],
+    [
+     "Protocolo",
+     "Pasos fijados de antemano para actuar en una situación."
+    ]
+   ]
   },
   {
    "id": "pp-30",
@@ -368,7 +601,18 @@
    "titulo": "Ampliaremos la prisión permanente revisable a quien haga desaparecer a su víctima y a los depredadores sexuales",
    "texto": "Se aplicará al asesino que oculte el cadáver o se niegue a revelar dónde está, y a los depredadores sexuales, pederastas y violadores reincidentes.",
    "pagina": 17,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La prisión permanente revisable se aplicaría también al asesino que oculte el cadáver o no diga dónde está, y a pederastas, depredadores sexuales y violadores que repitan.",
+   "claves": [
+    [
+     "Prisión permanente revisable",
+     "La pena más dura en España: cárcel sin fecha de salida, que un tribunal revisa pasados muchos años."
+    ],
+    [
+     "Reincidente",
+     "Persona que vuelve a cometer el mismo tipo de delito."
+    ]
+   ]
   },
   {
    "id": "pp-31",
@@ -376,7 +620,18 @@
    "titulo": "Protección jurídica real para el agente que actúa legítimamente",
    "texto": "Las Fuerzas y Cuerpos de Seguridad del Estado actúan en defensa de la ley, el orden y la convivencia. Estableceremos que la actuación de los agentes se valore conforme a las circunstancias, información y nivel de amenaza que el agente conocía en el momento de intervenir. La Administración prestará defensa jurídica efectiva y desde el primer momento a los agentes y se personará en todos los procedimientos por agresiones, amenazas y coacciones sufridas con ocasión del servicio.",
    "pagina": 17,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La actuación de un policía se juzgaría según lo que sabía y el peligro que veía en el momento. La Administración le daría abogado desde el principio y actuaría en los juicios por agresiones o amenazas sufridas trabajando.",
+   "claves": [
+    [
+     "Personarse",
+     "Participar como parte en un juicio."
+    ],
+    [
+     "Coacción",
+     "Obligar a alguien con violencia o amenazas a hacer algo que no quiere."
+    ]
+   ]
   },
   {
    "id": "pp-32",
@@ -384,7 +639,22 @@
    "titulo": "Profesión de riesgo para policías y guardias civiles y más protección para los funcionarios de prisiones",
    "texto": "Reconoceremos a Policía Nacional y Guardia Civil como profesiones de riesgo, culminaremos el acuerdo de equiparación salarial y actualizaremos las dietas. Planificaremos las convocatorias de plazas, renovaremos sus medios y reforzaremos la atención a su salud mental. Seguiremos avanzando en la mejora de las condiciones profesionales de los funcionarios de prisiones, con protocolos eficaces frente a las agresiones, asistencia jurídica y psicológica y mejora de los medios materiales y humanos.",
    "pagina": 17,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Policía Nacional y Guardia Civil serían reconocidas como profesión de riesgo, se terminaría de igualar su sueldo con otras policías y se actualizarían las dietas. Habría más plazas planificadas, nuevos medios y atención a su salud mental, y más protección y apoyo para los funcionarios de prisiones.",
+   "claves": [
+    [
+     "Profesión de riesgo",
+     "Reconocimiento legal de un trabajo peligroso, que puede dar derecho a jubilarse antes y otras ventajas."
+    ],
+    [
+     "Equiparación salarial",
+     "Igualar el sueldo con el de otros cuerpos que hacen un trabajo parecido."
+    ],
+    [
+     "Dietas",
+     "Dinero que se paga para comidas, viajes o alojamiento por trabajo."
+    ]
+   ]
   },
   {
    "id": "pp-33",
@@ -392,7 +662,22 @@
    "titulo": "Crearemos las plazas de jueces, fiscales, letrados y funcionarios de la Administración de justicia necesarias para que responda a tiempo",
    "texto": "Planificaremos con continuidad y previsibilidad las convocatorias de nuevas plazas a lo largo de la legislatura y los requisitos de mérito y capacidad serán esenciales. Agilizaremos la gestión mediante los sistemas de oposición y contaremos con personal de refuerzo y medios materiales de forma prioritaria en los órganos colapsados. Publicaremos los tiempos de respuesta y, cada trimestre, las plazas cubiertas por sus titulares. Estableceremos incentivos para los destinos de difícil cobertura. Impulsaremos el proceso de digitalización y la implantación del expediente electrónico en todo el territorio y en todas las jurisdicciones.",
    "pagina": 17,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP crearía las plazas de jueces, fiscales y funcionarios de justicia necesarias, con convocatorias planificadas y refuerzos donde los juzgados estén colapsados. Publicaría cuánto tardan en responder, daría incentivos para los destinos difíciles y extendería el expediente electrónico a toda España.",
+   "claves": [
+    [
+     "Letrado de la Administración de Justicia",
+     "Funcionario que da fe de lo que pasa en el juzgado y organiza la oficina judicial (antes, secretario judicial)."
+    ],
+    [
+     "Expediente electrónico",
+     "El conjunto de papeles de un juicio en formato digital."
+    ],
+    [
+     "Jurisdicción",
+     "Cada rama de la justicia: penal, civil, laboral o administrativa."
+    ]
+   ]
   },
   {
    "id": "pp-34",
@@ -400,7 +685,22 @@
    "titulo": "Una justicia penal más ágil y especializada",
    "texto": "Eliminaremos las disfunciones y problemas generados en la implantación de los tribunales de instancia y la oficina judicial. Ampliaremos las competencias de la Audiencia Nacional frente al narcotráfico, el blanqueo y el crimen organizado. Especializaremos órganos en ciberdelincuencia, con especial atención a las estafas digitales, y en delitos fiscales y medioambientales. Se regularán con urgencia los procesos de especialización de jueces y magistrados prioritariamente en materia de violencia sobre la mujer, familia, infancia y capacidad.",
    "pagina": 18,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP arreglaría los problemas de la reciente reforma de los juzgados. La Audiencia Nacional llevaría más casos de narcotráfico, blanqueo y crimen organizado, habría juzgados especializados en estafas por internet, delitos fiscales y ambientales, y jueces especializados en violencia contra la mujer, familia e infancia.",
+   "claves": [
+    [
+     "Tribunales de instancia",
+     "Nueva organización de los juzgados aprobada en 2025, que agrupa los juzgados de cada partido judicial."
+    ],
+    [
+     "Audiencia Nacional",
+     "Tribunal con sede en Madrid que juzga los delitos más graves que afectan a toda España, como terrorismo o crimen organizado."
+    ],
+    [
+     "Blanqueo",
+     "Hacer pasar por legal dinero que viene de delitos."
+    ]
+   ]
   },
   {
    "id": "pp-35",
@@ -408,7 +708,14 @@
    "titulo": "Habrá una autoridad única para toda la política migratoria",
    "texto": "Una autoridad única dirigirá la entrada, la permanencia, el retorno y la integración, y coordinará a los departamentos implicados y al resto de administraciones. Publicaremos cada año un informe sobre el efecto de la inmigración en el empleo, los salarios, la vivienda, los servicios públicos y las cuentas de la Seguridad Social.",
    "pagina": 18,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Un solo organismo dirigiría toda la política de inmigración: entrada, permanencia, retorno e integración. Cada año se publicaría un informe sobre cómo afecta la inmigración al empleo, los sueldos, la vivienda, los servicios públicos y la Seguridad Social.",
+   "claves": [
+    [
+     "Retorno",
+     "Que una persona extranjera vuelva a su país, por decisión propia o porque se le expulsa."
+    ]
+   ]
   },
   {
    "id": "pp-36",
@@ -416,7 +723,26 @@
    "titulo": "La frontera sur tendrá más agentes y el apoyo de las fuerzas armadas",
    "texto": "Reforzaremos efectivos, vigilancia e infraestructuras en las fronteras terrestres, marítimas y aeroportuarias. Canarias, Baleares, Ceuta, Melilla, el Estrecho y las zonas donde existe mayor presión migratoria, incluidos los principales aeropuertos, tendrán un refuerzo permanente de la Guardia Civil y de la Policía Nacional, presencia estable de Frontex y cooperación con Europol. Reformaremos la Ley de Extranjería para que el rechazo en frontera cubra también las entradas a nado en Ceuta y Melilla. Modernizaremos las vallas, los espigones y los sistemas de vigilancia de Ceuta y Melilla, con sensores, cámaras térmicas y drones. En Canarias, la Guardia Civil aumentará el número de sus patrulleras y la vigilancia marítima integrará medios navales y aéreos, drones y satélites. Las Fuerzas Armadas apoyarán en la frontera cuando lo exija la seguridad nacional, con cobertura jurídica, reglas claras y medios.",
    "pagina": 18,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP pondría más agentes, vigilancia y medios en todas las fronteras, sobre todo en Canarias, Baleares, Ceuta, Melilla y el Estrecho. Cambiaría la ley para poder rechazar en frontera también a quien entre a nado en Ceuta y Melilla, modernizaría vallas y vigilancia, y el Ejército apoyaría cuando lo exija la seguridad nacional.",
+   "claves": [
+    [
+     "Frontex",
+     "La agencia de la Unión Europea que vigila las fronteras exteriores."
+    ],
+    [
+     "Europol",
+     "La agencia de policía de la Unión Europea."
+    ],
+    [
+     "Rechazo en frontera",
+     "Impedir la entrada a quien intenta cruzar ilegalmente, en el mismo momento."
+    ],
+    [
+     "Espigón",
+     "Muro que se mete en el mar desde la costa."
+    ]
+   ]
   },
   {
    "id": "pp-37",
@@ -424,7 +750,18 @@
    "titulo": "Quienes entren irregularmente por la frontera serán identificados en un máximo de siete días y las devoluciones se producirán sin demora",
    "texto": "En un máximo de una semana, comprobaremos la identidad de quienes sean interceptados al cruzar ilegalmente nuestras fronteras y si suponen un riesgo para la seguridad. Tras estos controles, tramitaremos con rapidez las solicitudes de asilo o la devolución que corresponda. En situaciones de emergencia migratoria, y de la mano del nuevo mecanismo europeo, reduciremos los plazos y trámites al máximo para retornar cuanto antes a quienes hayan entrado ilegalmente.",
    "pagina": 18,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Quien sea interceptado entrando ilegalmente sería identificado en una semana como máximo, comprobando si es un riesgo para la seguridad. Después se tramitaría rápido su petición de asilo o su devolución, y en emergencias migratorias los plazos serían aún más cortos.",
+   "claves": [
+    [
+     "Asilo",
+     "Protección que da un país a quien huye de persecución o guerra en el suyo."
+    ],
+    [
+     "Devolución",
+     "Hacer volver a su país a quien ha entrado sin permiso."
+    ]
+   ]
   },
   {
    "id": "pp-38",
@@ -432,7 +769,18 @@
    "titulo": "El asilo funcionará para quien de verdad necesita protección",
    "texto": "Resolveremos las solicitudes pendientes y reduciremos los tiempos de tramitación. Quien tenga derecho a asilo debe obtenerlo sin demoras y las peticiones sin fundamento deben rechazarse con rapidez. Aplicaremos el Pacto Europeo e impulsaremos acuerdos con países seguros para que examinen solicitudes y acojan a quienes lo necesiten. Impediremos que encadenar peticiones rechazadas sin aportar hechos nuevos sirva para bloquear una expulsión.",
    "pagina": 18,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP resolvería las peticiones de asilo pendientes y las tramitaría más rápido: concederlo sin retraso a quien tenga derecho y rechazar pronto las que no tengan fundamento. Buscaría acuerdos con países seguros para que examinen solicitudes y no dejaría que repetir peticiones rechazadas sirva para frenar una expulsión.",
+   "claves": [
+    [
+     "Pacto Europeo",
+     "Pacto sobre Migración y Asilo de la Unión Europea, que fija reglas comunes."
+    ],
+    [
+     "País seguro",
+     "País donde se considera que una persona no corre peligro y puede pedir protección."
+    ]
+   ]
   },
   {
    "id": "pp-39",
@@ -440,7 +788,18 @@
    "titulo": "La inmigración ilegal no será rentable para nadie",
    "texto": "Extenderemos a países de origen y tránsito equipos conjuntos permanentes de investigación policial para desarticular las redes antes de que organicen las salidas. Perseguiremos a quien les suministre a sabiendas embarcaciones, motores o combustible y seguiremos su dinero hasta decomisarlo. Haremos lo mismo con la contratación clandestina, que alimenta la irregularidad y la explotación: Inspección de Trabajo, Seguridad Social y Policía Nacional actuarán juntas, y endureceremos las sanciones a quienes trafican con contratos simulados, protegiendo siempre los derechos de los trabajadores.",
    "pagina": 18,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría equipos policiales fijos en los países de origen y de paso para desmontar las redes antes de que salgan las pateras, y se perseguiría a quien les dé barcas, motores o combustible, quitándoles el dinero. También se perseguiría la contratación ilegal y los contratos falsos, protegiendo a los trabajadores.",
+   "claves": [
+    [
+     "Decomisar",
+     "Quitar por orden judicial bienes o dinero que vienen de un delito."
+    ],
+    [
+     "Contratación clandestina",
+     "Dar trabajo sin contrato ni alta en la Seguridad Social."
+    ]
+   ]
   },
   {
    "id": "pp-40",
@@ -448,7 +807,22 @@
    "titulo": "Sólo funcionará la vía legal de acceso a España",
    "texto": "Implantaremos visados por puntos que valoren la formación, la experiencia, el idioma y la integración. Para venir a trabajar en sectores donde falten trabajadores habrá dos vías: llegar con un contrato firmado en origen o con un visado temporal para buscar empleo, sujeto a controles y plazos definidos. Agilizaremos la homologación de títulos en los sectores de alta demanda, pero reforzando notablemente las garantías para comprobar las cualificaciones.",
    "pagina": 19,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Para venir a España habría visados por puntos según formación, experiencia, idioma e integración. En los trabajos donde faltan trabajadores se podría venir con contrato firmado desde el país de origen o con un visado temporal para buscar empleo, y se reconocerían antes los títulos, pero comprobándolos mejor.",
+   "claves": [
+    [
+     "Visado",
+     "Permiso para entrar en un país."
+    ],
+    [
+     "Homologación de títulos",
+     "Reconocer en España un título de estudios conseguido en otro país."
+    ],
+    [
+     "Contrato en origen",
+     "Contrato de trabajo firmado antes de salir del país de origen."
+    ]
+   ]
   },
   {
    "id": "pp-41",
@@ -456,7 +830,14 @@
    "titulo": "La inmigración se ajustará a la capacidad real de acogida de nuestro país",
    "texto": "Fijaremos cupos anuales que determinen cuántos trabajadores pueden venir y para qué sectores. Además, sólo participarán los países que colaboren en los retornos y en el control de la inmigración irregular. Revisaremos los cupos cada año según el paro y los puestos sin cubrir, y los ajustaremos a la capacidad del país en vivienda, servicios públicos y empleo.",
    "pagina": 19,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Cada año se fijaría cuántos trabajadores extranjeros pueden venir y a qué sectores, según el paro, los puestos sin cubrir, la vivienda y los servicios públicos. Solo participarían los países que colaboren en las devoluciones y en frenar la inmigración ilegal.",
+   "claves": [
+    [
+     "Cupo",
+     "Número máximo fijado de antemano."
+    ]
+   ]
   },
   {
    "id": "pp-42",
@@ -464,7 +845,22 @@
    "titulo": "Prohibiremos por ley las regularizaciones masivas e indiscriminadas y el arraigo será excepcional",
    "texto": "Reformaremos la Ley de Extranjería para prohibir las regularizaciones masivas e indiscriminadas y para que el arraigo sea un reconocimiento individual excepcional, no una vía generalizada de regularización. El empadronamiento, por sí solo, no bastará para acceder a ayudas económicas no urgentes.",
    "pagina": 19,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Una ley prohibiría regularizar a la vez a muchos inmigrantes sin papeles. El arraigo sería una excepción caso a caso, y estar empadronado no bastaría por sí solo para cobrar ayudas que no sean urgentes.",
+   "claves": [
+    [
+     "Regularización",
+     "Dar papeles (permiso de residencia) a quien estaba en España sin ellos."
+    ],
+    [
+     "Arraigo",
+     "Vía para conseguir papeles por llevar tiempo en España y tener lazos aquí (trabajo, familia, formación)."
+    ],
+    [
+     "Empadronamiento",
+     "Inscribirse en el padrón del ayuntamiento donde vives."
+    ]
+   ]
   },
   {
    "id": "pp-43",
@@ -472,7 +868,18 @@
    "titulo": "Residir en España exigirá un compromiso de integración",
    "texto": "Quien quiera renovar su residencia temporal en el régimen general deberá firmar un compromiso de integración. Será obligatorio aprender español, conocer la Constitución y los valores de la Unión Europea y, cuando corresponda, formarse para el empleo. Las administraciones facilitarán ese proceso de integración con formación, orientación y herramientas para hacerlo posible. Su cumplimiento deberá acreditarse para renovar el permiso. La igualdad entre mujeres y hombres y el respeto a la ley se exigirán a todos. Ninguna costumbre ni creencia justificará la subordinación de la mujer ni la discriminación de nadie. Prohibiremos el uso del burka y el niqab en los espacios públicos.",
    "pagina": 19,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Para renovar el permiso de residencia temporal habría que firmar un compromiso de integración: aprender español, conocer la Constitución y los valores europeos y, si corresponde, formarse para trabajar. Se exigiría a todos la igualdad entre hombres y mujeres y se prohibirían el burka y el niqab en espacios públicos.",
+   "claves": [
+    [
+     "Residencia temporal",
+     "Permiso para vivir en España durante un tiempo limitado, que hay que renovar."
+    ],
+    [
+     "Burka y niqab",
+     "Prendas que cubren la cara de la mujer (el burka, entera, con rejilla; el niqab deja ver los ojos)."
+    ]
+   ]
   },
   {
    "id": "pp-44",
@@ -480,7 +887,18 @@
    "titulo": "Quien delinque será expulsado de España",
    "texto": "La expulsión será la regla para los extranjeros condenados por delitos sexuales, delitos de sangre y multirreincidencia. Tener causas pendientes en varios juzgados no servirá para frenar una expulsión. La prohibición de entrada será permanente para quien suponga un riesgo para la seguridad, y retiraremos el permiso de residencia a quien tenga vínculos con el crimen organizado o con la radicalización violenta.",
    "pagina": 19,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los extranjeros condenados por delitos sexuales, delitos de sangre o por delinquir una y otra vez serían expulsados como norma, aunque tengan otros juicios pendientes. Quien sea un peligro no podría volver nunca y perdería la residencia quien esté ligado al crimen organizado o a la radicalización violenta.",
+   "claves": [
+    [
+     "Delito de sangre",
+     "Delito contra la vida o en el que se causan heridas graves, como un asesinato."
+    ],
+    [
+     "Radicalización violenta",
+     "Proceso por el que alguien adopta ideas extremistas que justifican la violencia."
+    ]
+   ]
   },
   {
    "id": "pp-45",
@@ -488,7 +906,22 @@
    "titulo": "Las órdenes de retorno se ejecutarán, no como hasta ahora",
    "texto": "Aplicaremos plenamente el nuevo Reglamento Europeo de Retornos y reforzaremos los medios para ejecutar las órdenes dictadas, incluidas las de otros países europeos. Ampliaremos el tiempo máximo de permanencia en los centros de internamiento, dentro de los límites europeos, para que las expulsiones se ejecuten. Utilizaremos todos los destinos que el Reglamento permite, incluidos terceros países seguros y primeros países de asilo, e impulsaremos acuerdos para crear centros de retorno en terceros países. Si un país no coopera en las readmisiones, condicionaremos a ello los visados, la cooperación al desarrollo y la posición de España en la política comercial europea. Impulsaremos programas de retorno voluntario con incentivos, en colaboración con la Organización Internacional para las Migraciones.",
    "pagina": 19,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP haría que las órdenes de expulsión se cumplan de verdad, con más medios y más tiempo máximo en los centros de internamiento dentro de las normas europeas. Buscaría centros de retorno en otros países y presionaría con visados, ayuda y comercio a los países que no acepten a los suyos, además de fomentar el retorno voluntario con incentivos.",
+   "claves": [
+    [
+     "Centro de internamiento de extranjeros (CIE)",
+     "Centro donde se retiene a extranjeros mientras se tramita su expulsión."
+    ],
+    [
+     "Tercer país",
+     "Un país que no es ni el de origen de la persona ni España."
+    ],
+    [
+     "Cooperación al desarrollo",
+     "Ayuda que da España a países pobres."
+    ]
+   ]
   },
   {
    "id": "pp-46",
@@ -496,7 +929,22 @@
    "titulo": "Promoveremos el regreso de los menores con sus familias como objetivo prioritario",
    "texto": "Resolveremos en un máximo de 72 horas los procedimientos de determinación de la edad, reforzando los medios de la Fiscalía. Introduciremos en el Código Penal el delito de fraude de identidad, edad o nacionalidad para acceder a la protección de menores. Reformaremos la Ley de Extranjería y la legislación de protección de menores para priorizar la reunificación familiar y el retorno seguro a sus países de origen y para permitir la expulsión de quienes se hagan pasar por menores. Eliminaremos la exigencia de un informe individualizado del país de origen como requisito imprescindible para autorizar el retorno, estableciendo mecanismos alternativos que acrediten las garantías de protección y acogida. Exigiremos a los países de origen que cumplan íntegramente los acuerdos internacionales de retorno. El Estado asumirá la atención inicial, la identificación y la determinación de edad, y revisaremos el régimen de tutela para evitar su atribución automática a las Comunidades Autónomas. Sustituiremos el reparto como respuesta principal por un modelo de protección individualizada con retorno.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La prioridad con los menores que llegan solos sería que vuelvan con sus familias. Se determinaría su edad en 72 horas, sería delito mentir sobre la edad o la identidad para recibir protección y se podría expulsar a quien se haga pasar por menor. El Estado se ocuparía de la primera atención y el reparto entre comunidades dejaría de ser la respuesta principal.",
+   "claves": [
+    [
+     "Determinación de la edad",
+     "Pruebas para saber si una persona es menor de edad."
+    ],
+    [
+     "Reunificación familiar",
+     "Que la persona vuelva a vivir con su familia."
+    ],
+    [
+     "Tutela",
+     "Responsabilidad legal de cuidar a un menor sin padres que lo atiendan."
+    ]
+   ]
   },
   {
    "id": "pp-47",
@@ -504,7 +952,18 @@
    "titulo": "La seguridad estará en el centro de la política pública",
    "texto": "Recuperaremos la cultura de seguridad en toda la Administración. Daremos total prioridad a las inversiones necesarias para proteger la vida de los ciudadanos. A partir de la auditoría del Estado con la que arrancaremos la legislatura, corregiremos las deficiencias de todas las infraestructuras y servicios esenciales, priorizando las más urgentes. Nos centraremos en el mantenimiento, la prevención de accidentes y la supervisión del transporte, con especial atención al ferrocarril. Exigiremos a los operadores de servicios esenciales los medios de respaldo, las comunicaciones alternativas y los planes de continuidad necesarios para garantizar su funcionamiento ante situaciones de emergencia. Priorizaremos la seguridad de las presas, los barrancos y las actuaciones en carreteras, ferrocarriles, puertos y aeropuertos.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La seguridad de las personas sería prioridad en toda la Administración. Tras la auditoría inicial, el PP arreglaría las infraestructuras con fallos empezando por las más urgentes, con atención al mantenimiento del tren, y exigiría planes de emergencia a los servicios esenciales. También priorizaría la seguridad de presas, barrancos, carreteras, puertos y aeropuertos.",
+   "claves": [
+    [
+     "Servicios esenciales",
+     "Servicios imprescindibles, como la luz, el agua, el transporte o las comunicaciones."
+    ],
+    [
+     "Plan de continuidad",
+     "Plan para que un servicio siga funcionando aunque haya una avería o una emergencia."
+    ]
+   ]
   },
   {
    "id": "pp-48",
@@ -512,7 +971,26 @@
    "titulo": "Fortaleceremos la prevención y la protección de las personas por encima de los dogmas políticos",
    "texto": "Mejoraremos la detección de riesgos y los sistemas de aviso para que la población reciba a tiempo mensajes claros, accesibles y con instrucciones sobre cómo protegerse. Las confederaciones hidrográficas darán prioridad al mantenimiento, limpieza y ampliación de los cauces y barrancos, y las decisiones sobre obras hidráulicas y gestión forestal se tomarán con la prioridad de proteger a la población y al territorio, no por prejuicios ideológicos. Ejecutaremos las obras necesarias, incluidas presas y embalses donde estén técnicamente justificadas, con especial atención al Mediterráneo. Reformaremos la Ley de Montes para mantener la prevención durante todo el año, con gestión activa del monte y apoyo a la agricultura y ganadería preventivas. Impulsaremos programas de autoprotección ciudadana y de restauración inmediata de la superficie afectada.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría mejores sistemas para detectar riesgos y avisar a tiempo a la población con instrucciones claras. Se limpiarían y ampliarían cauces y barrancos, se harían presas y embalses donde estén técnicamente justificados, sobre todo en el Mediterráneo, y se cuidaría el monte todo el año para prevenir incendios.",
+   "claves": [
+    [
+     "Confederación hidrográfica",
+     "Organismo del Estado que gestiona el agua de cada gran río y su cuenca."
+    ],
+    [
+     "Cauce",
+     "El lecho por donde corre un río o arroyo."
+    ],
+    [
+     "Ley de Montes",
+     "La ley que regula los bosques y terrenos forestales."
+    ],
+    [
+     "Dogma",
+     "Idea que se acepta sin discutirla."
+    ]
+   ]
   },
   {
    "id": "pp-49",
@@ -520,7 +998,22 @@
    "titulo": "El Gobierno central actuará desde el primer momento, sin esperar a que se lo pidan",
    "texto": "Garantizaremos que todos los recursos necesarios se movilicen desde el primer momento para proteger a las personas y evitar que las emergencias se conviertan en grandes catástrofes. Reformaremos con urgencia el Sistema Nacional de Protección Civil, constituiremos el Mecanismo Nacional de Respuesta y crearemos un mando único de protección civil y emergencias, con las competencias, capacidades, recursos y medios necesarios para planificar y dirigir las emergencias de alcance nacional y coordinar todos los medios del Estado. Cuando la gravedad de la situación lo exija, el Gobierno podrá integrar bajo una misma dirección a los servicios de protección civil y sanitarios, las fuerzas de seguridad, las Fuerzas Armadas y los operadores de infraestructuras. Facilitaremos la incorporación de las Fuerzas Armadas cuando sea necesario para responder a situaciones de especial gravedad. La coordinación con las Comunidades Autónomas y las entidades locales será permanente a través de la Conferencia Sectorial de Emergencias y Protección Civil.",
    "pagina": 20,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "En una emergencia grave, el Gobierno movilizaría todos sus medios desde el primer momento sin esperar a que se lo pidan. Habría un mando único de protección civil para las emergencias nacionales, que podría dirigir a la vez sanidad, policía, Ejército y empresas de servicios, en coordinación con comunidades y ayuntamientos.",
+   "claves": [
+    [
+     "Protección Civil",
+     "El sistema público que protege a la población ante catástrofes y emergencias."
+    ],
+    [
+     "Mando único",
+     "Una sola autoridad que dirige a todos los que participan en una emergencia."
+    ],
+    [
+     "Conferencia Sectorial",
+     "Reunión del Gobierno con las comunidades autónomas para coordinarse en un tema."
+    ]
+   ]
   },
   {
    "id": "pp-50",
@@ -528,7 +1021,18 @@
    "titulo": "Reforzaremos los medios y la preparación para afrontar las emergencias",
    "texto": "Aprobaremos un nuevo Plan Nacional de Emergencias que deje preparada una respuesta eficaz, profesional y coordinada con las Comunidades Autónomas y las entidades locales. Aumentaremos el número de brigadas integrales de lucha contra el fuego y modernizaremos y ampliaremos los medios aéreos. Aprobaremos una ley de coordinación de bomberos que refuerce su formación y coordinación. Estableceremos un mecanismo de habilitación nacional de Protección Civil y aumentaremos la colaboración con las empresas que puedan aportar medios y recursos en situaciones de emergencia, creando un Registro Nacional de Empresas Estratégicas. Mantendremos un catálogo actualizado de medios y recursos públicos y privados que puedan activarse con rapidez en las zonas afectadas.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP aprobaría un nuevo Plan Nacional de Emergencias, más brigadas y aviones contra incendios y una ley para coordinar a los bomberos. Crearía un registro de empresas que puedan aportar medios en una emergencia y una lista actualizada de recursos listos para usar.",
+   "claves": [
+    [
+     "Brigada integral",
+     "Equipo que se ocupa de todas las tareas contra el fuego: prevención, extinción y vigilancia."
+    ],
+    [
+     "Habilitación nacional",
+     "Acreditación válida en toda España para trabajar en algo."
+    ]
+   ]
   },
   {
    "id": "pp-51",
@@ -536,7 +1040,22 @@
    "titulo": "Las ayudas llegarán a tiempo para reconstruir",
    "texto": "Aprobaremos una Ley de Reconstrucción que deje preparadas las ayudas antes de cada situación de emergencia o catástrofe. Actualizaremos los supuestos de declaración para incluir las nuevas emergencias y agilizaremos la declaración de zonas gravemente afectadas por una emergencia de protección civil y la concesión de ayudas. Los afectados recibirán una primera ayuda inmediata, exenta de tributación y sujeta a comprobación posterior. Hacienda no hará caja con la catástrofe. Un fondo de prevención y recuperación financiará alojamiento, reparación de viviendas y reapertura de negocios y explotaciones, cofinanciado con las Comunidades Autónomas. Quienes no puedan adelantar el dinero recibirán anticipos para empezar las reparaciones. Facilitaremos que los ayuntamientos contraten el personal y las obras necesarios, manteniendo la fiscalización del gasto. Solicitaremos apoyo europeo sin esperar a su llegada para actuar.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Una ley dejaría preparadas las ayudas antes de cada catástrofe. Los afectados recibirían enseguida una primera ayuda sin pagar impuestos por ella, y un fondo con las comunidades pagaría alojamiento, arreglos de viviendas y reapertura de negocios, con adelantos para quien no pueda pagar primero.",
+   "claves": [
+    [
+     "Zona gravemente afectada",
+     "Declaración oficial (antes «zona catastrófica») que permite dar ayudas especiales tras una emergencia."
+    ],
+    [
+     "Exenta de tributación",
+     "Que no paga impuestos."
+    ],
+    [
+     "Anticipo",
+     "Dinero que se adelanta antes de lo previsto."
+    ]
+   ]
   },
   {
    "id": "pp-52",
@@ -544,7 +1063,18 @@
    "titulo": "Haremos transparentes los compromisos adquiridos con nuestros aliados internacionales en materia de defensa",
    "texto": "La Defensa será una verdadera política de Estado y contará con una inversión plurianual que permita conocer fehacientemente y cumplir nuestros compromisos internacionales. Aprobaremos una ley de programación y financiación de la defensa, con objetivos de personal y material a medio y largo plazo. España volverá a ser un socio fiable y todo compromiso será respaldado por las Cortes.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La defensa sería una política de Estado con inversión para varios años, de forma que se cumplan los compromisos con los aliados. Una ley fijaría los objetivos de personal y material, y todo compromiso tendría que respaldarlo las Cortes.",
+   "claves": [
+    [
+     "Plurianual",
+     "Que abarca varios años."
+    ],
+    [
+     "Ley de programación",
+     "Ley que fija por adelantado cuánto se invertirá y en qué durante varios años."
+    ]
+   ]
   },
   {
    "id": "pp-53",
@@ -552,7 +1082,22 @@
    "titulo": "Más militares, mejor preparados y con medios renovados",
    "texto": "La modernización de las Fuerzas Armadas y sus capacidades vendrá determinada por el interés nacional y las amenazas a las que España debe hacer frente. Revisaremos la normativa en materia de personal para construir una carrera militar para oficiales, suboficiales y tropa y marinería basada en el mérito y la capacidad. Actualizaremos la normativa sobre derechos y deberes del personal de las Fuerzas Armadas. Aumentaremos los efectivos, los reconoceremos como profesión de riesgo, mejoraremos sus retribuciones y modernizaremos su doctrina, su material y sus medios tecnológicos para atraer y retener talento en la carrera militar, con más formación y especialización, promoción por mérito, mejores condiciones de vida laboral y conciliación.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP aumentaría el número de militares, los reconocería como profesión de riesgo y mejoraría sus sueldos. Haría una carrera militar basada en el mérito, actualizaría sus derechos y deberes, y renovaría su material y su tecnología.",
+   "claves": [
+    [
+     "Tropa y marinería",
+     "Los soldados y marineros, el escalón básico de las Fuerzas Armadas."
+    ],
+    [
+     "Doctrina",
+     "Las reglas y la forma de actuar de un ejército."
+    ],
+    [
+     "Conciliación",
+     "Poder compaginar el trabajo con la vida familiar."
+    ]
+   ]
   },
   {
    "id": "pp-54",
@@ -560,7 +1105,18 @@
    "titulo": "Defenderemos todo nuestro territorio con nuestros socios y aliados",
    "texto": "Reforzaremos cuando sea necesario los contingentes españoles de la OTAN y contribuiremos a proteger las rutas marítimas de las que depende nuestra economía. Reforzaremos el despliegue militar en Ceuta, Melilla, Canarias y el resto de los territorios españoles en el norte de África y contribuiremos a reforzar el pilar europeo en la OTAN.",
    "pagina": 21,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "España reforzaría sus tropas en la OTAN cuando haga falta y ayudaría a proteger las rutas marítimas. También aumentaría la presencia militar en Ceuta, Melilla, Canarias y los demás territorios españoles del norte de África.",
+   "claves": [
+    [
+     "OTAN",
+     "Alianza militar de países de Europa y Norteamérica que se defienden mutuamente."
+    ],
+    [
+     "Contingente",
+     "Grupo de militares enviado a una misión."
+    ]
+   ]
   },
   {
    "id": "pp-55",
@@ -568,7 +1124,18 @@
    "titulo": "La industria de defensa creará empleo y reforzará nuestra soberanía tecnológica",
    "texto": "Impulsaremos la industria española de defensa para dotar a nuestras Fuerzas Armadas de las capacidades que necesitan para cumplir sus misiones, generar empleo cualificado en territorio nacional y desarrollar tecnología propia. La inversión en equipamiento y modernización reforzará nuestra capacidad industrial y reducirá la dependencia exterior, con prioridad para drones y sistemas antidrones, defensa antiaérea, munición, ciberdefensa, comunicaciones, inteligencia artificial y capacidades navales. Simplificaremos la contratación de defensa para que el material llegue a tiempo.",
    "pagina": 22,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP impulsaría la industria de defensa española para equipar al Ejército, crear empleo y depender menos de otros países. Daría prioridad a drones y antidrones, defensa antiaérea, munición, ciberdefensa e inteligencia artificial, y simplificaría las compras para que el material llegue a tiempo.",
+   "claves": [
+    [
+     "Soberanía tecnológica",
+     "Poder fabricar la tecnología propia sin depender de otros países."
+    ],
+    [
+     "Ciberdefensa",
+     "Protección frente a ataques informáticos."
+    ]
+   ]
   },
   {
    "id": "pp-56",
@@ -576,7 +1143,18 @@
    "titulo": "Reforzaremos el control del voto por correo en todo su recorrido",
    "texto": "Garantizaremos el ejercicio efectivo y seguro del derecho al voto por correo. La Administración electoral reforzará el control y la supervisión de la recepción, custodia y entrega de los votos por parte de Correos. Reforzaremos la identificación al solicitar y entregar el voto, con garantías para quien no pueda hacerlo personalmente. Y mantendremos la posibilidad de que cada elector pueda hacer seguimiento del sobre electoral y recibir una notificación de que el voto emitido por correo ha sido entregado al presidente de la mesa electoral.",
    "pagina": 24,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se vigilaría mejor el voto por correo en todo el camino, desde que se pide hasta que llega a la mesa. Habría que identificarse mejor al pedirlo y entregarlo, y cada votante podría seguir su sobre y recibir un aviso cuando llegue.",
+   "claves": [
+    [
+     "Administración electoral",
+     "Los organismos que organizan y vigilan las elecciones, como las juntas electorales."
+    ],
+    [
+     "Custodia",
+     "Guardar algo con cuidado y vigilancia."
+    ]
+   ]
   },
   {
    "id": "pp-57",
@@ -584,7 +1162,22 @@
    "titulo": "Los condenados por terrorismo no tendrán cabida en las instituciones",
    "texto": "Ampliaremos las incompatibilidades e inelegibilidades aplicables a los condenados por terrorismo, así como a los condenados por corrupción grave, delitos contra la vida o delitos graves contra las instituciones del Estado. También ampliaremos las causas de inelegibilidad para impedir que quienes se sustraigan voluntariamente a la acción de la Justicia y hayan sido declarados en rebeldía por delitos graves puedan presentarse a elecciones u ocupar cargos públicos mientras persista esa situación.",
    "pagina": 25,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los condenados por terrorismo, corrupción grave, delitos contra la vida o delitos graves contra las instituciones no podrían presentarse a elecciones ni ocupar ciertos cargos. Tampoco podrían quienes huyan de la justicia y estén declarados en rebeldía por delitos graves.",
+   "claves": [
+    [
+     "Inelegibilidad",
+     "Prohibición de presentarse a unas elecciones."
+    ],
+    [
+     "Incompatibilidad",
+     "Prohibición de tener a la vez un cargo y otra actividad."
+    ],
+    [
+     "Rebeldía",
+     "Situación de quien no se presenta ante el juez cuando lo llaman."
+    ]
+   ]
   },
   {
    "id": "pp-58",
@@ -592,7 +1185,14 @@
    "titulo": "Las decisiones de la junta electoral se harán cumplir",
    "texto": "Reforzaremos la Junta Electoral Central con medios propios y estables, y capacidad efectiva para hacer cumplir sus acuerdos durante la campaña.",
    "pagina": 25,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "La Junta Electoral Central tendría medios propios y poder real para hacer cumplir sus decisiones durante la campaña.",
+   "claves": [
+    [
+     "Junta Electoral Central",
+     "Órgano formado sobre todo por jueces que vigila que las elecciones se hagan según la ley."
+    ]
+   ]
   },
   {
    "id": "pp-59",
@@ -600,7 +1200,18 @@
    "titulo": "La igualdad de los españoles no será el precio de una investidura",
    "texto": "No habrá cesiones en materia de igualdad básica, Hacienda general, Seguridad Social, Defensa y Fuerzas Armadas, política exterior y política migratoria y fronteras a cambio de apoyos para formar o sostener un Gobierno. Preservaremos la capacidad del Estado para cumplir sus responsabilidades y evaluaremos cualquier transferencia por sus efectos sobre la igualdad de los españoles.",
    "pagina": 25,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP no cedería a otros partidos, a cambio de apoyos para gobernar, nada en igualdad básica, Hacienda, Seguridad Social, Defensa, política exterior e inmigración. Cualquier traspaso de competencias se estudiaría por cómo afecta a la igualdad entre españoles.",
+   "claves": [
+    [
+     "Investidura",
+     "Votación del Congreso para elegir al presidente del Gobierno."
+    ],
+    [
+     "Transferencia",
+     "Traspaso de una competencia del Estado a una comunidad autónoma."
+    ]
+   ]
   },
   {
    "id": "pp-60",
@@ -608,7 +1219,26 @@
    "titulo": "La impunidad no será moneda de cambio para gobernar",
    "texto": "Derogaremos la Ley de Amnistía y prohibiremos que el derecho de gracia se utilice como contraprestación política para formar o mantener un Gobierno. Aprobaremos una nueva Ley del Indulto con criterios objetivos y transparentes. No podrán ser indultados los condenados por corrupción, terrorismo, delitos contra la integridad territorial o el orden constitucional ni por delitos graves contra menores.",
    "pagina": 25,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PP derogaría la Ley de Amnistía y prohibiría usar los indultos para conseguir apoyos para gobernar. Una nueva ley del indulto prohibiría indultar a condenados por corrupción, terrorismo, delitos contra la unidad territorial o el orden constitucional y delitos graves contra menores.",
+   "claves": [
+    [
+     "Derogar",
+     "Anular una ley."
+    ],
+    [
+     "Amnistía",
+     "Ley que borra delitos ya cometidos, como si no hubieran existido."
+    ],
+    [
+     "Indulto",
+     "Perdón total o parcial de la pena que da el Gobierno a un condenado."
+    ],
+    [
+     "Derecho de gracia",
+     "La facultad de perdonar penas, que se ejerce mediante el indulto."
+    ]
+   ]
   },
   {
    "id": "pp-61",

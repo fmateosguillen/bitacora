@@ -1,22 +1,878 @@
 {
- "pp-1": {"resumen": "En sus primeros cien días, el PP revisaría todo el dinero que ha gastado el Estado estos años y explicaría en qué se fue cada euro. Denunciaría las ayudas y contratos fraudulentos, corregiría o quitaría los que no sirvan y usaría esa revisión para hacer su primer presupuesto.",
-  "claves": [["Auditoría", "Revisión a fondo de las cuentas y del funcionamiento de una organización para comprobar en qué se gasta el dinero y si se gasta bien."], ["Dotación", "Cantidad de personas, dinero o medios que se asignan a un servicio."], ["Subvención", "Dinero público que se da a una persona, empresa o entidad para una actividad concreta, sin que tenga que devolverlo."], ["Presupuesto", "El plan de ingresos y gastos del Estado para un año, que aprueban las Cortes."]]},
- "pp-2": {"resumen": "El PP dice que no lo hará todo a la vez: primero mejoraría los servicios públicos y el mantenimiento de transportes, agua, energía y comunicaciones. Las obras nuevas irían después, según haya dinero, y explicaría qué se hace primero y cómo se paga.",
-  "claves": [["Infraestructuras", "Obras y redes básicas de un país: carreteras, vías de tren, conducciones de agua, redes eléctricas o de telecomunicaciones."]]},
- "pp-3": {"resumen": "El PP reduciría el número de ministerios, altos cargos y asesores, juntaría organismos que hacen lo mismo y cerraría los que ya no sirvan. Los nuevos organismos tendrían fecha de fin salvo que las Cortes voten mantenerlos, y el Estado vendería sus participaciones en empresas que no sean de interés público.",
-  "claves": [["Alto cargo", "Puesto de mando en la Administración nombrado por el Gobierno, como un secretario de Estado o un director general."], ["Participación empresarial", "Parte de una empresa (acciones) que es propiedad del Estado."], ["Cortes", "El Congreso y el Senado, que hacen las leyes."]]},
- "pp-4": {"resumen": "El PP bajaría la deuda pública siguiendo las reglas europeas y no aprobaría ningún gasto nuevo sin decir cómo se pagará. Además daría más poder a la AIReF para vigilar el gasto y la deuda de todas las administraciones.",
-  "claves": [["Deuda pública", "Dinero que el Estado debe porque lo ha pedido prestado para pagar sus gastos."], ["AIReF", "Autoridad Independiente de Responsabilidad Fiscal: organismo público que vigila si las cuentas de las administraciones cumplen las reglas."], ["Reglas fiscales", "Límites de déficit y de deuda que deben respetar las administraciones."]]},
- "pp-5": {"resumen": "Cada año, antes del presupuesto, expertos independientes revisarían una parte de los gastos del Estado hasta cubrirlos todos en la legislatura. Lo que no funcione perdería el dinero en favor de lo que sí, y los resultados se publicarían.",
-  "claves": [["Por inercia", "Porque siempre se ha hecho así, sin comprobar si sigue siendo útil."], ["Legislatura", "Periodo de hasta cuatro años entre unas elecciones generales y las siguientes."]]},
- "pp-6": {"resumen": "Como casi la mitad de los empleados del Estado se jubilará en diez años, el PP repensaría cada servicio y cubriría las plazas con los perfiles que hacen falta. Mantendría las oposiciones como única forma de entrar y usaría la tecnología para quitar tareas repetitivas.",
-  "claves": [["Administración General del Estado", "El conjunto de ministerios y oficinas que dependen del Gobierno central (no de comunidades autónomas ni ayuntamientos)."], ["Oposiciones", "Exámenes públicos para conseguir una plaza de funcionario."]]},
- "pp-7": {"resumen": "Por cada norma nueva, el PP quitaría tres que sobren. Aprobaría un decreto para reducir papeleo: un 25 % menos para todos y un 35 % menos para las pequeñas y medianas empresas antes de 2029. También apoyaría que la Unión Europea pare un año de hacer normas nuevas.",
-  "claves": [["Decreto", "Norma que aprueba el Gobierno sin pasar antes por las Cortes."], ["Cargas administrativas", "Trámites, papeles y permisos que hay que hacer ante la Administración."], ["Pymes", "Pequeñas y medianas empresas."]]},
- "pp-8": {"resumen": "Para más actividades de poco riesgo bastaría con declarar que se cumplen los requisitos, sin esperar permiso. Más solicitudes se darían por aprobadas si la Administración no contesta a tiempo, y sería más fácil corregir errores cometidos de buena fe.",
-  "claves": [["Declaración responsable", "Documento en el que la persona afirma que cumple los requisitos y puede empezar la actividad sin esperar una autorización."], ["Silencio administrativo positivo", "Cuando la Administración no responde en el plazo, la petición se considera aprobada."], ["Subsanación", "Corregir un error o completar un dato que faltaba en un trámite."]]},
- "pp-9": {"resumen": "La Administración atendería en persona, por teléfono y por internet. La cita previa no podría usarse para no atender, habría ayuda digital las 24 horas para las consultas habituales y más apoyo para mayores, personas con discapacidad o sin medios digitales.",
-  "claves": [["Cita previa", "Turno que hay que pedir antes de ir a una oficina pública."]]},
- "pp-10": {"resumen": "El PP revisaría todos los trámites del Estado para quitar los que sobren y automatizar los repetitivos, con inteligencia artificial pero siempre con una persona revisando lo que afecte a derechos. Si la Administración ya tiene tus datos, te daría las ayudas que te correspondan sin que las pidas.",
-  "claves": [["De oficio", "Por iniciativa de la propia Administración, sin que el ciudadano tenga que pedirlo."], ["Prestación", "Dinero o servicio público al que se tiene derecho, como el paro o una pensión."]]}
+ "pp-1": {
+  "resumen": "En sus primeros cien días, el PP revisaría todo el dinero que ha gastado el Estado estos años y explicaría en qué se fue cada euro. Denunciaría las ayudas y contratos fraudulentos, corregiría o quitaría los que no sirvan y usaría esa revisión para hacer su primer presupuesto.",
+  "claves": [
+   [
+    "Auditoría",
+    "Revisión a fondo de las cuentas y del funcionamiento de una organización para comprobar en qué se gasta el dinero y si se gasta bien."
+   ],
+   [
+    "Dotación",
+    "Cantidad de personas, dinero o medios que se asignan a un servicio."
+   ],
+   [
+    "Subvención",
+    "Dinero público que se da a una persona, empresa o entidad para una actividad concreta, sin que tenga que devolverlo."
+   ],
+   [
+    "Presupuesto",
+    "El plan de ingresos y gastos del Estado para un año, que aprueban las Cortes."
+   ]
+  ]
+ },
+ "pp-2": {
+  "resumen": "El PP dice que no lo hará todo a la vez: primero mejoraría los servicios públicos y el mantenimiento de transportes, agua, energía y comunicaciones. Las obras nuevas irían después, según haya dinero, y explicaría qué se hace primero y cómo se paga.",
+  "claves": [
+   [
+    "Infraestructuras",
+    "Obras y redes básicas de un país: carreteras, vías de tren, conducciones de agua, redes eléctricas o de telecomunicaciones."
+   ]
+  ]
+ },
+ "pp-3": {
+  "resumen": "El PP reduciría el número de ministerios, altos cargos y asesores, juntaría organismos que hacen lo mismo y cerraría los que ya no sirvan. Los nuevos organismos tendrían fecha de fin salvo que las Cortes voten mantenerlos, y el Estado vendería sus participaciones en empresas que no sean de interés público.",
+  "claves": [
+   [
+    "Alto cargo",
+    "Puesto de mando en la Administración nombrado por el Gobierno, como un secretario de Estado o un director general."
+   ],
+   [
+    "Participación empresarial",
+    "Parte de una empresa (acciones) que es propiedad del Estado."
+   ],
+   [
+    "Cortes",
+    "El Congreso y el Senado, que hacen las leyes."
+   ]
+  ]
+ },
+ "pp-4": {
+  "resumen": "El PP bajaría la deuda pública siguiendo las reglas europeas y no aprobaría ningún gasto nuevo sin decir cómo se pagará. Además daría más poder a la AIReF para vigilar el gasto y la deuda de todas las administraciones.",
+  "claves": [
+   [
+    "Deuda pública",
+    "Dinero que el Estado debe porque lo ha pedido prestado para pagar sus gastos."
+   ],
+   [
+    "AIReF",
+    "Autoridad Independiente de Responsabilidad Fiscal: organismo público que vigila si las cuentas de las administraciones cumplen las reglas."
+   ],
+   [
+    "Reglas fiscales",
+    "Límites de déficit y de deuda que deben respetar las administraciones."
+   ]
+  ]
+ },
+ "pp-5": {
+  "resumen": "Cada año, antes del presupuesto, expertos independientes revisarían una parte de los gastos del Estado hasta cubrirlos todos en la legislatura. Lo que no funcione perdería el dinero en favor de lo que sí, y los resultados se publicarían.",
+  "claves": [
+   [
+    "Por inercia",
+    "Porque siempre se ha hecho así, sin comprobar si sigue siendo útil."
+   ],
+   [
+    "Legislatura",
+    "Periodo de hasta cuatro años entre unas elecciones generales y las siguientes."
+   ]
+  ]
+ },
+ "pp-6": {
+  "resumen": "Como casi la mitad de los empleados del Estado se jubilará en diez años, el PP repensaría cada servicio y cubriría las plazas con los perfiles que hacen falta. Mantendría las oposiciones como única forma de entrar y usaría la tecnología para quitar tareas repetitivas.",
+  "claves": [
+   [
+    "Administración General del Estado",
+    "El conjunto de ministerios y oficinas que dependen del Gobierno central (no de comunidades autónomas ni ayuntamientos)."
+   ],
+   [
+    "Oposiciones",
+    "Exámenes públicos para conseguir una plaza de funcionario."
+   ]
+  ]
+ },
+ "pp-7": {
+  "resumen": "Por cada norma nueva, el PP quitaría tres que sobren. Aprobaría un decreto para reducir papeleo: un 25 % menos para todos y un 35 % menos para las pequeñas y medianas empresas antes de 2029. También apoyaría que la Unión Europea pare un año de hacer normas nuevas.",
+  "claves": [
+   [
+    "Decreto",
+    "Norma que aprueba el Gobierno sin pasar antes por las Cortes."
+   ],
+   [
+    "Cargas administrativas",
+    "Trámites, papeles y permisos que hay que hacer ante la Administración."
+   ],
+   [
+    "Pymes",
+    "Pequeñas y medianas empresas."
+   ]
+  ]
+ },
+ "pp-8": {
+  "resumen": "Para más actividades de poco riesgo bastaría con declarar que se cumplen los requisitos, sin esperar permiso. Más solicitudes se darían por aprobadas si la Administración no contesta a tiempo, y sería más fácil corregir errores cometidos de buena fe.",
+  "claves": [
+   [
+    "Declaración responsable",
+    "Documento en el que la persona afirma que cumple los requisitos y puede empezar la actividad sin esperar una autorización."
+   ],
+   [
+    "Silencio administrativo positivo",
+    "Cuando la Administración no responde en el plazo, la petición se considera aprobada."
+   ],
+   [
+    "Subsanación",
+    "Corregir un error o completar un dato que faltaba en un trámite."
+   ]
+  ]
+ },
+ "pp-9": {
+  "resumen": "La Administración atendería en persona, por teléfono y por internet. La cita previa no podría usarse para no atender, habría ayuda digital las 24 horas para las consultas habituales y más apoyo para mayores, personas con discapacidad o sin medios digitales.",
+  "claves": [
+   [
+    "Cita previa",
+    "Turno que hay que pedir antes de ir a una oficina pública."
+   ]
+  ]
+ },
+ "pp-10": {
+  "resumen": "El PP revisaría todos los trámites del Estado para quitar los que sobren y automatizar los repetitivos, con inteligencia artificial pero siempre con una persona revisando lo que afecte a derechos. Si la Administración ya tiene tus datos, te daría las ayudas que te correspondan sin que las pidas.",
+  "claves": [
+   [
+    "De oficio",
+    "Por iniciativa de la propia Administración, sin que el ciudadano tenga que pedirlo."
+   ],
+   [
+    "Prestación",
+    "Dinero o servicio público al que se tiene derecho, como el paro o una pensión."
+   ]
+  ]
+ },
+ "pp-11": {
+  "resumen": "El PP propone que Hacienda devuelva antes los impuestos y que las ayudas se paguen más rápido. Los permisos que necesita un proyecto se tramitarían en un solo expediente y a la vez, y los informes que no son obligatorios dejarían de frenarlo cuando lleguen tarde.",
+  "claves": [
+   [
+    "Retención",
+    "Parte del sueldo que la empresa descuenta cada mes y entrega a Hacienda a cuenta del IRPF."
+   ],
+   [
+    "Expediente",
+    "El conjunto de papeles de un trámite ante la Administración."
+   ],
+   [
+    "Informe no vinculante",
+    "Opinión de un organismo que la Administración puede tener en cuenta, pero no está obligada a seguir."
+   ]
+  ]
+ },
+ "pp-12": {
+  "resumen": "Las subvenciones solo seguirían si demuestran que funcionan; las útiles recibirían más dinero y las demás se quitarían. Se repartirían con reglas públicas, por concurso siempre que se pueda, y el PP preferiría las rebajas de impuestos a las ayudas directas.",
+  "claves": [
+   [
+    "Baremo",
+    "Tabla de puntos o criterios para decidir a quién se da algo."
+   ],
+   [
+    "Discrecionalidad",
+    "Margen para decidir a gusto de quien reparte, sin reglas fijas."
+   ],
+   [
+    "Exención",
+    "Librar a alguien de pagar un impuesto."
+   ]
+  ]
+ },
+ "pp-13": {
+  "resumen": "El PP haría de la crisis de Ceuta una prioridad: devolvería a quienes entraron ilegalmente y no pueden quedarse, reforzaría la frontera y pediría a Marruecos que los readmita. También aprobaría un plan para la ciudad con más personal en el hospital, viviendas, nuevas instalaciones para Policía y Guardia Civil y una base militar única.",
+  "claves": [
+   [
+    "Readmisión",
+    "Que un país acepte de vuelta a las personas que salieron de su territorio y entraron sin permiso en otro."
+   ]
+  ]
+ },
+ "pp-14": {
+  "resumen": "Ceuta y Melilla tendrían una nueva forma de financiación que protegería sus ventajas fiscales y las rebajas en las cotizaciones. Habría más personal del Estado, una ley de urbanismo adaptada a ellas y el PP pediría que entren en el Comité Europeo de las Regiones.",
+  "claves": [
+   [
+    "Cotizaciones",
+    "Lo que pagan empresas y trabajadores a la Seguridad Social."
+   ],
+   [
+    "Comité Europeo de las Regiones",
+    "Órgano de la Unión Europea donde están representadas las regiones y ciudades."
+   ]
+  ]
+ },
+ "pp-15": {
+  "resumen": "En seis meses el PP revisaría dónde faltan oficinas y personal del Estado y aprobaría un plan con dinero y fechas. Empezaría por donde más se ha debilitado, sobre todo País Vasco, Navarra y Cataluña, cubriendo vacantes y arreglando oficinas, comisarías y cuarteles.",
+  "claves": [
+   [
+    "Delegación del Gobierno",
+    "Oficina que representa al Gobierno de España en cada comunidad autónoma (la subdelegación, en cada provincia)."
+   ],
+   [
+    "Vacante",
+    "Puesto de trabajo que está sin cubrir."
+   ]
+  ]
+ },
+ "pp-16": {
+  "resumen": "El PP dice que respeta las autonomías, pero que el Estado ejercería por sí mismo en toda España lo que la Constitución le da en exclusiva. En lo que gestionan las comunidades, impulsaría normas comunes y sistemas informáticos que se entiendan entre sí.",
+  "claves": [
+   [
+    "Competencias",
+    "Los asuntos de los que se encarga cada administración (Estado, comunidades, ayuntamientos)."
+   ],
+   [
+    "Estado de las Autonomías",
+    "La organización de España en comunidades autónomas con gobierno propio."
+   ]
+  ]
+ },
+ "pp-17": {
+  "resumen": "El PP volvería a poner en el Código Penal el delito de sedición, actualizado, y el de convocar un referéndum ilegal.",
+  "claves": [
+   [
+    "Sedición",
+    "Delito de alzarse de forma pública y tumultuosa para impedir que se cumplan las leyes o las decisiones de las autoridades."
+   ],
+   [
+    "Código Penal",
+    "La ley que dice qué es delito y qué castigo tiene."
+   ]
+  ]
+ },
+ "pp-18": {
+  "resumen": "La Agencia Tributaria no se dividiría por territorios, aunque las comunidades tendrían más voz en su dirección. Una ley aseguraría que el dinero de la Seguridad Social siga siendo uno solo para pagar las pensiones en toda España.",
+  "claves": [
+   [
+    "Agencia Tributaria",
+    "El organismo que cobra los impuestos del Estado (Hacienda)."
+   ],
+   [
+    "Caja única de la Seguridad Social",
+    "Que todas las cotizaciones van a un fondo común que paga las pensiones de toda España, sin separar por territorios."
+   ]
+  ]
+ },
+ "pp-19": {
+  "resumen": "El PP reforzaría la lucha contra el narcotráfico: una unidad fija en la frontera sur, más barcos, helicópteros y drones, escáneres de contenedores en los grandes puertos y protección legal a los agentes. Declararía el litoral andaluz zona especial, quitaría el dinero a las mafias y haría un plan de empleo y vivienda de al menos diez años para que no capten a jóvenes.",
+  "claves": [
+   [
+    "Narcolancha",
+    "Lancha rápida que usan los narcotraficantes para pasar droga."
+   ],
+   [
+    "Georradar",
+    "Aparato que detecta lo que hay bajo tierra, como túneles."
+   ],
+   [
+    "Aprehendido",
+    "Requisado por la policía."
+   ],
+   [
+    "Zona de especial singularidad",
+    "Lugar con problemas especiales que recibe más agentes y ventajas para quienes trabajan allí."
+   ]
+  ]
+ },
+ "pp-20": {
+  "resumen": "Para quien comete pequeños delitos una y otra vez, el PP propone más juicios rápidos, juzgar juntos los delitos leves relacionados y que la policía acceda mejor a los antecedentes.",
+  "claves": [
+   [
+    "Multirreincidencia",
+    "Cometer el mismo tipo de delito muchas veces."
+   ],
+   [
+    "Hurto",
+    "Robo sin violencia ni fuerza, por ejemplo de un objeto en una tienda."
+   ],
+   [
+    "Antecedentes",
+    "Registro de los delitos que ha cometido una persona."
+   ]
+  ]
+ },
+ "pp-21": {
+  "resumen": "El PP castigaría más los disturbios violentos y los ataques a la policía, ampliando el delito de desórdenes públicos. Daría más respaldo legal a la policía para actuar antes ante indicios de violencia organizada: requisar objetos peligrosos, identificar a quien se tape la cara y disolver concentraciones violentas.",
+  "claves": [
+   [
+    "Desórdenes públicos",
+    "Delito de alterar gravemente la paz en la calle con violencia."
+   ],
+   [
+    "Incautación",
+    "Quitar algo por orden de la autoridad."
+   ]
+  ]
+ },
+ "pp-22": {
+  "resumen": "Taparse la cara para no ser identificado al cometer actos violentos o delitos haría que la pena fuera mayor, como antes de que el Gobierno lo quitara en 2022.",
+  "claves": [
+   [
+    "Agravante",
+    "Circunstancia que hace que la pena de un delito sea mayor."
+   ]
+  ]
+ },
+ "pp-23": {
+  "resumen": "Se castigaría también a quien prepare, proponga o anime a otros a cometer disturbios violentos o incendios, y a quien difunda mensajes que inciten a la violencia. La pena sería mayor si se usan redes sociales o webs para organizarlos, y subiría para los grupos organizados que alteren gravemente el orden.",
+  "claves": [
+   [
+    "Conspiración",
+    "Que dos o más personas se pongan de acuerdo para cometer un delito."
+   ],
+   [
+    "Proposición",
+    "Invitar a otros a cometer un delito."
+   ]
+  ]
+ },
+ "pp-24": {
+  "resumen": "Quien participe en destrozos durante disturbios graves, sin que llegue a ser delito, pagaría una multa de al menos 3.000 euros. Los comercios dañados cobrarían antes sus indemnizaciones.",
+  "claves": [
+   [
+    "Consorcio de Compensación de Seguros",
+    "Organismo público que paga daños de situaciones extraordinarias, como disturbios o catástrofes."
+   ],
+   [
+    "Indemnización",
+    "Dinero que se paga para compensar un daño."
+   ]
+  ]
+ },
+ "pp-25": {
+  "resumen": "Los padres o tutores tendrían consecuencias si saben que su hijo menor participa una y otra vez en actos violentos, pudieron evitarlo y no lo hicieron, además de pagar los daños como ya ocurre.",
+  "claves": [
+   [
+    "Responsabilidad civil",
+    "Obligación de pagar los daños causados a otros."
+   ],
+   [
+    "Deber de guarda",
+    "Obligación de los padres de cuidar y vigilar a sus hijos menores."
+   ]
+  ]
+ },
+ "pp-26": {
+  "resumen": "Usar a menores para cometer delitos sería un delito en sí mismo. Habría un plan contra las bandas juveniles y las navajas, y los menores que cometan delitos graves con violencia, armas o en banda pasarían más tiempo en centros cerrados, con formación.",
+  "claves": [
+   [
+    "Ley del Menor",
+    "La ley que regula qué pasa cuando un menor de 18 años comete un delito."
+   ],
+   [
+    "Arma blanca",
+    "Arma con filo o punta, como un cuchillo o una navaja."
+   ],
+   [
+    "Internamiento",
+    "Estancia obligatoria en un centro de menores."
+   ]
+  ]
+ },
+ "pp-27": {
+  "resumen": "En los barrios más inseguros habría más policía a la vista y leyes para desalojar enseguida las casas ocupadas y los narcopisos. El PP ayudaría a los ayuntamientos pequeños y medianos a pagar cámaras, y haría programas en colegios contra las drogas y las bandas y de formación profesional para jóvenes en riesgo.",
+  "claves": [
+   [
+    "Narcopiso",
+    "Vivienda usada para vender o consumir droga."
+   ],
+   [
+    "Videovigilancia",
+    "Cámaras de seguridad en la calle."
+   ]
+  ]
+ },
+ "pp-28": {
+  "resumen": "Las pulseras que vigilan las órdenes de alejamiento pasarían a depender de Interior, con control continuo y guardando sus datos como prueba. Habría más medios para las unidades de violencia de género, más protección también para los hijos y todos los servicios conectados en VioGen, y cada año se rendirían cuentas del Pacto de Estado.",
+  "claves": [
+   [
+    "Orden de alejamiento",
+    "Prohibición judicial de acercarse a una persona."
+   ],
+   [
+    "VioGen",
+    "El sistema informático del Ministerio del Interior que sigue los casos de violencia de género y el riesgo de cada víctima."
+   ],
+   [
+    "Pacto de Estado contra la Violencia de Género",
+    "Acuerdo de los partidos en 2017 con medidas y dinero contra la violencia machista."
+   ]
+  ]
+ },
+ "pp-29": {
+  "resumen": "El PP aprobaría una ley contra la trata de personas para proteger a las víctimas y perseguir a las redes. Habría criterios comunes en toda España contra la mutilación genital y los matrimonios forzados, y un protocolo en puertos, aeropuertos y fronteras para detectar viajes de riesgo.",
+  "claves": [
+   [
+    "Trata de seres humanos",
+    "Captar o trasladar a personas con engaño o fuerza para explotarlas, por ejemplo sexualmente o en el trabajo."
+   ],
+   [
+    "Mutilación genital femenina",
+    "Cortar o dañar los genitales de niñas o mujeres sin motivo médico."
+   ],
+   [
+    "Protocolo",
+    "Pasos fijados de antemano para actuar en una situación."
+   ]
+  ]
+ },
+ "pp-30": {
+  "resumen": "La prisión permanente revisable se aplicaría también al asesino que oculte el cadáver o no diga dónde está, y a pederastas, depredadores sexuales y violadores que repitan.",
+  "claves": [
+   [
+    "Prisión permanente revisable",
+    "La pena más dura en España: cárcel sin fecha de salida, que un tribunal revisa pasados muchos años."
+   ],
+   [
+    "Reincidente",
+    "Persona que vuelve a cometer el mismo tipo de delito."
+   ]
+  ]
+ },
+ "pp-31": {
+  "resumen": "La actuación de un policía se juzgaría según lo que sabía y el peligro que veía en el momento. La Administración le daría abogado desde el principio y actuaría en los juicios por agresiones o amenazas sufridas trabajando.",
+  "claves": [
+   [
+    "Personarse",
+    "Participar como parte en un juicio."
+   ],
+   [
+    "Coacción",
+    "Obligar a alguien con violencia o amenazas a hacer algo que no quiere."
+   ]
+  ]
+ },
+ "pp-32": {
+  "resumen": "Policía Nacional y Guardia Civil serían reconocidas como profesión de riesgo, se terminaría de igualar su sueldo con otras policías y se actualizarían las dietas. Habría más plazas planificadas, nuevos medios y atención a su salud mental, y más protección y apoyo para los funcionarios de prisiones.",
+  "claves": [
+   [
+    "Profesión de riesgo",
+    "Reconocimiento legal de un trabajo peligroso, que puede dar derecho a jubilarse antes y otras ventajas."
+   ],
+   [
+    "Equiparación salarial",
+    "Igualar el sueldo con el de otros cuerpos que hacen un trabajo parecido."
+   ],
+   [
+    "Dietas",
+    "Dinero que se paga para comidas, viajes o alojamiento por trabajo."
+   ]
+  ]
+ },
+ "pp-33": {
+  "resumen": "El PP crearía las plazas de jueces, fiscales y funcionarios de justicia necesarias, con convocatorias planificadas y refuerzos donde los juzgados estén colapsados. Publicaría cuánto tardan en responder, daría incentivos para los destinos difíciles y extendería el expediente electrónico a toda España.",
+  "claves": [
+   [
+    "Letrado de la Administración de Justicia",
+    "Funcionario que da fe de lo que pasa en el juzgado y organiza la oficina judicial (antes, secretario judicial)."
+   ],
+   [
+    "Expediente electrónico",
+    "El conjunto de papeles de un juicio en formato digital."
+   ],
+   [
+    "Jurisdicción",
+    "Cada rama de la justicia: penal, civil, laboral o administrativa."
+   ]
+  ]
+ },
+ "pp-34": {
+  "resumen": "El PP arreglaría los problemas de la reciente reforma de los juzgados. La Audiencia Nacional llevaría más casos de narcotráfico, blanqueo y crimen organizado, habría juzgados especializados en estafas por internet, delitos fiscales y ambientales, y jueces especializados en violencia contra la mujer, familia e infancia.",
+  "claves": [
+   [
+    "Tribunales de instancia",
+    "Nueva organización de los juzgados aprobada en 2025, que agrupa los juzgados de cada partido judicial."
+   ],
+   [
+    "Audiencia Nacional",
+    "Tribunal con sede en Madrid que juzga los delitos más graves que afectan a toda España, como terrorismo o crimen organizado."
+   ],
+   [
+    "Blanqueo",
+    "Hacer pasar por legal dinero que viene de delitos."
+   ]
+  ]
+ },
+ "pp-35": {
+  "resumen": "Un solo organismo dirigiría toda la política de inmigración: entrada, permanencia, retorno e integración. Cada año se publicaría un informe sobre cómo afecta la inmigración al empleo, los sueldos, la vivienda, los servicios públicos y la Seguridad Social.",
+  "claves": [
+   [
+    "Retorno",
+    "Que una persona extranjera vuelva a su país, por decisión propia o porque se le expulsa."
+   ]
+  ]
+ },
+ "pp-36": {
+  "resumen": "El PP pondría más agentes, vigilancia y medios en todas las fronteras, sobre todo en Canarias, Baleares, Ceuta, Melilla y el Estrecho. Cambiaría la ley para poder rechazar en frontera también a quien entre a nado en Ceuta y Melilla, modernizaría vallas y vigilancia, y el Ejército apoyaría cuando lo exija la seguridad nacional.",
+  "claves": [
+   [
+    "Frontex",
+    "La agencia de la Unión Europea que vigila las fronteras exteriores."
+   ],
+   [
+    "Europol",
+    "La agencia de policía de la Unión Europea."
+   ],
+   [
+    "Rechazo en frontera",
+    "Impedir la entrada a quien intenta cruzar ilegalmente, en el mismo momento."
+   ],
+   [
+    "Espigón",
+    "Muro que se mete en el mar desde la costa."
+   ]
+  ]
+ },
+ "pp-37": {
+  "resumen": "Quien sea interceptado entrando ilegalmente sería identificado en una semana como máximo, comprobando si es un riesgo para la seguridad. Después se tramitaría rápido su petición de asilo o su devolución, y en emergencias migratorias los plazos serían aún más cortos.",
+  "claves": [
+   [
+    "Asilo",
+    "Protección que da un país a quien huye de persecución o guerra en el suyo."
+   ],
+   [
+    "Devolución",
+    "Hacer volver a su país a quien ha entrado sin permiso."
+   ]
+  ]
+ },
+ "pp-38": {
+  "resumen": "El PP resolvería las peticiones de asilo pendientes y las tramitaría más rápido: concederlo sin retraso a quien tenga derecho y rechazar pronto las que no tengan fundamento. Buscaría acuerdos con países seguros para que examinen solicitudes y no dejaría que repetir peticiones rechazadas sirva para frenar una expulsión.",
+  "claves": [
+   [
+    "Pacto Europeo",
+    "Pacto sobre Migración y Asilo de la Unión Europea, que fija reglas comunes."
+   ],
+   [
+    "País seguro",
+    "País donde se considera que una persona no corre peligro y puede pedir protección."
+   ]
+  ]
+ },
+ "pp-39": {
+  "resumen": "Habría equipos policiales fijos en los países de origen y de paso para desmontar las redes antes de que salgan las pateras, y se perseguiría a quien les dé barcas, motores o combustible, quitándoles el dinero. También se perseguiría la contratación ilegal y los contratos falsos, protegiendo a los trabajadores.",
+  "claves": [
+   [
+    "Decomisar",
+    "Quitar por orden judicial bienes o dinero que vienen de un delito."
+   ],
+   [
+    "Contratación clandestina",
+    "Dar trabajo sin contrato ni alta en la Seguridad Social."
+   ]
+  ]
+ },
+ "pp-40": {
+  "resumen": "Para venir a España habría visados por puntos según formación, experiencia, idioma e integración. En los trabajos donde faltan trabajadores se podría venir con contrato firmado desde el país de origen o con un visado temporal para buscar empleo, y se reconocerían antes los títulos, pero comprobándolos mejor.",
+  "claves": [
+   [
+    "Visado",
+    "Permiso para entrar en un país."
+   ],
+   [
+    "Homologación de títulos",
+    "Reconocer en España un título de estudios conseguido en otro país."
+   ],
+   [
+    "Contrato en origen",
+    "Contrato de trabajo firmado antes de salir del país de origen."
+   ]
+  ]
+ },
+ "pp-41": {
+  "resumen": "Cada año se fijaría cuántos trabajadores extranjeros pueden venir y a qué sectores, según el paro, los puestos sin cubrir, la vivienda y los servicios públicos. Solo participarían los países que colaboren en las devoluciones y en frenar la inmigración ilegal.",
+  "claves": [
+   [
+    "Cupo",
+    "Número máximo fijado de antemano."
+   ]
+  ]
+ },
+ "pp-42": {
+  "resumen": "Una ley prohibiría regularizar a la vez a muchos inmigrantes sin papeles. El arraigo sería una excepción caso a caso, y estar empadronado no bastaría por sí solo para cobrar ayudas que no sean urgentes.",
+  "claves": [
+   [
+    "Regularización",
+    "Dar papeles (permiso de residencia) a quien estaba en España sin ellos."
+   ],
+   [
+    "Arraigo",
+    "Vía para conseguir papeles por llevar tiempo en España y tener lazos aquí (trabajo, familia, formación)."
+   ],
+   [
+    "Empadronamiento",
+    "Inscribirse en el padrón del ayuntamiento donde vives."
+   ]
+  ]
+ },
+ "pp-43": {
+  "resumen": "Para renovar el permiso de residencia temporal habría que firmar un compromiso de integración: aprender español, conocer la Constitución y los valores europeos y, si corresponde, formarse para trabajar. Se exigiría a todos la igualdad entre hombres y mujeres y se prohibirían el burka y el niqab en espacios públicos.",
+  "claves": [
+   [
+    "Residencia temporal",
+    "Permiso para vivir en España durante un tiempo limitado, que hay que renovar."
+   ],
+   [
+    "Burka y niqab",
+    "Prendas que cubren la cara de la mujer (el burka, entera, con rejilla; el niqab deja ver los ojos)."
+   ]
+  ]
+ },
+ "pp-44": {
+  "resumen": "Los extranjeros condenados por delitos sexuales, delitos de sangre o por delinquir una y otra vez serían expulsados como norma, aunque tengan otros juicios pendientes. Quien sea un peligro no podría volver nunca y perdería la residencia quien esté ligado al crimen organizado o a la radicalización violenta.",
+  "claves": [
+   [
+    "Delito de sangre",
+    "Delito contra la vida o en el que se causan heridas graves, como un asesinato."
+   ],
+   [
+    "Radicalización violenta",
+    "Proceso por el que alguien adopta ideas extremistas que justifican la violencia."
+   ]
+  ]
+ },
+ "pp-45": {
+  "resumen": "El PP haría que las órdenes de expulsión se cumplan de verdad, con más medios y más tiempo máximo en los centros de internamiento dentro de las normas europeas. Buscaría centros de retorno en otros países y presionaría con visados, ayuda y comercio a los países que no acepten a los suyos, además de fomentar el retorno voluntario con incentivos.",
+  "claves": [
+   [
+    "Centro de internamiento de extranjeros (CIE)",
+    "Centro donde se retiene a extranjeros mientras se tramita su expulsión."
+   ],
+   [
+    "Tercer país",
+    "Un país que no es ni el de origen de la persona ni España."
+   ],
+   [
+    "Cooperación al desarrollo",
+    "Ayuda que da España a países pobres."
+   ]
+  ]
+ },
+ "pp-46": {
+  "resumen": "La prioridad con los menores que llegan solos sería que vuelvan con sus familias. Se determinaría su edad en 72 horas, sería delito mentir sobre la edad o la identidad para recibir protección y se podría expulsar a quien se haga pasar por menor. El Estado se ocuparía de la primera atención y el reparto entre comunidades dejaría de ser la respuesta principal.",
+  "claves": [
+   [
+    "Determinación de la edad",
+    "Pruebas para saber si una persona es menor de edad."
+   ],
+   [
+    "Reunificación familiar",
+    "Que la persona vuelva a vivir con su familia."
+   ],
+   [
+    "Tutela",
+    "Responsabilidad legal de cuidar a un menor sin padres que lo atiendan."
+   ]
+  ]
+ },
+ "pp-47": {
+  "resumen": "La seguridad de las personas sería prioridad en toda la Administración. Tras la auditoría inicial, el PP arreglaría las infraestructuras con fallos empezando por las más urgentes, con atención al mantenimiento del tren, y exigiría planes de emergencia a los servicios esenciales. También priorizaría la seguridad de presas, barrancos, carreteras, puertos y aeropuertos.",
+  "claves": [
+   [
+    "Servicios esenciales",
+    "Servicios imprescindibles, como la luz, el agua, el transporte o las comunicaciones."
+   ],
+   [
+    "Plan de continuidad",
+    "Plan para que un servicio siga funcionando aunque haya una avería o una emergencia."
+   ]
+  ]
+ },
+ "pp-48": {
+  "resumen": "Habría mejores sistemas para detectar riesgos y avisar a tiempo a la población con instrucciones claras. Se limpiarían y ampliarían cauces y barrancos, se harían presas y embalses donde estén técnicamente justificados, sobre todo en el Mediterráneo, y se cuidaría el monte todo el año para prevenir incendios.",
+  "claves": [
+   [
+    "Confederación hidrográfica",
+    "Organismo del Estado que gestiona el agua de cada gran río y su cuenca."
+   ],
+   [
+    "Cauce",
+    "El lecho por donde corre un río o arroyo."
+   ],
+   [
+    "Ley de Montes",
+    "La ley que regula los bosques y terrenos forestales."
+   ],
+   [
+    "Dogma",
+    "Idea que se acepta sin discutirla."
+   ]
+  ]
+ },
+ "pp-49": {
+  "resumen": "En una emergencia grave, el Gobierno movilizaría todos sus medios desde el primer momento sin esperar a que se lo pidan. Habría un mando único de protección civil para las emergencias nacionales, que podría dirigir a la vez sanidad, policía, Ejército y empresas de servicios, en coordinación con comunidades y ayuntamientos.",
+  "claves": [
+   [
+    "Protección Civil",
+    "El sistema público que protege a la población ante catástrofes y emergencias."
+   ],
+   [
+    "Mando único",
+    "Una sola autoridad que dirige a todos los que participan en una emergencia."
+   ],
+   [
+    "Conferencia Sectorial",
+    "Reunión del Gobierno con las comunidades autónomas para coordinarse en un tema."
+   ]
+  ]
+ },
+ "pp-50": {
+  "resumen": "El PP aprobaría un nuevo Plan Nacional de Emergencias, más brigadas y aviones contra incendios y una ley para coordinar a los bomberos. Crearía un registro de empresas que puedan aportar medios en una emergencia y una lista actualizada de recursos listos para usar.",
+  "claves": [
+   [
+    "Brigada integral",
+    "Equipo que se ocupa de todas las tareas contra el fuego: prevención, extinción y vigilancia."
+   ],
+   [
+    "Habilitación nacional",
+    "Acreditación válida en toda España para trabajar en algo."
+   ]
+  ]
+ },
+ "pp-51": {
+  "resumen": "Una ley dejaría preparadas las ayudas antes de cada catástrofe. Los afectados recibirían enseguida una primera ayuda sin pagar impuestos por ella, y un fondo con las comunidades pagaría alojamiento, arreglos de viviendas y reapertura de negocios, con adelantos para quien no pueda pagar primero.",
+  "claves": [
+   [
+    "Zona gravemente afectada",
+    "Declaración oficial (antes «zona catastrófica») que permite dar ayudas especiales tras una emergencia."
+   ],
+   [
+    "Exenta de tributación",
+    "Que no paga impuestos."
+   ],
+   [
+    "Anticipo",
+    "Dinero que se adelanta antes de lo previsto."
+   ]
+  ]
+ },
+ "pp-52": {
+  "resumen": "La defensa sería una política de Estado con inversión para varios años, de forma que se cumplan los compromisos con los aliados. Una ley fijaría los objetivos de personal y material, y todo compromiso tendría que respaldarlo las Cortes.",
+  "claves": [
+   [
+    "Plurianual",
+    "Que abarca varios años."
+   ],
+   [
+    "Ley de programación",
+    "Ley que fija por adelantado cuánto se invertirá y en qué durante varios años."
+   ]
+  ]
+ },
+ "pp-53": {
+  "resumen": "El PP aumentaría el número de militares, los reconocería como profesión de riesgo y mejoraría sus sueldos. Haría una carrera militar basada en el mérito, actualizaría sus derechos y deberes, y renovaría su material y su tecnología.",
+  "claves": [
+   [
+    "Tropa y marinería",
+    "Los soldados y marineros, el escalón básico de las Fuerzas Armadas."
+   ],
+   [
+    "Doctrina",
+    "Las reglas y la forma de actuar de un ejército."
+   ],
+   [
+    "Conciliación",
+    "Poder compaginar el trabajo con la vida familiar."
+   ]
+  ]
+ },
+ "pp-54": {
+  "resumen": "España reforzaría sus tropas en la OTAN cuando haga falta y ayudaría a proteger las rutas marítimas. También aumentaría la presencia militar en Ceuta, Melilla, Canarias y los demás territorios españoles del norte de África.",
+  "claves": [
+   [
+    "OTAN",
+    "Alianza militar de países de Europa y Norteamérica que se defienden mutuamente."
+   ],
+   [
+    "Contingente",
+    "Grupo de militares enviado a una misión."
+   ]
+  ]
+ },
+ "pp-55": {
+  "resumen": "El PP impulsaría la industria de defensa española para equipar al Ejército, crear empleo y depender menos de otros países. Daría prioridad a drones y antidrones, defensa antiaérea, munición, ciberdefensa e inteligencia artificial, y simplificaría las compras para que el material llegue a tiempo.",
+  "claves": [
+   [
+    "Soberanía tecnológica",
+    "Poder fabricar la tecnología propia sin depender de otros países."
+   ],
+   [
+    "Ciberdefensa",
+    "Protección frente a ataques informáticos."
+   ]
+  ]
+ },
+ "pp-56": {
+  "resumen": "Se vigilaría mejor el voto por correo en todo el camino, desde que se pide hasta que llega a la mesa. Habría que identificarse mejor al pedirlo y entregarlo, y cada votante podría seguir su sobre y recibir un aviso cuando llegue.",
+  "claves": [
+   [
+    "Administración electoral",
+    "Los organismos que organizan y vigilan las elecciones, como las juntas electorales."
+   ],
+   [
+    "Custodia",
+    "Guardar algo con cuidado y vigilancia."
+   ]
+  ]
+ },
+ "pp-57": {
+  "resumen": "Los condenados por terrorismo, corrupción grave, delitos contra la vida o delitos graves contra las instituciones no podrían presentarse a elecciones ni ocupar ciertos cargos. Tampoco podrían quienes huyan de la justicia y estén declarados en rebeldía por delitos graves.",
+  "claves": [
+   [
+    "Inelegibilidad",
+    "Prohibición de presentarse a unas elecciones."
+   ],
+   [
+    "Incompatibilidad",
+    "Prohibición de tener a la vez un cargo y otra actividad."
+   ],
+   [
+    "Rebeldía",
+    "Situación de quien no se presenta ante el juez cuando lo llaman."
+   ]
+  ]
+ },
+ "pp-58": {
+  "resumen": "La Junta Electoral Central tendría medios propios y poder real para hacer cumplir sus decisiones durante la campaña.",
+  "claves": [
+   [
+    "Junta Electoral Central",
+    "Órgano formado sobre todo por jueces que vigila que las elecciones se hagan según la ley."
+   ]
+  ]
+ },
+ "pp-59": {
+  "resumen": "El PP no cedería a otros partidos, a cambio de apoyos para gobernar, nada en igualdad básica, Hacienda, Seguridad Social, Defensa, política exterior e inmigración. Cualquier traspaso de competencias se estudiaría por cómo afecta a la igualdad entre españoles.",
+  "claves": [
+   [
+    "Investidura",
+    "Votación del Congreso para elegir al presidente del Gobierno."
+   ],
+   [
+    "Transferencia",
+    "Traspaso de una competencia del Estado a una comunidad autónoma."
+   ]
+  ]
+ },
+ "pp-60": {
+  "resumen": "El PP derogaría la Ley de Amnistía y prohibiría usar los indultos para conseguir apoyos para gobernar. Una nueva ley del indulto prohibiría indultar a condenados por corrupción, terrorismo, delitos contra la unidad territorial o el orden constitucional y delitos graves contra menores.",
+  "claves": [
+   [
+    "Derogar",
+    "Anular una ley."
+   ],
+   [
+    "Amnistía",
+    "Ley que borra delitos ya cometidos, como si no hubieran existido."
+   ],
+   [
+    "Indulto",
+    "Perdón total o parcial de la pena que da el Gobierno a un condenado."
+   ],
+   [
+    "Derecho de gracia",
+    "La facultad de perdonar penas, que se ejerce mediante el indulto."
+   ]
+  ]
+ }
 }
