@@ -32,7 +32,7 @@ class RumboScreen extends StatelessWidget {
     final t = Tinta.of(context);
     final tt = Theme.of(context).textTheme;
     return ListView(
-      padding: const EdgeInsets.all(16),
+      padding: margenLista(context),
       children: [
         Text('Rumbo', style: tt.headlineMedium),
         const SizedBox(height: 4),
@@ -145,7 +145,7 @@ class PromesasPartidoScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: Text(p?.nombre ?? pp.partido)),
       body: ListView(
-        padding: const EdgeInsets.all(16),
+        padding: margenLista(context),
         children: [
           for (final pr in pp.promesas) ...[
             Card(
@@ -192,7 +192,7 @@ class PromesaScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: const Text('Promesa')),
       body: ListView(
-        padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
+        padding: margenLista(context, 20, 8, 20),
         children: [
           Row(
             children: [

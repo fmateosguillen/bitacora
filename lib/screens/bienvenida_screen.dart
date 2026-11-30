@@ -27,7 +27,7 @@ class BienvenidaScreen extends StatelessWidget {
     return Scaffold(
       body: SafeArea(
         child: ListView(
-          padding: const EdgeInsets.fromLTRB(24, 32, 24, 24),
+          padding: margenLista(context, 24, 32, 24),
           children: [
             Icon(Icons.explore_outlined, size: 56, color: t.acento),
             const SizedBox(height: 16),

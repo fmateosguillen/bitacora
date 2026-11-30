@@ -20,7 +20,7 @@ class LeyesScreen extends StatelessWidget {
     final leyes = AppScope.of(context).datos?.leyes;
     if (leyes == null) return const SizedBox.shrink();
     return ListView(
-      padding: const EdgeInsets.all(16),
+      padding: margenLista(context),
       children: [
         Text('Leyes', style: Theme.of(context).textTheme.headlineMedium),
         const SizedBox(height: 4),
@@ -72,7 +72,7 @@ class LeyScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: const Text('Ley')),
       body: ListView(
-        padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
+        padding: margenLista(context, 20, 8, 20),
         children: [
           Text(ley.titulo, style: tt.headlineSmall),
           const TituloSeccion('El BOE en español normal'),

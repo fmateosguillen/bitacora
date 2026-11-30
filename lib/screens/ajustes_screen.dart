@@ -4,6 +4,7 @@ import '../app_state.dart';
 import '../theme.dart';
 import '../widgets/comunes.dart';
 import 'partidos_screen.dart';
+import 'reportar_screen.dart';
 
 class AjustesScreen extends StatelessWidget {
   const AjustesScreen({super.key});
@@ -15,7 +16,7 @@ class AjustesScreen extends StatelessWidget {
     final t = Tinta.of(context);
     final tt = Theme.of(context).textTheme;
     return ListView(
-      padding: const EdgeInsets.all(16),
+      padding: margenLista(context),
       children: [
         Text('Ajustes', style: tt.headlineMedium),
         const TituloSeccion('Tamaño de letra'),
@@ -95,12 +96,20 @@ class AjustesScreen extends StatelessWidget {
         ListTile(
           contentPadding: EdgeInsets.zero,
           leading: const Icon(Icons.flag_outlined),
-          title: const Text('Avisar de un error'),
-          trailing: const Icon(Icons.open_in_new),
-          onTap: () => abrirEnlace(
-            context,
-            'https://github.com/fmateosguillen/bitacora/issues/new',
+          title: const Text('Reportar un fallo'),
+          subtitle: const Text('Un dato mal, algo que falta o la app falla'),
+          trailing: const Icon(Icons.chevron_right),
+          onTap: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(builder: (_) => const ReportarScreen()),
           ),
+        ),
+        ListTile(
+          contentPadding: EdgeInsets.zero,
+          leading: const Icon(Icons.code),
+          title: const Text('Código abierto'),
+          subtitle: const Text('github.com/fmateosguillen/bitacora'),
+          trailing: const Icon(Icons.open_in_new),
+          onTap: () => abrirEnlace(context, repoUrl),
         ),
         ListTile(
           contentPadding: EdgeInsets.zero,
@@ -131,7 +140,7 @@ class AjustesScreen extends StatelessWidget {
         const SizedBox(height: 16),
         Center(
           child: Text(
-            'Bitácora 0.1 · el diario de a bordo de la política española',
+            'Bitácora $versionApp · el diario de a bordo de la política española',
             textAlign: TextAlign.center,
             style: TextStyle(color: t.suave, fontSize: 13),
           ),
@@ -154,7 +163,7 @@ class MetodologiaScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: const Text('Cómo verificamos')),
       body: ListView(
-        padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
+        padding: margenLista(context, 20, 8, 20),
         children: [
           const TituloSeccion('La regla de oro'),
           p(
@@ -192,6 +201,34 @@ class MetodologiaScreen extends StatelessWidget {
           p(
             'Si nos equivocamos, lo corregimos y lo dejamos anotado con la fecha y '
             'el motivo. Todo el historial de cambios es público en GitHub.',
+          ),
+          p(
+            '¿Has visto un dato mal, algo que falta o un fallo de la app? '
+            'Cuéntanoslo y lo revisamos.',
+          ),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: FilledButton.icon(
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => const ReportarScreen()),
+              ),
+              icon: const Icon(Icons.flag_outlined),
+              label: const Text('Reportar un fallo'),
+            ),
+          ),
+          const TituloSeccion('Código abierto'),
+          p(
+            'Bitácora es de código abierto: todo lo que hace la app, y todos los '
+            'datos que muestra, se pueden leer, revisar y copiar libremente. '
+            'Así cualquiera puede comprobar que no escondemos nada.',
+          ),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: OutlinedButton.icon(
+              onPressed: () => abrirEnlace(context, repoUrl),
+              icon: const Icon(Icons.code),
+              label: const Text('Ver el código en GitHub'),
+            ),
           ),
         ],
       ),
