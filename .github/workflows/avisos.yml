@@ -1,0 +1,41 @@
+name: Avisos al móvil
+
+# Cuando se aprueba una entrada (cambia data/bitacora.json en main), manda un
+# aviso por Firebase Cloud Messaging de cada hecho nuevo. Gratis.
+# Necesita el secreto FCM_CUENTA_SERVICIO; sin él no hace nada.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/bitacora.json'
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: 'Mandar un aviso de prueba'
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install google-auth requests
+      - name: Mandar avisos
+        env:
+          FCM_CUENTA_SERVICIO: ${{ secrets.FCM_CUENTA_SERVICIO }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python3 robot/avisar_push.py --prueba
+          else
+            python3 robot/avisar_push.py "${{ github.event.before }}" "${{ github.sha }}"
+          fi

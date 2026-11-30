@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../app_state.dart';
+import '../avisos_push.dart';
 import '../theme.dart';
 import '../widgets/comunes.dart';
 import 'partidos_screen.dart';
@@ -108,8 +109,11 @@ class AjustesScreen extends StatelessWidget {
             onChanged: (_) => st.alternarAviso(e.key),
           ),
         Text(
-          'Las notificaciones llegarán en una próxima versión. Tus preferencias '
-          'ya quedan guardadas.',
+          AvisosPush.disponible
+              ? 'Te avisamos en el móvil de lo nuevo que elijas aquí, solo de tu '
+                    'zona. De las noticias de partidos, solo de los que sigues.'
+              : 'Las notificaciones llegarán en una próxima versión. Tus '
+                    'preferencias ya quedan guardadas.',
           style: TextStyle(color: t.suave, fontSize: 14),
         ),
         const TituloSeccion('Sobre Bitácora'),
