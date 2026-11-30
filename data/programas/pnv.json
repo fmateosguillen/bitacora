@@ -10,7 +10,14 @@
    "titulo": "",
    "texto": "Agilizar los trámites urbanísticos para facilitar la construcción de nuevas viviendas, con plazos razonables y garantías legales.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El PNV propone agilizar los trámites urbanísticos para construir más viviendas, con plazos razonables y garantías legales.",
+   "claves": [
+    [
+     "Licencia urbanística",
+     "Permiso del ayuntamiento para construir."
+    ]
+   ]
   },
   {
    "id": "pnv-2",
@@ -18,7 +25,18 @@
    "titulo": "",
    "texto": "Movilizar viviendas vacías y rehabilitar edificios para aumentar la oferta residencial.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se pondrían en uso viviendas vacías y se rehabilitarían edificios para que haya más oferta.",
+   "claves": [
+    [
+     "Vivienda vacía",
+     "Casa sin nadie viviendo ni alquilada durante mucho tiempo."
+    ],
+    [
+     "Rehabilitación",
+     "Obras para renovar un edificio."
+    ]
+   ]
   },
   {
    "id": "pnv-3",
@@ -26,7 +44,14 @@
    "titulo": "",
    "texto": "Evitar que los contratos de temporada se utilicen fraudulentamente para eludir las garantías del alquiler de vivienda habitual.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se evitaría que los contratos de temporada se usen para esquivar las protecciones del alquiler de vivienda habitual.",
+   "claves": [
+    [
+     "Alquiler de temporada",
+     "Alquiler por meses, sin las protecciones del alquiler de vivienda habitual."
+    ]
+   ]
   },
   {
    "id": "pnv-4",
@@ -34,7 +59,14 @@
    "titulo": "",
    "texto": "Regular los alquileres de temporada y turísticos para que no resten viviendas al alquiler residencial.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se regularían los alquileres de temporada y turísticos para que no quiten viviendas al alquiler residencial.",
+   "claves": [
+    [
+     "Piso turístico",
+     "Vivienda que se alquila por días a visitantes."
+    ]
+   ]
   },
   {
    "id": "pnv-5",
@@ -42,7 +74,14 @@
    "titulo": "",
    "texto": "Reducir las prácticas especulativas que encarecen la vivienda y dificultan el acceso al alquiler y la compra.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se reducirían las prácticas especulativas que encarecen la vivienda.",
+   "claves": [
+    [
+     "Especulación",
+     "Comprar para revender o alquilar caro aprovechando la escasez."
+    ]
+   ]
   },
   {
    "id": "pnv-6",
@@ -50,7 +89,14 @@
    "titulo": "",
    "texto": "Dar seguridad jurídica a las personas inquilinas y a los pequeños propietarios para favorecer el alquiler habitual.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se daría seguridad jurídica a inquilinos y pequeños propietarios para favorecer el alquiler de vivienda habitual.",
+   "claves": [
+    [
+     "Seguridad jurídica",
+     "Saber con certeza qué reglas se aplican y que se cumplirán."
+    ]
+   ]
   },
   {
    "id": "pnv-7",
@@ -58,7 +104,14 @@
    "titulo": "",
    "texto": "Ofrecer alternativas habitacionales a las familias vulnerables sin trasladar toda la responsabilidad a los pequeños propietarios.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se ofrecerían alojamientos alternativos a las familias vulnerables sin cargar toda la responsabilidad en los pequeños propietarios.",
+   "claves": [
+    [
+     "Alternativa habitacional",
+     "Otra vivienda o alojamiento para quien es desalojado."
+    ]
+   ]
   },
   {
    "id": "pnv-8",
@@ -66,7 +119,14 @@
    "titulo": "",
    "texto": "Promover medidas específicas para facilitar el acceso de las personas jóvenes a su primera vivienda, tanto en régimen de alquiler como en propiedad.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría medidas para que los jóvenes accedan a su primera vivienda, de alquiler o en propiedad.",
+   "claves": [
+    [
+     "Emancipación",
+     "Irse a vivir por cuenta propia."
+    ]
+   ]
   },
   {
    "id": "pnv-9",
@@ -74,7 +134,14 @@
    "titulo": "",
    "texto": "Asegurar que las políticas públicas de vivienda contemplen diferentes opciones de emancipación, evitando que el alquiler protegido se convierta en la única alternativa disponible para las personas jóvenes.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las políticas de vivienda ofrecerían varias vías para emanciparse, para que el alquiler protegido no sea la única opción de los jóvenes.",
+   "claves": [
+    [
+     "Alquiler protegido",
+     "Alquiler con precio limitado por ley."
+    ]
+   ]
   },
   {
    "id": "pnv-10",
@@ -82,7 +149,14 @@
    "titulo": "",
    "texto": "Favorecer medidas que mejoren la conexión entre formación y empleo, facilitando la incorporación de las personas jóvenes a puestos de trabajo de calidad y acordes con su preparación.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se mejoraría la conexión entre formación y empleo para que los jóvenes accedan a trabajos de calidad acordes con su preparación.",
+   "claves": [
+    [
+     "Sobrecualificación",
+     "Trabajar en un puesto que exige menos formación de la que se tiene."
+    ]
+   ]
   },
   {
    "id": "pnv-11",
@@ -90,7 +164,14 @@
    "titulo": "",
    "texto": "Incorporar la emancipación juvenil como una prioridad en las reformas estatales de vivienda, empleo, salarios y protección social, evaluando cómo afectan estas decisiones a la capacidad de las personas jóvenes para vivir de forma independiente.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las reformas estatales de vivienda, empleo, salarios y protección social tendrían como prioridad la emancipación juvenil y evaluarían cómo la afectan.",
+   "claves": [
+    [
+     "Evaluación de impacto",
+     "Analizar los efectos de una ley antes de aprobarla."
+    ]
+   ]
   },
   {
    "id": "pnv-12",
@@ -98,7 +179,14 @@
    "titulo": "",
    "texto": "Promover políticas de emancipación estables y con financiación suficiente, que complementen las iniciativas de las instituciones vascas y respeten sus competencias.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría políticas de emancipación estables y bien financiadas que complementen las de las instituciones vascas y respeten sus competencias.",
+   "claves": [
+    [
+     "Competencias",
+     "Asuntos que corresponde gestionar a cada administración."
+    ]
+   ]
   },
   {
    "id": "pnv-13",
@@ -106,7 +194,22 @@
    "titulo": "Reclamar, en el marco de un nuevo estatus político para Euskadi, la competencia plena para establecer un salario mínimo propio, adaptado al coste de vida y siempre por encima del mínimo estatal",
    "texto": "Impulsar su definición mediante el diálogo social, con la participación de sindicatos y organizaciones empresariales.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Dentro de un nuevo estatus político para Euskadi, se reclamaría poder fijar un salario mínimo vasco propio, adaptado al coste de vida y siempre por encima del estatal, pactado con sindicatos y empresarios.",
+   "claves": [
+    [
+     "SMI",
+     "Salario Mínimo Interprofesional."
+    ],
+    [
+     "Nuevo estatus",
+     "Reforma del autogobierno vasco que reclama el PNV."
+    ],
+    [
+     "Diálogo social",
+     "Negociación entre Gobierno, sindicatos y empresarios."
+    ]
+   ]
   },
   {
    "id": "pnv-14",
@@ -114,7 +217,18 @@
    "titulo": "",
    "texto": "Proteger un marco propio de relaciones laborales y la prevalencia de los convenios colectivos vascos, en los términos previstos legalmente, cuando establezcan condiciones más favorables para las personas trabajadoras.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se protegería un marco vasco de relaciones laborales y la prioridad de los convenios vascos cuando sean más favorables para los trabajadores.",
+   "claves": [
+    [
+     "Convenio colectivo",
+     "Acuerdo que fija sueldos y condiciones de un sector o empresa."
+    ],
+    [
+     "Marco vasco de relaciones laborales",
+     "Que la negociación laboral se haga en el ámbito vasco."
+    ]
+   ]
   },
   {
    "id": "pnv-15",
@@ -122,7 +236,18 @@
    "titulo": "",
    "texto": "Favorecer la negociación colectiva para que las mejoras de productividad se traduzcan en mejores salarios, mayor poder adquisitivo y un reparto equilibrado del valor generado.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se favorecería la negociación colectiva para que las mejoras de productividad se traduzcan en mejores sueldos y más poder de compra.",
+   "claves": [
+    [
+     "Productividad",
+     "Lo que se produce por hora trabajada."
+    ],
+    [
+     "Poder adquisitivo",
+     "Lo que se puede comprar con un sueldo."
+    ]
+   ]
   },
   {
    "id": "pnv-16",
@@ -130,7 +255,18 @@
    "titulo": "",
    "texto": "Detectar y sancionar mejor los abusos laborales reforzando la Inspección de Trabajo para combatir el fraude laboral, la contratación irregular, las falsas personas autónomas, la economía sumergida y los incumplimientos de la normativa laboral.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se reforzaría la Inspección de Trabajo para combatir el fraude laboral, la contratación irregular, los falsos autónomos y la economía sumergida.",
+   "claves": [
+    [
+     "Falso autónomo",
+     "Trabajador que funciona como empleado pero al que obligan a darse de alta como autónomo."
+    ],
+    [
+     "Economía sumergida",
+     "Actividad que se oculta a Hacienda y a la Seguridad Social."
+    ]
+   ]
   },
   {
    "id": "pnv-17",
@@ -138,7 +274,18 @@
    "titulo": "",
    "texto": "Mejorar la prevención de riesgos laborales y la protección de la salud física y mental en el trabajo, reforzando la coordinación entre servicios sanitarios, mutuas y Seguridad Social.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se mejoraría la prevención de riesgos laborales y la salud física y mental en el trabajo, coordinando mejor sanidad, mutuas y Seguridad Social.",
+   "claves": [
+    [
+     "Prevención de riesgos laborales",
+     "Medidas para evitar accidentes y enfermedades en el trabajo."
+    ],
+    [
+     "Mutua",
+     "Entidad que colabora con la Seguridad Social en bajas y accidentes."
+    ]
+   ]
   },
   {
    "id": "pnv-18",
@@ -146,7 +293,14 @@
    "titulo": "",
    "texto": "Asegurar la aplicación de la normativa europea sobre transparencia retributiva, para detectar y corregir las desigualdades salariales entre mujeres y hombres.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se aplicaría la normativa europea de transparencia salarial para detectar y corregir la brecha entre mujeres y hombres.",
+   "claves": [
+    [
+     "Directiva de transparencia retributiva",
+     "Norma europea de 2023 que obliga a informar de los sueldos para combatir la brecha de género."
+    ]
+   ]
   },
   {
    "id": "pnv-19",
@@ -154,7 +308,14 @@
    "titulo": "",
    "texto": "Reforzar la prevención y la actuación frente al acoso laboral, sexual y discriminatorio, garantizando protocolos eficaces en las empresas.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se reforzaría la prevención del acoso laboral, sexual y discriminatorio con protocolos eficaces en las empresas.",
+   "claves": [
+    [
+     "Protocolo de acoso",
+     "Pasos que debe seguir una empresa ante un caso de acoso."
+    ]
+   ]
   },
   {
    "id": "pnv-20",
@@ -162,7 +323,14 @@
    "titulo": "",
    "texto": "Facilitar el acceso de las personas trabajadoras a la formación continua y la recualificación profesional para adaptarse a los cambios tecnológicos y productivos.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se facilitaría a los trabajadores la formación continua y el reciclaje para adaptarse a los cambios tecnológicos.",
+   "claves": [
+    [
+     "Recualificación",
+     "Formarse para un empleo distinto."
+    ]
+   ]
   },
   {
    "id": "pnv-21",
@@ -170,7 +338,18 @@
    "titulo": "",
    "texto": "Impulsar una regulación de las prácticas formativas que garantice los derechos del alumnado y preserve su carácter educativo, respetando las competencias de Euskadi y el funcionamiento de la Formación Profesional Dual.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se regularían las prácticas formativas para garantizar los derechos del alumnado y su carácter educativo, respetando las competencias vascas y la FP Dual.",
+   "claves": [
+    [
+     "FP Dual",
+     "Formación Profesional que se cursa a la vez en el centro y en una empresa."
+    ],
+    [
+     "Estatuto del Becario",
+     "Norma que regula los derechos de quienes hacen prácticas."
+    ]
+   ]
   },
   {
    "id": "pnv-22",
@@ -178,7 +357,18 @@
    "titulo": "",
    "texto": "Ampliar la cobertura de la prestación por desempleo hasta un máximo de 36 meses, vinculándola a procesos de mejora de la empleabilidad y reforzando la protección de las personas con mayores dificultades para reincorporarse al mercado laboral.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El paro podría cobrarse hasta 36 meses, ligado a formación para encontrar empleo y con más protección para quien más le cuesta volver a trabajar.",
+   "claves": [
+    [
+     "Prestación por desempleo",
+     "Paro que se cobra por haber cotizado; hoy dura como máximo dos años."
+    ],
+    [
+     "Empleabilidad",
+     "Facilidad de una persona para encontrar trabajo."
+    ]
+   ]
   },
   {
    "id": "pnv-23",
@@ -186,7 +376,14 @@
    "titulo": "",
    "texto": "Analizar, con la participación de las administraciones, los sindicatos y las organizaciones empresariales, la productividad laboral, el absentismo, la competitividad y los salarios, y proponer medidas de prevención y control, así como actuaciones que mejoren el bienestar físico y mental de las personas trabajadoras.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Administraciones, sindicatos y empresarios analizarían juntos la productividad, el absentismo, la competitividad y los salarios, y propondrían medidas de control y de bienestar de los trabajadores.",
+   "claves": [
+    [
+     "Absentismo",
+     "Faltar al trabajo, con o sin justificación."
+    ]
+   ]
   },
   {
    "id": "pnv-24",
@@ -194,7 +391,14 @@
    "titulo": "",
    "texto": "Evitar que las mejoras salariales pactadas pongan en riesgo servicios públicos contratados: permitir, en casos estratégicos y justificados, actualizar el precio de los contratos para cubrir esos costes y garantizar tanto el empleo como la continuidad del servicio.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "En casos estratégicos y justificados, se podría actualizar el precio de los contratos públicos para cubrir las subidas salariales pactadas y mantener empleo y servicio.",
+   "claves": [
+    [
+     "Revisión de precios",
+     "Actualizar lo que se paga en un contrato público por subidas de costes."
+    ]
+   ]
   },
   {
    "id": "pnv-25",
@@ -202,7 +406,14 @@
    "titulo": "",
    "texto": "Preservar las competencias educativas de Euskadi, evitando interferencias estatales en los ámbitos de decisión que corresponden a las instituciones vascas.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se preservarían las competencias educativas de Euskadi frente a interferencias del Estado.",
+   "claves": [
+    [
+     "Competencias educativas",
+     "Capacidad de decidir sobre el sistema educativo."
+    ]
+   ]
   },
   {
    "id": "pnv-26",
@@ -210,7 +421,14 @@
    "titulo": "",
    "texto": "Impulsar una educación inclusiva, plurilingüe e intercultural, que garantice los derechos de la infancia y la adolescencia y la igualdad de oportunidades.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se impulsaría una educación inclusiva, plurilingüe e intercultural que garantice los derechos de la infancia y la igualdad de oportunidades.",
+   "claves": [
+    [
+     "Educación inclusiva",
+     "Que todo el alumnado aprenda junto, con los apoyos que necesite."
+    ]
+   ]
   },
   {
    "id": "pnv-27",
@@ -218,7 +436,14 @@
    "titulo": "",
    "texto": "Reforzar la coeducación y la educación afectivo-sexual en igualdad, promoviendo el respeto a la diversidad y la prevención de cualquier forma de discriminación y violencia.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se reforzarían la coeducación y la educación sexual en igualdad, con respeto a la diversidad y prevención de la discriminación y la violencia.",
+   "claves": [
+    [
+     "Coeducación",
+     "Educar a chicos y chicas juntos y en igualdad."
+    ]
+   ]
   },
   {
    "id": "pnv-28",
@@ -226,7 +451,14 @@
    "titulo": "",
    "texto": "Defender la capacidad normativa del Sistema Vasco de Becas, para mantener una política propia de apoyo al estudio adaptada a la realidad de Euskadi.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se defendería que el Sistema Vasco de Becas pueda tener normas propias adaptadas a Euskadi.",
+   "claves": [
+    [
+     "Sistema Vasco de Becas",
+     "Becas que gestiona el Gobierno Vasco."
+    ]
+   ]
   },
   {
    "id": "pnv-29",
@@ -234,7 +466,14 @@
    "titulo": "",
    "texto": "Fortalecer la Formación Profesional Dual, favoreciendo la colaboración entre los centros formativos y las empresas y su conexión con las oportunidades de empleo.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se reforzaría la FP Dual, con más colaboración entre centros y empresas y conexión con el empleo.",
+   "claves": [
+    [
+     "FP Dual",
+     "Formación Profesional que se cursa a la vez en el centro y en una empresa."
+    ]
+   ]
   },
   {
    "id": "pnv-30",
@@ -242,7 +481,14 @@
    "titulo": "",
    "texto": "Favorecer la colaboración entre universidades y empresas, promoviendo la formación, la investigación y la generación de empleo cualificado.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se favorecería la colaboración entre universidades y empresas en formación, investigación y empleo cualificado.",
+   "claves": [
+    [
+     "Transferencia de conocimiento",
+     "Llevar lo que se investiga a empresas y a la sociedad."
+    ]
+   ]
   },
   {
    "id": "pnv-31",
@@ -250,7 +496,14 @@
    "titulo": "",
    "texto": "Defender la capacidad de Euskadi para decidir sobre la gobernanza de sus universidades e impulsar su participación en proyectos universitarios europeos.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se defendería que Euskadi decida cómo se gobiernan sus universidades y se impulsaría su participación en proyectos europeos.",
+   "claves": [
+    [
+     "Universidades europeas",
+     "Alianzas de universidades de varios países financiadas por la UE."
+    ]
+   ]
   },
   {
    "id": "pnv-32",
@@ -258,7 +511,14 @@
    "titulo": "",
    "texto": "Favorecer mecanismos efectivos de participación de las personas jóvenes en la elaboración, seguimiento y evaluación de las políticas públicas.",
    "pagina": 11,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Habría mecanismos para que los jóvenes participen en elaborar, seguir y evaluar las políticas públicas.",
+   "claves": [
+    [
+     "Participación juvenil",
+     "Que los jóvenes intervengan en las decisiones públicas."
+    ]
+   ]
   },
   {
    "id": "pnv-33",
@@ -266,7 +526,14 @@
    "titulo": "",
    "texto": "Reforzar la participación juvenil en la vida pública y democrática, garantizando espacios en los que sus propuestas sean escuchadas y tenidas en cuenta por las instituciones.",
    "pagina": 11,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se reforzaría la participación de los jóvenes en la vida pública, con espacios donde las instituciones escuchen y tengan en cuenta sus propuestas.",
+   "claves": [
+    [
+     "Consejo de la Juventud",
+     "Órgano que representa a las asociaciones juveniles."
+    ]
+   ]
   },
   {
    "id": "pnv-34",
@@ -274,7 +541,14 @@
    "titulo": "",
    "texto": "Incorporar la perspectiva juvenil en las iniciativas legislativas estatales, especialmente en vivienda, empleo, educación, investigación y protección social.",
    "pagina": 11,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las leyes estatales tendrían en cuenta la perspectiva de los jóvenes, sobre todo en vivienda, empleo, educación, investigación y protección social.",
+   "claves": [
+    [
+     "Perspectiva juvenil",
+     "Analizar cómo afecta una medida a los jóvenes."
+    ]
+   ]
   },
   {
    "id": "pnv-35",
@@ -282,7 +556,14 @@
    "titulo": "",
    "texto": "Fortalecer la industria vasca, facilitando la inversión, la innovación y la modernización productiva mediante una legislación industrial que tenga en cuenta nuestra realidad.",
    "pagina": 14,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se fortalecería la industria vasca facilitando inversión, innovación y modernización con una ley industrial que tenga en cuenta la realidad vasca.",
+   "claves": [
+    [
+     "Política industrial",
+     "Medidas públicas para impulsar la industria."
+    ]
+   ]
   },
   {
    "id": "pnv-36",
@@ -290,7 +571,18 @@
    "titulo": "",
    "texto": "Asegurar el cumplimiento de los compromisos del Estado con las empresas vascas en las que tenga participación o financiación pública, defendiendo la actividad industrial, el empleo y el mantenimiento de los centros de decisión en Euskadi.",
    "pagina": 14,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El Estado cumpliría sus compromisos con las empresas vascas en las que participa o que financia, defendiendo la actividad, el empleo y que sus centros de decisión sigan en Euskadi.",
+   "claves": [
+    [
+     "Participación pública",
+     "Acciones que tiene el Estado en una empresa, por ejemplo a través de la SEPI."
+    ],
+    [
+     "Centro de decisión",
+     "Lugar donde está la dirección de una empresa."
+    ]
+   ]
   },
   {
    "id": "pnv-37",
@@ -298,7 +590,18 @@
    "titulo": "",
    "texto": "Proteger el futuro industrial de las comarcas especialmente afectadas por procesos de crisis o transformación, como Aiaraldea, mediante inversiones, innovación, descarbonización, disponibilidad de suelo industrial y diálogo con los agentes implicados.",
    "pagina": 14,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se protegería el futuro industrial de comarcas en crisis o transformación, como Aiaraldea, con inversión, innovación, descarbonización, suelo industrial y diálogo.",
+   "claves": [
+    [
+     "Aiaraldea",
+     "Comarca alavesa con tradición industrial."
+    ],
+    [
+     "Descarbonización",
+     "Reducir el uso de combustibles que emiten CO₂."
+    ]
+   ]
   },
   {
    "id": "pnv-38",
@@ -306,7 +609,14 @@
    "titulo": "",
    "texto": "Adaptar los programas estatales de innovación y desarrollo tecnológico a las necesidades de nuestra industria, facilitando el acceso de las empresas vascas a financiación para digitalización, automatización, investigación y nuevas tecnologías.",
    "pagina": 14,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los programas estatales de innovación se adaptarían a la industria vasca, facilitando financiación para digitalización, automatización e investigación.",
+   "claves": [
+    [
+     "Automatización",
+     "Usar máquinas o programas para hacer tareas sin intervención humana."
+    ]
+   ]
   },
   {
    "id": "pnv-39",
@@ -314,7 +624,14 @@
    "titulo": "",
    "texto": "Favorecer la modernización tecnológica de las pymes, apoyando la incorporación de soluciones digitales, inteligencia artificial y procesos productivos más eficientes y sostenibles.",
    "pagina": 14,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se apoyaría que las pymes se modernicen con soluciones digitales, inteligencia artificial y procesos más eficientes y sostenibles.",
+   "claves": [
+    [
+     "Pyme",
+     "Pequeña y mediana empresa."
+    ]
+   ]
   },
   {
    "id": "pnv-40",
@@ -322,7 +639,18 @@
    "titulo": "",
    "texto": "Proteger y promover el modelo cooperativo vasco, garantizando que la legislación estatal reconozca sus particularidades y favorezca su desarrollo, arraigo y contribución al empleo de calidad.",
    "pagina": 14,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Se protegería el modelo cooperativo vasco, con leyes estatales que reconozcan sus particularidades y favorezcan su desarrollo y el empleo de calidad.",
+   "claves": [
+    [
+     "Cooperativa",
+     "Empresa que pertenece a sus socios, que suelen ser sus trabajadores."
+    ],
+    [
+     "Mondragón",
+     "Mayor grupo cooperativo vasco."
+    ]
+   ]
   },
   {
    "id": "pnv-41",
