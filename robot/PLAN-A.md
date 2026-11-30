@@ -8,7 +8,7 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
 1. Clona `fmateosguillen/bitacora` (rama `main`) y calcula `DIA` = la fecha de
    hoy en Madrid (AAAA-MM-DD).
 2. Si `data/bitacora.json` ya tiene una entrada con `fecha` = `DIA`, o ya existe
-   la rama `robot/DIA`, no hagas nada más que el paso 8.
+   la rama `robot/DIA`, no hagas nada más que los pasos 8 y 9.
 3. Antes de nada, crea en `main` el archivo `robot/registro/DIA.md` con la línea
    «En curso» y súbelo. Así el plan B sabe que hoy ya hay quien trabaja.
    Después lee `robot/GUIA-REDACCION.md` entera. Es obligatoria.
@@ -41,6 +41,20 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
 8. Siempre, haya entrada o no, completa `robot/registro/DIA.md` en `main` con
    qué fuentes has revisado, qué has incluido y qué has descartado y por qué.
    Ese archivo le dice al plan B que hoy no hace falta.
+
+9. Los lunes, y siempre que la prensa hable de un partido nuevo, revisa si
+   hay partidos que no están en `data/congreso.json`:
+   - Fuente oficial: el Registro de Partidos Políticos del Ministerio del
+     Interior (https://www.interior.gob.es, «Registro de Partidos Políticos»),
+     inscripciones nuevas desde la última revisión.
+   - Solo entran partidos que existan de verdad (inscritos y con actividad
+     pública: web, candidaturas o anuncios propios). Nunca inventes datos.
+   - Para cada uno, añádelo en una rama `robot/partidos-DIA` con sus siglas,
+     nombre completo, `escanos: 0`, sus fuentes y el color mayoritario de su
+     logo (búscalo tú en su web; si no lo encuentras, déjalo sin color).
+     Abre un PR «Partidos nuevos (DIA)» para que Javi lo apruebe.
+   - Anota la fecha de la revisión y lo encontrado en
+     `robot/registro/partidos.md`, aunque no haya nada nuevo.
 
 ## Pasadas ligeras (15:00 y 21:00)
 

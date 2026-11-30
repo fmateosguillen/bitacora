@@ -43,6 +43,7 @@ class AppState extends ChangeNotifier {
     datos = await repo.cargarLocal();
     notifyListeners();
     actualizar();
+    WidgetsBinding.instance.addObserver(_AlVolver(this));
   }
 
   Future<bool> actualizar() async {
@@ -132,4 +133,22 @@ class AppScope extends InheritedNotifier<AppState> {
 
   static AppState of(BuildContext context) =>
       context.dependOnInheritedWidgetOfExactType<AppScope>()!.notifier!;
+}
+
+/// Al volver a la app (estaba en segundo plano) se buscan datos nuevos, como
+/// mucho cada 10 minutos, para que no haga falta cerrarla del todo.
+class _AlVolver with WidgetsBindingObserver {
+  final AppState st;
+  DateTime _ultima = DateTime.now();
+  _AlVolver(this.st);
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState estado) {
+    if (estado != AppLifecycleState.resumed) return;
+    if (DateTime.now().difference(_ultima) < const Duration(minutes: 10)) {
+      return;
+    }
+    _ultima = DateTime.now();
+    st.actualizar();
+  }
 }
