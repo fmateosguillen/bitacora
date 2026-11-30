@@ -187,7 +187,13 @@ class _BarraEscanos extends StatelessWidget {
                         for (final p in c.partidos.where((p) => p.conEscano))
                           Expanded(
                             flex: p.escanos,
-                            child: Container(color: colorHex(p.color)),
+                            child: Container(
+                              color: colorHex(p.color),
+                              // Modo daltonismo: raya entre partidos.
+                              margin: EdgeInsets.only(
+                                right: AppScope.of(context).daltonismo ? 2 : 0,
+                              ),
+                            ),
                           ),
                       ],
                     ),

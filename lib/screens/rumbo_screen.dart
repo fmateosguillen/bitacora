@@ -10,7 +10,18 @@ class EstadoPromesa {
   final String texto;
   final IconData icono;
   final Color color;
-  const EstadoPromesa(this.texto, this.icono, this.color);
+
+  /// Color para el modo daltonismo (paleta Okabe-Ito: azul y naranja se
+  /// distinguen con cualquier tipo de daltonismo). El icono también cambia.
+  final Color? daltonico;
+  const EstadoPromesa(this.texto, this.icono, this.color, [this.daltonico]);
+
+  Color colorPara(BuildContext context) {
+    if (daltonico == null || !AppScope.of(context).daltonismo) return color;
+    return Theme.of(context).brightness == Brightness.dark
+        ? Color.lerp(daltonico, Colors.white, 0.35)!
+        : daltonico!;
+  }
 }
 
 const estadosPromesa = {
@@ -19,8 +30,18 @@ const estadosPromesa = {
     Icons.radio_button_unchecked,
     Paleta.gris,
   ),
-  'amarillo': EstadoPromesa('A medias', Icons.contrast, Paleta.amarillo),
-  'verde': EstadoPromesa('Cumplida', Icons.check_circle, Paleta.verde),
+  'amarillo': EstadoPromesa(
+    'A medias',
+    Icons.contrast,
+    Paleta.amarillo,
+    Color(0xFFE69F00),
+  ),
+  'verde': EstadoPromesa(
+    'Cumplida',
+    Icons.check_circle,
+    Paleta.verde,
+    Color(0xFF0072B2),
+  ),
 };
 
 class RumboScreen extends StatelessWidget {
@@ -50,7 +71,7 @@ class RumboScreen extends StatelessWidget {
               Row(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Icon(e.icono, color: e.color, size: 20),
+                  Icon(e.icono, color: e.colorPara(context), size: 20),
                   const SizedBox(width: 4),
                   Text(
                     e.texto,
@@ -180,7 +201,7 @@ class PromesasPartidoScreen extends StatelessWidget {
                 contentPadding: const EdgeInsets.all(14),
                 leading: Icon(
                   estadosPromesa[pr.estado]!.icono,
-                  color: estadosPromesa[pr.estado]!.color,
+                  color: estadosPromesa[pr.estado]!.colorPara(context),
                   size: 28,
                 ),
                 title: Text(
@@ -225,11 +246,14 @@ class PromesaScreen extends StatelessWidget {
             children: [
               PartidoMarca(partido),
               const Spacer(),
-              Icon(e.icono, color: e.color),
+              Icon(e.icono, color: e.colorPara(context)),
               const SizedBox(width: 6),
               Text(
                 e.texto,
-                style: TextStyle(color: e.color, fontWeight: FontWeight.w800),
+                style: TextStyle(
+                  color: e.colorPara(context),
+                  fontWeight: FontWeight.w800,
+                ),
               ),
             ],
           ),
