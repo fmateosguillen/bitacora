@@ -19,8 +19,144 @@ Color colorHex(String hex) => hex.isEmpty
     ? const Color(0x00000000)
     : Color(int.parse(hex.replaceFirst('#', ''), radix: 16) | 0xFF000000);
 
+/// Trama de cada partido en el modo daltonismo, para no depender solo del
+/// color: cada partido lleva un dibujo distinto (rayas, puntos, cuadros…)
+/// en las barras y en su punto de la leyenda.
+enum Trama {
+  lisa,
+  diagonal,
+  puntos,
+  horizontal,
+  cuadros,
+  contraria,
+  vertical,
+  aspas,
+  puntosGrandes,
+  diagonalAncha,
+  horizontalAncha,
+  verticalAncha,
+}
+
+Trama tramaDe(BuildContext context, String? id) {
+  final ps = AppScope.of(context).datos?.congreso.partidos ?? const <Partido>[];
+  final i = ps.indexWhere((p) => p.id == id);
+  return i < 0 ? Trama.lisa : Trama.values[i % Trama.values.length];
+}
+
+/// Tinta que se lee encima de un color (negra sobre claros, blanca sobre
+/// oscuros).
+Color tintaSobre(Color fondo) => fondo.computeLuminance() > 0.35
+    ? const Color(0xFF000000)
+    : const Color(0xFFFFFFFF);
+
+/// Superficie del color de un partido; en modo daltonismo, con su trama.
+class RellenoPartido extends StatelessWidget {
+  final String? partidoId;
+  final Color color;
+  final Widget? child;
+  const RellenoPartido({
+    super.key,
+    required this.partidoId,
+    required this.color,
+    this.child,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    if (!AppScope.of(context).daltonismo || color.a == 0) {
+      return Container(color: color, child: child);
+    }
+    return CustomPaint(
+      painter: _PintaTrama(color, tramaDe(context, partidoId)),
+      child: child ?? const SizedBox.expand(),
+    );
+  }
+}
+
+class _PintaTrama extends CustomPainter {
+  final Color color;
+  final Trama trama;
+  _PintaTrama(this.color, this.trama);
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final r = Offset.zero & size;
+    canvas.drawRect(r, Paint()..color = color);
+    if (trama == Trama.lisa) return;
+    canvas.save();
+    canvas.clipRect(r);
+    final tinta = Paint()
+      ..color = tintaSobre(color).withValues(alpha: 0.7)
+      ..strokeWidth = 1.4;
+    final w = size.width, h = size.height, m = w + h;
+    void diagonales(double paso, {bool contraria = false}) {
+      for (double x = -h; x < m; x += paso) {
+        contraria
+            ? canvas.drawLine(Offset(x, 0), Offset(x + h, h), tinta)
+            : canvas.drawLine(Offset(x, h), Offset(x + h, 0), tinta);
+      }
+    }
+
+    void horizontales(double paso) {
+      for (double y = paso / 2; y < h; y += paso) {
+        canvas.drawLine(Offset(0, y), Offset(w, y), tinta);
+      }
+    }
+
+    void verticales(double paso) {
+      for (double x = paso / 2; x < w; x += paso) {
+        canvas.drawLine(Offset(x, 0), Offset(x, h), tinta);
+      }
+    }
+
+    void puntos(double paso, double radio) {
+      for (double y = paso / 2; y < h; y += paso) {
+        for (double x = paso / 2; x < w; x += paso) {
+          canvas.drawCircle(Offset(x, y), radio, tinta);
+        }
+      }
+    }
+
+    switch (trama) {
+      case Trama.lisa:
+        break;
+      case Trama.diagonal:
+        diagonales(5);
+      case Trama.contraria:
+        diagonales(5, contraria: true);
+      case Trama.aspas:
+        diagonales(6);
+        diagonales(6, contraria: true);
+      case Trama.diagonalAncha:
+        diagonales(9);
+      case Trama.horizontal:
+        horizontales(4);
+      case Trama.horizontalAncha:
+        horizontales(7);
+      case Trama.vertical:
+        verticales(4);
+      case Trama.verticalAncha:
+        verticales(7);
+      case Trama.cuadros:
+        horizontales(5);
+        verticales(5);
+      case Trama.puntos:
+        puntos(4, 0.9);
+      case Trama.puntosGrandes:
+        puntos(7, 1.8);
+    }
+    canvas.restore();
+  }
+
+  @override
+  bool shouldRepaint(_PintaTrama old) =>
+      old.color != color || old.trama != trama;
+}
+
 /// Punto de color de un partido. Si aún no hemos verificado su color
 /// oficial, se dibuja solo el borde (nunca gris: el gris es de las promesas).
+/// En modo daltonismo es un cuadrado algo mayor con la trama del partido,
+/// para poder casarlo con las barras.
 class PuntoPartido extends StatelessWidget {
   final Partido? partido;
   final double size;
@@ -29,6 +165,23 @@ class PuntoPartido extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = partido?.color ?? '';
+    if (c.isNotEmpty && AppScope.of(context).daltonismo) {
+      final lado = size < 16 ? 16.0 : size;
+      return ExcludeSemantics(
+        child: Container(
+          width: lado,
+          height: lado,
+          decoration: BoxDecoration(
+            border: Border.all(color: Tinta.of(context).texto, width: 1),
+            borderRadius: BorderRadius.circular(3),
+          ),
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(2),
+            child: RellenoPartido(partidoId: partido!.id, color: colorHex(c)),
+          ),
+        ),
+      );
+    }
     return Container(
       width: size,
       height: size,
