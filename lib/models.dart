@@ -1,0 +1,376 @@
+// Modelos de datos de Bitácora. Se leen de los JSON de la carpeta data/.
+
+class Fuente {
+  final String nombre;
+  final String url;
+  final String tipo; // oficial | prensa | partido
+
+  Fuente({required this.nombre, required this.url, required this.tipo});
+
+  factory Fuente.fromJson(Map<String, dynamic> j) => Fuente(
+        nombre: j['nombre'] as String,
+        url: j['url'] as String,
+        tipo: (j['tipo'] as String?) ?? 'prensa',
+      );
+}
+
+List<Fuente> _fuentes(dynamic l) => ((l as List?) ?? const [])
+    .map((e) => Fuente.fromJson(e as Map<String, dynamic>))
+    .toList();
+
+class Fase {
+  final String id;
+  final String nombre;
+  final String estado; // hecho | actual | pendiente
+  final DateTime? fecha;
+  final String explicacion;
+
+  Fase({
+    required this.id,
+    required this.nombre,
+    required this.estado,
+    required this.fecha,
+    required this.explicacion,
+  });
+
+  factory Fase.fromJson(Map<String, dynamic> j) => Fase(
+        id: j['id'] as String,
+        nombre: j['nombre'] as String,
+        estado: j['estado'] as String,
+        fecha: j['fecha'] == null ? null : DateTime.parse(j['fecha'] as String),
+        explicacion: j['explicacion'] as String,
+      );
+}
+
+class Gobierno {
+  final String estado;
+  final String titulo;
+  final String presidente;
+  final String explicacion;
+  final List<Fase> fases;
+  final List<Fuente> fuentes;
+
+  Gobierno({
+    required this.estado,
+    required this.titulo,
+    required this.presidente,
+    required this.explicacion,
+    required this.fases,
+    required this.fuentes,
+  });
+
+  Fase? get faseActual =>
+      fases.where((f) => f.estado == 'actual').firstOrNull;
+
+  factory Gobierno.fromJson(Map<String, dynamic> j) => Gobierno(
+        estado: j['estado'] as String,
+        titulo: j['titulo'] as String,
+        presidente: j['presidente'] as String,
+        explicacion: j['explicacion'] as String,
+        fases: (j['fases'] as List)
+            .map((e) => Fase.fromJson(e as Map<String, dynamic>))
+            .toList(),
+        fuentes: _fuentes(j['fuentes']),
+      );
+}
+
+class Partido {
+  final String id;
+  final String nombre;
+  final String nombreLargo;
+  final int escanos;
+  final double voto;
+  final int? escanos2023;
+  final String color;
+
+  Partido({
+    required this.id,
+    required this.nombre,
+    required this.nombreLargo,
+    required this.escanos,
+    required this.voto,
+    required this.escanos2023,
+    required this.color,
+  });
+
+  factory Partido.fromJson(Map<String, dynamic> j) => Partido(
+        id: j['id'] as String,
+        nombre: j['nombre'] as String,
+        nombreLargo: j['nombreLargo'] as String,
+        escanos: j['escanos'] as int,
+        voto: (j['voto'] as num).toDouble(),
+        escanos2023: j['escanos2023'] as int?,
+        color: j['color'] as String,
+      );
+}
+
+class Congreso {
+  final bool provisional;
+  final String nota;
+  final int total;
+  final int mayoria;
+  final double participacion;
+  final List<Partido> partidos;
+  final List<Fuente> fuentes;
+
+  Congreso({
+    required this.provisional,
+    required this.nota,
+    required this.total,
+    required this.mayoria,
+    required this.participacion,
+    required this.partidos,
+    required this.fuentes,
+  });
+
+  Partido? partido(String id) =>
+      partidos.where((p) => p.id == id).firstOrNull;
+
+  factory Congreso.fromJson(Map<String, dynamic> j) => Congreso(
+        provisional: j['provisional'] as bool,
+        nota: j['nota'] as String,
+        total: j['total'] as int,
+        mayoria: j['mayoria'] as int,
+        participacion: (j['participacion'] as num).toDouble(),
+        partidos: (j['partidos'] as List)
+            .map((e) => Partido.fromJson(e as Map<String, dynamic>))
+            .toList(),
+        fuentes: _fuentes(j['fuentes']),
+      );
+}
+
+class Hecho {
+  final String id;
+  final String tipo; // elecciones | gobierno | partidos | ley | boe
+  final List<String> partidos;
+  final String titulo;
+  final String resumen;
+  final String queSignifica;
+  final String sello; // oficial | contrastado
+  final List<Fuente> fuentes;
+  DateTime fecha;
+
+  Hecho({
+    required this.id,
+    required this.tipo,
+    required this.partidos,
+    required this.titulo,
+    required this.resumen,
+    required this.queSignifica,
+    required this.sello,
+    required this.fuentes,
+    required this.fecha,
+  });
+
+  factory Hecho.fromJson(Map<String, dynamic> j, DateTime fecha) => Hecho(
+        id: j['id'] as String,
+        tipo: j['tipo'] as String,
+        partidos: ((j['partidos'] as List?) ?? const []).cast<String>(),
+        titulo: j['titulo'] as String,
+        resumen: j['resumen'] as String,
+        queSignifica: j['queSignifica'] as String,
+        sello: j['sello'] as String,
+        fuentes: _fuentes(j['fuentes']),
+        fecha: fecha,
+      );
+}
+
+class Entrada {
+  final DateTime fecha;
+  final int numero;
+  final String resumen;
+  final List<Hecho> hechos;
+
+  Entrada({
+    required this.fecha,
+    required this.numero,
+    required this.resumen,
+    required this.hechos,
+  });
+
+  factory Entrada.fromJson(Map<String, dynamic> j) {
+    final fecha = DateTime.parse(j['fecha'] as String);
+    return Entrada(
+      fecha: fecha,
+      numero: j['numero'] as int,
+      resumen: j['resumen'] as String,
+      hechos: (j['hechos'] as List)
+          .map((e) => Hecho.fromJson(e as Map<String, dynamic>, fecha))
+          .toList(),
+    );
+  }
+}
+
+class Votacion {
+  final int aFavor;
+  final int enContra;
+  final int abstencion;
+  final Map<String, String> porPartido; // id partido -> si | no | abst
+
+  Votacion({
+    required this.aFavor,
+    required this.enContra,
+    required this.abstencion,
+    required this.porPartido,
+  });
+
+  factory Votacion.fromJson(Map<String, dynamic> j) => Votacion(
+        aFavor: j['aFavor'] as int,
+        enContra: j['enContra'] as int,
+        abstencion: j['abstencion'] as int,
+        porPartido: (j['porPartido'] as Map).cast<String, String>(),
+      );
+}
+
+class Postura {
+  final String partido;
+  final String voto;
+  final String porQue;
+  final Fuente? fuente;
+
+  Postura({
+    required this.partido,
+    required this.voto,
+    required this.porQue,
+    this.fuente,
+  });
+
+  factory Postura.fromJson(Map<String, dynamic> j) => Postura(
+        partido: j['partido'] as String,
+        voto: j['voto'] as String,
+        porQue: j['porQue'] as String,
+        fuente: j['fuente'] == null
+            ? null
+            : Fuente.fromJson(j['fuente'] as Map<String, dynamic>),
+      );
+}
+
+class Ley {
+  final String id;
+  final String titulo;
+  final String estado; // tramite | aprobada | publicada
+  final DateTime? fecha;
+  final String enEspanolNormal;
+  final String aQuienAfecta;
+  final Votacion? votacion;
+  final List<Postura> posturas;
+  final List<Fuente> fuentes;
+
+  Ley({
+    required this.id,
+    required this.titulo,
+    required this.estado,
+    required this.fecha,
+    required this.enEspanolNormal,
+    required this.aQuienAfecta,
+    required this.votacion,
+    required this.posturas,
+    required this.fuentes,
+  });
+
+  factory Ley.fromJson(Map<String, dynamic> j) => Ley(
+        id: j['id'] as String,
+        titulo: j['titulo'] as String,
+        estado: j['estado'] as String,
+        fecha: j['fecha'] == null ? null : DateTime.parse(j['fecha'] as String),
+        enEspanolNormal: j['enEspanolNormal'] as String,
+        aQuienAfecta: j['aQuienAfecta'] as String,
+        votacion: j['votacion'] == null
+            ? null
+            : Votacion.fromJson(j['votacion'] as Map<String, dynamic>),
+        posturas: ((j['posturas'] as List?) ?? const [])
+            .map((e) => Postura.fromJson(e as Map<String, dynamic>))
+            .toList(),
+        fuentes: _fuentes(j['fuentes']),
+      );
+}
+
+class Leyes {
+  final String vacio;
+  final List<Ley> leyes;
+
+  Leyes({required this.vacio, required this.leyes});
+
+  factory Leyes.fromJson(Map<String, dynamic> j) => Leyes(
+        vacio: j['vacio'] as String,
+        leyes: ((j['leyes'] as List?) ?? const [])
+            .map((e) => Ley.fromJson(e as Map<String, dynamic>))
+            .toList(),
+      );
+}
+
+class Promesa {
+  final String id;
+  final String titulo;
+  final String textoPrograma;
+  final String estado; // gris | amarillo | verde
+  final String situacion;
+  final String queSupone;
+  final List<Fuente> fuentes;
+
+  Promesa({
+    required this.id,
+    required this.titulo,
+    required this.textoPrograma,
+    required this.estado,
+    required this.situacion,
+    required this.queSupone,
+    required this.fuentes,
+  });
+
+  factory Promesa.fromJson(Map<String, dynamic> j) => Promesa(
+        id: j['id'] as String,
+        titulo: j['titulo'] as String,
+        textoPrograma: j['textoPrograma'] as String,
+        estado: j['estado'] as String,
+        situacion: j['situacion'] as String,
+        queSupone: j['queSupone'] as String,
+        fuentes: _fuentes(j['fuentes']),
+      );
+}
+
+class PromesasPartido {
+  final String partido;
+  final List<Promesa> promesas;
+
+  PromesasPartido({required this.partido, required this.promesas});
+
+  factory PromesasPartido.fromJson(Map<String, dynamic> j) => PromesasPartido(
+        partido: j['id'] as String,
+        promesas: ((j['promesas'] as List?) ?? const [])
+            .map((e) => Promesa.fromJson(e as Map<String, dynamic>))
+            .toList(),
+      );
+}
+
+class Promesas {
+  final String criterio;
+  final String aviso;
+  final List<PromesasPartido> partidos;
+
+  Promesas({required this.criterio, required this.aviso, required this.partidos});
+
+  factory Promesas.fromJson(Map<String, dynamic> j) => Promesas(
+        criterio: j['criterio'] as String,
+        aviso: j['aviso'] as String,
+        partidos: (j['partidos'] as List)
+            .map((e) => PromesasPartido.fromJson(e as Map<String, dynamic>))
+            .toList(),
+      );
+}
+
+class Datos {
+  final Gobierno gobierno;
+  final Congreso congreso;
+  final List<Entrada> entradas;
+  final Leyes leyes;
+  final Promesas promesas;
+
+  Datos({
+    required this.gobierno,
+    required this.congreso,
+    required this.entradas,
+    required this.leyes,
+    required this.promesas,
+  });
+}
