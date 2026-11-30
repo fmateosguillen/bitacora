@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'data_repo.dart';
+import 'avisos_push.dart';
 import 'models.dart';
 import 'territorios.dart';
 import 'version_nueva.dart';
@@ -75,6 +76,7 @@ class AppState extends ChangeNotifier {
     notifyListeners();
     actualizar();
     _mirarVersion();
+    AvisosPush.iniciar(alLlegar: actualizar).then((_) => _push());
     WidgetsBinding.instance.addObserver(_AlVolver(this));
   }
 
@@ -137,6 +139,7 @@ class AppState extends ChangeNotifier {
         : partidosSeguidos.add(id);
     _prefs.setStringList('partidos', partidosSeguidos.toList());
     notifyListeners();
+    _push();
   }
 
   /// Marca o desmarca una provincia o una comunidad entera. Al marcar una
@@ -153,6 +156,7 @@ class AppState extends ChangeNotifier {
     }
     _prefs.setStringList('territorios', zonas.toList());
     notifyListeners();
+    _push();
   }
 
   /// «Todas las noticias», «Toda España y Sevilla», «Solo Sevilla».
@@ -171,6 +175,7 @@ class AppState extends ChangeNotifier {
     modoZona = m;
     _prefs.setString('zona_modo', m.name);
     notifyListeners();
+    _push();
   }
 
   /// Sigue a todos estos partidos o, si ya los sigue a todos, a ninguno.
@@ -182,14 +187,23 @@ class AppState extends ChangeNotifier {
     }
     _prefs.setStringList('partidos', partidosSeguidos.toList());
     notifyListeners();
+    _push();
   }
 
   void seguirTodoElPais() => setModoZona(ModoZona.todo);
+
+  /// Ajusta los temas de Firebase a lo elegido (avisos, zona y partidos).
+  void _push() => AvisosPush.sincronizar(
+    avisos: avisos,
+    territorios: territoriosSeguidos,
+    partidos: partidosSeguidos,
+  );
 
   void alternarAviso(String id) {
     avisos.contains(id) ? avisos.remove(id) : avisos.add(id);
     _prefs.setStringList('avisos', avisos.toList());
     notifyListeners();
+    _push();
   }
 }
 

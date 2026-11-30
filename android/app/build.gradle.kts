@@ -6,6 +6,13 @@ plugins {
     id("dev.flutter.flutter-gradle-plugin")
 }
 
+// Avisos al móvil (Firebase): solo si existe android/app/google-services.json.
+// En GitHub Actions se crea a partir del secreto GOOGLE_SERVICES_JSON. Sin él,
+// la app se compila igual y los avisos quedan desactivados.
+if (file("google-services.json").exists()) {
+    apply(plugin = "com.google.gms.google-services")
+}
+
 android {
     namespace = "es.bitacora.bitacora"
     compileSdk = flutter.compileSdkVersion

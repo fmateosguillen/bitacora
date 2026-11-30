@@ -171,7 +171,7 @@ String nombreTerritorio(String id) {
 
 /// Todos los ids que «tocan» un territorio: él mismo, su comunidad y,
 /// si es una comunidad, todas sus provincias.
-Set<String> _alcance(String id) {
+Set<String> alcance(String id) {
   final c = comunidadDe(id);
   if (c == null) return {id};
   if (c.id == id) return {id, for (final p in c.provincias) p.id};
@@ -182,7 +182,7 @@ Set<String> _alcance(String id) {
 /// elegidos? (Lo que afecta a todo el país no cuenta aquí.)
 bool afectaEnConcreto(List<String> delHecho, Set<String> elegidos) {
   if (elegidos.isEmpty) return true;
-  final zona = {for (final e in elegidos) ..._alcance(e)};
+  final zona = {for (final e in elegidos) ...alcance(e)};
   return delHecho.any(zona.contains);
 }
 
