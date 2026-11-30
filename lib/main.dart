@@ -10,6 +10,7 @@ import 'screens/bienvenida_screen.dart';
 import 'screens/bitacora_screen.dart';
 import 'screens/hoy_screen.dart';
 import 'screens/leyes_screen.dart';
+import 'screens/elecciones_screen.dart';
 import 'screens/partidos_screen.dart';
 import 'screens/rumbo_screen.dart';
 import 'theme.dart';
@@ -89,6 +90,17 @@ class _InicioState extends State<Inicio> {
       appBar: AppBar(
         toolbarHeight: 64,
         actions: [
+          IconButton(
+            tooltip: 'Resultados de las elecciones',
+            icon: const Icon(Icons.how_to_vote_outlined),
+            onPressed: () {
+              final el = AppScope.of(context).datos?.elecciones;
+              if (el == null || el.isEmpty) return;
+              Navigator.of(context).push(
+                MaterialPageRoute(builder: (_) => ProvinciasScreen(el.first)),
+              );
+            },
+          ),
           IconButton(
             tooltip: 'Partidos',
             icon: const Icon(Icons.groups_outlined),

@@ -101,6 +101,17 @@ class AppState extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Sigue a todos estos partidos o, si ya los sigue a todos, a ninguno.
+  void alternarTodos(Iterable<String> ids) {
+    if (ids.every(partidosSeguidos.contains)) {
+      partidosSeguidos.removeAll(ids);
+    } else {
+      partidosSeguidos.addAll(ids);
+    }
+    _prefs.setStringList('partidos', partidosSeguidos.toList());
+    notifyListeners();
+  }
+
   void seguirTodoElPais() {
     territoriosSeguidos.clear();
     _prefs.setStringList('territorios', const []);

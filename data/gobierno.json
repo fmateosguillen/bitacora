@@ -23,8 +23,8 @@
       "id": "cortes",
       "nombre": "Se forman las Cortes",
       "estado": "pendiente",
-      "fecha": null,
-      "explicacion": "Los diputados y senadores elegidos toman posesión. Será en diciembre; la fecha exacta aún no está confirmada."
+      "fecha": "2026-12-23",
+      "explicacion": "Los diputados y senadores elegidos toman posesión. Será el miércoles 23 de diciembre, como fija el decreto que convocó las elecciones."
     },
     {
       "id": "consultas",
@@ -50,13 +50,18 @@
   ],
   "fuentes": [
     {
-      "nombre": "Tribuna: Sánchez seguirá en funciones hasta la investidura",
-      "url": "https://tribuna.com.mx/mundo/2026/11/30/pedro-sanchez-renuncia-como-lider-del-psoe-y-a-su-escano-tras-derrota-electoral-en-espana_730066/",
+      "nombre": "Estrella Digital: el escrutinio general empieza el 4 de diciembre",
+      "url": "https://www.estrelladigital.es/espana/asi-cambia-congreso-29-n-partidos-que-ganan-pierden-escanos-respecto-2023/20261130170040454381.html",
       "tipo": "prensa"
     },
     {
-      "nombre": "Estrella Digital: el escrutinio general empieza el 4 de diciembre",
-      "url": "https://www.estrelladigital.es/espana/asi-cambia-congreso-29-n-partidos-que-ganan-pierden-escanos-respecto-2023/20261130170040454381.html",
+      "nombre": "Constitución, artículo 101: el Gobierno sigue en funciones hasta que tome posesión el nuevo",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "tipo": "oficial"
+    },
+    {
+      "nombre": "elEconomista: el decreto de convocatoria fija la constitución de Congreso y Senado el 23 de diciembre",
+      "url": "https://www.eleconomista.es/actualidad/noticias/14018953/10/26/confirmado-por-el-boe-convocadas-las-elecciones-generales-el-29-de-noviembre-la-constitucion-de-congreso-y-senado-para-el-23-de-diciembre.html",
       "tipo": "prensa"
     }
   ]

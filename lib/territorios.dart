@@ -159,7 +159,7 @@ Comunidad? comunidadDe(String id) {
 }
 
 String nombreTerritorio(String id) {
-  if (id == todoElPais) return 'Todo el país';
+  if (id == todoElPais) return 'Noticias de todo el país';
   for (final c in comunidades) {
     if (c.id == id) return c.nombre;
     for (final p in c.provincias) {
@@ -186,13 +186,15 @@ bool afectaEnConcreto(List<String> delHecho, Set<String> elegidos) {
   return delHecho.any(zona.contains);
 }
 
-/// ¿Hay que mostrar el hecho a quien sigue estos territorios? Lo que afecta
-/// a todo el país se muestra siempre.
+/// ¿Hay que mostrar el hecho a quien sigue estos territorios? Sin elegir
+/// nada se ve todo. Si se elige, solo se ve lo de esas zonas; lo que afecta
+/// a todo el país sale solo si se marca «Noticias de todo el país».
 bool interesa(List<String> delHecho, Set<String> elegidos) =>
     elegidos.isEmpty ||
-    delHecho.isEmpty ||
-    delHecho.contains(todoElPais) ||
-    afectaEnConcreto(delHecho, elegidos);
+    afectaEnConcreto(
+      delHecho.isEmpty ? const [todoElPais] : delHecho,
+      elegidos,
+    );
 
 /// Nombres y alias normalizados, del más largo al más corto, para el buscador.
 List<(String, String)> candidatosTerritorio() {

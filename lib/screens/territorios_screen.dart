@@ -22,9 +22,9 @@ class TerritoriosScreen extends StatelessWidget {
         padding: margenLista(context, 16, 8, 16),
         children: [
           Text(
-            'Lo que afecta a todo el país te llega siempre. Si eliges zonas, '
-            'verás además lo que les afecta solo a ellas, y nada de otras '
-            'zonas.',
+            'Elige qué quieres ver. Si marcas solo Andalucía, verás solo lo que '
+            'afecta a Andalucía. Si además quieres lo que afecta a toda España '
+            '(leyes, Gobierno…), marca «Noticias de todo el país».',
             style: tt.bodyLarge,
           ),
           const SizedBox(height: 12),
@@ -32,8 +32,8 @@ class TerritoriosScreen extends StatelessWidget {
             contentPadding: EdgeInsets.zero,
             value: sel.isEmpty,
             onChanged: (_) => st.seguirTodoElPais(),
-            title: const Text('Todo el país'),
-            subtitle: const Text('Ves lo de todas las provincias'),
+            title: const Text('Verlo todo'),
+            subtitle: const Text('Sin filtrar: todo el país y todas las zonas'),
           ),
           if (sel.isNotEmpty) ...[
             const SizedBox(height: 4),
@@ -49,7 +49,14 @@ class TerritoriosScreen extends StatelessWidget {
               ],
             ),
           ],
-          const TituloSeccion('Elige provincias o comunidades'),
+          const TituloSeccion('O elige solo lo que te interesa'),
+          CheckboxListTile(
+            contentPadding: EdgeInsets.zero,
+            value: sel.contains(todoElPais),
+            onChanged: (_) => st.alternarTerritorio(todoElPais),
+            title: const Text('Noticias de todo el país'),
+            subtitle: const Text('Lo que afecta a toda España'),
+          ),
           for (final c in comunidades)
             if (c.uniprovincial)
               CheckboxListTile(

@@ -68,9 +68,8 @@ class HoyScreen extends StatelessWidget {
                   Expanded(
                     child: Text(
                       zonas.isEmpty
-                          ? 'Viendo: todo el país'
-                          : 'Viendo: todo el país y '
-                                '${zonas.map(nombreTerritorio).join(', ')}',
+                          ? 'Viendo: todo'
+                          : 'Viendo: ${[if (zonas.contains(todoElPais)) 'todo el país', ...zonas.where((z) => z != todoElPais).map(nombreTerritorio)].join(', ')}',
                       style: TextStyle(color: t.suave, fontSize: 14),
                     ),
                   ),
@@ -88,6 +87,16 @@ class HoyScreen extends StatelessWidget {
           ),
           const SizedBox(height: 8),
           for (final h in hechos) ...[HechoCard(h), const SizedBox(height: 12)],
+          if (hechos.isEmpty)
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 24),
+              child: Text(
+                'Hoy no hay nada que afecte en concreto a tu zona. Puedes ver '
+                'todo con «Cambiar».',
+                textAlign: TextAlign.center,
+                style: tt.bodyLarge,
+              ),
+            ),
           const SizedBox(height: 8),
           Text(
             'Solo publicamos hechos oficiales o confirmados por varios medios '

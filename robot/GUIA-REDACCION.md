@@ -19,6 +19,9 @@ la primera, sin buscar nada.
 - Nunca: rumores, fuentes anónimas, «según ha podido saber», encuestas,
   filtraciones, tuits sin confirmar, opiniones de tertulianos.
 - Cada hecho enlaza sus fuentes. El documento oficial va primero.
+- **Solo fuentes españolas**: organismos oficiales de España y medios con
+  sede en España. Nunca medios de otros países (aunque escriban en español,
+  como los de México o Argentina), ni agencias extranjeras.
 - Si un dato no está claro, no se escribe. Mejor una entrada corta que una
   inventada. **Nunca inventes cifras, fechas, nombres ni enlaces.**
 
