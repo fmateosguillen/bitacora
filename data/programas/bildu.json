@@ -10,7 +10,14 @@
    "titulo": "",
    "texto": "Establecer contratos de arrendamiento ordinarios con prórroga automática como mecanismo para ofrecer estabilidad y seguridad a inquilinas e inquilinos y también a pequeños propietarios.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "EH Bildu propone que los contratos de alquiler normales se prorroguen automáticamente, para dar estabilidad a los inquilinos y también a los pequeños propietarios.",
+   "claves": [
+    [
+     "Prórroga automática",
+     "El contrato se renueva solo si ninguna parte lo termina con motivo."
+    ]
+   ]
   },
   {
    "id": "bildu-2",
@@ -18,7 +25,18 @@
    "titulo": "",
    "texto": "Establecer de manera estructural y permanente la prohibición de desahucios para personas y familias vulnerables sin alternativa habitacional, acompañado del mecanismo de compensación con financiación estatal.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Prohibiría de forma permanente los desahucios de personas y familias vulnerables sin otra vivienda, y el Estado compensaría a los propietarios.",
+   "claves": [
+    [
+     "Desahucio",
+     "Echar a alguien de su vivienda por orden judicial."
+    ],
+    [
+     "Alternativa habitacional",
+     "Otra vivienda o alojamiento al que ir."
+    ]
+   ]
   },
   {
    "id": "bildu-3",
@@ -26,7 +44,14 @@
    "titulo": "",
    "texto": "Un mecanismo especial de financiación estatal dirigido a ayuntamientos que hayan aplicado y declarado zonas tensionadas, para impulsar el desarrollo de los planes de vivienda locales asociados a la declaración y regulación del alquiler.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "El Estado financiaría de forma especial a los ayuntamientos que hayan declarado zonas tensionadas, para desarrollar sus planes locales de vivienda y de regulación del alquiler.",
+   "claves": [
+    [
+     "Zona tensionada",
+     "Área donde los alquileres han subido tanto que la ley permite limitarlos."
+    ]
+   ]
   },
   {
    "id": "bildu-4",
@@ -34,7 +59,18 @@
    "titulo": "",
    "texto": "Presentaremos de nuevo la Proposición de Ley para prohibir la publicidad y contratación de pisos turísticos ilegales por parte de las plataformas digitales, tomada en consideración por el pleno, pero bloqueada en su tramitación.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Volvería a presentar su propuesta de ley para prohibir que las plataformas digitales anuncien y contraten pisos turísticos ilegales; el Congreso la admitió a trámite, pero quedó bloqueada.",
+   "claves": [
+    [
+     "Proposición de ley",
+     "Propuesta de ley que presenta un grupo parlamentario, no el Gobierno."
+    ],
+    [
+     "Toma en consideración",
+     "Primera votación del Congreso que decide si una propuesta empieza a tramitarse."
+    ]
+   ]
   },
   {
    "id": "bildu-5",
@@ -42,7 +78,14 @@
    "titulo": "",
    "texto": "Prohibición de la compra especulativa de viviendas por parte de entidades jurídicas con ánimo de lucro, fondos de inversión y persona gran tenedora física o jurídica.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Prohibiría la compra especulativa de viviendas por empresas con ánimo de lucro, fondos de inversión y grandes propietarios, sean personas o empresas.",
+   "claves": [
+    [
+     "Gran tenedor",
+     "Propietario de muchas viviendas; la ley de vivienda lo fija en general en más de diez."
+    ]
+   ]
   },
   {
    "id": "bildu-6",
@@ -50,7 +93,18 @@
    "titulo": "Condicionar la compra de vivienda por parte de extranjeros multipropietarios a la inscripción en el padrón municipal durante al menos los 2 años previos a la compra de vivienda",
    "texto": "El inmueble adquirido deberá dedicarse a vivienda habitual y efectiva del propietario o a alquiler regulado bajo los índices de precios de referencia.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los extranjeros con varias propiedades solo podrían comprar vivienda si llevan al menos 2 años empadronados, y tendría que ser su casa habitual o alquilarse a precio regulado.",
+   "claves": [
+    [
+     "Padrón municipal",
+     "Registro de los vecinos que viven en un municipio."
+    ],
+    [
+     "Vivienda habitual",
+     "La casa en la que se vive la mayor parte del año."
+    ]
+   ]
   },
   {
    "id": "bildu-7",
@@ -58,7 +112,14 @@
    "titulo": "",
    "texto": "La compra de edificios completos de inmuebles quedará condicionada a que su finalidad/destino sea el de alquiler regulado en función de los índices de precios, quedando prohibida la compra con finalidad turística o especulativa.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Solo se podrían comprar edificios enteros para alquilarlos a precio regulado, y se prohibiría comprarlos para uso turístico o especulativo.",
+   "claves": [
+    [
+     "Índice de precios de referencia",
+     "Precio de alquiler oficial que sirve de tope en zonas tensionadas."
+    ]
+   ]
   },
   {
    "id": "bildu-8",
@@ -66,7 +127,18 @@
    "titulo": "",
    "texto": "Establecer de manera estructural el máximo de 2% de actualización anual de renta en los contratos de arrendamiento, siempre que el IPC interanual a fecha de actualización supere este porcentaje.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Fijaría de forma permanente que el alquiler no pueda subir más de un 2 % al año aunque la inflación sea mayor.",
+   "claves": [
+    [
+     "IPC",
+     "Índice de precios de consumo: mide la subida de los precios."
+    ],
+    [
+     "Actualización de renta",
+     "Subida anual del alquiler prevista en el contrato."
+    ]
+   ]
   },
   {
    "id": "bildu-9",
@@ -74,7 +146,14 @@
    "titulo": "",
    "texto": "Eliminar cualquier deducción fiscal cuando se produzca incremento de renta sobre el anterior contrato o sobre el índice de precios de referencia.",
    "pagina": 5,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Los propietarios perderían cualquier ventaja fiscal si suben el alquiler respecto al contrato anterior o por encima del índice de referencia.",
+   "claves": [
+    [
+     "Deducción fiscal",
+     "Cantidad que se resta de lo que se paga de impuestos."
+    ]
+   ]
   },
   {
    "id": "bildu-10",
@@ -82,7 +161,14 @@
    "titulo": "",
    "texto": "Establecer un IVA del 21% para alojamientos turísticos de corta duración.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Aplicaría el IVA del 21 % a los alojamientos turísticos de corta duración.",
+   "claves": [
+    [
+     "IVA",
+     "Impuesto sobre el valor añadido; el general es del 21 % y el reducido, del 10 %."
+    ]
+   ]
   },
   {
    "id": "bildu-11",
@@ -90,7 +176,14 @@
    "titulo": "",
    "texto": "Eliminar las SOCIMIs como figura promotora de vivienda, acabando así con las ventajas y privilegios fiscales de las que gozan, la concentración de capital especulativo en el parque residencial que promueven y el impacto en el alza de precios del mercado que generan.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Eliminaría las SOCIMI como forma de invertir en vivienda, y con ellas sus ventajas fiscales, por la concentración de capital especulativo y la subida de precios que, según el texto, provocan.",
+   "claves": [
+    [
+     "SOCIMI",
+     "Sociedad que invierte en inmuebles para alquilarlos y casi no paga Impuesto de Sociedades si reparte sus beneficios."
+    ]
+   ]
   },
   {
    "id": "bildu-12",
@@ -98,7 +191,18 @@
    "titulo": "Reducción de la jornada laboral hasta las 32 horas semanales o la jornada de 4 días sin reducción salarial",
    "texto": "Con el objetivo de posibilitar la correcta adaptación de las micro, pequeñas y medianas empresas, para estas empresas se establecerá una reducción inicial hasta las 35 horas semanales, con una senda progresiva durante el plazo máximo de 3 años hasta alcanzar el objetivo. La reducción se establecerá mediante reforma de Ley del Estatuto de los Trabajadores.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Reduciría la jornada a 32 horas semanales o a 4 días sin bajar el sueldo, reformando el Estatuto de los Trabajadores. Las pymes empezarían con 35 horas y tendrían hasta 3 años para llegar.",
+   "claves": [
+    [
+     "Semana de 4 días",
+     "Trabajar cuatro días a la semana cobrando lo mismo."
+    ],
+    [
+     "Estatuto de los Trabajadores",
+     "La ley básica de derechos laborales en España."
+    ]
+   ]
   },
   {
    "id": "bildu-13",
@@ -106,7 +210,22 @@
    "titulo": "",
    "texto": "Establecer la adaptación a la realidad socioeconómica mediante un SMI propio, que permita alcanzar valores de suficiencia, evitando la pérdida de poder adquisitivo de los sectores más dependientes del Salario Mínimo Interprofesional como jóvenes, mujeres y sectores vulnerables. Para ello:\n• Modificación del Estatuto de los Trabajadores para que las CCAA puedan establecer su propio SMI en atención a la realidad socioeconómica constituyendo el SMI fijado por el estado el mínimo legal indisponible.\n• Establecer por ley, como parámetro de suficiencia para el establecimiento de las cuantías, la referencia que establece la Carta Social Europea.\n• Adoptar las medidas que impidan a las empresas la absorción de los aumentos mediante pluses y complementos.\n• Recuperar medidas laborales importantes para los y las trabajadoras que aún siguen pendientes:\n• Indemnización por despido improcedente de al menos 45 días, cumpliendo con la resolución del Comité Europeo de Derechos Sociales de establecer indemnizaciones disuasorias y suficientes\n• Salarios de tramitación.\n• Recuperar en el Estatuto de los Trabajadores la necesaria autorización previa de la autoridad laboral en los Expedientes de Regulación de Empleo, con el objetivo de proteger el empleo y la viabilidad de la actividad empresarial.\n• Medidas específicas orientadas a reducir la precariedad, temporalidad y parcialidad que aún afectan especialmente a sectores como mujeres y personas jóvenes, con el objetivo de reducir la brecha salarial existente.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las comunidades podrían fijar su propio salario mínimo, por encima del estatal, con la referencia de la Carta Social Europea y sin que las empresas lo compensen quitando pluses. Recuperaría además el despido improcedente de al menos 45 días por año, los salarios de tramitación y la autorización previa para los ERE, y tomaría medidas contra la precariedad de mujeres y jóvenes.",
+   "claves": [
+    [
+     "SMI",
+     "Salario mínimo interprofesional."
+    ],
+    [
+     "Salarios de tramitación",
+     "Sueldo que se cobra entre el despido y la sentencia que lo declara improcedente."
+    ],
+    [
+     "ERE",
+     "Expediente de regulación de empleo: despido colectivo."
+    ]
+   ]
   },
   {
    "id": "bildu-14",
@@ -114,7 +233,18 @@
    "titulo": "",
    "texto": "Acabar con la práctica del uso abusivo de las horas extras, muchas de ellas no remuneradas o compensadas con descanso, mediante la implantación del registro horario digital obligatorio accesible a la Inspección de Trabajo, así como establecer por ley el recargo de las horas extras.",
    "pagina": 6,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Para acabar con el abuso de horas extra, muchas sin pagar, haría obligatorio un registro digital de horario accesible a la Inspección de Trabajo y fijaría por ley un recargo en su pago.",
+   "claves": [
+    [
+     "Registro horario",
+     "Anotación diaria de la hora de entrada y salida del trabajo."
+    ],
+    [
+     "Recargo",
+     "Pago extra por encima del precio normal de la hora."
+    ]
+   ]
   },
   {
    "id": "bildu-15",
@@ -122,7 +252,14 @@
    "titulo": "Control de las extinciones de contrato por no superar el periodo de prueba para evitar que el período sea utilizado para encubrir contrataciones fraudulentas y despidos sin causa",
    "texto": "Mediante la negociación colectiva se fijará la duración del periodo de prueba y a falta de pacto colectivo se fijará un periodo máximo de 3 meses para el personal técnico titulado y un mes para el resto.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Controlaría los despidos por no superar el periodo de prueba, para que no se usen como despidos sin causa. Si no lo fija el convenio, el periodo máximo sería de 3 meses para titulados y un mes para el resto.",
+   "claves": [
+    [
+     "Periodo de prueba",
+     "Tiempo inicial en el que empresa o trabajador pueden terminar el contrato sin indemnización."
+    ]
+   ]
   },
   {
    "id": "bildu-16",
@@ -130,7 +267,14 @@
    "titulo": "",
    "texto": "Reformar los sistemas de atención y tramitación de la administración laboral en las prestaciones y desempleo, aumentando para ello recursos y plantillas que aseguren el acceso y tramitación en tiempo y forma tanto presencial como electrónicamente para todas las personas que necesiten estos servicios.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Daría más medios y personal a las oficinas de empleo y prestaciones para atender y tramitar a tiempo, en persona o por internet.",
+   "claves": [
+    [
+     "SEPE",
+     "Servicio Público de Empleo Estatal: gestiona el paro."
+    ]
+   ]
   },
   {
    "id": "bildu-17",
@@ -138,7 +282,14 @@
    "titulo": "",
    "texto": "Defender una verdadera inclusión laboral de las personas con discapacidad con mejoras en la inclusión laboral a través del cumplimiento real y efectivo de la cuota de reserva de empleo en las empresas, en coherencia a la Observación General nº 8 del Comité sobre los Derechos de las Personas con Discapacidad, en relación con el derecho a un trabajo libremente elegido o aceptado, en igualdad de condiciones con el resto de la población. Para ello, proponemos garantizar puestos accesibles, apoyos al empleo, adaptaciones, carrera profesional, estabilidad y políticas activas que permitan participar en igualdad en el mercado laboral.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Haría cumplir de verdad la reserva de empleo para personas con discapacidad en las empresas, con puestos accesibles, apoyos, adaptaciones y carrera profesional, como pide la ONU.",
+   "claves": [
+    [
+     "Cuota de reserva",
+     "Obligación de las empresas de 50 o más trabajadores de que el 2 % sean personas con discapacidad."
+    ]
+   ]
   },
   {
    "id": "bildu-18",
@@ -146,7 +297,14 @@
    "titulo": "",
    "texto": "El reconocimiento y establecimiento efectivo del Marco Vasco y Navarro de Relaciones Laborales para la negociación colectiva para que atienda a la realidad sindical, laboral, social y económica propia.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Reconocería un marco vasco y navarro de relaciones laborales para negociar convenios según la realidad propia de esos territorios.",
+   "claves": [
+    [
+     "Marco propio de relaciones laborales",
+     "Que los convenios firmados en Euskadi y Navarra tengan prioridad sobre los estatales."
+    ]
+   ]
   },
   {
    "id": "bildu-19",
@@ -154,7 +312,14 @@
    "titulo": "",
    "texto": "Agilizar los trámites de homologación y equivalencias de las titulaciones extranjeras como mecanismo necesario en los procesos de inclusión socio-laboral.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "EH Bildu propone agilizar la homologación de títulos extranjeros para facilitar la inclusión laboral de los migrantes.",
+   "claves": [
+    [
+     "Homologación de títulos",
+     "Reconocer en España un título académico obtenido en otro país."
+    ]
+   ]
   },
   {
    "id": "bildu-20",
@@ -162,7 +327,18 @@
    "titulo": "",
    "texto": "Realizar mejoras en las condiciones laborales de las empleadas de hogar para una equiparación laboral plena con el resto de trabajadores y trabajadoras a través de una revisión estricta del régimen de internas, una revisión en el reconocimiento de enfermedades profesionales, una Inspección de Trabajo que persiga eficazmente los abusos y los excesos de jornada en los domicilios, y la eliminación de trabas para el cobro de las prestaciones por desempleo y pensiones, así como la promoción de la negociación colectiva para hacer posible la regulación y mejoras de las condiciones laborales en el empleo de hogar a través de un convenio colectivo.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Igualaría del todo los derechos de las empleadas de hogar con el resto de trabajadores: revisión estricta del trabajo de internas, reconocimiento de enfermedades profesionales, inspección contra abusos y jornadas excesivas, menos trabas para cobrar paro y pensión y un convenio colectivo propio.",
+   "claves": [
+    [
+     "Empleada interna",
+     "Trabajadora del hogar que vive en la casa donde trabaja."
+    ],
+    [
+     "Enfermedad profesional",
+     "Enfermedad causada por el trabajo, con más protección social."
+    ]
+   ]
   },
   {
    "id": "bildu-21",
@@ -170,7 +346,14 @@
    "titulo": "",
    "texto": "Transferencia completa de la competencia de Inspección de Trabajo incluida la capacidad para realizar las convocatorias para la cobertura de las plazas necesarias, todo ello con el objetivo de contar con un instrumento fundamental para la protección de los y las trabajadoras. Transitoriamente, y hasta que la transferencia sea efectiva, realizar convocatorias para ampliar las plantillas de la Inspección de Trabajo, compromiso adoptado con nuestras instituciones, pero no ejecutado por el Ministerio.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Traspasaría por completo la Inspección de Trabajo a Euskadi y Navarra, incluida la convocatoria de plazas. Mientras tanto, pediría que el Ministerio amplíe ya la plantilla, como según el texto se comprometió.",
+   "claves": [
+    [
+     "Transferencia de competencias",
+     "Pasar la gestión de un servicio del Estado a una comunidad autónoma."
+    ]
+   ]
   },
   {
    "id": "bildu-22",
@@ -178,7 +361,14 @@
    "titulo": "",
    "texto": "Transferencia de la competencia sobre las políticas pasivas de Empleo a Navarra.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Traspasaría a Navarra la gestión de las prestaciones por desempleo.",
+   "claves": [
+    [
+     "Políticas pasivas de empleo",
+     "Las prestaciones y subsidios de paro."
+    ]
+   ]
   },
   {
    "id": "bildu-23",
@@ -186,7 +376,14 @@
    "titulo": "",
    "texto": "Blindar el carácter público de las pensiones/el sistema público de pensiones rechazando cualquier intento de recorte, privatización o aumento de la edad de jubilación y periodo de cómputo.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Blindaría el sistema público de pensiones y rechazaría recortes, privatizaciones, subir la edad de jubilación o ampliar los años que cuentan para calcular la pensión.",
+   "claves": [
+    [
+     "Periodo de cómputo",
+     "Años de cotización que se usan para calcular la pensión."
+    ]
+   ]
   },
   {
    "id": "bildu-24",
@@ -194,7 +391,18 @@
    "titulo": "",
    "texto": "Garantizar el poder adquisitivo de las y los pensionistas, manteniendo y blindando la revalorización anual al IPC.",
    "pagina": 7,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Blindaría la subida anual de las pensiones según el IPC para que no pierdan poder de compra.",
+   "claves": [
+    [
+     "Revalorización",
+     "Subida anual de las pensiones."
+    ],
+    [
+     "IPC",
+     "Índice de precios de consumo: mide la subida de los precios."
+    ]
+   ]
   },
   {
    "id": "bildu-25",
@@ -202,7 +410,14 @@
    "titulo": "",
    "texto": "Aumentar las pensiones mínimas al menos hasta los 1.220 €, estableciendo la cuantía y su actualización acorde al SMI como exige el movimiento de pensionistas.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Subiría las pensiones mínimas hasta al menos 1.220 € y las actualizaría según el salario mínimo, como pide el movimiento de pensionistas.",
+   "claves": [
+    [
+     "Pensión mínima",
+     "Complemento que garantiza una cantidad mínima a quien cobra una pensión baja."
+    ]
+   ]
   },
   {
    "id": "bildu-26",
@@ -210,7 +425,18 @@
    "titulo": "",
    "texto": "Nuevo alza de las pensiones de viudedad y no contributivas de al menos un 15 % hasta alcanzar valores de suficiencia, como medida para enfrentar la precariedad que sufren quienes perciben estas pensiones, en su mayoría mujeres.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Subiría al menos un 15 % las pensiones de viudedad y las no contributivas, que cobran sobre todo mujeres, para que sean suficientes.",
+   "claves": [
+    [
+     "Pensión no contributiva",
+     "Pensión para quien no ha cotizado lo suficiente y tiene pocos ingresos."
+    ],
+    [
+     "Pensión de viudedad",
+     "Pensión que cobra quien pierde a su pareja."
+    ]
+   ]
   },
   {
    "id": "bildu-27",
@@ -218,7 +444,14 @@
    "titulo": "",
    "texto": "Culminar la tramitación de la Ley que reconoce el derecho a pensión sin penalización de las personas con al menos 40 años de cotización.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Terminaría la ley que permite jubilarse sin recorte de pensión a quien haya cotizado al menos 40 años.",
+   "claves": [
+    [
+     "Coeficiente reductor",
+     "Recorte de la pensión por jubilarse antes de la edad legal."
+    ]
+   ]
   },
   {
    "id": "bildu-28",
@@ -226,7 +459,14 @@
    "titulo": "",
    "texto": "Transferencia del Régimen Económico de la Seguridad Social a las instituciones vascas y navarras.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Traspasaría la gestión económica de la Seguridad Social a las instituciones vascas y navarras.",
+   "claves": [
+    [
+     "Régimen económico de la Seguridad Social",
+     "La gestión de las cotizaciones y del pago de pensiones y prestaciones."
+    ]
+   ]
   },
   {
    "id": "bildu-29",
@@ -234,7 +474,18 @@
    "titulo": "",
    "texto": "Establecer un mecanismo de intervención extraordinaria sobre los márgenes de las grandes empresas de los sectores energético y alimentario, que impida que, en situaciones de emergencia, crisis de abastecimiento o incrementos extraordinarios de costes, trasladen de forma desproporcionada dichas subidas a los precios finales al consumidor mientras incrementan sus márgenes de beneficio, que actualmente suponen uno de los elementos inflacionarios.\n• Este mecanismo establecerá obligaciones de absorción a las empresas de una parte de los incrementos de costes mediante los márgenes empresariales, atendiendo a criterios objetivos como la posición de mercado, la capacidad económica y financiera, la evolución de los costes y márgenes y la existencia de rentas extraordinarias.\n• Para garantizar su aplicación, se deberán establecer los instrumentos legislativos y de supervisión necesarios, reforzando especialmente las capacidades de la CNMC y del Observatorio de Márgenes Empresariales, así como los mecanismos de transparencia, inspección y sanción.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Crearía un mecanismo para que, en crisis o subidas extraordinarias de costes, las grandes empresas de energía y alimentación tengan que asumir parte de la subida con sus márgenes en lugar de pasarla entera al precio. Se aplicaría según su posición de mercado y beneficios, con más poder para la CNMC y el Observatorio de Márgenes Empresariales.",
+   "claves": [
+    [
+     "Margen de beneficio",
+     "Diferencia entre lo que cuesta producir algo y lo que se cobra por ello."
+    ],
+    [
+     "Observatorio de Márgenes Empresariales",
+     "Organismo público que analiza los beneficios de las empresas por sectores."
+    ]
+   ]
   },
   {
    "id": "bildu-30",
@@ -242,7 +493,14 @@
    "titulo": "",
    "texto": "Recuperar el mecanismo de intervención sobre el precio del gas utilizado para generación eléctrica en situaciones extraordinarias de encarecimiento como la actual, tomando como referencia la experiencia del mecanismo ibérico o “tope al gas”.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Recuperaría el tope al precio del gas usado para producir electricidad en momentos de subidas extraordinarias, como la «excepción ibérica».",
+   "claves": [
+    [
+     "Excepción ibérica",
+     "Mecanismo de 2022-2023 que limitó el precio del gas para generar luz en España y Portugal."
+    ]
+   ]
   },
   {
    "id": "bildu-31",
@@ -250,7 +508,14 @@
    "titulo": "",
    "texto": "Establecer límites temporales a los precios de bienes y servicios esenciales, como la electricidad, el gas, los combustibles, el transporte y determinados productos básicos, ante situaciones de emergencia, crisis de abastecimiento o incrementos extraordinarios e injustificados de precios.",
    "pagina": 8,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Pondría límites temporales a los precios de la luz, el gas, los combustibles, el transporte y algunos productos básicos en emergencias o subidas extraordinarias e injustificadas.",
+   "claves": [
+    [
+     "Tope de precios",
+     "Precio máximo fijado por el Gobierno."
+    ]
+   ]
   },
   {
    "id": "bildu-32",
@@ -258,7 +523,14 @@
    "titulo": "",
    "texto": "Adoptar, para su traslado y defensa ante las instituciones europeas, una posición favorable a la reforma del sistema de formación de precios del mercado eléctrico europeo, superando las limitaciones del actual modelo marginalista, para evitar que los costes de las tecnologías de generación más caras determinen sistemáticamente la retribución de toda la electricidad y garantizar que los menores costes de generación renovable se trasladen efectivamente a los precios que pagan los consumidores.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Defendería en Europa cambiar cómo se fija el precio de la electricidad, para que la tecnología más cara no marque el precio de toda la luz y el menor coste de las renovables llegue a la factura.",
+   "claves": [
+    [
+     "Sistema marginalista",
+     "Todas las centrales cobran el precio de la última y más cara que se necesita para cubrir la demanda."
+    ]
+   ]
   },
   {
    "id": "bildu-33",
@@ -266,7 +538,18 @@
    "titulo": "",
    "texto": "Reforzar la intervención y supervisión pública sobre toda la cadena de producción, transformación y distribución alimentaria, garantizando una distribución justa del valor entre productores, industria y distribución, e impidiendo que las grandes cadenas de distribución e intermediarios incrementen injustificadamente sus márgenes comerciales a costa de las personas consumidoras y del sector productor.\n• Para ello, deberán establecerse controles obligatorios sobre los precios y márgenes comerciales de las grandes distribuidoras e intermediarios, reforzar la inspección y el régimen sancionador frente a las prácticas comerciales abusivas y garantizar el cumplimiento efectivo de la normativa que prohíbe las compras por debajo de los costes efectivos de producción.\n• Asimismo, combatir las estrategias de reduflación, las modificaciones encubiertas de precios y otras prácticas de manipulación comercial que perjudican a las personas consumidoras.\n• Para todo ello, se deberá desarrollar el Observatorio de la Cadena Alimentaria como instrumento efectivo de seguimiento de los precios, los costes y los márgenes comerciales en todos los eslabones de la cadena, garantizando la transparencia de la formación de precios y de la distribución del valor.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Reforzaría el control público de toda la cadena alimentaria para repartir mejor el valor entre productores, industria y distribución: control de precios y márgenes de las grandes cadenas, más inspección y sanciones, prohibición efectiva de comprar por debajo del coste y lucha contra la reduflación, con un observatorio que siga precios y márgenes.",
+   "claves": [
+    [
+     "Reduflación",
+     "Reducir la cantidad de un producto manteniendo el precio."
+    ],
+    [
+     "Venta a pérdidas",
+     "Comprar a los productores por debajo de lo que les cuesta producir; la ley de la cadena alimentaria lo prohíbe."
+    ]
+   ]
   },
   {
    "id": "bildu-34",
@@ -274,7 +557,18 @@
    "titulo": "",
    "texto": "Establecer ayudas y reducciones de precio para los sectores productivos especialmente afectados por los incrementos extraordinarios de los costes energéticos y de los principales insumos como la industria, el transporte profesional y el sector primario.\n• Estas medidas priorizarán la protección de la actividad productiva y el empleo, la estabilidad de los costes de producción y la continuidad de las explotaciones y empresas, condicionando las ayudas públicas al mantenimiento de la actividad y evitando que se traduzcan en incrementos de los márgenes empresariales o en beneficios extraordinarios. Se deberán favorecer, asimismo, soluciones estructurales que reduzcan la dependencia de los combustibles fósiles y de los mercados energéticos volátiles.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Daría ayudas a la industria, el transporte y el sector primario cuando suban mucho la energía y las materias primas, a cambio de mantener la actividad y sin que acaben en más beneficios, y apoyaría soluciones para depender menos de los combustibles fósiles.",
+   "claves": [
+    [
+     "Insumos",
+     "Materias primas y energía que se necesitan para producir."
+    ],
+    [
+     "Sector primario",
+     "Agricultura, ganadería, pesca y explotación forestal."
+    ]
+   ]
   },
   {
    "id": "bildu-35",
@@ -282,7 +576,14 @@
    "titulo": "",
    "texto": "Mantener y ampliar rebajas de tarifas y los bonos subvencionados de viajero frecuente actuales, incluidas la financiación estatal para la bonificación de los transportes dependientes de instituciones autonómicas, forales y locales.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Mantendría y ampliaría las rebajas y los abonos de transporte para viajeros frecuentes, con dinero del Estado también para los transportes de comunidades, diputaciones forales y ayuntamientos.",
+   "claves": [
+    [
+     "Abono de transporte",
+     "Billete para viajes ilimitados o frecuentes durante un periodo."
+    ]
+   ]
   },
   {
    "id": "bildu-36",
@@ -290,7 +591,14 @@
    "titulo": "",
    "texto": "Ampliar y automatizar el acceso al bono social eléctrico y térmico, garantizando que todas las personas y hogares que cumplan los requisitos accedan efectivamente a esta prestación, evitando que el desconocimiento, la complejidad o la falta de recursos administrativos impidan el ejercicio de un derecho reconocido legalmente.",
    "pagina": 9,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Ampliaría el bono social de luz y calefacción y lo daría de forma automática a quien cumpla los requisitos, para que nadie se quede sin él por desconocimiento o papeleo.",
+   "claves": [
+    [
+     "Bono social",
+     "Descuento en la factura de la luz o la calefacción para hogares vulnerables."
+    ]
+   ]
   },
   {
    "id": "bildu-37",
@@ -298,7 +606,18 @@
    "titulo": "",
    "texto": "Ampliar la cartera común básica con prestaciones como la de la salud bucodental y los productos ópticos y salud visual para aquellos colectivos históricamente desatendidos o en situación de mayor vulnerabilidad con un enfoque transversal de equidad social. Asimismo, las personas que han sufrido las consecuencias de la talidomida o de la poliomielitis tendrán las prestaciones necesarias para paliar los daños generados.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "EH Bildu propone incluir en la sanidad pública el dentista y las gafas para los grupos más vulnerables o históricamente desatendidos, y cubrir las necesidades de las personas afectadas por la talidomida o la polio.",
+   "claves": [
+    [
+     "Cartera común básica",
+     "Servicios que la sanidad pública garantiza en toda España."
+    ],
+    [
+     "Talidomida",
+     "Medicamento para las náuseas del embarazo que en los años 50 y 60 causó malformaciones en bebés."
+    ]
+   ]
   },
   {
    "id": "bildu-38",
@@ -306,7 +625,14 @@
    "titulo": "",
    "texto": "Aprobar la gratuidad de productos de higiene menstrual mediante su distribución farmacéutica y aplicar el IVA superreducido a estos productos en todos los puntos de venta.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Haría gratuitos los productos de higiene menstrual repartidos en farmacias y les aplicaría el IVA superreducido en todas las tiendas.",
+   "claves": [
+    [
+     "IVA superreducido",
+     "El tipo más bajo de IVA, del 4 %, para productos de primera necesidad."
+    ]
+   ]
   },
   {
    "id": "bildu-39",
@@ -314,7 +640,14 @@
    "titulo": "",
    "texto": "Establecer la dispensación farmacéutica gratuita de preservativos femeninos y masculinos, así como de kits básicos de detección de ITS.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Las farmacias darían gratis preservativos masculinos y femeninos y pruebas básicas de infecciones de transmisión sexual.",
+   "claves": [
+    [
+     "ITS",
+     "Infecciones de transmisión sexual."
+    ]
+   ]
   },
   {
    "id": "bildu-40",
@@ -322,7 +655,14 @@
    "titulo": "",
    "texto": "Regular y restringir la comercialización y la publicidad de los alimentos ultraprocesados y bebidas azucaradas y energéticas en menores de edad.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Limitaría la venta y la publicidad dirigidas a menores de alimentos ultraprocesados y bebidas azucaradas y energéticas.",
+   "claves": [
+    [
+     "Ultraprocesado",
+     "Alimento industrial con muchos ingredientes añadidos, como bollería o snacks."
+    ]
+   ]
   },
   {
    "id": "bildu-41",
@@ -330,7 +670,18 @@
    "titulo": "",
    "texto": "Modificar la ley Orgánica 3/2021 de 4 de marzo, de regulación de la Eutanasia para garantizar el derecho a recibir la prestación de todas las personas, que abarque por igual el sufrimiento de origen físico, como psíquico. Con el objetivo de blindar el derecho a morir dignamente frente a la intromisión judicial de terceros. Asegurando así que el procedimiento de la petición de la ayuda a morir constituya un acto de estricta intimidad personal y de autodeterminación.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Cambiaría la ley de eutanasia para que cubra por igual el sufrimiento físico y el psíquico y para que, según el texto, terceros no puedan frenar la petición en los tribunales, al tratarse de una decisión íntima.",
+   "claves": [
+    [
+     "Ley de eutanasia",
+     "Ley de 2021 que permite pedir ayuda médica para morir en ciertos casos."
+    ],
+    [
+     "Intromisión judicial de terceros",
+     "Que familiares u otras personas recurran ante un juez para impedir la eutanasia."
+    ]
+   ]
   },
   {
    "id": "bildu-42",
@@ -338,7 +689,14 @@
    "titulo": "",
    "texto": "Avanzar en la detección, prevención y sensibilización de la violencia obstétrica de la mano de colectivos feministas especializados en la materia.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Trabajaría con colectivos feministas especializados para detectar, prevenir y dar a conocer la violencia obstétrica.",
+   "claves": [
+    [
+     "Violencia obstétrica",
+     "Trato irrespetuoso o intervenciones innecesarias durante el embarazo o el parto."
+    ]
+   ]
   },
   {
    "id": "bildu-43",
@@ -346,7 +704,14 @@
    "titulo": "",
    "texto": "Desarrollar mecanismos de control y seguimiento de las medidas legislativas relativas al derecho al olvido oncológico.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Crearía mecanismos para vigilar que se cumpla el derecho al olvido oncológico.",
+   "claves": [
+    [
+     "Olvido oncológico",
+     "Derecho de quien superó un cáncer hace años a no declararlo al pedir un seguro o un préstamo."
+    ]
+   ]
   },
   {
    "id": "bildu-44",
@@ -354,7 +719,14 @@
    "titulo": "",
    "texto": "Transitoriamente y mientras la transferencia no se haga efectiva, proponer la reserva de un 53% de las plazas del MIR, EIR, PIR, etc. para aquellos profesionales que dominen las dos lenguas oficiales del País Vasco.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Mientras no se traspase la formación sanitaria, reservaría el 53 % de las plazas de MIR, EIR, PIR y similares en Euskadi a quienes dominen euskera y castellano.",
+   "claves": [
+    [
+     "MIR",
+     "Médico interno residente: sistema de formación de médicos especialistas. EIR y PIR son los de enfermería y psicología."
+    ]
+   ]
   },
   {
    "id": "bildu-45",
@@ -362,7 +734,14 @@
    "titulo": "Impulsar un cambio de modelo de acceso a la formación de las especialidades MIR, EIR, PIR, etc",
    "texto": "Además, propondremos la creación de la especialidad de enfermedades infecciosas.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Cambiaría el modelo de acceso a las especialidades sanitarias y crearía la especialidad de enfermedades infecciosas.",
+   "claves": [
+    [
+     "Especialidad sanitaria",
+     "Formación tras la carrera para trabajar en un área concreta, como cardiología."
+    ]
+   ]
   },
   {
    "id": "bildu-46",
@@ -370,7 +749,14 @@
    "titulo": "Colaborar para priorizar, prestigiar y asegurar la especialidad de familia y comunitaria",
    "texto": "Con el objetivo de reforzar la atención primaria.",
    "pagina": 10,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Daría prioridad y prestigio a la especialidad de medicina familiar y comunitaria para reforzar la atención primaria.",
+   "claves": [
+    [
+     "Atención primaria",
+     "Los centros de salud y el médico de cabecera."
+    ]
+   ]
   },
   {
    "id": "bildu-47",
@@ -378,7 +764,14 @@
    "titulo": "Modificar la ley 44/2003, de 21 de noviembre de ordenación de las profesiones sanitarias, para abordar las nuevas necesidades sociosanitarias y transformar el Sistema Público de Salud a la actualidad",
    "texto": "Para ello, proponemos reconocer como profesiones sanitarias las siguientes: la biología, el trabajo social, las ciencias de la actividad física y del deporte, y la psicología.",
    "pagina": 11,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Reformaría la ley de profesiones sanitarias para reconocer como tales la biología, el trabajo social, las ciencias del deporte y la psicología.",
+   "claves": [
+    [
+     "Profesión sanitaria",
+     "Profesión reconocida por ley para trabajar en la atención de la salud."
+    ]
+   ]
   },
   {
    "id": "bildu-48",
@@ -386,7 +779,14 @@
    "titulo": "",
    "texto": "Transferencia de la competencia de la formación especializada de todas las categorías del sistema de salud y de la competencia de las áreas de capacitación específica de las profesiones sanitarias.",
    "pagina": 11,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Traspasaría a Euskadi y Navarra la formación de especialistas de todas las categorías sanitarias.",
+   "claves": [
+    [
+     "Formación especializada",
+     "Residencia de varios años para obtener una especialidad sanitaria."
+    ]
+   ]
   },
   {
    "id": "bildu-49",
@@ -394,7 +794,14 @@
    "titulo": "Impulsar un cambio de modelo en la atención de salud mental en la nueva estrategia de Salud Mental del Sistema Nacional de Salud",
    "texto": "Proponemos cambiar la concepción y por lo tanto el abordaje, poniendo el foco en los determinantes sociales como eje del modelo. El objetivo es dotar de capacidad de decisión a las personas afectadas y garantizar que sean el centro del abordaje.",
    "pagina": 11,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "En la nueva estrategia estatal de salud mental pondría el foco en las causas sociales, como la pobreza o el trabajo, y en que las personas afectadas decidan sobre su tratamiento.",
+   "claves": [
+    [
+     "Determinantes sociales de la salud",
+     "Condiciones de vida, como ingresos, vivienda o empleo, que influyen en la salud."
+    ]
+   ]
   },
   {
    "id": "bildu-50",
@@ -402,7 +809,14 @@
    "titulo": "",
    "texto": "Derogar la Ley 15/1997 de 25 de abril, sobre habilitación de nuevas formas de gestión del Sistema Nacional de Salud, aprobada por el PP que permite la privatización y externalización de los servicios sanitarios.",
    "pagina": 11,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Derogaría la Ley 15/1997, aprobada por el PP, que según el texto permite privatizar y externalizar servicios sanitarios.",
+   "claves": [
+    [
+     "Ley 15/1997",
+     "Ley que permite gestionar centros sanitarios públicos mediante empresas o fundaciones."
+    ]
+   ]
   },
   {
    "id": "bildu-51",
@@ -410,7 +824,14 @@
    "titulo": "",
    "texto": "Regular y canalizar la financiación y el sistema de patrocinio de la industria farmacéutica y de tecnologías médicas, orientándola a los objetivos y líneas estratégicas del Sistema Público de Salud.",
    "pagina": 11,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Regularía la financiación y el patrocinio de la industria farmacéutica y de tecnología médica para orientarlos a los objetivos de la sanidad pública.",
+   "claves": [
+    [
+     "Patrocinio farmacéutico",
+     "Dinero que las farmacéuticas dan para congresos, formación o investigación."
+    ]
+   ]
   },
   {
    "id": "bildu-52",
@@ -418,7 +839,14 @@
    "titulo": "",
    "texto": "Regular y canalizar el sistema de patrocinio de la industria farmacéutica y de tecnologías médicas.",
    "pagina": 11,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Regularía el patrocinio de la industria farmacéutica y de tecnología médica.",
+   "claves": [
+    [
+     "Conflicto de interés",
+     "Cuando quien decide tiene intereses que pueden influirle."
+    ]
+   ]
   },
   {
    "id": "bildu-53",
@@ -426,7 +854,18 @@
    "titulo": "",
    "texto": "Avanzar junto con las comunidades autónomas hacia la creación de una Farmacia Pública con el objetivo de fomentar la autogestión de las comunidades autónomas de los materiales básicos de mayor uso en el Sistema Sanitario Público, de los medicamentos considerados básicos por la Organización Mundial de la Salud y de los fármacos que se ven abocados a la rotura de stock.",
    "pagina": 11,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Avanzaría con las comunidades hacia una farmacia pública que produzca los materiales sanitarios más usados, los medicamentos esenciales de la OMS y los que suelen escasear.",
+   "claves": [
+    [
+     "Rotura de stock",
+     "Cuando un medicamento falta en las farmacias."
+    ],
+    [
+     "Medicamentos esenciales",
+     "Lista de la OMS con los medicamentos básicos que todo sistema de salud debería tener."
+    ]
+   ]
   },
   {
    "id": "bildu-54",
@@ -434,7 +873,14 @@
    "titulo": "",
    "texto": "Impulsar la reforma del Real Decreto Legislativo 1/2015 del 24 de julio, para afrontar los nuevos retos relacionados con el acceso a la innovación, al abastecimiento de medicamentos y la sostenibilidad de la prestación farmacéutica.",
    "pagina": 11,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Reformaría la ley del medicamento para afrontar el acceso a la innovación, el abastecimiento y la sostenibilidad del gasto farmacéutico.",
+   "claves": [
+    [
+     "Ley de garantías del medicamento",
+     "Ley que regula la autorización, el precio y la venta de medicamentos."
+    ]
+   ]
   },
   {
    "id": "bildu-55",
