@@ -19,6 +19,15 @@ subprojects {
     project.evaluationDependsOn(":app")
 }
 
+// El análisis «lint» de Android falla por un error interno al revisar el
+// código de los plugins de Firebase. No afecta a la app: lo desactivamos en
+// la compilación de versión final.
+subprojects {
+    tasks.matching { it.name.startsWith("lintVital") }.configureEach {
+        enabled = false
+    }
+}
+
 tasks.register<Delete>("clean") {
     delete(rootProject.layout.buildDirectory)
 }
