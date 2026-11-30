@@ -7,7 +7,6 @@ import 'partidos_screen.dart';
 import 'reportar_screen.dart';
 import 'territorios_screen.dart';
 import 'tutorial_screen.dart';
-import '../territorios.dart';
 
 class AjustesScreen extends StatelessWidget {
   const AjustesScreen({super.key});
@@ -69,12 +68,8 @@ class AjustesScreen extends StatelessWidget {
         ListTile(
           contentPadding: EdgeInsets.zero,
           leading: const Icon(Icons.place_outlined),
-          title: Text(
-            st.territoriosSeguidos.isEmpty
-                ? 'Verlo todo'
-                : st.territoriosSeguidos.map(nombreTerritorio).join(', '),
-          ),
-          subtitle: const Text('Una provincia, varias o todo el país'),
+          title: Text(st.resumenZona),
+          subtitle: const Text('Toca para cambiarlo'),
           trailing: const Icon(Icons.chevron_right),
           onTap: () => Navigator.of(context).push(
             MaterialPageRoute<void>(builder: (_) => const TerritoriosScreen()),

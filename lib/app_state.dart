@@ -15,6 +15,8 @@ const tiposAviso = <String, String>{
   'promesa': 'Cambios en las promesas',
 };
 
+enum ModoZona { todo, espanaYZona, soloZona }
+
 class AppState extends ChangeNotifier {
   final DataRepo repo;
   AppState(this.repo);
@@ -36,7 +38,19 @@ class AppState extends ChangeNotifier {
   Set<String> partidosSeguidos = {};
 
   /// Provincias o comunidades que sigue. Vacío = todo el país.
-  Set<String> territoriosSeguidos = {};
+  /// Qué noticias se ven: todo, España más tus zonas, o solo tus zonas.
+  ModoZona modoZona = ModoZona.todo;
+
+  /// Provincias y comunidades elegidas (sin «todo el país»).
+  Set<String> zonas = {};
+
+  /// Lo que filtra las noticias: vacío = todo; con «todo el país» = además lo
+  /// que afecta a toda España.
+  Set<String> get territoriosSeguidos => switch (modoZona) {
+    ModoZona.todo => const {},
+    ModoZona.espanaYZona => {todoElPais, ...zonas},
+    ModoZona.soloZona => zonas,
+  };
   Set<String> avisos = {'ley', 'gobierno'};
 
   Future<void> iniciar() async {
@@ -46,7 +60,16 @@ class AppState extends ChangeNotifier {
     daltonismo = _prefs.getBool('daltonismo') ?? false;
     modo = ThemeMode.values[_prefs.getInt('modo') ?? ThemeMode.system.index];
     partidosSeguidos = (_prefs.getStringList('partidos') ?? []).toSet();
-    territoriosSeguidos = (_prefs.getStringList('territorios') ?? []).toSet();
+    final guardadas = (_prefs.getStringList('territorios') ?? []).toSet();
+    zonas = guardadas.difference({todoElPais});
+    final modoGuardado = _prefs.getString('zona_modo');
+    modoZona =
+        ModoZona.values.where((m) => m.name == modoGuardado).firstOrNull ??
+        (guardadas.isEmpty
+            ? ModoZona.todo
+            : guardadas.contains(todoElPais)
+            ? ModoZona.espanaYZona
+            : ModoZona.soloZona);
     avisos = (_prefs.getStringList('avisos') ?? ['ley', 'gobierno']).toSet();
     datos = await repo.cargarLocal();
     notifyListeners();
@@ -119,16 +142,34 @@ class AppState extends ChangeNotifier {
   /// Marca o desmarca una provincia o una comunidad entera. Al marcar una
   /// comunidad se quitan sus provincias sueltas, porque ya van incluidas.
   void alternarTerritorio(String id) {
-    if (territoriosSeguidos.contains(id)) {
-      territoriosSeguidos.remove(id);
+    if (zonas.contains(id)) {
+      zonas.remove(id);
     } else {
       final c = comunidadDe(id);
       if (c != null && c.id == id) {
-        territoriosSeguidos.removeAll(c.provincias.map((p) => p.id));
+        zonas.removeAll(c.provincias.map((p) => p.id));
       }
-      territoriosSeguidos.add(id);
+      zonas.add(id);
     }
-    _prefs.setStringList('territorios', territoriosSeguidos.toList());
+    _prefs.setStringList('territorios', zonas.toList());
+    notifyListeners();
+  }
+
+  /// «Todas las noticias», «Toda España y Sevilla», «Solo Sevilla».
+  String get resumenZona {
+    final z = zonas.map(nombreTerritorio).join(', ');
+    return switch (modoZona) {
+      ModoZona.todo => 'Todo',
+      ModoZona.espanaYZona =>
+        z.isEmpty ? 'Solo lo de toda España' : 'España y $z',
+      ModoZona.soloZona =>
+        z.isEmpty ? 'Todo (aún no has elegido zona)' : 'Solo $z',
+    };
+  }
+
+  void setModoZona(ModoZona m) {
+    modoZona = m;
+    _prefs.setString('zona_modo', m.name);
     notifyListeners();
   }
 
@@ -143,11 +184,7 @@ class AppState extends ChangeNotifier {
     notifyListeners();
   }
 
-  void seguirTodoElPais() {
-    territoriosSeguidos.clear();
-    _prefs.setStringList('territorios', const []);
-    notifyListeners();
-  }
+  void seguirTodoElPais() => setModoZona(ModoZona.todo);
 
   void alternarAviso(String id) {
     avisos.contains(id) ? avisos.remove(id) : avisos.add(id);
