@@ -4394,7 +4394,14 @@
    "titulo": "Cheque deporte",
    "texto": "Crearemos un cheque deporte anual para niños, niñas y jóvenes, destinado a la contratación de servicios deportivos.",
    "pagina": 44,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone un cheque deporte anual para niños y jóvenes, para pagar servicios deportivos.",
+   "claves": [
+    [
+     "Cheque",
+     "Ayuda en forma de bono para gastar en un servicio concreto."
+    ]
+   ]
   },
   {
    "id": "fa-262",
@@ -4402,7 +4409,14 @@
    "titulo": "Propondremos un modelo deportivo en edad escolar que aumente la participación de niñas, niños y jóvenes",
    "texto": "El talento deportivo no puede ser la única condición para practicar deporte: promoveremos el deporte y la actividad física para todas y todos,",
    "pagina": 44,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone un modelo de deporte escolar que aumente la participación de todos los niños y jóvenes, sin que el talento sea la única condición para practicarlo.",
+   "claves": [
+    [
+     "Deporte en edad escolar",
+     "Deporte que practican los alumnos dentro o fuera del colegio."
+    ]
+   ]
   },
   {
    "id": "fa-263",
@@ -4410,7 +4424,14 @@
    "titulo": "Oferta pública de deporte escolar",
    "texto": "El deporte en edad escolar no puede depender exclusivamente de las propuestas de las federaciones deportivas. Desde las administraciones públicas ofreceremos una oferta deportiva que movilice al alumnado de infantil, primaria, secundaria y universidad, con especial atención al paso de la infancia a la adolescencia, cuando se produce la mayor parte del abandono de la práctica deportiva.",
    "pagina": 45,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio quiere que las administraciones ofrezcan deporte escolar propio, no solo el de las federaciones, para todo el alumnado desde Infantil hasta la universidad, cuidando el paso a la adolescencia, cuando más se abandona.",
+   "claves": [
+    [
+     "Abandono deportivo",
+     "Dejar de hacer deporte, muy frecuente en la adolescencia."
+    ]
+   ]
   },
   {
    "id": "fa-264",
@@ -4418,7 +4439,14 @@
    "titulo": "Tres horas semanales de educación física",
    "texto": "Garantizaremos un mínimo de tres horas semanales de educación física en la enseñanza obligatoria, para crear hábitos de vida que prevengan el sedentarismo, la obesidad y el sobrepeso en niñas, niños y jóvenes.",
    "pagina": 45,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone garantizar al menos tres horas semanales de educación física en la enseñanza obligatoria.",
+   "claves": [
+    [
+     "Enseñanza obligatoria",
+     "Primaria y ESO, de los 6 a los 16 años."
+    ]
+   ]
   },
   {
    "id": "fa-265",
@@ -4426,7 +4454,14 @@
    "titulo": "Equipamientos deportivos variados en los centros educativos",
    "texto": "Diversificaremos los equipamientos deportivos de los centros educativos, con una oferta variada de actividades físicas y deportivas.",
    "pagina": 45,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio quiere que los centros educativos tengan instalaciones deportivas más variadas.",
+   "claves": [
+    [
+     "Equipamiento deportivo",
+     "Instalaciones y material para hacer deporte."
+    ]
+   ]
   },
   {
    "id": "fa-266",
@@ -4434,7 +4469,14 @@
    "titulo": "Instalaciones escolares abiertas al barrio",
    "texto": "Abriremos las instalaciones deportivas de los centros de enseñanza obligatoria y de las universidades por las tardes y los fines de semana, en colaboración con ayuntamientos, clubes, federaciones deportivas y entidades del tercer sector.",
    "pagina": 45,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone abrir al barrio las instalaciones deportivas de colegios, institutos y universidades por las tardes y los fines de semana, con ayuntamientos, clubes y entidades.",
+   "claves": [
+    [
+     "Tercer sector",
+     "Organizaciones sin ánimo de lucro, como ONG y asociaciones."
+    ]
+   ]
   },
   {
    "id": "fa-267",
@@ -4442,7 +4484,14 @@
    "titulo": "Deporte universitario",
    "texto": "La situación del deporte universitario es especialmente preocupante. Crearemos una mesa de trabajo con todas las partes implicadas y daremos más peso e importancia al deporte en el ámbito universitario.",
    "pagina": 45,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio considera preocupante la situación del deporte universitario y propone una mesa de trabajo con todas las partes para darle más peso.",
+   "claves": [
+    [
+     "Mesa de trabajo",
+     "Grupo de negociación o estudio con las partes implicadas."
+    ]
+   ]
   },
   {
    "id": "fa-268",
@@ -4450,7 +4499,18 @@
    "titulo": "Estudios compatibles con el alto rendimiento",
    "texto": "Impulsaremos programas para la preparación de deportistas de élite compatible con la universidad, programas de conciliación y mentoría de estudios para jóvenes deportistas de alto rendimiento y becas de estudio para ellos. Incorporaremos la práctica deportiva como actividad docente complementaria, para hacer compatible el talento deportivo con el talento académico, y avanzaremos en la transformación de los centros de tecnificación y de alto rendimiento en espacios integrales de formación.",
    "pagina": 45,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone programas para compaginar el deporte de élite con la universidad, con mentoría, becas y la práctica deportiva como actividad docente complementaria.",
+   "claves": [
+    [
+     "Alto rendimiento",
+     "Deporte de competición al máximo nivel."
+    ],
+    [
+     "Mentoría",
+     "Acompañamiento personal por alguien con experiencia."
+    ]
+   ]
   },
   {
    "id": "fa-269",
@@ -4458,7 +4518,14 @@
    "titulo": "Actualización de los grados en ciencias del deporte",
    "texto": "Revisaremos y ordenaremos los planes de estudio de los grados en Ciencias de la Actividad Física y del Deporte para adaptarlos a las nuevas realidades del deporte, a las demandas sociales y a los estilos de vida actuales.",
    "pagina": 45,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio quiere revisar los planes de estudio de los grados en Ciencias de la Actividad Física y del Deporte para adaptarlos a la realidad actual.",
+   "claves": [
+    [
+     "Plan de estudios",
+     "Asignaturas y contenidos de una carrera."
+    ]
+   ]
   },
   {
    "id": "fa-270",
@@ -4466,7 +4533,14 @@
    "titulo": "Deporte femenino en los medios públicos",
    "texto": "Garantizaremos la presencia del deporte femenino en la radio y la televisión públicas, con un tratamiento informativo libre de estereotipos de género, y promoveremos su retransmisión en el resto de medios.",
    "pagina": 45,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone garantizar el deporte femenino en la radio y televisión públicas, sin estereotipos de género, y promover su retransmisión en otros medios.",
+   "claves": [
+    [
+     "Estereotipo de género",
+     "Idea preconcebida sobre cómo deben ser hombres y mujeres."
+    ]
+   ]
   },
   {
    "id": "fa-271",
@@ -4474,7 +4548,14 @@
    "titulo": "Mujeres en la dirección del deporte",
    "texto": "Promoveremos la presencia de mujeres en los cargos federativos y en los ámbitos técnicos del deporte.",
    "pagina": 45,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio quiere más mujeres en los cargos de las federaciones y en los puestos técnicos del deporte.",
+   "claves": [
+    [
+     "Cargo federativo",
+     "Puesto directivo en una federación deportiva."
+    ]
+   ]
   },
   {
    "id": "fa-272",
@@ -4482,7 +4563,18 @@
    "titulo": "Ligas profesionales y convenios en el deporte femenino",
    "texto": "Garantizaremos el derecho a constituir ligas profesionales y a negociar convenios colectivos en el deporte femenino.",
    "pagina": 46,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone garantizar el derecho a crear ligas profesionales y negociar convenios colectivos en el deporte femenino.",
+   "claves": [
+    [
+     "Liga profesional",
+     "Competición cuyos jugadores tienen contrato laboral como deportistas profesionales."
+    ],
+    [
+     "Convenio colectivo",
+     "Acuerdo entre empresas y sindicatos sobre condiciones laborales."
+    ]
+   ]
   },
   {
    "id": "fa-273",
@@ -4490,7 +4582,14 @@
    "titulo": "Nueva regulación laboral de los deportistas profesionales",
    "texto": "Modificaremos el Real Decreto 1006/1985, de 26 de junio, que regula la relación laboral especial de los deportistas profesionales, para adaptarlo a la realidad actual y mejorar las condiciones laborales de las mujeres deportistas.",
    "pagina": 46,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio quiere modificar el Real Decreto 1006/1985, que regula el trabajo de los deportistas profesionales, para actualizarlo y mejorar las condiciones de las mujeres deportistas.",
+   "claves": [
+    [
+     "Relación laboral especial",
+     "Tipo de contrato con reglas propias, distintas del Estatuto de los Trabajadores."
+    ]
+   ]
   },
   {
    "id": "fa-274",
@@ -4498,7 +4597,14 @@
    "titulo": "Conciliación de las deportistas",
    "texto": "Impulsaremos medidas de conciliación para las mujeres deportistas, profesionales y de otros niveles.",
    "pagina": 46,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone medidas para que las deportistas, profesionales o no, puedan conciliar su carrera con la vida familiar.",
+   "claves": [
+    [
+     "Conciliación",
+     "Compatibilizar la actividad con la vida familiar."
+    ]
+   ]
   },
   {
    "id": "fa-275",
@@ -4506,7 +4612,14 @@
    "titulo": "Planes de igualdad en todas las federaciones",
    "texto": "Promoveremos la implantación de planes de igualdad en todas las federaciones deportivas.",
    "pagina": 46,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio quiere que todas las federaciones deportivas tengan planes de igualdad.",
+   "claves": [
+    [
+     "Plan de igualdad",
+     "Conjunto de medidas para lograr la igualdad entre mujeres y hombres en una organización."
+    ]
+   ]
   },
   {
    "id": "fa-276",
@@ -4514,7 +4627,14 @@
    "titulo": "Más niñas haciendo deporte",
    "texto": "Desarrollaremos campañas y programas específicos para impulsar la práctica deportiva femenina en edad escolar y prevenir el abandono temprano de las niñas y las adolescentes.",
    "pagina": 46,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone campañas y programas para que más niñas hagan deporte y no lo abandonen en la adolescencia.",
+   "claves": [
+    [
+     "Abandono temprano",
+     "Dejar el deporte a edades tempranas."
+    ]
+   ]
   },
   {
    "id": "fa-277",
@@ -4522,7 +4642,14 @@
    "titulo": "Los mismos derechos en las instalaciones",
    "texto": "Garantizaremos que el deporte femenino y el masculino tengan los mismos derechos en el acceso a espacios y horarios de las instalaciones deportivas, y aplicaremos medidas de acción positiva, como la reducción de la cuota de inscripción de los equipos femeninos en las competiciones municipales y autonómicas, en cooperación con las comunidades autónomas y las entidades locales y respetando sus competencias.",
    "pagina": 46,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio quiere que el deporte femenino tenga los mismos derechos que el masculino en el uso de espacios y horarios, con medidas como rebajar la inscripción de los equipos femeninos en competiciones municipales y autonómicas.",
+   "claves": [
+    [
+     "Acción positiva",
+     "Medida que favorece temporalmente a un grupo discriminado."
+    ]
+   ]
   },
   {
    "id": "fa-278",
@@ -4530,7 +4657,18 @@
    "titulo": "Ciudades activas",
    "texto": "Haremos del multideporte una prioridad política nacional y aumentaremos los espacios y equipamientos deportivos al aire libre, abiertos y gratuitos: carriles bici, parques de salud, senderos deportivos, espacios de parkour y calistenia, rocódromos y pistas de skate y patinaje, entre otros. Lo haremos con financiación estatal y en cooperación con las comunidades autónomas y las entidades locales, respetando sus competencias.",
    "pagina": 46,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone más espacios deportivos al aire libre, abiertos y gratuitos, como carriles bici, senderos, rocódromos, pistas de skate o zonas de calistenia, con dinero estatal y en cooperación con comunidades y ayuntamientos.",
+   "claves": [
+    [
+     "Calistenia",
+     "Ejercicio con el propio peso del cuerpo, a menudo en barras al aire libre."
+    ],
+    [
+     "Parkour",
+     "Disciplina que consiste en desplazarse saltando obstáculos urbanos."
+    ]
+   ]
   },
   {
    "id": "fa-279",
@@ -4538,7 +4676,14 @@
    "titulo": "Horarios ampliados",
    "texto": "Promoveremos, en cooperación con las entidades locales y respetando sus competencias, la ampliación de los horarios de apertura de las instalaciones deportivas municipales por las tardes, las noches y los fines de semana.",
    "pagina": 46,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio quiere ampliar, con los ayuntamientos, los horarios de las instalaciones deportivas municipales por las tardes, noches y fines de semana.",
+   "claves": [
+    [
+     "Instalación municipal",
+     "Instalación que gestiona el ayuntamiento."
+    ]
+   ]
   },
   {
    "id": "fa-280",
@@ -4546,7 +4691,14 @@
    "titulo": "Alto rendimiento en las nuevas disciplinas",
    "texto": "Crearemos centros de alto rendimiento para disciplinas emergentes, como la escalada o el skate, tanto en la práctica popular como en la competición y el olimpismo.",
    "pagina": 46,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone centros de alto rendimiento para disciplinas nuevas como la escalada o el skate.",
+   "claves": [
+    [
+     "Centro de alto rendimiento",
+     "Instalación donde entrenan deportistas de élite."
+    ]
+   ]
   },
   {
    "id": "fa-281",
@@ -4554,7 +4706,14 @@
    "titulo": "Instalaciones sostenibles y accesibles",
    "texto": "Mejoraremos la sostenibilidad energética y ambiental de las instalaciones deportivas, garantizaremos su accesibilidad, reforzaremos las instalaciones dirigidas a personas con discapacidad y adaptaremos la oferta a la demanda del medio rural.",
    "pagina": 46,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio quiere instalaciones deportivas más sostenibles y accesibles, mejores para personas con discapacidad y adaptadas al medio rural.",
+   "claves": [
+    [
+     "Accesibilidad",
+     "Que todas las personas, también con discapacidad, puedan usar un lugar."
+    ]
+   ]
   },
   {
    "id": "fa-282",
@@ -4562,7 +4721,14 @@
    "titulo": "Senderismo",
    "texto": "Impulsaremos el senderismo como actividad estratégica de salud, bienestar y sociabilidad.",
    "pagina": 46,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone impulsar el senderismo por sus beneficios para la salud y la vida social.",
+   "claves": [
+    [
+     "Senderismo",
+     "Caminar por rutas en la naturaleza."
+    ]
+   ]
   },
   {
    "id": "fa-283",
@@ -4570,7 +4736,14 @@
    "titulo": "Deporte en el trabajo",
    "texto": "Impulsaremos la práctica deportiva en las administraciones e instituciones públicas para mejorar la salud del personal, reforzar los lazos en el entorno laboral y reducir las bajas asociadas a la inactividad, y promoveremos horarios flexibles que permitan incorporar la actividad física a la jornada.",
    "pagina": 47,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone fomentar el deporte en las administraciones públicas para mejorar la salud del personal y reducir bajas, con horarios flexibles.",
+   "claves": [
+    [
+     "Inactividad física",
+     "No hacer el ejercicio mínimo recomendado."
+    ]
+   ]
   },
   {
    "id": "fa-284",
@@ -4578,7 +4751,14 @@
    "titulo": "Corresponsabilidad de las empresas y los agentes sociales",
    "texto": "Haremos corresponsables a las empresas y a los demás agentes sociales de ampliar el acceso a la actividad deportiva: impulsaremos que incorporen programas de actividad física para sus plantillas y horarios flexibles que los hagan compatibles con la jornada laboral, también a través de la negociación colectiva.",
    "pagina": 47,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio quiere que las empresas y los agentes sociales ofrezcan programas de actividad física y horarios flexibles a sus plantillas, también mediante la negociación colectiva.",
+   "claves": [
+    [
+     "Agentes sociales",
+     "Sindicatos y organizaciones empresariales."
+    ]
+   ]
   },
   {
    "id": "fa-285",
@@ -4586,7 +4766,14 @@
    "titulo": "Estudios sobre deporte y economía",
    "texto": "Impulsaremos estudios periódicos sobre el coste laboral de la inactividad y sobre el impacto económico del deporte, por modalidades y ámbitos (eventos, turismo deportivo, deporte y salud, entre otros).",
    "pagina": 47,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone estudios periódicos sobre lo que cuesta en el trabajo la inactividad física y sobre el impacto económico del deporte.",
+   "claves": [
+    [
+     "Impacto económico",
+     "Efecto de una actividad en la economía, como empleo o ingresos."
+    ]
+   ]
   },
   {
    "id": "fa-286",
@@ -4594,7 +4781,14 @@
    "titulo": "Turismo deportivo sostenible",
    "texto": "Promoveremos un turismo deportivo sostenible y respetuoso con la capacidad ecológica y social de los territorios, a través de eventos y de la oferta turística ordinaria, en el medio urbano y rural, en los espacios naturales y en ríos, lagos y mares.",
    "pagina": 47,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone un turismo deportivo sostenible que respete la capacidad ecológica y social de cada territorio.",
+   "claves": [
+    [
+     "Capacidad de carga",
+     "Número de visitantes que un lugar puede recibir sin deteriorarse."
+    ]
+   ]
   },
   {
    "id": "fa-287",
@@ -4602,7 +4796,14 @@
    "titulo": "",
    "texto": "Modernización del sector: federaciones, clubes y profesiones",
    "pagina": 47,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio anuncia un bloque de medidas para modernizar federaciones, clubes y profesiones del deporte.",
+   "claves": [
+    [
+     "Federación deportiva",
+     "Organización que regula y organiza un deporte."
+    ]
+   ]
   },
   {
    "id": "fa-288",
@@ -4610,7 +4811,14 @@
    "titulo": "Modernización de federaciones y clubes",
    "texto": "Dotaremos a las federaciones y los clubes deportivos de los medios necesarios para modernizarse y convertirse en entidades más eficientes y solventes. Diseñaremos herramientas de asistencia técnica para la búsqueda de financiación del deporte reglado y de competición y para la captación de fondos adicionales, y respaldaremos su fortalecimiento y su democratización.",
    "pagina": 47,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone dar medios a federaciones y clubes para modernizarse, ayuda técnica para buscar financiación y apoyo a su democratización.",
+   "claves": [
+    [
+     "Deporte reglado",
+     "Deporte organizado con competiciones oficiales."
+    ]
+   ]
   },
   {
    "id": "fa-289",
@@ -4618,7 +4826,18 @@
    "titulo": "Digitalización, buen gobierno y transparencia",
    "texto": "Impulsaremos la digitalización de sus procedimientos administrativos y de su funcionamiento interno, e implantaremos un código de buen gobierno y un portal de transparencia en todas las federaciones deportivas, que son entidades privadas con competencias públicas delegadas.",
    "pagina": 47,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone digitalizar los trámites de las federaciones y que todas tengan un código de buen gobierno y un portal de transparencia, porque ejercen funciones públicas.",
+   "claves": [
+    [
+     "Buen gobierno",
+     "Normas para dirigir una organización de forma honesta y transparente."
+    ],
+    [
+     "Funciones públicas delegadas",
+     "Tareas de la Administración que se encargan a una entidad privada."
+    ]
+   ]
   },
   {
    "id": "fa-290",
@@ -4626,7 +4845,14 @@
    "titulo": "Ley de profesiones del deporte",
    "texto": "Contribuiremos al desarrollo de una legislación estatal de regulación profesional de la actividad física y del deporte, y aplicaremos un sistema de inspección del personal contratado en estas tareas para evitar el intrusismo y garantizar la salud pública.",
    "pagina": 47,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio quiere una ley estatal que regule las profesiones del deporte e inspecciones para evitar que trabajen personas sin la cualificación necesaria.",
+   "claves": [
+    [
+     "Intrusismo",
+     "Ejercer una profesión sin el título exigido."
+    ]
+   ]
   },
   {
    "id": "fa-291",
@@ -4634,7 +4860,14 @@
    "titulo": "Planes de empleo deportivo",
    "texto": "Diseñaremos planes de empleo deportivo para diversificar las salidas profesionales e incorporar profesionales al sector, mediante conciertos con los servicios de empleo, empresas, ONG, federaciones y ayuntamientos.",
    "pagina": 47,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone planes de empleo en el deporte con servicios de empleo, empresas, ONG, federaciones y ayuntamientos.",
+   "claves": [
+    [
+     "Servicios públicos de empleo",
+     "Las oficinas del paro y sus programas."
+    ]
+   ]
   },
   {
    "id": "fa-292",
@@ -4642,7 +4875,14 @@
    "titulo": "Futuro laboral de los deportistas de alto nivel",
    "texto": "Mejoraremos las herramientas de apoyo a la inserción laboral de las y los deportistas de alto rendimiento al terminar su etapa deportiva, y estableceremos un convenio especial con la Seguridad So-",
    "pagina": 47,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio quiere ayudar a los deportistas de alto rendimiento a encontrar trabajo al retirarse y crear un convenio especial con la Seguridad Social.",
+   "claves": [
+    [
+     "Convenio especial",
+     "Acuerdo con la Seguridad Social para seguir cotizando en situaciones particulares."
+    ]
+   ]
   },
   {
    "id": "fa-293",
@@ -4650,7 +4890,14 @@
    "titulo": "Salud mental de las y los deportistas",
    "texto": "Crearemos servicios de atención y cuidado de la salud mental para deportistas de alto nivel y de alto rendimiento, en activo y retirados, con planes de intervención y preparación a corto, medio y largo plazo para la transición tras la retirada.",
    "pagina": 48,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone servicios de salud mental para deportistas de alto nivel, en activo y retirados, con preparación para la vida tras la retirada.",
+   "claves": [
+    [
+     "Salud mental",
+     "Bienestar psicológico y emocional."
+    ]
+   ]
   },
   {
    "id": "fa-294",
@@ -4658,7 +4905,14 @@
    "titulo": "Coordinación entre administraciones",
    "texto": "Garantizaremos una cultura de cooperación y alianzas que aproveche plenamente el potencial y los recursos del Estado, las comunidades autónomas y las entidades locales, respetando sus competencias, y de los agentes privados del sector deportivo. Esta coordinación implicará también a las distintas áreas de gobierno (sanidad, medio ambiente y educación, entre otras), mediante informes y la planificación conjunta de la política deportiva.",
    "pagina": 48,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio quiere más coordinación en la política deportiva entre Estado, comunidades, ayuntamientos y sector privado, y entre áreas como sanidad, educación o medio ambiente.",
+   "claves": [
+    [
+     "Planificación conjunta",
+     "Diseñar las políticas entre varias administraciones."
+    ]
+   ]
   },
   {
    "id": "fa-295",
@@ -4666,7 +4920,14 @@
    "titulo": "Observatorio Nacional del Deporte",
    "texto": "Crearemos un Observatorio Nacional del Deporte que investigue de forma estable la realidad deportiva y proporcione datos periódicos a las administraciones públicas para mejorar la política deportiva.",
    "pagina": 48,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone un Observatorio Nacional del Deporte que estudie la realidad deportiva y dé datos a las administraciones.",
+   "claves": [
+    [
+     "Observatorio",
+     "Organismo que recoge y analiza datos sobre un tema."
+    ]
+   ]
   },
   {
    "id": "fa-296",
@@ -4674,7 +4935,14 @@
    "titulo": "Innovación legislativa",
    "texto": "Promoveremos nuevas normas en ámbitos prioritarios como las nuevas disciplinas deportivas, el mecenazgo y el patrocinio, la regulación deportiva en la Administración local, la educación física, los nuevos espacios deportivos, el deporte universitario, la protección de los menores deportistas y el uso de la tecnología.",
    "pagina": 48,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone nuevas normas sobre nuevas disciplinas, mecenazgo y patrocinio, deporte local, educación física, deporte universitario, protección de menores deportistas y tecnología.",
+   "claves": [
+    [
+     "Mecenazgo",
+     "Apoyo económico desinteresado a una actividad, a menudo con ventajas fiscales."
+    ]
+   ]
   },
   {
    "id": "fa-297",
@@ -4682,7 +4950,18 @@
    "titulo": "Formación especializada",
    "texto": "Impulsaremos, a través de universidades, centros de formación profesional y federaciones, la formación en nuevos ámbitos del deporte: deporte adaptado, intervención social, perspectiva de género, I+D+i, deporte para todas y todos, alto nivel, búsqueda de financiación y patrocinio, digitalización, planificación y organización deportivas y sostenibilidad.",
    "pagina": 48,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio quiere más formación en nuevos ámbitos del deporte, como deporte adaptado, intervención social, igualdad, innovación, patrocinio, digitalización y sostenibilidad.",
+   "claves": [
+    [
+     "Deporte adaptado",
+     "Deporte practicado por personas con discapacidad."
+    ],
+    [
+     "I+D+i",
+     "Investigación, desarrollo e innovación."
+    ]
+   ]
   },
   {
    "id": "fa-298",
@@ -4690,7 +4969,14 @@
    "titulo": "Investigación estratégica",
    "texto": "Investigaremos temas de importancia estratégica para el sistema deportivo y para el interés general, como la incidencia del deporte en la salud y el bienestar, los hábitos sociales en torno al deporte, su impacto económico, la tecnología y los materiales, la perspectiva de género y el deporte adaptado. Potenciaremos el trabajo de las instituciones científicas y académicas, la difusión de sus resultados y el trabajo multidisciplinar, para que tengan un impacto real en el sistema deportivo.",
    "pagina": 48,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone investigar temas estratégicos del deporte, como su efecto en la salud, los hábitos sociales, su impacto económico, la tecnología, la igualdad y el deporte adaptado.",
+   "claves": [
+    [
+     "Investigación estratégica",
+     "Estudios sobre temas clave para planificar políticas."
+    ]
+   ]
   },
   {
    "id": "fa-299",
@@ -4698,7 +4984,14 @@
    "titulo": "Comunicación del deporte",
    "texto": "Necesitamos medios de comunicación que contribuyan a promover la cultura física, los estilos de vida activos y el multideporte, que muestren otras realidades deportivas y que se impliquen con la cultura física como herramienta de salud y bienestar social. Colaboraremos con ellos para promover la retransmisión y la información de eventos de deporte femenino y de deportes mayoritarios y minoritarios, y para desarrollar campañas contra la obesidad y el sobrepeso infantil y juvenil y por una vida activa a través del deporte y el ejercicio físico.",
    "pagina": 48,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio quiere colaborar con los medios para promover la vida activa y retransmitir más deporte femenino y deportes minoritarios.",
+   "claves": [
+    [
+     "Multideporte",
+     "Práctica de varios deportes distintos."
+    ]
+   ]
   },
   {
    "id": "fa-300",
@@ -4706,7 +4999,14 @@
    "titulo": "Ninguna política deportiva será efectiva y útil sin recursos suficientes en los presupuestos del Estado, de las comunidades autónomas y de los ayuntamientos",
    "texto": "Desde la convicción de la utilidad social del deporte y de su importancia capital en la formación de la personalidad, la salud y el bienestar físico, psíquico y social, garantizaremos una financiación adecuada para la política deportiva. Invertir en deporte es ahorrar en sanidad.",
    "pagina": 49,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio promete financiar de forma adecuada la política deportiva en todas las administraciones, porque considera que invertir en deporte ahorra en sanidad.",
+   "claves": [
+    [
+     "Presupuesto",
+     "Previsión de ingresos y gastos de una administración."
+    ]
+   ]
   },
   {
    "id": "fa-301",
@@ -4714,7 +5014,18 @@
    "titulo": "Suelo de inversión pública en deporte del 0,25 % del PIB",
    "texto": "Impulsaremos un pacto entre el Estado y las comunidades autónomas que eleve a medio plazo la irrisoria inversión pública en deporte desde el 0,06 % actual hasta el 0,25 % del PIB, acompañado de una política de patrocinio y mecenazgo que excluya a las empresas de combustibles fósiles, las casas de apuestas y las marcas de bebidas alcohólicas y de alimentos ultraprocesados.",
    "pagina": 49,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone un pacto Estado-comunidades para subir la inversión pública en deporte del 0,06 % al 0,25 % del PIB, y que el patrocinio excluya a empresas de combustibles fósiles, casas de apuestas, alcohol y ultraprocesados.",
+   "claves": [
+    [
+     "PIB",
+     "Producto Interior Bruto: el valor de todo lo que produce un país en un año."
+    ],
+    [
+     "Patrocinio",
+     "Financiar a un equipo o evento a cambio de publicidad."
+    ]
+   ]
   },
   {
    "id": "fa-302",
@@ -4722,7 +5033,18 @@
    "titulo": "Tipo mínimo real del 20 % para grandes grupos en el Impuesto sobre Sociedades",
    "texto": "Impondremos un tipo mínimo efectivo del 20 % sobre el resultado contable ajustado para las grandes empresas y grupos corporativos, avanzando sobre el mínimo previo del 15 % mediante reglas homogéneas que eviten la manipulación de la base tributaria, sin elevar la carga fiscal de las pymes.",
    "pagina": 51,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone que las grandes empresas paguen al menos un 20 % real de impuesto de sociedades sobre su resultado contable ajustado, frente al mínimo actual del 15 %, sin subirlo a las pymes.",
+   "claves": [
+    [
+     "Tipo mínimo efectivo",
+     "Porcentaje mínimo que hay que pagar de verdad después de deducciones."
+    ],
+    [
+     "Base imponible",
+     "Cantidad sobre la que se calcula el impuesto."
+    ]
+   ]
   },
   {
    "id": "fa-303",
@@ -4730,7 +5052,14 @@
    "titulo": "Supresión del régimen de consolidación fiscal",
    "texto": "Eliminaremos el régimen de consolidación fiscal de los grupos empresariales para impedir la reducción artificial de la tributación.",
    "pagina": 51,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone eliminar la consolidación fiscal de los grupos de empresas, que según el texto permite reducir artificialmente lo que pagan.",
+   "claves": [
+    [
+     "Consolidación fiscal",
+     "Régimen que deja a un grupo de empresas tributar como una sola, compensando pérdidas de unas con beneficios de otras."
+    ]
+   ]
   },
   {
    "id": "fa-304",
@@ -4738,7 +5067,14 @@
    "titulo": "Limitación temporal de compensación de pérdidas en sociedades",
    "texto": "Limitación a un plazo máximo de 4 años para la compensación de bases imponibles negativas (pérdidas) o deducciones no aplicadas.",
    "pagina": 51,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio propone que las empresas solo puedan compensar pérdidas o deducciones pendientes durante un máximo de cuatro años.",
+   "claves": [
+    [
+     "Compensación de bases imponibles negativas",
+     "Restar pérdidas de años anteriores de los beneficios actuales para pagar menos impuesto."
+    ]
+   ]
   },
   {
    "id": "fa-305",
@@ -4746,7 +5082,18 @@
    "titulo": "Eliminación de exenciones por repatriación de dividendos en sociedades",
    "texto": "Eliminaremos la exención por doble imposición internacional aplicable a los dividendos repatriados desde fuera de la Unión Europea y revisaremos las exenciones generales sobre dividendos.",
    "pagina": 51,
-   "estado": "gris"
+   "estado": "gris",
+   "resumen": "Frente Amplio quiere eliminar la exención de impuestos a los dividendos que las empresas traen de fuera de la UE y revisar las exenciones generales sobre dividendos.",
+   "claves": [
+    [
+     "Dividendo",
+     "Parte de los beneficios que una empresa reparte a sus accionistas."
+    ],
+    [
+     "Doble imposición",
+     "Pagar dos veces impuestos por la misma renta en dos países."
+    ]
+   ]
   },
   {
    "id": "fa-306",
