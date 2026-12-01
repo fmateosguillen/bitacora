@@ -1,4 +1,4 @@
-name: Aprobar solas las entradas del robot
+name: Aprobar solas las entradas del robot (y avisar de los PR a revisar)
 
 # Las propuestas de las tres pasadas del robot (ramas robot/DIA,
 # robot/DIA-tarde y robot/DIA-noche) se aprueban solas si:
@@ -17,7 +17,7 @@ name: Aprobar solas las entradas del robot
 
 on:
   pull_request_target:
-    types: [opened, synchronize, reopened, ready_for_review]
+    types: [opened, synchronize, reopened, ready_for_review, closed]
     branches: [main]
 
 permissions:
@@ -26,7 +26,7 @@ permissions:
   issues: write
 
 concurrency:
-  group: aprobar-robot-${{ github.event.pull_request.number }}
+  group: aprobar-robot-${{ github.event.pull_request.number }}-${{ github.event.action == 'closed' }}
   cancel-in-progress: true
 
 jobs:
@@ -35,6 +35,7 @@ jobs:
       startsWith(github.event.pull_request.head.ref, 'robot/') &&
       github.event.pull_request.head.repo.full_name == github.repository &&
       github.event.pull_request.user.login == github.repository_owner &&
+      github.event.action != 'closed' &&
       !github.event.pull_request.draft
     runs-on: ubuntu-latest
     env:
@@ -42,6 +43,8 @@ jobs:
       PR: ${{ github.event.pull_request.number }}
       RAMA: ${{ github.event.pull_request.head.ref }}
       SHA: ${{ github.event.pull_request.head.sha }}
+      TITULO_PR: ${{ github.event.pull_request.title }}
+      URL_PR: ${{ github.event.pull_request.html_url }}
     steps:
       - name: Copia de main (no de la rama del robot)
         uses: actions/checkout@v4
@@ -55,6 +58,8 @@ jobs:
           echo "dia=$DIA" >> "$GITHUB_OUTPUT"
           if [ -z "$DIA" ]; then
             echo "La rama $RAMA no es de una pasada diaria. La revisa Javi."
+            bash robot/avisar.sh "PR #$PR para revisar: $TITULO_PR" \
+              "El robot ha abierto una propuesta que no es la entrada diaria, así que no se publica sola. Revísala y apruébala o recházala: $URL_PR"
             echo "seguir=no" >> "$GITHUB_OUTPUT"; exit 0
           fi
           gh api "repos/${{ github.repository }}/pulls/$PR/files?per_page=100" --jq '.[].filename' > archivos.txt
@@ -71,6 +76,8 @@ jobs:
             } > comentario.md
             gh api "repos/${{ github.repository }}/issues/$PR/comments" -F body=@comentario.md >/dev/null
             gh api -X POST "repos/${{ github.repository }}/issues/$PR/assignees" -f 'assignees[]=fmateosguillen' >/dev/null || true
+            bash robot/avisar.sh "PR #$PR para revisar: $TITULO_PR" \
+              "Esta propuesta del robot no se publica sola porque toca otros archivos. Revísala y apruébala o recházala: $URL_PR"
             echo "seguir=no" >> "$GITHUB_OUTPUT"; exit 0
           fi
           echo "seguir=si" >> "$GITHUB_OUTPUT"
@@ -154,5 +161,46 @@ jobs:
           } > comentario.md
           gh api "repos/${{ github.repository }}/issues/$PR/comments" -F body=@comentario.md >/dev/null
           gh api -X POST "repos/${{ github.repository }}/issues/$PR/assignees" -f 'assignees[]=fmateosguillen' >/dev/null || true
-          bash robot/avisar.sh "La Bitácora del $DIA necesita tu revisión" \
+          bash robot/avisar.sh "PR #$PR: la Bitácora del $DIA necesita tu revisión" \
             "Una propuesta del robot no ha pasado las comprobaciones automáticas y no se ha publicado sola. Mira el motivo y apruébala o recházala: https://github.com/${{ github.repository }}/pull/$PR"
+
+  # GitHub no te avisa de los PR que se abren con tu propia cuenta (los del
+  # robot y los de código). Por eso, cada PR que necesita tu aprobación abre
+  # además una incidencia «aviso», que sí llega al móvil.
+  avisar-revision:
+    if: >-
+      !startsWith(github.event.pull_request.head.ref, 'robot/') &&
+      !github.event.pull_request.draft &&
+      (github.event.action == 'opened' || github.event.action == 'ready_for_review' || github.event.action == 'reopened')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Abrir un aviso para Javi
+        env:
+          TITULO_PR: ${{ github.event.pull_request.title }}
+          URL_PR: ${{ github.event.pull_request.html_url }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/issues/$PR/assignees" -f 'assignees[]=fmateosguillen' >/dev/null || true
+          bash robot/avisar.sh "PR #$PR para revisar: $TITULO_PR" \
+            "Hay un cambio en la app que necesita tu aprobación. Míralo y apruébalo (Merge) o recházalo: $URL_PR (este aviso se cierra solo cuando el PR se cierra)."
+
+  # Cuando un PR se cierra (aprobado o no), su aviso ya no hace falta.
+  cerrar-aviso:
+    if: github.event.action == 'closed'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR: ${{ github.event.pull_request.number }}
+    steps:
+      - name: Cerrar los avisos de este PR
+        run: |
+          gh api "repos/${{ github.repository }}/issues?state=open&labels=aviso&per_page=100" \
+            --jq ".[] | select(.title | startswith(\"PR #$PR \") or startswith(\"PR #$PR:\")) | .number" |
+          while read -r N; do
+            gh api -X PATCH "repos/${{ github.repository }}/issues/$N" -f state=closed -f state_reason=completed >/dev/null
+          done
