@@ -273,6 +273,13 @@ class _MapaEspana extends StatelessWidget {
                     ? m.comunidades
                     : const [],
                 recuadro: soloProvincias == null ? m.recuadroCanarias : null,
+                recuadros: [
+                  for (final r in m.recuadros)
+                    if (soloProvincias == null ||
+                        soloProvincias!.contains(r.id))
+                      r,
+                ],
+                lineaRecuadro: t.suave,
                 descripcion:
                     'Mapa de ${soloProvincias == null ? 'España' : 'la comunidad'} '
                     'por provincias, cada una del color del partido más '
@@ -993,6 +1000,13 @@ class MunicipioScreen extends StatelessWidget {
                       'Los votos de este pueblo todavía no están en la app. '
                       'Salen del Ministerio del Interior y aparecerán aquí '
                       'solos, sin actualizar la app.',
+                      style: tt.bodyLarge,
+                    )
+                  else if (v.resultados.isEmpty)
+                    Text(
+                      'Sin datos: la mesa de este pueblo aún no estaba '
+                      'escrutada en el recuento provisional. Saldrá cuando '
+                      'se publiquen los resultados definitivos.',
                       style: tt.bodyLarge,
                     )
                   else ...[

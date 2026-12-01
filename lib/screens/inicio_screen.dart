@@ -98,6 +98,15 @@ class InicioScreen extends StatelessWidget {
           texto: 'Qué ha pasado hoy, explicado fácil.',
           alTocar: () => irA(Pestana.hoy),
         ),
+        if (eleccion != null)
+          TarjetaSeccion(
+            icono: Icons.map_outlined,
+            titulo: 'Mapa de resultados',
+            texto:
+                'Las elecciones en un mapa de España. Busca tu pueblo y mira '
+                'quién sale elegido en tu provincia.',
+            alTocar: () => abrir(ProvinciasScreen(eleccion)),
+          ),
         TarjetaSeccion(
           icono: Icons.gavel_outlined,
           titulo: 'Leyes y votaciones',
@@ -122,13 +131,6 @@ class InicioScreen extends StatelessWidget {
           texto: 'Quién es quién y qué propone cada uno.',
           alTocar: () => abrir(const PartidosScreen()),
         ),
-        if (eleccion != null)
-          TarjetaSeccion(
-            icono: Icons.how_to_vote_outlined,
-            titulo: 'Resultados de las elecciones',
-            texto: 'Votos y diputados, provincia por provincia.',
-            alTocar: () => abrir(ProvinciasScreen(eleccion)),
-          ),
         TarjetaSeccion(
           icono: Icons.menu_book_outlined,
           titulo: 'Bitácora',
