@@ -3,7 +3,7 @@
 class Fuente {
   final String nombre;
   final String url;
-  final String tipo; // oficial | prensa | partido
+  final String tipo; // oficial | protagonista | prensa
 
   Fuente({required this.nombre, required this.url, required this.tipo});
 
