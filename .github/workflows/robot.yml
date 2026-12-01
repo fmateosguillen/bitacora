@@ -1,9 +1,10 @@
 name: Robot diario
 
-# 1. «recoger» (7:20 en invierno): descarga el BOE del día, sin IA y gratis.
-#    GitHub no garantiza que las tareas programadas salten a su hora (a veces
-#    se retrasan o se saltan), así que se reintenta a las 7:50 y 8:20. Si el
-#    BOE de hoy ya está guardado, el reintento no hace nada.
+# 1. «recoger» (7:20 en invierno): descarga el BOE del día y los canales
+#    oficiales de robot/fuentes_oficiales.json (Moncloa, comunidades), sin IA
+#    y gratis. GitHub no garantiza que las tareas programadas salten a su hora
+#    (a veces se retrasan o se saltan), así que se reintenta a las 7:50 y 8:20.
+#    Si el BOE de hoy ya está guardado, el reintento no hace nada.
 # 2. Plan A: una tarea diaria en la nube de Claude (con la suscripción de Javi)
 #    redacta la entrada y abre un PR para aprobar. Deja robot/registro/DIA.md.
 # 3. «plan-b» (11:40 en invierno): solo si el plan A no ha dejado su registro.
@@ -19,7 +20,7 @@ on:
   workflow_dispatch:
     inputs:
       paso:
-        description: 'recoger, plan-b o prueba-aviso'
+        description: 'recoger, plan-b, prueba-aviso o probar-fuentes'
         default: 'recoger'
       dia:
         description: 'AAAA-MM-DD (vacío = hoy)'
@@ -52,9 +53,10 @@ jobs:
             exit 0
           fi
           python3 robot/recoger_boe.py "$DIA"
+          python3 robot/recoger_oficial.py "$DIA" || echo "Canales oficiales: fallo, sigo sin ellos"
           git add robot/bruto
           if ! git diff --cached --quiet; then
-            git commit -m "BOE del $DIA para el robot"
+            git commit -m "BOE y canales oficiales del $DIA para el robot"
             git pull --rebase -q origin main && git push
           fi
 
@@ -134,3 +136,13 @@ jobs:
           echo "$URL"
           sleep 120
           gh issue close "$URL" --reason completed
+
+  probar-fuentes:
+    if: inputs.paso == 'probar-fuentes'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comprobar los canales oficiales (no guarda nada)
+        run: python3 robot/recoger_oficial.py --probar
+      - name: Buscar canales nuevos en las webs oficiales (no guarda nada)
+        run: python3 robot/descubrir_fuentes.py

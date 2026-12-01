@@ -339,9 +339,11 @@ class ListaFuentes extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Icon(
-                    f.tipo == 'oficial'
-                        ? Icons.account_balance_outlined
-                        : Icons.newspaper_outlined,
+                    switch (f.tipo) {
+                      'oficial' => Icons.account_balance_outlined,
+                      'protagonista' => Icons.campaign_outlined,
+                      _ => Icons.newspaper_outlined,
+                    },
                     size: 20,
                     color: t.acento,
                   ),
