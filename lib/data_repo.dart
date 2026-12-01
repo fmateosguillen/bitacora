@@ -23,10 +23,11 @@ class DataRepo {
     'promesas',
     'temas',
     'elecciones',
+    'candidaturas',
   ];
 
   /// Ficheros que una versión antigua de los datos puede no tener todavía.
-  static const opcionales = {'temas', 'elecciones'};
+  static const opcionales = {'temas', 'elecciones', 'candidaturas'};
 
   final http.Client _client;
   DataRepo({http.Client? client}) : _client = client ?? http.Client();
@@ -102,6 +103,9 @@ class DataRepo {
           : (m['elecciones']!['elecciones'] as List)
                 .map((e) => Eleccion.fromJson(e as Map<String, dynamic>))
                 .toList(),
+      candidaturas: m['candidaturas'] == null
+          ? null
+          : Candidaturas.fromJson(m['candidaturas']!),
       temas: m['temas'] == null ? Temas.vacio : Temas.fromJson(m['temas']!),
       gobierno: Gobierno.fromJson(m['gobierno']!),
       congreso: Congreso.fromJson(m['congreso']!),

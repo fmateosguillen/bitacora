@@ -46,6 +46,8 @@ jobs:
   recoger:
     if: (github.event_name == 'schedule' && github.event.schedule != '40 10 * * *') || inputs.paso == 'recoger'
     runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
       - name: Descargar el BOE
@@ -58,6 +60,14 @@ jobs:
           python3 robot/recoger_boe.py "$DIA"
           python3 robot/recoger_oficial.py "$DIA" || echo "Canales oficiales: fallo, sigo sin ellos"
           python3 robot/recoger_candidaturas.py "$DIA" "$DIA" || echo "Candidaturas: fallo, sigo sin ellas"
+          if [ -n "$(git status --porcelain robot/bruto/candidaturas)" ]; then
+            if python3 robot/convertir_candidaturas.py; then
+              git add data/candidaturas.json
+            else
+              bash robot/avisar.sh "Listas del BOE: no se han podido leer" \
+                "Ha salido en el BOE algo sobre las candidaturas o los electos ($DIA) y el robot no ha sabido aplicarlo a data/candidaturas.json. Lo descargado está en robot/bruto/candidaturas. Detalles: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            fi
+          fi
           git add robot/bruto
           if ! git diff --cached --quiet; then
             git commit -m "BOE y canales oficiales del $DIA para el robot"
@@ -138,7 +148,8 @@ jobs:
           DESDE="${{ inputs.dia }}"; [ -z "$DESDE" ] && DESDE=$(TZ=Europe/Madrid date +%F)
           HASTA="${{ inputs.hasta }}"; [ -z "$HASTA" ] && HASTA=$(TZ=Europe/Madrid date +%F)
           python3 robot/recoger_candidaturas.py "$DESDE" "$HASTA"
-          git add robot/bruto/candidaturas
+          python3 robot/convertir_candidaturas.py
+          git add robot/bruto/candidaturas data/candidaturas.json
           if ! git diff --cached --quiet; then
             git commit -m "Candidaturas y electos del BOE ($DESDE a $HASTA)"
             git pull --rebase -q origin main && git push
