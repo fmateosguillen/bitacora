@@ -27,6 +27,11 @@ void main() {
           for (final p in c.provincias) p.id,
       };
       expect(ids, provincias);
+    // Ceuta y Melilla van en su recuadro, que se puede tocar.
+    expect(
+      {for (final r in espana['recuadros'] as List) r['id']},
+      {'ceuta', 'melilla'},
+    );
       expect(provinciaPorIne.values.toSet(), provincias);
       for (final id in provincias) {
         expect(

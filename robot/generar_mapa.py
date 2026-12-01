@@ -39,6 +39,30 @@ def proyectar(lon, lat):
             round((44.2 - lat) * K))
 
 
+# Recuadros de Ceuta y Melilla (x0, y0, x1, y1), en el mar al sur de Almería.
+RECUADROS = {"ceuta": (4300, 8100, 6000, 9400), "melilla": (6300, 8100, 8000, 9400)}
+ETIQUETAS = {"ceuta": ("Ceuta", RECUADROS["ceuta"]),
+             "melilla": ("Melilla", RECUADROS["melilla"])}
+
+
+def ampliar(anillos, caja):
+    """Encaja la forma en la parte de abajo de su recuadro (arriba va el nombre)."""
+    xs = [c for a in anillos for c in a[0::2]]
+    ys = [c for a in anillos for c in a[1::2]]
+    x0, y0, x1, y1 = caja
+    y0 += 350  # sitio para el nombre
+    f = min((x1 - x0 - 200) / (max(xs) - min(xs)), (y1 - y0 - 150) / (max(ys) - min(ys)))
+    cx, cy = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
+    mx, my = (x0 + x1) / 2, (y0 + y1) / 2
+    out = []
+    for a in anillos:
+        r = []
+        for i in range(0, len(a), 2):
+            r += [round(mx + (a[i] - cx) * f), round(my + (a[i + 1] - cy) * f)]
+        out.append(r)
+    return out
+
+
 def main():
     topo = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     sc, tl = topo["transform"]["scale"], topo["transform"]["translate"]
@@ -81,16 +105,26 @@ def main():
     for g in obj["provinces"]["geometries"]:
         if g["id"] not in INE:  # Gibraltar
             continue
-        provincias.append({"id": INE[g["id"]], "nombre": g["properties"]["name"],
-                           "anillos": anillos(g, 25)})
+        pid = INE[g["id"]]
+        if pid in RECUADROS:  # Ceuta y Melilla: ampliadas en su recuadro
+            provincias.append({"id": pid, "nombre": g["properties"]["name"],
+                               "anillos": ampliar(anillos(g, 2), RECUADROS[pid])})
+        else:
+            provincias.append({"id": pid, "nombre": g["properties"]["name"],
+                               "anillos": anillos(g, 25)})
     comunidades = [{"ine": g["id"], "anillos": anillos(g, 25)}
-                   for g in obj["autonomous_regions"]["geometries"]]
+                   for g in obj["autonomous_regions"]["geometries"]
+                   if g["id"] not in ("18", "19")]  # Ceuta y Melilla, aparte
     escribir(destino / "espana.json", {
         "fuente": "IGN (vía es-atlas, MIT)",
         "ancho": 10000,
         "provincias": provincias,
         "comunidades": comunidades,
         "recuadroCanarias": [0, 7450, 3500, 7450, 3880, 7830, 3880, 9450],
+        # Ceuta y Melilla son tan pequeñas que no se verían: van ampliadas en
+        # un recuadro cada una, y todo el recuadro se puede tocar.
+        "recuadros": [{"id": pid, "etiqueta": nombre, "caja": list(caja)}
+                      for pid, (nombre, caja) in ETIQUETAS.items()],
     })
     indice = []
     porprov = {}
