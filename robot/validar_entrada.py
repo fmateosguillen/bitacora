@@ -27,7 +27,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 
 TIPOS = {"elecciones", "gobierno", "partidos", "ley", "boe", "votacion"}
 SELLOS = {"oficial", "contrastado"}
-TIPOS_FUENTE = {"oficial", "prensa"}
+TIPOS_FUENTE = {"oficial", "protagonista", "prensa"}
 
 # Organismos oficiales de España. Cualquier dominio .gob.es también vale.
 OFICIALES = {
@@ -35,7 +35,34 @@ OFICIALES = {
     "tribunalconstitucional.es", "juntaelectoralcentral.es", "poderjudicial.es",
     "infoelectoral.interior.gob.es", "interior.gob.es", "ine.es",
     "resultados.elecciones.gob.es", "elecciones.gob.es",
+    # Gobiernos, boletines y parlamentos autonómicos.
+    "juntadeandalucia.es", "parlamentodeandalucia.es",
+    "aragon.es", "boa.aragon.es", "cortesaragon.es",
+    "asturias.es", "jgpa.es",
+    "caib.es", "parlamentib.es",
+    "gobiernodecanarias.org", "gobcan.es", "parcan.es",
+    "cantabria.es", "parlamento-cantabria.es",
+    "castillalamancha.es", "jccm.es", "cortesclm.es",
+    "jcyl.es", "ccyl.es",
+    "gencat.cat", "govern.cat", "parlament.cat",
+    "gva.es", "cortsvalencianes.es",
+    "juntaex.es", "asambleaex.es",
+    "xunta.gal", "parlamentodegalicia.gal",
+    "comunidad.madrid", "madrid.org", "bocm.es", "asambleamadrid.es",
+    "carm.es", "borm.es", "asambleamurcia.es",
+    "navarra.es", "parlamentodenavarra.es",
+    "euskadi.eus", "legebiltzarra.eus",
+    "larioja.org", "parlamento-larioja.org",
+    "ceuta.es", "melilla.es", "bomemelilla.es",
 }
+
+# Webs oficiales de partidos que no acaban en .es, .cat, .eus ni .gal.
+# Sirven como fuente del protagonista (tipo «protagonista»).
+PARTIDOS = {"compromis.net", "coalicioncanaria.org", "upn.org", "podemos.info"}
+
+# Agencias: varios periódicos con la misma nota cuentan como un solo medio.
+AGENCIAS = {"efe": "efe.com", "europa press": "europapress.es",
+            "servimedia": "servimedia.es"}
 
 # Medios españoles con dominio que no es .es (los .es, .cat, .eus y .gal ya
 # se consideran españoles). Si el robot usa un medio que no está aquí, la
@@ -64,7 +91,8 @@ MEDIOS_ESPANOLES = {
 
 # Palabras que la guía prohíbe (adjetivos y coloquialismos).
 PROHIBIDAS = [
-    "polémic", "histórico", "histórica", "duro golpe", "escándalo", "por fin",
+    "polémic", "acuerdo histórico", "día histórico", "momento histórico",
+    "hito histórico", "resultado histórico", "duro golpe", "escándalo", "por fin",
     "sorprendente", "brutal", "decretazo", "ultraderecha", "sanchismo",
     "según ha podido saber", "fuentes cercanas", "encuesta",
 ]
@@ -86,9 +114,18 @@ def es_oficial(d: str) -> bool:
 
 
 def es_espanol(d: str) -> bool:
-    if es_oficial(d) or termina_en(d, MEDIOS_ESPANOLES):
+    if es_oficial(d) or termina_en(d, MEDIOS_ESPANOLES) or termina_en(d, PARTIDOS):
         return True
     return d.endswith((".es", ".cat", ".eus", ".gal"))
+
+
+def medio(f: dict, d: str) -> str:
+    """Quién firma una fuente de prensa: la agencia si es su nota, o el medio."""
+    nombre = (f.get("nombre") or "").lower()
+    for agencia, dom in AGENCIAS.items():
+        if re.search(rf"\b{agencia}\b", nombre) or termina_en(d, {dom}):
+            return dom
+    return d
 
 
 def enlace_vivo(url: str) -> bool:
@@ -162,6 +199,8 @@ def comprobar_hecho(h: dict, dia: str, temas: dict, partidos: set, terr: set,
     for t in h["territorios"]:
         if t not in terr:
             errores.append(pre + f"territorio «{t}» no existe.")
+    if "estado" in h["territorios"] and len(h["territorios"]) > 1:
+        errores.append(pre + "«estado» (todo el país) va solo, sin otros territorios.")
     for p in h["partidos"]:
         if p not in partidos:
             errores.append(pre + f"partido «{p}» no existe en congreso.json.")
@@ -174,8 +213,9 @@ def comprobar_hecho(h: dict, dia: str, temas: dict, partidos: set, terr: set,
     if not fuentes:
         errores.append(pre + "no tiene fuentes.")
         return
-    dominios = set()
+    medios = set()
     oficiales = 0
+    protagonista = 0
     for f in fuentes:
         url = f.get("url", "")
         d = dominio(url)
@@ -194,14 +234,25 @@ def comprobar_hecho(h: dict, dia: str, temas: dict, partidos: set, terr: set,
                 oficiales += 1
             else:
                 errores.append(pre + f"{d} está marcada como oficial y no es un organismo oficial.")
-        dominios.add(d)
+        if f.get("tipo") == "protagonista":
+            protagonista += 1
+        if f.get("tipo") == "prensa":
+            medios.add(medio(f, d))
         if comprobar_enlaces and not enlace_vivo(url):
             errores.append(pre + f"el enlace no existe (404 o web caída): {url}")
     if sello == "oficial" and oficiales == 0:
         errores.append(pre + "tiene sello oficial pero ninguna fuente oficial.")
-    if sello == "contrastado" and oficiales == 0 and len(dominios) < 3:
-        errores.append(pre + "tiene sello contrastado pero no tres medios distintos "
-                       f"(tiene {len(dominios)}). La regla de oro pide tres.")
+    # Regla de oro (guía, sección 2): camino A (oficial), B (protagonista +
+    # un medio) o C (tres medios distintos; una agencia cuenta una vez).
+    if sello == "contrastado" and oficiales == 0:
+        if protagonista and not medios:
+            errores.append(pre + "la palabra del protagonista necesita al menos "
+                           "un medio que lo cuente (camino B).")
+        elif not protagonista and len(medios) < 3:
+            errores.append(pre + "tiene sello contrastado pero no tres medios distintos "
+                           f"(tiene {len(medios)}: {', '.join(sorted(medios))}). "
+                           "La regla de oro pide tres, o la palabra del "
+                           "protagonista más un medio.")
     if fuentes and fuentes[0].get("tipo") != "oficial" and oficiales:
         errores.append(pre + "el documento oficial debe ir el primero en las fuentes.")
 
