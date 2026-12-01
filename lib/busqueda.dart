@@ -13,6 +13,9 @@ String normalizar(String s) {
   return b.toString();
 }
 
+/// Palabras que no aportan nada a una búsqueda («que», «el», «de»…).
+bool esVacia(String w) => _vacias.contains(w);
+
 const _vacias = {
   'que',
   'cual',

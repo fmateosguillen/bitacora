@@ -1,0 +1,1200 @@
+{
+ "_nota": "Explicaciones en lenguaje llano, escritas a mano a partir del texto oficial del BOE. «explica» es la huella del texto que se explicó: si el BOE cambia ese artículo, la huella deja de coincidir y la app avisa de que la explicación se está revisando.",
+ "partes": {
+  "preambulo": [
+   "Preámbulo",
+   "Para qué se hizo la Constitución."
+  ],
+  "tpreliminar": [
+   "Lo básico",
+   "Qué es España, sus lenguas, su bandera, los partidos y las reglas que todos deben cumplir."
+  ],
+  "ti": [
+   "Derechos y deberes",
+   "Tus derechos (igualdad, libertad, educación, vivienda, salud…) y tus obligaciones."
+  ],
+  "tii": [
+   "La Corona",
+   "El Rey: qué hace, quién hereda el trono y quién responde de sus actos."
+  ],
+  "tiii": [
+   "Congreso y Senado",
+   "Cómo se eligen los parlamentarios y cómo se hacen las leyes."
+  ],
+  "tiv": [
+   "El Gobierno",
+   "Quién forma el Gobierno, cómo se elige al presidente y qué hace la Administración."
+  ],
+  "tv": [
+   "Gobierno y Cortes",
+   "Cómo controla el Parlamento al Gobierno: preguntas, moción de censura, elecciones anticipadas y estados de alarma."
+  ],
+  "tvi": [
+   "Jueces y tribunales",
+   "Cómo funciona la justicia y quién la gobierna."
+  ],
+  "tvii": [
+   "Economía y Hacienda",
+   "Impuestos, Presupuestos, deuda pública y bienes públicos."
+  ],
+  "tviii": [
+   "Comunidades y ayuntamientos",
+   "Cómo se organiza España en municipios, provincias y comunidades autónomas."
+  ],
+  "tix": [
+   "Tribunal Constitucional",
+   "El tribunal que vigila que las leyes respeten la Constitución."
+  ],
+  "tx": [
+   "Cómo se cambia la Constitución",
+   "Los pasos para reformarla."
+  ],
+  "disposiciones": [
+   "Disposiciones finales",
+   "Normas especiales y para el paso de la dictadura a la democracia."
+  ]
+ },
+ "reformas": {
+  "BOE-A-1992-20403": {
+   "cambio": "Se añadieron dos palabras, «y pasivo», al apartado 2 del artículo 13. Desde entonces los extranjeros pueden, si hay reciprocidad con su país, no solo votar sino también presentarse como candidatos en las elecciones municipales. Se hizo para poder aplicar el Tratado de Maastricht de la Unión Europea.",
+   "como": "La aprobaron el Congreso y el Senado por el procedimiento del artículo 167. No hubo referéndum porque nadie lo pidió.",
+   "fuentes": []
+  },
+  "BOE-A-2011-15210": {
+   "cambio": "Se reescribió el artículo 135 para poner en la Constitución la estabilidad presupuestaria: límites al déficit y a la deuda pública de las administraciones, y prioridad absoluta al pago de la deuda.",
+   "como": "La propusieron juntos los grupos del Partido Socialista Obrero Español (PSOE) y del Partido Popular (PP), y el Congreso y el Senado la aprobaron por el procedimiento del artículo 167. No hubo referéndum: no lo pidió la décima parte de los diputados o senadores.",
+   "fuentes": []
+  },
+  "BOE-A-2024-3099": {
+   "cambio": "Se reescribió el artículo 49. La palabra «disminuidos» se cambió por «personas con discapacidad», y el artículo pasó a centrarse en sus derechos, su autonomía y la accesibilidad.",
+   "como": "La aprobaron el Congreso y el Senado por el procedimiento del artículo 167. No hubo referéndum porque nadie lo pidió.",
+   "fuentes": []
+  },
+  "BOE-A-2026-10881": {
+   "cambio": "Se cambió el apartado 3 del artículo 69 para que Formentera elija su propio senador. Antes Ibiza y Formentera elegían uno juntas. Según la propia reforma, las nuevas circunscripciones se estrenan en las primeras elecciones al Senado que se celebren después de que entrara en vigor.",
+   "como": "La propuso el Parlamento de las Illes Balears. El Congreso la aprobó el 26 de marzo de 2026 en lectura única, con la mayoría de tres quintos, y el Senado el 22 de abril de 2026, con 258 votos a favor y 2 en contra. El Rey la sancionó el 19 de mayo de 2026.",
+   "fuentes": [
+    [
+     "Senado: el Pleno aprueba la reforma",
+     "https://www.senado.es/web/actividadparlamentaria/actualidad/noticias/NoticiasDetalle/index.html?id=2026_04_22_PLENO"
+    ],
+    [
+     "La Moncloa: acto de sanción",
+     "https://www.lamoncloa.gob.es/presidente/actividades/paginas/2026/190526-sanchez-reforma-articulo-formentera.aspx"
+    ]
+   ]
+  }
+ },
+ "bloques": {
+  "preambulo": {
+   "resumen": "Para qué se hizo la Constitución.",
+   "explicacion": "Es la introducción. Dice que las Cortes la aprobaron y el pueblo la ratificó en referéndum, y resume sus metas: justicia, libertad, seguridad, convivencia democrática, respeto a las culturas y lenguas de España, una vida digna para todos y la paz con otros pueblos.",
+   "palabras": "introduccion objetivos referendum 1978",
+   "explica": "85b4e16664a9"
+  },
+  "a1": {
+   "resumen": "Qué es España: Estado social y democrático, y monarquía parlamentaria.",
+   "explicacion": "España es un Estado social y democrático de Derecho. Sus valores principales son la libertad, la justicia, la igualdad y la variedad de ideas políticas. El poder sale del pueblo español. El sistema es una monarquía parlamentaria: hay rey, pero gobiernan quienes salen de las elecciones.",
+   "palabras": "soberania democracia monarquia pueblo valores",
+   "explica": "4c77aead1a8d"
+  },
+  "a2": {
+   "resumen": "Unidad de España y derecho a la autonomía.",
+   "explicacion": "La Constitución se basa en la unidad de la nación española, que no se puede dividir. A la vez reconoce el derecho de las nacionalidades y regiones a gobernarse en parte por sí mismas (autonomía) y pide solidaridad entre ellas.",
+   "palabras": "unidad nacion autonomias regiones nacionalidades solidaridad",
+   "explica": "891bdbf67aa1"
+  },
+  "a3": {
+   "resumen": "Las lenguas: el castellano y las demás oficiales.",
+   "explicacion": "El castellano es la lengua oficial de todo el Estado: todos deben conocerla y pueden usarla. Las otras lenguas de España también son oficiales en sus comunidades, según sus Estatutos. La variedad de lenguas y hablas es un patrimonio que hay que proteger.",
+   "palabras": "idioma lengua castellano catalan euskera gallego valenciano cooficial",
+   "explica": "ea32482bbd0d"
+  },
+  "a4": {
+   "resumen": "La bandera.",
+   "explicacion": "La bandera de España tiene tres franjas horizontales: roja, amarilla y roja, con la amarilla el doble de ancha. Las comunidades autónomas pueden tener su propia bandera, que se usa junto a la de España en sus edificios y actos oficiales.",
+   "palabras": "bandera simbolos rojigualda",
+   "explica": "ad0af02f143b"
+  },
+  "a5": {
+   "resumen": "La capital es Madrid.",
+   "explicacion": "La capital del Estado es Madrid.",
+   "palabras": "capital madrid",
+   "explica": "b37057548b23"
+  },
+  "a6": {
+   "resumen": "Los partidos políticos.",
+   "explicacion": "Los partidos recogen las distintas ideas políticas y sirven para que la gente participe en política. Se pueden crear libremente si respetan la Constitución y la ley, y por dentro tienen que funcionar de forma democrática.",
+   "palabras": "partidos politicos pluralismo",
+   "explica": "624c851583e7"
+  },
+  "a7": {
+   "resumen": "Sindicatos y asociaciones de empresarios.",
+   "explicacion": "Los sindicatos defienden a los trabajadores y las asociaciones empresariales a las empresas. Se pueden crear libremente si respetan la Constitución y la ley, y por dentro tienen que ser democráticos.",
+   "palabras": "sindicatos patronal empresarios trabajadores",
+   "explica": "cae8ca0409d4"
+  },
+  "a8": {
+   "resumen": "Las Fuerzas Armadas.",
+   "explicacion": "El Ejército de Tierra, la Armada y el Ejército del Aire existen para defender la soberanía e independencia de España, su territorio y el orden constitucional. Su organización la fija una ley orgánica.",
+   "palabras": "ejercito militares armada defensa fuerzas armadas",
+   "explica": "9c02f5939da3"
+  },
+  "a9": {
+   "resumen": "Todos, también los gobernantes, deben cumplir la ley.",
+   "explicacion": "Ciudadanos y autoridades están obligados a cumplir la Constitución y las leyes. Las autoridades deben hacer que la libertad y la igualdad sean reales y quitar los obstáculos que lo impidan. Además se garantizan principios básicos: las normas deben publicarse, los castigos no se aplican hacia atrás y los poderes públicos no pueden actuar de forma arbitraria.",
+   "palabras": "legalidad seguridad juridica arbitrariedad igualdad real",
+   "explica": "f5025218c603"
+  },
+  "a10": {
+   "resumen": "La dignidad de la persona y los derechos humanos.",
+   "explicacion": "La dignidad de cada persona y sus derechos son la base de la convivencia. Los derechos de la Constitución se interpretan de acuerdo con la Declaración Universal de Derechos Humanos y los tratados que España ha firmado.",
+   "palabras": "dignidad derechos humanos declaracion universal",
+   "explica": "84d582680bc4"
+  },
+  "a11": {
+   "resumen": "La nacionalidad española.",
+   "explicacion": "Cómo se consigue, se conserva o se pierde la nacionalidad lo decide la ley. A quien es español de origen no se le puede quitar. España puede firmar tratados de doble nacionalidad con países iberoamericanos o con especial relación con España.",
+   "palabras": "nacionalidad doble nacionalidad pasaporte",
+   "explica": "7049abf0d81a"
+  },
+  "a12": {
+   "resumen": "La mayoría de edad es a los 18 años.",
+   "explicacion": "Los españoles son mayores de edad a los dieciocho años.",
+   "palabras": "mayoria de edad 18 años",
+   "explica": "d9dc98d3fc92"
+  },
+  "a13": {
+   "resumen": "Los derechos de los extranjeros.",
+   "explicacion": "Los extranjeros tienen en España las libertades públicas que fijen los tratados y la ley. Votar y presentarse a las elecciones es solo de los españoles, salvo en las elecciones municipales si hay reciprocidad con su país. No se concede la extradición por delitos políticos, pero el terrorismo no cuenta como tal. La ley regula el derecho de asilo.",
+   "palabras": "extranjeros inmigrantes voto municipal asilo extradicion europeos",
+   "explica": "fd240da27611"
+  },
+  "a14": {
+   "resumen": "Todos somos iguales ante la ley.",
+   "explicacion": "Los españoles son iguales ante la ley. Nadie puede ser discriminado por su nacimiento, raza, sexo, religión, opinión ni ninguna otra circunstancia personal o social.",
+   "palabras": "igualdad discriminacion sexo raza religion",
+   "explica": "8f6a3fd3257b"
+  },
+  "a15": {
+   "resumen": "Derecho a la vida. Prohibida la tortura y la pena de muerte.",
+   "explicacion": "Todos tienen derecho a la vida y a no sufrir daños físicos ni morales. Nadie puede ser torturado ni recibir castigos inhumanos. La pena de muerte queda abolida, salvo lo que dispongan las leyes penales militares para tiempos de guerra.",
+   "palabras": "vida tortura pena de muerte integridad",
+   "explica": "dc4175888593"
+  },
+  "a16": {
+   "resumen": "Libertad de ideas y de religión.",
+   "explicacion": "Cada persona puede pensar y creer lo que quiera, y practicar su religión, siempre que respete el orden público. Nadie está obligado a decir qué piensa o en qué cree. Ninguna religión es la oficial del Estado, aunque este colabora con la Iglesia católica y las demás confesiones.",
+   "palabras": "religion libertad religiosa iglesia ideologia laico aconfesional",
+   "explica": "eb6fcacdae95"
+  },
+  "a17": {
+   "resumen": "Derecho a la libertad y garantías al ser detenido.",
+   "explicacion": "Nadie puede perder su libertad salvo en los casos que marca la ley. Una detención dura lo mínimo necesario y como mucho 72 horas; después, la persona queda libre o pasa ante un juez. El detenido debe saber de inmediato por qué lo detienen y cuáles son sus derechos, no está obligado a declarar y tiene derecho a abogado. Existe el «habeas corpus» para llevar ante un juez a quien esté detenido ilegalmente.",
+   "palabras": "detencion detenido policia abogado 72 horas habeas corpus prision provisional",
+   "explica": "84e0cb2d6777"
+  },
+  "a18": {
+   "resumen": "Honor, intimidad, domicilio y comunicaciones.",
+   "explicacion": "Se protege el honor, la intimidad y la propia imagen. Nadie puede entrar en tu casa sin tu permiso o sin orden de un juez, salvo si se está cometiendo un delito en ese momento. Tus cartas, llamadas y mensajes son secretos salvo orden judicial. La ley debe limitar el uso de la informática para proteger tu intimidad.",
+   "palabras": "intimidad privacidad domicilio casa registro secreto comunicaciones datos imagen honor",
+   "explica": "3a478f74c102"
+  },
+  "a19": {
+   "resumen": "Libertad para vivir y viajar donde quieras.",
+   "explicacion": "Los españoles pueden elegir dónde vivir, moverse por todo el país y entrar y salir de España según la ley. Este derecho no se puede limitar por motivos políticos o ideológicos.",
+   "palabras": "residencia viajar circular moverse",
+   "explica": "398906abdc7f"
+  },
+  "a20": {
+   "resumen": "Libertad de expresión y de información.",
+   "explicacion": "Se protege el derecho a expresar ideas y opiniones, a crear obras artísticas y científicas, la libertad de los profesores para enseñar y el derecho a dar y recibir información veraz. No puede haber censura previa. Estas libertades tienen límites: el honor, la intimidad, la propia imagen y la protección de los menores. Solo un juez puede ordenar retirar una publicación.",
+   "palabras": "libertad de expresion prensa informacion censura periodistas medios",
+   "explica": "28f8fc0323af"
+  },
+  "a21": {
+   "resumen": "Derecho de reunión y de manifestación.",
+   "explicacion": "Las personas pueden reunirse de forma pacífica y sin armas sin pedir permiso. Para manifestarse en la calle hay que avisar antes a la autoridad, que solo puede prohibirlo si hay razones fundadas de que se altere el orden público con peligro para personas o bienes.",
+   "palabras": "manifestacion reunion protesta concentracion",
+   "explica": "7d7220ebd19b"
+  },
+  "a22": {
+   "resumen": "Derecho de asociación.",
+   "explicacion": "Se pueden crear asociaciones libremente. Son ilegales las que buscan cometer delitos, y están prohibidas las secretas y las paramilitares. Deben inscribirse en un registro para que se sepa que existen, y solo un juez puede disolverlas o suspenderlas.",
+   "palabras": "asociaciones asociacion registro",
+   "explica": "6f5a29af9ae1"
+  },
+  "a23": {
+   "resumen": "Derecho a votar y a ocupar cargos públicos.",
+   "explicacion": "Los ciudadanos pueden participar en los asuntos públicos directamente o eligiendo representantes en elecciones periódicas. También pueden acceder a cargos y empleos públicos en igualdad de condiciones, con los requisitos de la ley.",
+   "palabras": "voto votar elecciones participacion cargos publicos sufragio",
+   "explica": "f474f48b9242"
+  },
+  "a24": {
+   "resumen": "Derecho a un juicio justo.",
+   "explicacion": "Todos pueden acudir a los jueces para defender sus derechos sin quedar indefensos. Se garantiza el derecho a un abogado, a saber de qué te acusan, a un juicio público sin retrasos indebidos, a presentar pruebas, a no declarar contra uno mismo y a la presunción de inocencia.",
+   "palabras": "juicio justo presuncion de inocencia abogado tribunales defensa",
+   "explica": "c165fd2b30c8"
+  },
+  "a25": {
+   "resumen": "No hay castigo sin ley previa. Las penas buscan la reinserción.",
+   "explicacion": "Nadie puede ser castigado por algo que no era delito o infracción cuando lo hizo. Las penas de cárcel deben buscar la reeducación y reinserción, y no puede haber trabajos forzados. Los presos conservan sus derechos, salvo los limitados por la condena, y tienen derecho a un trabajo pagado, a la Seguridad Social y a la cultura. La Administración no puede imponer castigos de cárcel.",
+   "palabras": "carcel presos penas reinsercion delito",
+   "explica": "2aea8276ce71"
+  },
+  "a26": {
+   "resumen": "Prohibidos los Tribunales de Honor.",
+   "explicacion": "Se prohíben los llamados Tribunales de Honor en la Administración civil y en los colegios y organizaciones profesionales.",
+   "palabras": "tribunales de honor",
+   "explica": "4b239bd9a7ea"
+  },
+  "a27": {
+   "resumen": "Derecho a la educación.",
+   "explicacion": "Todos tienen derecho a la educación y existe libertad de enseñanza. La educación debe formar personas en democracia y respeto a los derechos. La enseñanza básica es obligatoria y gratuita. Los padres pueden elegir la formación religiosa y moral de sus hijos. Se pueden crear colegios respetando la Constitución, y profesores, padres y alumnos participan en los colegios pagados con dinero público. Las universidades tienen autonomía.",
+   "palabras": "educacion colegio escuela enseñanza universidad religion padres",
+   "explica": "1da6d11e7304"
+  },
+  "a28": {
+   "resumen": "Libertad sindical y derecho a la huelga.",
+   "explicacion": "Todos pueden afiliarse al sindicato que quieran o a ninguno; la ley puede limitar este derecho en las Fuerzas Armadas y cuerpos militares. Los trabajadores tienen derecho a la huelga para defender sus intereses, pero la ley debe asegurar los servicios esenciales (servicios mínimos).",
+   "palabras": "huelga sindicato servicios minimos trabajadores",
+   "explica": "817ea678e411"
+  },
+  "a29": {
+   "resumen": "Derecho de petición.",
+   "explicacion": "Los españoles pueden dirigir peticiones por escrito a las autoridades, solos o en grupo. Los militares solo pueden hacerlo de forma individual.",
+   "palabras": "peticion solicitud autoridades",
+   "explica": "4f60779481e8"
+  },
+  "a30": {
+   "resumen": "Defender a España y deberes en emergencias.",
+   "explicacion": "Los españoles tienen el derecho y el deber de defender a España. La ley regula las obligaciones militares y la objeción de conciencia. Puede crearse un servicio civil de interés general, y la ley puede fijar deberes de los ciudadanos en caso de catástrofe o grave riesgo.",
+   "palabras": "defensa servicio militar mili objecion de conciencia catastrofe",
+   "explica": "bb3a2e12773e"
+  },
+  "a31": {
+   "resumen": "Pagar impuestos según lo que cada uno tiene.",
+   "explicacion": "Todos contribuyen a los gastos públicos según su capacidad económica, con un sistema de impuestos justo y progresivo (quien más tiene, paga más), que nunca puede llegar a quitarle a alguien todo lo suyo. El dinero público debe repartirse de forma justa y gastarse con eficiencia. Solo una ley puede crear impuestos y obligaciones de pago.",
+   "palabras": "impuestos tributos hacienda progresividad gasto publico",
+   "explica": "17d729712234"
+  },
+  "a32": {
+   "resumen": "Derecho a casarse en igualdad.",
+   "explicacion": "El hombre y la mujer tienen derecho a casarse con plena igualdad legal. La ley regula las formas de matrimonio, la edad para casarse, los derechos y deberes de los esposos, y la separación y el divorcio.",
+   "palabras": "matrimonio boda divorcio separacion",
+   "explica": "031786047558"
+  },
+  "a33": {
+   "resumen": "Propiedad privada y herencia.",
+   "explicacion": "Se reconoce el derecho a la propiedad y a la herencia, con la función social que marquen las leyes. A nadie se le pueden quitar sus bienes salvo por utilidad pública o interés social, con la indemnización que corresponda y según la ley (expropiación).",
+   "palabras": "propiedad herencia expropiacion",
+   "explica": "4d8b70f50d52"
+  },
+  "a34": {
+   "resumen": "Derecho a crear fundaciones.",
+   "explicacion": "Se pueden crear fundaciones para fines de interés general, según la ley, con las mismas reglas básicas que las asociaciones.",
+   "palabras": "fundaciones",
+   "explica": "c49081cdaf2b"
+  },
+  "a35": {
+   "resumen": "El trabajo: derecho y deber.",
+   "explicacion": "Los españoles tienen el deber de trabajar y el derecho al trabajo, a elegir profesión, a progresar y a un sueldo suficiente para vivir con su familia, sin discriminación por sexo. Una ley regula el Estatuto de los Trabajadores.",
+   "palabras": "trabajo empleo sueldo salario estatuto de los trabajadores",
+   "explica": "a85f3766eae4"
+  },
+  "a36": {
+   "resumen": "Colegios profesionales.",
+   "explicacion": "Una ley regula los colegios profesionales (de médicos, abogados…) y las profesiones que requieren título. Por dentro deben funcionar de forma democrática.",
+   "palabras": "colegios profesionales profesiones",
+   "explica": "b78e411f7c72"
+  },
+  "a37": {
+   "resumen": "Convenios colectivos y conflictos laborales.",
+   "explicacion": "La ley garantiza que trabajadores y empresarios negocien convenios, y que esos convenios sean obligatorios. Ambos pueden tomar medidas de conflicto colectivo, asegurando siempre los servicios esenciales.",
+   "palabras": "convenio colectivo negociacion conflicto laboral",
+   "explica": "7eabb02bc6f7"
+  },
+  "a38": {
+   "resumen": "Libertad de empresa.",
+   "explicacion": "Se reconoce la libertad de empresa en una economía de mercado. Las autoridades la protegen, de acuerdo con las necesidades de la economía general y, en su caso, de la planificación.",
+   "palabras": "empresa mercado libertad economica",
+   "explica": "bf553e97da1f"
+  },
+  "a39": {
+   "resumen": "Protección de la familia y de la infancia.",
+   "explicacion": "Las autoridades protegen a la familia. Los hijos son iguales ante la ley sean o no de un matrimonio, y se protege a las madres sea cual sea su estado civil. Los padres deben cuidar de sus hijos mientras sean menores. Los niños tienen la protección de los acuerdos internacionales sobre sus derechos.",
+   "palabras": "familia hijos niños infancia madres paternidad",
+   "explica": "4c554deb2c7d"
+  },
+  "a40": {
+   "resumen": "Progreso, reparto justo de la riqueza y condiciones de trabajo.",
+   "explicacion": "Las autoridades deben favorecer el progreso social y económico y un reparto más justo de la riqueza entre personas y regiones, buscando sobre todo el pleno empleo. También deben fomentar la formación profesional, cuidar la seguridad en el trabajo y garantizar el descanso: jornada limitada y vacaciones pagadas.",
+   "palabras": "empleo paro formacion jornada laboral vacaciones riqueza",
+   "explica": "1b04755bfe5a"
+  },
+  "a41": {
+   "resumen": "La Seguridad Social.",
+   "explicacion": "Debe existir una Seguridad Social pública para todos que ayude lo suficiente en situaciones de necesidad, sobre todo en el paro. Además, cada uno puede contratar por su cuenta ayudas complementarias.",
+   "palabras": "seguridad social paro desempleo prestaciones subsidio",
+   "explica": "2a45052008b6"
+  },
+  "a42": {
+   "resumen": "Españoles que trabajan en el extranjero.",
+   "explicacion": "El Estado debe proteger los derechos económicos y sociales de los trabajadores españoles en el extranjero y facilitar que puedan volver.",
+   "palabras": "emigrantes extranjero retorno",
+   "explica": "820def33897d"
+  },
+  "a43": {
+   "resumen": "Derecho a la protección de la salud.",
+   "explicacion": "Todos tienen derecho a que se proteja su salud. Las autoridades organizan la sanidad pública con prevención y con los servicios necesarios. También fomentan la educación sanitaria, el deporte y el buen uso del tiempo libre.",
+   "palabras": "salud sanidad hospitales medicos deporte",
+   "explica": "b6baf9f22097"
+  },
+  "a44": {
+   "resumen": "Derecho a la cultura y apoyo a la ciencia.",
+   "explicacion": "Todos tienen derecho a la cultura y las autoridades deben facilitar el acceso a ella. También deben impulsar la ciencia y la investigación en beneficio de todos.",
+   "palabras": "cultura ciencia investigacion",
+   "explica": "1ff23757a80a"
+  },
+  "a45": {
+   "resumen": "Derecho a un medio ambiente adecuado.",
+   "explicacion": "Todos tienen derecho a disfrutar de un medio ambiente adecuado y el deber de cuidarlo. Las autoridades deben vigilar el buen uso de los recursos naturales. Quien dañe el medio ambiente puede ser castigado y deberá reparar el daño.",
+   "palabras": "medio ambiente naturaleza contaminacion clima ecologia",
+   "explica": "a4a4f80f6021"
+  },
+  "a46": {
+   "resumen": "Proteger el patrimonio histórico y artístico.",
+   "explicacion": "Las autoridades deben conservar y enriquecer el patrimonio histórico, cultural y artístico de España, sea de quien sea. Dañarlo es delito.",
+   "palabras": "patrimonio monumentos arte historia",
+   "explica": "0034fb6f8043"
+  },
+  "a47": {
+   "resumen": "Derecho a una vivienda digna.",
+   "explicacion": "Todos los españoles tienen derecho a una vivienda digna y adecuada. Las autoridades deben crear las condiciones y normas para hacerlo realidad, regulando el uso del suelo para impedir la especulación. La sociedad debe beneficiarse de parte de las ganancias que produce el urbanismo público.",
+   "palabras": "vivienda casa piso alquiler especulacion suelo hogar",
+   "explica": "e296103da29f"
+  },
+  "a48": {
+   "resumen": "Participación de los jóvenes.",
+   "explicacion": "Las autoridades deben facilitar que los jóvenes participen de forma libre y eficaz en la vida política, social, económica y cultural.",
+   "palabras": "jovenes juventud",
+   "explica": "e29efc3bdea2"
+  },
+  "a49": {
+   "resumen": "Derechos de las personas con discapacidad.",
+   "explicacion": "Las personas con discapacidad tienen los mismos derechos que los demás, con libertad e igualdad reales. Una ley fija la protección especial que necesiten. Las autoridades deben impulsar su autonomía e inclusión, en lugares accesibles para todos, y contar con sus organizaciones, con especial atención a mujeres y menores con discapacidad.",
+   "palabras": "discapacidad accesibilidad dependencia inclusion minusvalia disminuidos",
+   "explica": "c5dc8cac176a"
+  },
+  "a50": {
+   "resumen": "Pensiones y atención a las personas mayores.",
+   "explicacion": "Las autoridades deben garantizar a las personas mayores pensiones suficientes y actualizadas cada cierto tiempo. Además, con independencia de lo que haga su familia, deben cuidar su bienestar con servicios sociales de salud, vivienda, cultura y ocio.",
+   "palabras": "pensiones jubilacion mayores tercera edad jubilados",
+   "explica": "5c7c9b56c533"
+  },
+  "a51": {
+   "resumen": "Defensa de los consumidores.",
+   "explicacion": "Las autoridades deben proteger a los consumidores y usuarios: su seguridad, su salud y sus intereses económicos. También deben informarles, apoyar sus asociaciones y escucharlas.",
+   "palabras": "consumidores usuarios compras reclamaciones",
+   "explica": "318c7749638b"
+  },
+  "a52": {
+   "resumen": "Organizaciones profesionales.",
+   "explicacion": "La ley regula las organizaciones que defienden los intereses económicos de cada profesión. Por dentro deben ser democráticas.",
+   "palabras": "organizaciones profesionales",
+   "explica": "1775ebd434f8"
+  },
+  "a53": {
+   "resumen": "Cómo se protegen los derechos.",
+   "explicacion": "Los derechos del capítulo segundo obligan a todas las autoridades y solo una ley puede regularlos, sin vaciarlos de contenido. Si te vulneran la igualdad o un derecho fundamental, puedes ir a los tribunales por un procedimiento rápido y, después, pedir amparo al Tribunal Constitucional. Los principios del capítulo tercero (salud, vivienda, pensiones…) guían las leyes, pero solo se pueden reclamar ante un juez según lo que digan esas leyes.",
+   "palabras": "recurso de amparo tribunal constitucional proteccion derechos reclamar",
+   "explica": "ac457a994f7f"
+  },
+  "a54": {
+   "resumen": "El Defensor del Pueblo.",
+   "explicacion": "El Defensor del Pueblo lo elige el Parlamento para defender los derechos de los ciudadanos. Puede vigilar a la Administración y da cuenta a las Cortes. Se regula por una ley orgánica.",
+   "palabras": "defensor del pueblo quejas administracion",
+   "explica": "8da3bd70c867"
+  },
+  "a55": {
+   "resumen": "Cuándo se pueden suspender derechos.",
+   "explicacion": "En un estado de excepción o de sitio se pueden suspender algunos derechos: la libertad ante detenciones, la inviolabilidad del domicilio, el secreto de las comunicaciones, la libertad de circulación, algunas libertades de expresión e información, la reunión, la huelga y el conflicto colectivo. En el estado de excepción se mantienen siempre los derechos del detenido (abogado, ser informado). Para investigar a bandas armadas o terroristas, una ley puede suspender algunos de esos derechos a personas concretas, con control de un juez y del Parlamento.",
+   "palabras": "estado de excepcion estado de sitio suspension derechos terrorismo",
+   "explica": "f2afc7b8b183"
+  },
+  "a56": {
+   "resumen": "El Rey es el Jefe del Estado.",
+   "explicacion": "El Rey es el Jefe del Estado y símbolo de su unidad. Arbitra y modera el funcionamiento de las instituciones y representa a España en el exterior. No se le pueden pedir responsabilidades: sus actos deben ir firmados también (refrendados) por el Gobierno o el presidente del Congreso, que son quienes responden de ellos.",
+   "palabras": "rey jefe del estado monarquia inviolabilidad corona",
+   "explica": "c2c9992599d2"
+  },
+  "a57": {
+   "resumen": "Quién hereda la Corona.",
+   "explicacion": "La Corona se hereda entre los sucesores de Juan Carlos I. El orden es: primero el hijo mayor y su línea; entre hermanos, el varón antes que la mujer, y a igual sexo, el de más edad. El heredero es Príncipe o Princesa de Asturias. Si se acabaran todos los herederos, decidirían las Cortes. Las abdicaciones y dudas sobre la sucesión se resuelven con una ley orgánica.",
+   "palabras": "sucesion heredero princesa de asturias abdicacion corona varon",
+   "explica": "6d0554c2903d"
+  },
+  "a58": {
+   "resumen": "La pareja del Rey o de la Reina.",
+   "explicacion": "El marido de la Reina o la esposa del Rey no tienen funciones constitucionales, salvo si les toca la Regencia.",
+   "palabras": "reina consorte",
+   "explica": "4e31e0f3a918"
+  },
+  "a59": {
+   "resumen": "La Regencia: quién reina si el Rey no puede.",
+   "explicacion": "Si el Rey es menor de edad o queda incapacitado (lo reconocen las Cortes), ejerce la Regencia su padre o madre, el heredero mayor de edad o el pariente más cercano en la línea de sucesión. Si no hay nadie, las Cortes nombran una Regencia de una, tres o cinco personas. Siempre actúa en nombre del Rey.",
+   "palabras": "regencia regente rey menor",
+   "explica": "ec47d734ac69"
+  },
+  "a60": {
+   "resumen": "El tutor del Rey menor de edad.",
+   "explicacion": "El tutor del Rey menor es quien haya nombrado en su testamento el Rey fallecido; si no, su padre o madre mientras sigan viudos; y si no, lo eligen las Cortes. El tutor no puede tener ningún cargo político.",
+   "palabras": "tutor rey menor",
+   "explica": "29f71b6d5abf"
+  },
+  "a61": {
+   "resumen": "El juramento del Rey.",
+   "explicacion": "Al ser proclamado ante las Cortes, el Rey jura cumplir sus funciones, respetar la Constitución y las leyes y los derechos de los ciudadanos y de las comunidades autónomas. El heredero, al cumplir 18 años, y los regentes hacen el mismo juramento y además juran fidelidad al Rey.",
+   "palabras": "juramento proclamacion rey",
+   "explica": "52da939b2d85"
+  },
+  "a62": {
+   "resumen": "Qué hace el Rey.",
+   "explicacion": "Firma (sanciona) las leyes, convoca y disuelve las Cortes y convoca elecciones y referéndums. Propone el candidato a presidente del Gobierno y lo nombra, y nombra a los ministros a propuesta del presidente. Firma los decretos, tiene el mando supremo de las Fuerzas Armadas y concede indultos según la ley, aunque no puede dar indultos generales.",
+   "palabras": "funciones del rey sancionar leyes nombrar presidente indulto",
+   "explica": "00d9f02bd237"
+  },
+  "a63": {
+   "resumen": "El Rey en las relaciones internacionales.",
+   "explicacion": "El Rey acredita a los embajadores y firma en nombre de España los tratados internacionales. Con autorización de las Cortes, declara la guerra y hace la paz.",
+   "palabras": "embajadores tratados guerra paz",
+   "explica": "3ba11508a0d9"
+  },
+  "a64": {
+   "resumen": "Quién responde de los actos del Rey.",
+   "explicacion": "Los actos del Rey los firma también el presidente del Gobierno o el ministro que corresponda. El nombramiento del presidente del Gobierno y ciertas disoluciones los firma el presidente del Congreso. Quien firma es quien responde.",
+   "palabras": "refrendo responsabilidad rey",
+   "explica": "d8034e48b3e6"
+  },
+  "a65": {
+   "resumen": "El dinero y el personal de la Casa del Rey.",
+   "explicacion": "El Rey recibe de los Presupuestos del Estado una cantidad para su familia y su Casa, y la reparte como decide. También nombra libremente a su personal.",
+   "palabras": "casa real presupuesto rey",
+   "explica": "40e7afe94b87"
+  },
+  "a66": {
+   "resumen": "Las Cortes Generales: Congreso y Senado.",
+   "explicacion": "Las Cortes Generales representan al pueblo español y están formadas por el Congreso de los Diputados y el Senado. Hacen las leyes, aprueban los Presupuestos y controlan al Gobierno.",
+   "palabras": "cortes generales parlamento congreso senado",
+   "explica": "bf9f1fcf55c8"
+  },
+  "a67": {
+   "resumen": "Reglas para diputados y senadores.",
+   "explicacion": "Nadie puede ser a la vez diputado y senador, ni diputado y parlamentario autonómico. Los parlamentarios no están obligados a votar lo que les manden (no hay mandato imperativo). Las reuniones que no se convocan según el reglamento no valen.",
+   "palabras": "diputados senadores incompatibilidad mandato imperativo",
+   "explica": "df28124a5604"
+  },
+  "a68": {
+   "resumen": "El Congreso de los Diputados y cómo se elige.",
+   "explicacion": "El Congreso tiene entre 300 y 400 diputados, elegidos por voto universal, libre, igual, directo y secreto. Se vota por provincias, y Ceuta y Melilla eligen un diputado cada una. Los escaños se reparten de forma proporcional, con un mínimo por provincia y el resto según población. Se elige para cuatro años. Las elecciones se celebran entre 30 y 60 días después de acabar el mandato, y el nuevo Congreso se reúne en los 25 días siguientes.",
+   "palabras": "congreso diputados elecciones generales escaños provincia circunscripcion",
+   "explica": "526960bf9793"
+  },
+  "a69": {
+   "resumen": "El Senado y cómo se elige.",
+   "explicacion": "El Senado representa a los territorios. Cada provincia elige cuatro senadores. En las islas, cada isla con Cabildo o Consejo Insular elige los suyos: tres Gran Canaria, Mallorca y Tenerife, y uno cada una de Ibiza, Formentera, Menorca, Fuerteventura, La Gomera, El Hierro, Lanzarote y La Palma. Ceuta y Melilla eligen dos cada una. Además, cada comunidad autónoma designa un senador más otro por cada millón de habitantes. Se elige para cuatro años.",
+   "palabras": "senado senadores islas formentera ibiza cabildo",
+   "explica": "0f06915af522"
+  },
+  "a70": {
+   "resumen": "Quién no puede ser diputado o senador.",
+   "explicacion": "La ley electoral fija quién no puede presentarse o no puede compaginarlo con su cargo. Siempre incluye a los miembros del Tribunal Constitucional, a ciertos altos cargos (no a los ministros), al Defensor del Pueblo, a jueces y fiscales en activo, a militares y policías en activo y a los miembros de las Juntas Electorales. Los jueces pueden revisar si un acta de diputado o senador es válida.",
+   "palabras": "inelegibilidad incompatibilidad candidatos jueces militares",
+   "explica": "6c93b603652f"
+  },
+  "a71": {
+   "resumen": "Inviolabilidad e inmunidad de los parlamentarios.",
+   "explicacion": "Diputados y senadores no pueden ser perseguidos por lo que digan en su trabajo parlamentario. Mientras dura su mandato solo pueden ser detenidos si se les pilla cometiendo un delito, y para juzgarlos hace falta permiso de su Cámara (suplicatorio). Los juzga el Tribunal Supremo. Cada Cámara fija su sueldo.",
+   "palabras": "inmunidad aforamiento aforados suplicatorio tribunal supremo sueldo diputados",
+   "explica": "981cc867adb2"
+  },
+  "a72": {
+   "resumen": "Cada Cámara se organiza a sí misma.",
+   "explicacion": "Congreso y Senado aprueban sus propias normas (Reglamentos) por mayoría absoluta y sus presupuestos. Cada Cámara elige a su presidente y a su Mesa. Las sesiones conjuntas las preside el presidente del Congreso.",
+   "palabras": "reglamento presidente del congreso mesa",
+   "explica": "2fce58717724"
+  },
+  "a73": {
+   "resumen": "Cuándo se reúnen las Cámaras.",
+   "explicacion": "Hay dos periodos de sesiones al año: de septiembre a diciembre y de febrero a junio. Fuera de ellos se pueden convocar sesiones extraordinarias, a petición del Gobierno, de la Diputación Permanente o de la mayoría absoluta de una Cámara, para tratar temas concretos.",
+   "palabras": "periodo de sesiones extraordinario calendario",
+   "explica": "5a5d86932d1b"
+  },
+  "a74": {
+   "resumen": "Sesiones conjuntas y desacuerdos entre Congreso y Senado.",
+   "explicacion": "Congreso y Senado se reúnen juntos para las decisiones sobre la Corona que no son leyes. Para autorizar ciertos tratados, acuerdos entre comunidades autónomas y el reparto del Fondo de Compensación, deciden por mayoría en cada Cámara. Si no se ponen de acuerdo, una comisión mixta busca un texto, y si aun así no sale, decide el Congreso por mayoría absoluta.",
+   "palabras": "sesion conjunta comision mixta",
+   "explica": "87e7b322a081"
+  },
+  "a75": {
+   "resumen": "Pleno y comisiones.",
+   "explicacion": "Las Cámaras trabajan en Pleno (todos los miembros) y en Comisiones (grupos más pequeños). Pueden dejar que una comisión apruebe una ley, aunque el Pleno puede recuperarla cuando quiera. No se puede delegar en comisión la reforma de la Constitución, los asuntos internacionales, las leyes orgánicas y de bases ni los Presupuestos.",
+   "palabras": "pleno comisiones",
+   "explica": "f0a4b7f5fca7"
+  },
+  "a76": {
+   "resumen": "Comisiones de investigación.",
+   "explicacion": "Congreso y Senado pueden crear comisiones para investigar cualquier asunto de interés público. Sus conclusiones no obligan a los jueces, pero pueden enviarse a la Fiscalía. Es obligatorio acudir si te llaman.",
+   "palabras": "comision de investigacion comparecer",
+   "explica": "3eff4a1bfecf"
+  },
+  "a77": {
+   "resumen": "Peticiones a las Cámaras.",
+   "explicacion": "Las Cámaras pueden recibir peticiones por escrito de personas o grupos, pero no entregadas directamente por una manifestación. Pueden enviarlas al Gobierno, que debe dar explicaciones si se lo piden.",
+   "palabras": "peticiones congreso",
+   "explica": "e68a3b965f71"
+  },
+  "a78": {
+   "resumen": "La Diputación Permanente.",
+   "explicacion": "Cada Cámara tiene una Diputación Permanente de al menos 21 miembros, repartidos según el peso de cada grupo. Vigila los poderes de la Cámara cuando no está reunida y, si se ha disuelto, sigue funcionando hasta que se forman las nuevas Cortes: por ejemplo, para votar decretos-ley o estados de alarma.",
+   "palabras": "diputacion permanente disolucion",
+   "explica": "1da8dbf2b006"
+  },
+  "a79": {
+   "resumen": "Cómo se toman los acuerdos.",
+   "explicacion": "Para decidir, la Cámara debe estar reunida según las normas y con más de la mitad de sus miembros presentes. Los acuerdos se aprueban por mayoría de los presentes, salvo cuando se exige una mayoría especial. El voto es personal: no se puede delegar en otro.",
+   "palabras": "votacion mayoria quorum voto personal",
+   "explica": "00a2ab3fb4c6"
+  },
+  "a80": {
+   "resumen": "Los plenos son públicos.",
+   "explicacion": "Las sesiones del Pleno son públicas, salvo que la Cámara decida lo contrario por mayoría absoluta o según su Reglamento.",
+   "palabras": "sesiones publicas",
+   "explica": "ca42b6ac9426"
+  },
+  "a81": {
+   "resumen": "Las leyes orgánicas.",
+   "explicacion": "Son leyes orgánicas las que desarrollan los derechos fundamentales, aprueban los Estatutos de Autonomía y el régimen electoral, y las demás que diga la Constitución. Para aprobarlas, cambiarlas o derogarlas hace falta mayoría absoluta del Congreso (hoy, 176 de los 350 diputados) en una votación final.",
+   "palabras": "ley organica mayoria absoluta 176",
+   "explica": "98a9acc9afd8"
+  },
+  "a82": {
+   "resumen": "El Parlamento puede encargar leyes al Gobierno.",
+   "explicacion": "Las Cortes pueden autorizar al Gobierno a redactar normas con rango de ley sobre temas concretos (no los de ley orgánica). Debe hacerse de forma expresa, para un tema y con un plazo. Puede servir para redactar un texto nuevo siguiendo unas bases o para unir varias leyes en una sola.",
+   "palabras": "delegacion legislativa decreto legislativo texto refundido ley de bases",
+   "explica": "8553ad479158"
+  },
+  "a83": {
+   "resumen": "Límites de las leyes de bases.",
+   "explicacion": "Una ley de bases no puede permitir que se cambie a sí misma ni que se dicten normas con efectos hacia atrás.",
+   "palabras": "ley de bases",
+   "explica": "630f8a26340c"
+  },
+  "a84": {
+   "resumen": "Choques con una delegación en vigor.",
+   "explicacion": "Si una propuesta de ley o enmienda contradice una delegación que el Gobierno está usando, el Gobierno puede oponerse. Entonces se puede presentar una propuesta para derogar esa delegación.",
+   "palabras": "delegacion legislativa",
+   "explica": "b1484e08a28d"
+  },
+  "a85": {
+   "resumen": "Los Decretos Legislativos.",
+   "explicacion": "Las normas que dicta el Gobierno por delegación del Parlamento se llaman Decretos Legislativos.",
+   "palabras": "decreto legislativo",
+   "explica": "dbf65f83fc47"
+  },
+  "a86": {
+   "resumen": "Los decretos-ley.",
+   "explicacion": "En casos de extraordinaria y urgente necesidad, el Gobierno puede aprobar decretos-ley, que valen como leyes provisionales. No pueden tocar las instituciones básicas, los derechos del Título I, las comunidades autónomas ni las elecciones. En 30 días el Congreso debe votar si lo convalida o lo deroga, y puede decidir tramitarlo como ley.",
+   "palabras": "decreto ley convalidacion urgente gobierno",
+   "explica": "61b542372cf6"
+  },
+  "a87": {
+   "resumen": "Quién puede proponer leyes.",
+   "explicacion": "Pueden proponer leyes el Gobierno, el Congreso y el Senado. Los parlamentos autonómicos también pueden enviar propuestas al Congreso. Y los ciudadanos, con al menos 500.000 firmas (iniciativa legislativa popular), salvo en temas de ley orgánica, impuestos, asuntos internacionales o indultos.",
+   "palabras": "iniciativa legislativa popular ilp firmas proponer ley",
+   "explica": "4ad7bb14e757"
+  },
+  "a88": {
+   "resumen": "Los proyectos de ley del Gobierno.",
+   "explicacion": "Los proyectos de ley los aprueba el Consejo de Ministros y los envía al Congreso con una explicación de sus motivos y la información necesaria.",
+   "palabras": "proyecto de ley consejo de ministros",
+   "explica": "7f4e817b8b54"
+  },
+  "a89": {
+   "resumen": "Las proposiciones de ley.",
+   "explicacion": "Las propuestas de ley que no vienen del Gobierno (proposiciones) se tramitan según los Reglamentos de las Cámaras. Las que acepta el Senado pasan al Congreso.",
+   "palabras": "proposicion de ley",
+   "explica": "3fee29438f7b"
+  },
+  "a90": {
+   "resumen": "El paso de las leyes por el Senado.",
+   "explicacion": "Cuando el Congreso aprueba una ley, pasa al Senado, que tiene dos meses (20 días si es urgente) para vetarla por mayoría absoluta o proponer cambios. El Congreso tiene la última palabra: puede levantar el veto por mayoría absoluta, o por mayoría simple pasados dos meses, y aceptar o rechazar los cambios por mayoría simple.",
+   "palabras": "senado veto enmiendas tramitacion",
+   "explica": "c16e2baf744d"
+  },
+  "a91": {
+   "resumen": "El Rey firma las leyes en 15 días.",
+   "explicacion": "El Rey firma (sanciona) en un plazo de quince días las leyes que aprueban las Cortes, y ordena publicarlas de inmediato.",
+   "palabras": "sancion promulgacion boe publicacion",
+   "explica": "ff5ced8884e3"
+  },
+  "a92": {
+   "resumen": "El referéndum consultivo.",
+   "explicacion": "Las decisiones políticas muy importantes pueden someterse a referéndum de todos los ciudadanos, que sirve como consulta. Lo convoca el Rey a propuesta del presidente del Gobierno, con autorización previa del Congreso.",
+   "palabras": "referendum consulta votacion popular",
+   "explica": "7ecc3f888c1c"
+  },
+  "a93": {
+   "resumen": "Ceder competencias a organismos internacionales.",
+   "explicacion": "Con una ley orgánica, España puede firmar tratados que pasan el ejercicio de algunas competencias a una organización internacional, como la Unión Europea. Las Cortes o el Gobierno deben garantizar que se cumplan.",
+   "palabras": "union europea tratados internacionales competencias",
+   "explica": "136e765f3230"
+  },
+  "a94": {
+   "resumen": "Qué tratados necesitan permiso del Parlamento.",
+   "explicacion": "Las Cortes deben autorizar antes los tratados políticos, militares, los que afecten al territorio o a los derechos fundamentales, los que cuesten dinero público y los que cambien leyes. De los demás tratados, el Gobierno solo tiene que informar.",
+   "palabras": "tratados autorizacion cortes",
+   "explica": "4ebdbf198a2e"
+  },
+  "a95": {
+   "resumen": "Un tratado no puede ir contra la Constitución.",
+   "explicacion": "Si un tratado choca con la Constitución, primero hay que reformarla. El Gobierno o cualquiera de las Cámaras puede preguntar al Tribunal Constitucional si hay choque.",
+   "palabras": "tratados constitucion",
+   "explica": "055d78f22a2a"
+  },
+  "a96": {
+   "resumen": "Los tratados forman parte de nuestras leyes.",
+   "explicacion": "Los tratados firmados y publicados en España forman parte de nuestro derecho, y solo se pueden cambiar como digan los propios tratados o el derecho internacional. Para salirse de un tratado se sigue el mismo camino que para aprobarlo.",
+   "palabras": "tratados derecho internacional",
+   "explica": "03586f4a6e87"
+  },
+  "a97": {
+   "resumen": "Qué hace el Gobierno.",
+   "explicacion": "El Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa. Ejecuta las leyes y puede dictar reglamentos, siempre de acuerdo con la Constitución y las leyes.",
+   "palabras": "gobierno funciones poder ejecutivo",
+   "explica": "767fe113ad9d"
+  },
+  "a98": {
+   "resumen": "Quién forma el Gobierno.",
+   "explicacion": "El Gobierno lo forman el presidente, los vicepresidentes si los hay, los ministros y los demás que diga la ley. El presidente lo dirige y coordina. Los ministros no pueden tener otros cargos públicos ni trabajos privados, salvo el de diputado o senador.",
+   "palabras": "presidente ministros vicepresidente consejo de ministros",
+   "explica": "cd7ee9b6b5aa"
+  },
+  "a99": {
+   "resumen": "Cómo se elige al presidente del Gobierno (investidura).",
+   "explicacion": "Tras unas elecciones, el Rey habla con los grupos políticos y propone un candidato. Este presenta su programa en el Congreso y pide su confianza. Gana si tiene mayoría absoluta en la primera votación, o más síes que noes en la segunda, 48 horas después. Si no, se prueba con otros candidatos. Si en dos meses desde la primera votación nadie lo logra, se repiten las elecciones.",
+   "palabras": "investidura presidente del gobierno elecciones repeticion mayoria absoluta simple",
+   "explica": "581da007fb28"
+  },
+  "a100": {
+   "resumen": "El nombramiento de los ministros.",
+   "explicacion": "Los ministros los nombra y los cesa el Rey a propuesta del presidente del Gobierno.",
+   "palabras": "ministros nombramiento",
+   "explica": "f0b056a2fca7"
+  },
+  "a101": {
+   "resumen": "Cuándo cesa el Gobierno. El Gobierno en funciones.",
+   "explicacion": "El Gobierno cesa tras unas elecciones generales, si pierde la confianza del Congreso, o si su presidente dimite o fallece. Hasta que toma posesión el nuevo Gobierno, el anterior sigue «en funciones».",
+   "palabras": "gobierno en funciones cese dimision",
+   "explica": "95b00813594c"
+  },
+  "a102": {
+   "resumen": "Juzgar al presidente y a los ministros.",
+   "explicacion": "Si el presidente o un ministro cometen un delito, los juzga el Tribunal Supremo. Si la acusación es de traición o contra la seguridad del Estado, solo puede plantearla una cuarta parte del Congreso y aprobarla la mayoría absoluta. En estos casos no se puede indultar.",
+   "palabras": "responsabilidad penal ministros tribunal supremo traicion",
+   "explica": "d495b64b096e"
+  },
+  "a103": {
+   "resumen": "La Administración pública y los funcionarios.",
+   "explicacion": "La Administración debe servir al interés general con objetividad, eficacia y sometida a la ley. La ley regula a los funcionarios: se accede por mérito y capacidad, y deben ser imparciales.",
+   "palabras": "administracion funcionarios oposiciones merito",
+   "explica": "5a5cecfdc12b"
+  },
+  "a104": {
+   "resumen": "Policía y Guardia Civil.",
+   "explicacion": "Las Fuerzas y Cuerpos de Seguridad dependen del Gobierno y deben proteger los derechos y libertades y la seguridad ciudadana. Una ley orgánica fija sus funciones.",
+   "palabras": "policia guardia civil seguridad ciudadana",
+   "explica": "3c1d441ad37a"
+  },
+  "a105": {
+   "resumen": "Derechos ante la Administración.",
+   "explicacion": "La ley debe regular que los ciudadanos sean escuchados cuando se preparan normas que les afectan, que puedan consultar archivos y registros públicos (salvo seguridad, investigación de delitos o intimidad) y cómo se tramitan los expedientes, oyendo al interesado.",
+   "palabras": "transparencia archivos audiencia expediente",
+   "explica": "7c28e910fc81"
+  },
+  "a106": {
+   "resumen": "Los jueces controlan a la Administración. Indemnizaciones.",
+   "explicacion": "Los tribunales vigilan que la Administración cumpla la ley. Si un servicio público te causa un daño, tienes derecho a ser indemnizado, salvo en casos de fuerza mayor.",
+   "palabras": "indemnizacion responsabilidad patrimonial administracion",
+   "explica": "38d346acbdfa"
+  },
+  "a107": {
+   "resumen": "El Consejo de Estado.",
+   "explicacion": "El Consejo de Estado es el máximo órgano que aconseja al Gobierno. Una ley orgánica regula cómo se forma y qué hace.",
+   "palabras": "consejo de estado",
+   "explica": "000a5b605852"
+  },
+  "a108": {
+   "resumen": "El Gobierno responde ante el Congreso.",
+   "explicacion": "El Gobierno responde en conjunto de su gestión política ante el Congreso de los Diputados.",
+   "palabras": "control del gobierno responsabilidad politica",
+   "explica": "0cc3896cb390"
+  },
+  "a109": {
+   "resumen": "Las Cámaras pueden pedir información.",
+   "explicacion": "Congreso, Senado y sus comisiones pueden pedir la información y ayuda que necesiten al Gobierno y a cualquier autoridad del Estado o de las comunidades autónomas.",
+   "palabras": "informacion control",
+   "explica": "e44e2f89ddfd"
+  },
+  "a110": {
+   "resumen": "Los ministros deben acudir si los llaman.",
+   "explicacion": "Congreso, Senado y sus comisiones pueden exigir que acudan los miembros del Gobierno. A su vez, los ministros pueden asistir y hablar en las sesiones, y pedir que informen funcionarios de su ministerio.",
+   "palabras": "comparecencia ministros",
+   "explica": "034ea5819cc4"
+  },
+  "a111": {
+   "resumen": "Preguntas e interpelaciones al Gobierno.",
+   "explicacion": "El Gobierno y cada ministro deben responder a las preguntas e interpelaciones de las Cámaras, que dedican a ello un tiempo mínimo cada semana (la sesión de control). Una interpelación puede acabar en una moción para que la Cámara fije su postura.",
+   "palabras": "sesion de control preguntas interpelacion mocion",
+   "explica": "e6535477555a"
+  },
+  "a112": {
+   "resumen": "La cuestión de confianza.",
+   "explicacion": "El presidente del Gobierno, tras hablarlo con el Consejo de Ministros, puede pedir al Congreso que vote si sigue confiando en él, sobre su programa o una declaración política. La gana si tiene más síes que noes.",
+   "palabras": "cuestion de confianza presidente",
+   "explica": "9ac4ff9f65e6"
+  },
+  "a113": {
+   "resumen": "La moción de censura.",
+   "explicacion": "El Congreso puede echar al Gobierno con una moción de censura aprobada por mayoría absoluta. La debe presentar al menos una décima parte de los diputados e incluir un candidato alternativo a presidente. Se vota pasados al menos cinco días. Si no sale, quienes la firmaron no pueden presentar otra en el mismo periodo de sesiones.",
+   "palabras": "mocion de censura derribar gobierno candidato alternativo",
+   "explica": "4faa87770f6e"
+  },
+  "a114": {
+   "resumen": "Qué pasa si el Gobierno pierde la confianza o la censura.",
+   "explicacion": "Si el Gobierno pierde una cuestión de confianza, dimite y se busca nuevo presidente con una investidura. Si se aprueba una moción de censura, el Gobierno dimite y el candidato de la moción pasa a ser presidente directamente.",
+   "palabras": "censura confianza dimision",
+   "explica": "49bbe6b54e4f"
+  },
+  "a115": {
+   "resumen": "El presidente puede adelantar las elecciones.",
+   "explicacion": "El presidente del Gobierno, bajo su responsabilidad y tras hablarlo con el Consejo de Ministros, puede proponer disolver el Congreso, el Senado o ambos; lo decreta el Rey, que fija la fecha de las elecciones. No puede hacerlo si hay una moción de censura en marcha, ni antes de un año desde la última disolución (salvo repetición tras investidura fallida).",
+   "palabras": "disolucion adelanto electoral elecciones anticipadas",
+   "explica": "d541e210f803"
+  },
+  "a116": {
+   "resumen": "Estados de alarma, excepción y sitio.",
+   "explicacion": "Para situaciones graves hay tres estados. El de alarma lo declara el Gobierno para 15 días como mucho; para alargarlo necesita permiso del Congreso. El de excepción lo declara el Gobierno con autorización previa del Congreso, para 30 días prorrogables otros 30. El de sitio lo declara el Congreso por mayoría absoluta a propuesta del Gobierno. Mientras dure cualquiera de ellos, no se puede disolver el Congreso y las instituciones siguen funcionando.",
+   "palabras": "estado de alarma estado de excepcion estado de sitio pandemia emergencia",
+   "explica": "422bf29dd7b6"
+  },
+  "a117": {
+   "resumen": "La justicia y los jueces.",
+   "explicacion": "La justicia sale del pueblo y la imparten en nombre del Rey jueces independientes, que solo obedecen a la ley y no pueden ser apartados salvo por las causas de la ley. Solo los juzgados y tribunales pueden juzgar y hacer cumplir lo juzgado. La justicia militar se limita al ámbito militar y al estado de sitio. Se prohíben los tribunales de excepción.",
+   "palabras": "jueces justicia independencia judicial poder judicial",
+   "explica": "36f0802dfadb"
+  },
+  "a118": {
+   "resumen": "Las sentencias se cumplen.",
+   "explicacion": "Es obligatorio cumplir las sentencias firmes y colaborar con los jueces cuando lo pidan.",
+   "palabras": "sentencias cumplimiento",
+   "explica": "0506e5d8649e"
+  },
+  "a119": {
+   "resumen": "Justicia gratuita.",
+   "explicacion": "La justicia es gratuita cuando lo dice la ley y, siempre, para quien demuestre que no tiene dinero suficiente para pleitear.",
+   "palabras": "justicia gratuita abogado de oficio",
+   "explica": "b50868df4c7f"
+  },
+  "a120": {
+   "resumen": "Juicios públicos y sentencias explicadas.",
+   "explicacion": "Los juicios son públicos, salvo excepciones de la ley, y sobre todo orales en lo penal. Las sentencias siempre deben explicar sus motivos y leerse en audiencia pública.",
+   "palabras": "juicio publico sentencia",
+   "explica": "4301c7fa7845"
+  },
+  "a121": {
+   "resumen": "Indemnización por errores judiciales.",
+   "explicacion": "Si un error judicial o un mal funcionamiento de la justicia te causa daños, el Estado te debe indemnizar según la ley.",
+   "palabras": "error judicial indemnizacion",
+   "explica": "51fd6e857746"
+  },
+  "a122": {
+   "resumen": "El Consejo General del Poder Judicial.",
+   "explicacion": "Una ley orgánica organiza los tribunales y la carrera de los jueces. El Consejo General del Poder Judicial gobierna a los jueces: nombramientos, ascensos, inspección y sanciones. Lo forman el presidente del Tribunal Supremo y veinte miembros por cinco años: doce elegidos entre jueces y ocho juristas con más de quince años de experiencia, cuatro propuestos por el Congreso y cuatro por el Senado, por mayoría de tres quintos.",
+   "palabras": "cgpj consejo general del poder judicial renovacion jueces",
+   "explica": "4b71f5e46bf0"
+  },
+  "a123": {
+   "resumen": "El Tribunal Supremo.",
+   "explicacion": "El Tribunal Supremo es el tribunal más alto de España en todos los ámbitos, salvo en lo que toca al Tribunal Constitucional. Su presidente lo nombra el Rey a propuesta del Consejo General del Poder Judicial.",
+   "palabras": "tribunal supremo",
+   "explica": "1b481ce80fbe"
+  },
+  "a124": {
+   "resumen": "La Fiscalía y el Fiscal General.",
+   "explicacion": "El Ministerio Fiscal impulsa la justicia para defender la ley, los derechos de los ciudadanos y el interés público, y vela por la independencia de los tribunales. Actúa con unidad y jerarquía, pero siempre con legalidad e imparcialidad. El Fiscal General del Estado lo nombra el Rey a propuesta del Gobierno, oído el Consejo General del Poder Judicial.",
+   "palabras": "fiscalia fiscal general ministerio fiscal",
+   "explica": "26d42ecd22b9"
+  },
+  "a125": {
+   "resumen": "Acción popular y jurado.",
+   "explicacion": "Los ciudadanos pueden participar en la justicia: ejerciendo la acción popular (acusar sin ser la víctima), formando parte de un jurado en los juicios penales que diga la ley y en los tribunales tradicionales.",
+   "palabras": "jurado accion popular tribunal de las aguas",
+   "explica": "47e935275c91"
+  },
+  "a126": {
+   "resumen": "La policía judicial.",
+   "explicacion": "Cuando investiga delitos y busca a los culpables, la policía judicial depende de los jueces y de los fiscales.",
+   "palabras": "policia judicial investigacion",
+   "explica": "e9b2d520e9b8"
+  },
+  "a127": {
+   "resumen": "Jueces y fiscales no pueden militar en partidos.",
+   "explicacion": "Mientras estén en activo, jueces y fiscales no pueden tener otros cargos públicos ni pertenecer a partidos o sindicatos, aunque sí a asociaciones profesionales. La ley asegura su total independencia.",
+   "palabras": "jueces partidos incompatibilidad asociaciones judiciales",
+   "explica": "37f279bdad04"
+  },
+  "a128": {
+   "resumen": "La riqueza está al servicio del interés general.",
+   "explicacion": "Toda la riqueza del país, sea de quien sea, está subordinada al interés general. El sector público puede tener actividad económica y, por ley, reservarse servicios esenciales o intervenir empresas si lo exige el interés general.",
+   "palabras": "economia sector publico nacionalizacion interes general",
+   "explica": "0e86a7e50dc6"
+  },
+  "a129": {
+   "resumen": "Participación en la empresa y cooperativas.",
+   "explicacion": "La ley regula cómo participan los interesados en la Seguridad Social y en los organismos que afectan al bienestar. Las autoridades deben fomentar la participación de los trabajadores en la empresa, las cooperativas y su acceso a la propiedad.",
+   "palabras": "cooperativas participacion trabajadores",
+   "explica": "944ec7135e52"
+  },
+  "a130": {
+   "resumen": "Modernizar el campo, la pesca y la artesanía.",
+   "explicacion": "Las autoridades deben modernizar todos los sectores, sobre todo la agricultura, la ganadería, la pesca y la artesanía, para igualar el nivel de vida de todos los españoles. Las zonas de montaña tienen un trato especial.",
+   "palabras": "agricultura ganaderia pesca campo rural montaña",
+   "explica": "b8eebd753695"
+  },
+  "a131": {
+   "resumen": "Planificar la economía.",
+   "explicacion": "El Estado puede, por ley, planificar la economía para atender necesidades colectivas, equilibrar el desarrollo de las regiones y repartir mejor la riqueza. Lo prepara el Gobierno con las comunidades autónomas, sindicatos y empresarios.",
+   "palabras": "planificacion economica",
+   "explica": "0f62cfc4e1c5"
+  },
+  "a132": {
+   "resumen": "Bienes públicos: playas, costas y mar.",
+   "explicacion": "Los bienes de dominio público no se pueden vender, embargar ni adquirir por el paso del tiempo. Siempre son públicos del Estado las playas, la zona marítimo-terrestre, el mar territorial y los recursos de la plataforma continental.",
+   "palabras": "playas costas dominio publico patrimonio nacional",
+   "explica": "8149357aac02"
+  },
+  "a133": {
+   "resumen": "Quién puede crear impuestos.",
+   "explicacion": "Solo el Estado, por ley, tiene el poder original de crear impuestos. Las comunidades autónomas y los ayuntamientos también pueden cobrarlos según la Constitución y las leyes. Las rebajas fiscales de impuestos estatales requieren ley, y la Administración solo puede gastar según las leyes.",
+   "palabras": "impuestos tributos ayuntamientos comunidades",
+   "explica": "86e8f07cb598"
+  },
+  "a134": {
+   "resumen": "Los Presupuestos Generales del Estado.",
+   "explicacion": "El Gobierno prepara los Presupuestos y las Cortes los examinan, cambian y aprueban. Son anuales e incluyen todos los gastos e ingresos del Estado. Deben presentarse al Congreso tres meses antes de que acaben los anteriores. Si no se aprueban a tiempo, se prorrogan los del año anterior. Para aumentar gastos o bajar ingresos hace falta el visto bueno del Gobierno. La ley de Presupuestos no puede crear impuestos.",
+   "palabras": "presupuestos prorroga gasto publico",
+   "explica": "f75c04ec5c26"
+  },
+  "a135": {
+   "resumen": "Estabilidad presupuestaria: límites al déficit y la deuda.",
+   "explicacion": "Todas las administraciones deben cuidar el equilibrio de sus cuentas. El Estado y las comunidades no pueden pasarse del déficit que permita la Unión Europea, y los ayuntamientos deben estar en equilibrio. Pagar los intereses y la deuda pública tiene prioridad absoluta. Estos límites solo se pueden saltar por catástrofes, recesión o emergencias extraordinarias, si lo aprecia la mayoría absoluta del Congreso.",
+   "palabras": "deficit deuda publica estabilidad presupuestaria union europea recortes",
+   "explica": "0c778edf68b8"
+  },
+  "a136": {
+   "resumen": "El Tribunal de Cuentas.",
+   "explicacion": "El Tribunal de Cuentas revisa las cuentas y la gestión del dinero del Estado y del sector público. Depende de las Cortes y les envía un informe cada año con las irregularidades que encuentre. Sus miembros tienen la misma independencia que los jueces.",
+   "palabras": "tribunal de cuentas fiscalizacion",
+   "explica": "6d6c9fad8bf3"
+  },
+  "a137": {
+   "resumen": "Municipios, provincias y comunidades autónomas.",
+   "explicacion": "España se organiza en municipios, provincias y comunidades autónomas. Cada uno tiene autonomía para gestionar sus propios asuntos.",
+   "palabras": "organizacion territorial municipios provincias autonomias",
+   "explica": "9fb0a9a59e80"
+  },
+  "a138": {
+   "resumen": "Solidaridad entre territorios.",
+   "explicacion": "El Estado debe garantizar un equilibrio económico justo entre las distintas partes de España, teniendo en cuenta especialmente a las islas. Las diferencias entre Estatutos no pueden dar privilegios económicos o sociales.",
+   "palabras": "solidaridad territorial privilegios islas",
+   "explica": "5fc153e2c4e6"
+  },
+  "a139": {
+   "resumen": "Mismos derechos en toda España.",
+   "explicacion": "Todos los españoles tienen los mismos derechos y obligaciones en cualquier parte del país. Ninguna autoridad puede poner trabas a que las personas y los bienes se muevan libremente por España.",
+   "palabras": "igualdad territorial libre circulacion",
+   "explica": "471ede8247bd"
+  },
+  "a140": {
+   "resumen": "Los ayuntamientos.",
+   "explicacion": "Los municipios tienen autonomía y los gobiernan sus ayuntamientos, formados por el alcalde y los concejales. Los concejales los eligen los vecinos por votación, y el alcalde lo eligen los concejales o los vecinos. La ley regula el concejo abierto en pueblos pequeños.",
+   "palabras": "ayuntamiento alcalde concejales municipio elecciones municipales",
+   "explica": "39b4c61967e8"
+  },
+  "a141": {
+   "resumen": "Las provincias y las diputaciones.",
+   "explicacion": "La provincia agrupa municipios y la gobiernan las diputaciones u otros órganos representativos. Cambiar sus límites requiere ley orgánica. En los archipiélagos, cada isla tiene su Cabildo o Consejo Insular.",
+   "palabras": "provincia diputacion cabildo consejo insular",
+   "explica": "dfc6d2b806eb"
+  },
+  "a142": {
+   "resumen": "El dinero de los ayuntamientos.",
+   "explicacion": "Los ayuntamientos y diputaciones deben tener medios suficientes para sus funciones, sobre todo con impuestos propios y una parte de los del Estado y las comunidades.",
+   "palabras": "financiacion local haciendas locales",
+   "explica": "552ad9464af5"
+  },
+  "a143": {
+   "resumen": "Cómo se crea una comunidad autónoma (vía general).",
+   "explicacion": "Provincias vecinas con historia, cultura y economía comunes, las islas y las provincias con identidad regional histórica pueden formar una comunidad autónoma. Deben pedirlo las diputaciones y dos tercios de los municipios que sumen la mayoría del censo, en seis meses. Si no sale, no se puede intentar de nuevo hasta pasados cinco años.",
+   "palabras": "comunidades autonomas creacion autonomia",
+   "explica": "d168d13b30a4"
+  },
+  "a144": {
+   "resumen": "Casos especiales decididos por las Cortes.",
+   "explicacion": "Por interés nacional, las Cortes pueden, con ley orgánica, autorizar una comunidad autónoma de una sola provincia que no cumpla los requisitos, aprobar un Estatuto para territorios fuera de las provincias (como Ceuta y Melilla) o sustituir la iniciativa de los ayuntamientos.",
+   "palabras": "comunidad uniprovincial estatuto",
+   "explica": "a47c3277132b"
+  },
+  "a145": {
+   "resumen": "Las comunidades no pueden federarse.",
+   "explicacion": "Está prohibido que las comunidades autónomas se unan en una federación. Pueden firmar convenios entre ellas para gestionar servicios, comunicándolo a las Cortes; otros acuerdos de cooperación necesitan su autorización.",
+   "palabras": "federacion convenios comunidades",
+   "explica": "18af763bc9fb"
+  },
+  "a146": {
+   "resumen": "Quién redacta el Estatuto.",
+   "explicacion": "El proyecto de Estatuto lo redacta una asamblea con los miembros de las diputaciones y los diputados y senadores elegidos en esas provincias, y se envía a las Cortes para tramitarlo como ley.",
+   "palabras": "estatuto de autonomia elaboracion",
+   "explica": "afade98aca07"
+  },
+  "a147": {
+   "resumen": "Los Estatutos de Autonomía.",
+   "explicacion": "El Estatuto es la norma básica de cada comunidad autónoma. Debe incluir su nombre, su territorio, sus instituciones y las competencias que asume. Para reformarlo hace falta, además de lo que diga el propio Estatuto, una ley orgánica de las Cortes.",
+   "palabras": "estatuto de autonomia reforma",
+   "explica": "a5c57a54c308"
+  },
+  "a148": {
+   "resumen": "Competencias que pueden asumir las comunidades.",
+   "explicacion": "Las comunidades pueden encargarse, entre otras cosas, de sus instituciones, urbanismo y vivienda, obras públicas y carreteras propias, agricultura, montes, medio ambiente, regadíos, pesca fluvial y caza, turismo, deporte, cultura, museos, la enseñanza de su lengua, asistencia social y sanidad. Pasados cinco años pueden ampliar competencias reformando su Estatuto.",
+   "palabras": "competencias autonomicas sanidad vivienda turismo",
+   "explica": "084e73d9d58b"
+  },
+  "a149": {
+   "resumen": "Competencias exclusivas del Estado.",
+   "explicacion": "Son solo del Estado, entre otras: la igualdad básica de derechos, nacionalidad e inmigración, relaciones internacionales, defensa, justicia, leyes penales, laborales y mercantiles, la moneda, la hacienda general, las bases de la sanidad y la Seguridad Social, puertos y aeropuertos de interés general, trenes y carreteras entre comunidades, la seguridad pública, los títulos académicos y autorizar referéndums. Lo que no se asigne al Estado pueden asumirlo las comunidades en sus Estatutos; si no lo asumen, es del Estado.",
+   "palabras": "competencias del estado exclusivas referendum",
+   "explica": "c52a0d283db4"
+  },
+  "a150": {
+   "resumen": "El Estado puede ceder o armonizar competencias.",
+   "explicacion": "Las Cortes pueden permitir que las comunidades hagan leyes sobre temas del Estado siguiendo unas bases (leyes marco). El Estado también puede transferirles competencias por ley orgánica, con el dinero necesario. Y si lo exige el interés general, puede dictar leyes para armonizar las normas de las comunidades, si lo aprueba la mayoría absoluta de cada Cámara.",
+   "palabras": "transferencias competencias ley marco armonizacion",
+   "explica": "27168dc01aa0"
+  },
+  "a151": {
+   "resumen": "La vía rápida a la autonomía.",
+   "explicacion": "Una comunidad podía tener todas las competencias desde el principio, sin esperar cinco años, si lo pedían las diputaciones y tres cuartas partes de los municipios de cada provincia y lo ratificaba en referéndum la mayoría absoluta de los electores de cada provincia. En ese caso, el Estatuto lo preparan los diputados y senadores de la zona con la Comisión Constitucional del Congreso, se vota en referéndum en esas provincias y después lo ratifican las Cortes.",
+   "palabras": "via rapida autonomia referendum estatuto andalucia",
+   "explica": "754f10e43b12"
+  },
+  "a152": {
+   "resumen": "Las instituciones de las comunidades autónomas.",
+   "explicacion": "Las comunidades que siguieron la vía del artículo 151 tienen un parlamento elegido por voto proporcional, un Gobierno y un presidente elegido por ese parlamento y nombrado por el Rey, que responde ante él. Tienen también un Tribunal Superior de Justicia. Sus Estatutos solo se reforman como ellos mismos dicen y con referéndum.",
+   "palabras": "parlamento autonomico presidente autonomico tribunal superior de justicia",
+   "explica": "3f6057b9cf61"
+  },
+  "a153": {
+   "resumen": "Quién controla a las comunidades autónomas.",
+   "explicacion": "Las leyes autonómicas las controla el Tribunal Constitucional. Las competencias delegadas, el Gobierno con informe del Consejo de Estado. La administración autonómica, los tribunales de lo contencioso-administrativo. Y las cuentas, el Tribunal de Cuentas.",
+   "palabras": "control comunidades autonomas",
+   "explica": "70578d110472"
+  },
+  "a154": {
+   "resumen": "El Delegado del Gobierno.",
+   "explicacion": "En cada comunidad autónoma, un Delegado nombrado por el Gobierno dirige la Administración del Estado y la coordina con la de la comunidad.",
+   "palabras": "delegado del gobierno",
+   "explica": "459aef204d83"
+  },
+  "a155": {
+   "resumen": "El artículo 155: obligar a una comunidad a cumplir.",
+   "explicacion": "Si una comunidad no cumple la Constitución o las leyes, o atenta gravemente contra el interés general de España, el Gobierno primero se lo requiere a su presidente. Si no hace caso, y con el apoyo de la mayoría absoluta del Senado, puede tomar las medidas necesarias para obligarla, incluso dando instrucciones a todas sus autoridades.",
+   "palabras": "155 intervencion autonomia cataluña",
+   "explica": "333fe05e9995"
+  },
+  "a156": {
+   "resumen": "Autonomía financiera de las comunidades.",
+   "explicacion": "Las comunidades tienen autonomía para gestionar su dinero, coordinándose con la Hacienda del Estado y con solidaridad entre todos los españoles. Pueden ayudar al Estado a recaudar sus impuestos.",
+   "palabras": "financiacion autonomica hacienda",
+   "explica": "c630dce8d550"
+  },
+  "a157": {
+   "resumen": "De dónde sale el dinero de las comunidades.",
+   "explicacion": "Las comunidades se financian con impuestos cedidos por el Estado, sus propios impuestos y tasas, transferencias del Fondo de Compensación y del Estado, su patrimonio y créditos. No pueden poner impuestos sobre bienes de fuera de su territorio ni frenar la libre circulación de mercancías y servicios.",
+   "palabras": "financiacion autonomica impuestos cedidos",
+   "explica": "8f8ef3ae3fb2"
+  },
+  "a158": {
+   "resumen": "Fondos de solidaridad entre comunidades.",
+   "explicacion": "Los Presupuestos del Estado pueden dar dinero a las comunidades según los servicios que gestionen, para asegurar un mínimo de servicios públicos en toda España. Además existe un Fondo de Compensación para inversiones, que reparten las Cortes, para corregir desigualdades entre territorios.",
+   "palabras": "fondo de compensacion interterritorial solidaridad",
+   "explica": "1528333dfd73"
+  },
+  "a159": {
+   "resumen": "Quién forma el Tribunal Constitucional.",
+   "explicacion": "Tiene 12 miembros nombrados por el Rey: cuatro propuestos por el Congreso y cuatro por el Senado (por tres quintos), dos por el Gobierno y dos por el Consejo General del Poder Judicial. Deben ser juristas con más de quince años de experiencia. Duran nueve años y se renuevan por tercios cada tres. No pueden tener cargos políticos ni dirigir partidos o sindicatos, y son independientes.",
+   "palabras": "tribunal constitucional magistrados renovacion",
+   "explica": "807140d61770"
+  },
+  "a160": {
+   "resumen": "El presidente del Tribunal Constitucional.",
+   "explicacion": "Lo elige el propio Tribunal entre sus miembros, lo nombra el Rey y dura tres años.",
+   "palabras": "presidente tribunal constitucional",
+   "explica": "b064ab81de53"
+  },
+  "a161": {
+   "resumen": "Qué hace el Tribunal Constitucional.",
+   "explicacion": "Decide si una ley va contra la Constitución (recurso de inconstitucionalidad), protege los derechos fundamentales (recurso de amparo) y resuelve los choques de competencias entre el Estado y las comunidades. Si el Gobierno recurre una norma autonómica, esta queda suspendida hasta que el Tribunal decida, en cinco meses como mucho.",
+   "palabras": "tribunal constitucional recurso de inconstitucionalidad amparo conflicto de competencias",
+   "explica": "c3b7a088a632"
+  },
+  "a162": {
+   "resumen": "Quién puede recurrir al Tribunal Constitucional.",
+   "explicacion": "Contra una ley pueden recurrir el presidente del Gobierno, el Defensor del Pueblo, 50 diputados, 50 senadores y los gobiernos y parlamentos autonómicos. El recurso de amparo lo puede presentar cualquier persona con interés legítimo, el Defensor del Pueblo y la Fiscalía.",
+   "palabras": "recurso inconstitucionalidad 50 diputados amparo",
+   "explica": "e921c28bed13"
+  },
+  "a163": {
+   "resumen": "Cuando un juez duda de una ley.",
+   "explicacion": "Si un juez cree que la ley que tiene que aplicar en un juicio puede ir contra la Constitución, se lo pregunta al Tribunal Constitucional (cuestión de inconstitucionalidad).",
+   "palabras": "cuestion de inconstitucionalidad jueces",
+   "explica": "f17fb243f180"
+  },
+  "a164": {
+   "resumen": "Las sentencias del Constitucional.",
+   "explicacion": "Se publican en el BOE con los votos discrepantes y contra ellas no cabe recurso. Si anulan una ley, valen para todos. La parte de la ley que no se anula sigue en vigor.",
+   "palabras": "sentencias tribunal constitucional",
+   "explica": "5e1b32dc77bc"
+  },
+  "a165": {
+   "resumen": "La ley del Tribunal Constitucional.",
+   "explicacion": "Una ley orgánica regula cómo funciona el Tribunal Constitucional, sus miembros y sus procedimientos.",
+   "palabras": "ley organica tribunal constitucional",
+   "explica": "2d357531ce40"
+  },
+  "a166": {
+   "resumen": "Quién puede proponer reformar la Constitución.",
+   "explicacion": "Pueden proponer una reforma el Gobierno, el Congreso, el Senado y los parlamentos autonómicos. Los ciudadanos no pueden hacerlo con firmas.",
+   "palabras": "reforma constitucional iniciativa",
+   "explica": "e2bb5db8c2f5"
+  },
+  "a167": {
+   "resumen": "Cómo se reforma la Constitución (vía ordinaria).",
+   "explicacion": "La reforma necesita tres quintos de cada Cámara. Si no se ponen de acuerdo, una comisión mixta propone un texto. Si aun así no sale, basta con dos tercios del Congreso si el Senado la apoyó por mayoría absoluta. Después hay referéndum solo si lo pide una décima parte de diputados o senadores en quince días. Así se hicieron las reformas de 1992, 2011, 2024 y 2026.",
+   "palabras": "reforma constitucional tres quintos referendum",
+   "explica": "2ae4d4099b85"
+  },
+  "a168": {
+   "resumen": "La reforma agravada: los temas más protegidos.",
+   "explicacion": "Para cambiar toda la Constitución o sus partes más protegidas (el Título preliminar, los derechos fundamentales o la Corona) hacen falta dos tercios de cada Cámara, disolver las Cortes, que las nuevas Cortes lo ratifiquen y aprueben por dos tercios, y un referéndum obligatorio.",
+   "palabras": "reforma agravada corona derechos fundamentales referendum",
+   "explica": "d732e66cd522"
+  },
+  "a169": {
+   "resumen": "No se puede reformar en guerra ni en estado de alarma.",
+   "explicacion": "No se puede empezar una reforma de la Constitución en tiempo de guerra ni durante un estado de alarma, excepción o sitio.",
+   "palabras": "reforma guerra estado de alarma",
+   "explica": "1c35df5af74f"
+  },
+  "primera": {
+   "resumen": "Los derechos históricos forales.",
+   "explicacion": "La Constitución protege los derechos históricos de los territorios forales (como el País Vasco y Navarra). Su actualización se hace dentro de la Constitución y los Estatutos.",
+   "palabras": "fueros derechos historicos pais vasco navarra concierto",
+   "explica": "755c4465ccb7"
+  },
+  "segunda": {
+   "resumen": "La mayoría de edad y el derecho foral.",
+   "explicacion": "Que la mayoría de edad sea a los 18 años no cambia lo que digan los derechos forales en asuntos privados.",
+   "palabras": "mayoria de edad derecho foral",
+   "explica": "d5a3c07fbf11"
+  },
+  "tercera": {
+   "resumen": "El régimen económico y fiscal de Canarias.",
+   "explicacion": "Para cambiar el régimen económico y fiscal especial de Canarias hace falta antes un informe de la comunidad autónoma.",
+   "palabras": "canarias regimen fiscal",
+   "explica": "1d0f4ba1c5d3"
+  },
+  "cuarta": {
+   "resumen": "Varias Audiencias Territoriales en una comunidad.",
+   "explicacion": "Las comunidades que tenían más de una Audiencia Territorial pueden mantenerlas y repartir sus funciones, según la ley del poder judicial.",
+   "palabras": "audiencias territoriales",
+   "explica": "664ef45b24bd"
+  },
+  "primera-2": {
+   "resumen": "Transitoria 1.ª: la autonomía de los territorios preautonómicos.",
+   "explicacion": "Norma para el paso a la democracia: los territorios con autonomía provisional podían iniciar el camino a la autonomía con acuerdo de la mayoría absoluta de su órgano provisional.",
+   "palabras": "preautonomias transicion",
+   "explica": "d39bef76b05a"
+  },
+  "segunda-2": {
+   "resumen": "Transitoria 2.ª: los territorios con Estatuto plebiscitado.",
+   "explicacion": "Los territorios que ya habían aprobado en el pasado un Estatuto en plebiscito y tenían autonomía provisional (Cataluña, País Vasco y Galicia) podían ir directamente a la vía de autonomía plena.",
+   "palabras": "cataluña pais vasco galicia estatuto plebiscito segunda republica",
+   "explica": "2a886a70f719"
+  },
+  "tercera-2": {
+   "resumen": "Transitoria 3.ª: esperar a las primeras elecciones municipales.",
+   "explicacion": "La iniciativa autonómica de los ayuntamientos se aplazó hasta las primeras elecciones municipales tras la Constitución.",
+   "palabras": "elecciones municipales 1979 transicion",
+   "explica": "15bbf9ec9b92"
+  },
+  "cuarta-2": {
+   "resumen": "Transitoria 4.ª: Navarra y el País Vasco.",
+   "explicacion": "Navarra puede incorporarse a la comunidad autónoma vasca si lo decide su Órgano Foral por mayoría y lo ratifica un referéndum en Navarra. Si no sale, solo se puede repetir en otro mandato del Órgano Foral y pasado el plazo del artículo 143.",
+   "palabras": "navarra pais vasco referendum incorporacion",
+   "explica": "1075450ab735"
+  },
+  "quinta": {
+   "resumen": "Transitoria 5.ª: Ceuta y Melilla.",
+   "explicacion": "Ceuta y Melilla podían ser comunidades autónomas si lo decidían sus ayuntamientos por mayoría absoluta y lo autorizaban las Cortes por ley orgánica.",
+   "palabras": "ceuta melilla autonomia",
+   "explica": "152614736e27"
+  },
+  "sexta": {
+   "resumen": "Transitoria 6.ª: orden para estudiar los Estatutos.",
+   "explicacion": "Si llegaban varios Estatutos a la vez a la Comisión Constitucional del Congreso, se estudiaban por orden de llegada.",
+   "palabras": "estatutos tramitacion",
+   "explica": "d3d402e35870"
+  },
+  "septima": {
+   "resumen": "Transitoria 7.ª: fin de los organismos preautonómicos.",
+   "explicacion": "Los organismos autonómicos provisionales se disolvían al crearse las instituciones del nuevo Estatuto, si fracasaba la iniciativa autonómica o si no la usaban en tres años.",
+   "palabras": "preautonomias disolucion",
+   "explica": "53d166e44c44"
+  },
+  "octava": {
+   "resumen": "Transitoria 8.ª: las primeras Cortes y el primer Gobierno.",
+   "explicacion": "Las Cortes que aprobaron la Constitución siguieron funcionando como Congreso y Senado, como mucho hasta el 15 de junio de 1981. El presidente del Gobierno de entonces podía disolver las Cortes o dimitir para que hubiera investidura. Explica también qué normas electorales se aplicaban mientras no hubiera nuevas leyes.",
+   "palabras": "transicion primeras cortes suarez 1979",
+   "explica": "6b61ddce47a8"
+  },
+  "novena": {
+   "resumen": "Transitoria 9.ª: la primera renovación del Tribunal Constitucional.",
+   "explicacion": "La primera renovación del Tribunal Constitucional, a los tres años, se hizo por sorteo para decidir qué grupo de cuatro miembros salía. A partir de ahí se renueva por tercios cada tres años.",
+   "palabras": "tribunal constitucional sorteo renovacion",
+   "explica": "4aa0a4437624"
+  },
+  "dd": {
+   "resumen": "Disposición derogatoria: fin de las leyes del franquismo.",
+   "explicacion": "Deroga la Ley para la Reforma Política de 1977 y las Leyes Fundamentales del franquismo (Principios del Movimiento Nacional, Fuero de los Españoles, Fuero del Trabajo, Ley de las Cortes, Ley de Sucesión, Ley Orgánica del Estado y Ley de Referéndum). También deroga las leyes de 1839 y 1876 en lo que afectaban a Álava, Guipúzcoa y Vizcaya, y cualquier norma contraria a la Constitución.",
+   "palabras": "derogacion franquismo leyes fundamentales movimiento nacional",
+   "explica": "84a49d1e0c0f"
+  },
+  "df": {
+   "resumen": "Disposición final: entrada en vigor.",
+   "explicacion": "La Constitución entró en vigor el mismo día en que se publicó en el BOE (29 de diciembre de 1978). También se publica en las demás lenguas de España.",
+   "palabras": "entrada en vigor 29 diciembre 1978 lenguas",
+   "explica": "070a63120365"
+  }
+ }
+}

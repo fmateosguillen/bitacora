@@ -10,10 +10,7 @@ import 'screens/ajustes_screen.dart';
 import 'screens/bienvenida_screen.dart';
 import 'screens/bitacora_screen.dart';
 import 'screens/hoy_screen.dart';
-import 'screens/leyes_screen.dart';
-import 'screens/elecciones_screen.dart';
-import 'screens/partidos_screen.dart';
-import 'screens/rumbo_screen.dart';
+import 'screens/inicio_screen.dart';
 import 'theme.dart';
 import 'widgets/gobierno_banner.dart';
 
@@ -75,99 +72,78 @@ class Inicio extends StatefulWidget {
 }
 
 class _InicioState extends State<Inicio> {
-  int _tab = 0;
+  Pestana _tab = Pestana.inicio;
 
-  static const _pantallas = [
-    HoyScreen(),
-    LeyesScreen(),
-    RumboScreen(),
-    BitacoraScreen(),
-    AjustesScreen(),
-  ];
+  void _irA(Pestana p) => setState(() => _tab = p);
+
+  Widget get _pantalla => switch (_tab) {
+    Pestana.inicio => InicioScreen(irA: _irA),
+    Pestana.hoy => const HoyScreen(),
+    Pestana.buscar => const BitacoraScreen(),
+    Pestana.ajustes => const AjustesScreen(),
+  };
 
   @override
   Widget build(BuildContext context) {
     final t = Tinta.of(context);
-    return Scaffold(
-      appBar: AppBar(
-        toolbarHeight: 64,
-        actions: [
-          IconButton(
-            tooltip: 'Resultados de las elecciones',
-            icon: const Icon(Icons.how_to_vote_outlined),
-            onPressed: () {
-              final el = AppScope.of(context).datos?.elecciones;
-              if (el == null || el.isEmpty) return;
-              Navigator.of(context).push(
-                MaterialPageRoute(builder: (_) => ProvinciasScreen(el.first)),
-              );
-            },
-          ),
-          IconButton(
-            tooltip: 'Partidos',
-            icon: const Icon(Icons.groups_outlined),
-            onPressed: () => Navigator.of(
-              context,
-            ).push(MaterialPageRoute(builder: (_) => const PartidosScreen())),
-          ),
-        ],
-        title: Row(
-          children: [
-            Icon(Icons.explore_outlined, color: t.acento),
-            const SizedBox(width: 8),
-            Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text('Bitácora', style: estiloLogo(context, size: 28)),
-                Text(
-                  'El diario de a bordo de la política española',
-                  style: TextStyle(
-                    fontSize: 12,
-                    color: t.suave,
-                    fontWeight: FontWeight.w600,
+    return PopScope(
+      // El botón «atrás» del móvil vuelve primero al inicio, no cierra la app.
+      canPop: _tab == Pestana.inicio,
+      onPopInvokedWithResult: (hecho, _) {
+        if (!hecho) _irA(Pestana.inicio);
+      },
+      child: Scaffold(
+        appBar: AppBar(
+          toolbarHeight: 64,
+          title: Row(
+            children: [
+              Icon(Icons.explore_outlined, color: t.acento),
+              const SizedBox(width: 8),
+              Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text('Bitácora', style: estiloLogo(context, size: 28)),
+                  Text(
+                    'El diario de a bordo de la política española',
+                    style: TextStyle(
+                      fontSize: 12,
+                      color: t.suave,
+                      fontWeight: FontWeight.w600,
+                    ),
                   ),
-                ),
-              ],
+                ],
+              ),
+            ],
+          ),
+        ),
+        body: Column(
+          children: [
+            const GobiernoBanner(),
+            Expanded(child: _pantalla),
+          ],
+        ),
+        bottomNavigationBar: NavigationBar(
+          selectedIndex: _tab.index,
+          onDestinationSelected: (i) => _irA(Pestana.values[i]),
+          destinations: const [
+            NavigationDestination(
+              icon: Icon(Icons.home_outlined),
+              selectedIcon: Icon(Icons.home),
+              label: 'Inicio',
+            ),
+            NavigationDestination(
+              icon: Icon(Icons.today_outlined),
+              selectedIcon: Icon(Icons.today),
+              label: 'Hoy',
+            ),
+            NavigationDestination(icon: Icon(Icons.search), label: 'Buscar'),
+            NavigationDestination(
+              icon: Icon(Icons.tune_outlined),
+              selectedIcon: Icon(Icons.tune),
+              label: 'Ajustes',
             ),
           ],
         ),
-      ),
-      body: Column(
-        children: [
-          const GobiernoBanner(),
-          Expanded(child: _pantallas[_tab]),
-        ],
-      ),
-      bottomNavigationBar: NavigationBar(
-        selectedIndex: _tab,
-        onDestinationSelected: (i) => setState(() => _tab = i),
-        destinations: const [
-          NavigationDestination(
-            icon: Icon(Icons.today_outlined),
-            selectedIcon: Icon(Icons.today),
-            label: 'Hoy',
-          ),
-          NavigationDestination(
-            icon: Icon(Icons.gavel_outlined),
-            selectedIcon: Icon(Icons.gavel),
-            label: 'Leyes',
-          ),
-          NavigationDestination(
-            icon: Icon(Icons.explore_outlined),
-            selectedIcon: Icon(Icons.explore),
-            label: 'Rumbo',
-          ),
-          NavigationDestination(
-            icon: Icon(Icons.menu_book_outlined),
-            selectedIcon: Icon(Icons.menu_book),
-            label: 'Bitácora',
-          ),
-          NavigationDestination(
-            icon: Icon(Icons.tune_outlined),
-            selectedIcon: Icon(Icons.tune),
-            label: 'Ajustes',
-          ),
-        ],
       ),
     );
   }

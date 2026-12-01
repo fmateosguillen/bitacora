@@ -1,0 +1,74 @@
+name: Constitución
+
+# Una vez por semana (lunes, 8:40 en invierno) descarga del BOE el texto
+# consolidado de la Constitución y monta data/constitucion.json.
+# Si el BOE trae algún cambio (una reforma nueva), abre un PR para que Javi
+# lo revise y un aviso: la explicación fácil del artículo cambiado hay que
+# reescribirla. Si no hay cambios, no hace nada.
+# En una rama de trabajo (al tocar el script) deja el resultado en esa rama.
+
+on:
+  schedule:
+    - cron: '40 7 * * 1'
+  workflow_dispatch:
+  push:
+    branches-ignore: [main]
+    paths:
+      - 'robot/recoger_constitucion.py'
+      - 'robot/montar_constitucion.py'
+      - 'robot/constitucion/explicaciones.json'
+      - '.github/workflows/constitucion.yml'
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency: constitucion
+
+env:
+  GIT_AUTHOR_NAME: Fco Javier Mateos Guillén
+  GIT_AUTHOR_EMAIL: 57353821+fmateosguillen@users.noreply.github.com
+  GIT_COMMITTER_NAME: Fco Javier Mateos Guillén
+  GIT_COMMITTER_EMAIL: 57353821+fmateosguillen@users.noreply.github.com
+
+jobs:
+  recoger:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar la Constitución del BOE
+        run: |
+          for i in 1 2 3; do
+            python3 robot/recoger_constitucion.py && break
+            [ "$i" = 3 ] && exit 1
+            sleep 60
+          done
+          if [ -f robot/montar_constitucion.py ]; then
+            python3 robot/montar_constitucion.py
+          fi
+      - name: Guardar
+        run: |
+          git add robot/constitucion robot/bruto/constitucion.xml data
+          if git diff --cached --quiet; then
+            echo "Sin cambios en la Constitución."
+            exit 0
+          fi
+          if [ "${{ github.ref_name }}" != main ]; then
+            git commit -m "Constitución: texto consolidado del BOE"
+            git push origin "HEAD:${{ github.ref_name }}"
+            exit 0
+          fi
+          DIA=$(TZ=Europe/Madrid date +%F)
+          RAMA="robot/constitucion-$DIA"
+          git switch -c "$RAMA"
+          git commit -m "Constitución: cambios en el BOE ($DIA)"
+          git push -f origin "$RAMA"
+          URL=$(gh api repos/${{ github.repository }}/pulls -f head="$RAMA" -f base=main \
+            -f title="Constitución: el BOE trae cambios ($DIA)" \
+            -f body="El texto consolidado de la Constitución ha cambiado en el BOE. Revisa qué artículo es y reescribe su explicación fácil en robot/constitucion/explicaciones.json antes de aprobar." \
+            --jq .html_url || true)
+          bash robot/avisar.sh "La Constitución ha cambiado en el BOE" \
+            "El robot ha visto un cambio en el texto consolidado de la Constitución. Hay que revisar el artículo y su explicación fácil. ${URL}"
