@@ -4,8 +4,40 @@
     {
       "fecha": "2026-12-01",
       "numero": 3,
-      "resumen": "Vox dice que ya ha hablado con el PP para empezar a negociar el nuevo Gobierno. Aún no hay ningún acuerdo.",
+      "resumen": "El BOE publica el cese de Sánchez, que sigue en funciones hasta que haya nuevo Gobierno. Vox dice que ya ha hablado con el PP para empezar a negociar; aún no hay acuerdo.",
       "hechos": [
+        {
+          "id": "2026-12-01-cese-sanchez-en-funciones",
+          "tipo": "boe",
+          "partidos": [],
+          "titulo": "El BOE publica el cese de Sánchez, que sigue en funciones",
+          "resumen": "El BOE de hoy, martes 1 de diciembre, publica el cese de Pedro Sánchez como presidente del Gobierno. Lo firmó el Rey el lunes 30 de noviembre. Es lo que manda la Constitución después de unas elecciones generales.",
+          "queSignifica": "Es un trámite que se hace siempre tras unas elecciones. No cambia nada en tu día a día. Sánchez sigue «en funciones»: sigue en el cargo solo para el día a día hasta que haya nuevo Gobierno. El siguiente paso es que el Congreso vote a un nuevo presidente.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: Real Decreto 1084/2026, cese del presidente del Gobierno",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25185",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "gobierno"
+          ],
+          "subtemas": [
+            "investidura"
+          ],
+          "etiquetas": [
+            "Pedro Sánchez",
+            "cese",
+            "Gobierno en funciones",
+            "Real Decreto 1084/2026",
+            "nuevo Gobierno"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
         {
           "id": "2026-12-01-vox-pp-negociar",
           "tipo": "gobierno",
