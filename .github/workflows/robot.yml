@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       paso:
-        description: 'recoger, plan-b, prueba-aviso o descubrir-fuentes'
+        description: 'recoger, plan-b, prueba-aviso o probar-fuentes'
         default: 'recoger'
       dia:
         description: 'AAAA-MM-DD (vacío = hoy)'
@@ -126,10 +126,12 @@ jobs:
           sleep 120
           gh issue close "$URL" --reason completed
 
-  descubrir-fuentes:
-    if: inputs.paso == 'descubrir-fuentes'
+  probar-fuentes:
+    if: inputs.paso == 'probar-fuentes'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Listar los canales RSS de las webs oficiales (no guarda nada)
+      - name: Comprobar los canales oficiales (no guarda nada)
+        run: python3 robot/recoger_oficial.py --probar
+      - name: Buscar canales nuevos en las webs oficiales (no guarda nada)
         run: python3 robot/descubrir_fuentes.py

@@ -13,6 +13,17 @@ import urllib.parse
 import urllib.request
 
 PORTADAS = {
+    "indices": [
+        "https://www.caib.es/eboibfront/indexrss.do?lang=es",
+        "https://www.gobiernodecanarias.org/boc/feeds/",
+        "https://www.parlamentodeandalucia.es/web/guest/sindicacion-rss",
+        "https://www.cantabria.es/enlaces_rss",
+        "https://www.xunta.gal/diario-oficial-galicia/suscricionsRSS.do",
+        "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Suscripcion-RSS",
+        "https://doe.juntaex.es/rss/index.php",
+        "https://www.parcan.es/noticias/canalrss",
+        "https://www.parlamento-larioja.org/comunicacion/fuentes-rss",
+    ],
     "estado": [
         "https://www.lamoncloa.gob.es/",
         "https://www.congreso.es/",
