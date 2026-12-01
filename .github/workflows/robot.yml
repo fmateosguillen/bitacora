@@ -20,10 +20,13 @@ on:
   workflow_dispatch:
     inputs:
       paso:
-        description: 'recoger, plan-b, prueba-aviso o probar-fuentes'
+        description: 'recoger, plan-b, prueba-aviso, probar-fuentes o candidaturas'
         default: 'recoger'
       dia:
         description: 'AAAA-MM-DD (vacío = hoy)'
+        required: false
+      hasta:
+        description: 'Solo para candidaturas: último día a mirar (vacío = hoy)'
         required: false
 
 permissions:
@@ -54,6 +57,7 @@ jobs:
           fi
           python3 robot/recoger_boe.py "$DIA"
           python3 robot/recoger_oficial.py "$DIA" || echo "Canales oficiales: fallo, sigo sin ellos"
+          python3 robot/recoger_candidaturas.py "$DIA" "$DIA" || echo "Candidaturas: fallo, sigo sin ellas"
           git add robot/bruto
           if ! git diff --cached --quiet; then
             git commit -m "BOE y canales oficiales del $DIA para el robot"
@@ -119,6 +123,25 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "Gasto del robot ($DIA)"
             git pull --rebase -q origin main && git push origin main
+          fi
+
+  candidaturas:
+    # Listas de candidatos y electos publicadas en el BOE, de una vez para un
+    # periodo (p. ej. desde la convocatoria). La pasada diaria ya mira el BOE
+    # de cada día, así que esto solo hace falta para lo que ya salió.
+    if: inputs.paso == 'candidaturas'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar candidaturas y electos del BOE
+        run: |
+          DESDE="${{ inputs.dia }}"; [ -z "$DESDE" ] && DESDE=$(TZ=Europe/Madrid date +%F)
+          HASTA="${{ inputs.hasta }}"; [ -z "$HASTA" ] && HASTA=$(TZ=Europe/Madrid date +%F)
+          python3 robot/recoger_candidaturas.py "$DESDE" "$HASTA"
+          git add robot/bruto/candidaturas
+          if ! git diff --cached --quiet; then
+            git commit -m "Candidaturas y electos del BOE ($DESDE a $HASTA)"
+            git pull --rebase -q origin main && git push
           fi
 
   prueba-aviso:
