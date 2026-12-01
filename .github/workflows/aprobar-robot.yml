@@ -21,6 +21,7 @@ on:
     branches: [main]
 
 permissions:
+  actions: write
   contents: write
   pull-requests: write
   issues: write
@@ -132,6 +133,12 @@ jobs:
           if [ $CODIGO -eq 0 ]; then
             gh api "repos/${{ github.repository }}/issues/$PR/comments" \
               -f body=$'Ha pasado todas las comprobaciones (fuentes españolas, regla de oro, enlaces, formato y tests) y se ha publicado sola.\n\n---\n_Comprobación automática de Bitácora_' >/dev/null
+            # Lo que fusiona este robot no lanza otros workflows (norma de GitHub
+            # para evitar bucles), así que el aviso al móvil se pide a mano.
+            FUSION=$(grep -o '"sha": *"[0-9a-f]*"' fusion.txt | head -1 | grep -o '[0-9a-f]\{40\}')
+            gh api -X POST "repos/${{ github.repository }}/actions/workflows/avisos.yml/dispatches" \
+              -f ref=main -f "inputs[prueba]=false" -f "inputs[commit]=$FUSION" \
+              || echo "No se ha podido lanzar el aviso al móvil."
           fi
           echo "codigo=$CODIGO" >> "$GITHUB_OUTPUT"
 
