@@ -248,6 +248,7 @@ Datos cargarDatos() {
     elecciones: (m['elecciones']!['elecciones'] as List)
         .map((e) => Eleccion.fromJson(e as Map<String, dynamic>))
         .toList(),
+    candidaturas: Candidaturas.fromJson(m['candidaturas']!),
     temas: Temas.fromJson(m['temas']!),
     gobierno: Gobierno.fromJson(m['gobierno']!),
     congreso: Congreso.fromJson(m['congreso']!),

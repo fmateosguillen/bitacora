@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:bitacora/app_state.dart';
 import 'package:bitacora/data_repo.dart';
 import 'package:bitacora/mapa.dart';
+import 'package:bitacora/models.dart';
 import 'package:bitacora/screens/elecciones_screen.dart';
 import 'package:bitacora/territorios.dart';
 import 'package:bitacora/theme.dart';
@@ -44,6 +45,29 @@ void main() {
       }
     },
   );
+
+  test('Electos previstos: en orden y saltando a quien renuncia', () {
+    final c = Candidaturas.fromJson({
+      'eleccion': 'x',
+      'provincias': {
+        'soria': [
+          {
+            'candidatura': 'PARTIDO (P)',
+            'partido': 'p',
+            'titulares': ['Ana', 'Bea'],
+            'suplentes': ['Carla'],
+          },
+        ],
+      },
+      'renuncias': [
+        {'provincia': 'soria', 'nombre': 'Ana', 'nota': 'Prueba.'},
+      ],
+    });
+    final e = c.electos('soria', 'p', 2);
+    expect(e.map((x) => x.nombre), ['Bea', 'Carla']);
+    expect(e.last.suplente, isTrue);
+    expect(c.electos('soria', 'otro', 1), isEmpty);
+  });
 
   testWidgets('Resultados: mapa, lista, buscador y ficha de un pueblo', (
     t,
@@ -101,10 +125,8 @@ void main() {
     );
     await _esperar(t);
     expect(find.text('SUS 12 DIPUTADOS'), findsOneWidget);
-    expect(
-      find.textContaining('Partido Popular (PP): los números 1 a 4'),
-      findsOneWidget,
-    );
+    expect(find.text('Partido Popular (PP) · 4 escaños'), findsOneWidget);
+    expect(find.text('1. Juan Bravo Baena'), findsOneWidget);
 
     // Ficha de un pueblo, aunque aún no haya votos por municipio.
     await t.pumpWidget(

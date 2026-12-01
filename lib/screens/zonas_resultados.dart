@@ -643,6 +643,14 @@ class _Diputados extends StatelessWidget {
     final tt = Theme.of(context).textTheme;
     final con = r.resultados.where((x) => x.escanos > 0).toList();
     if (con.isEmpty) return const SizedBox.shrink();
+    final cs = AppScope.of(context).datos!.candidaturas;
+    final listas = cs != null && cs.eleccion == e.id ? cs : null;
+    final renuncias = <Renuncia>[
+      if (listas != null)
+        for (final x in con)
+          if (listas.de(r.id, x.partido) case final c?)
+            ...listas.renunciasDe(r.id, c),
+    ];
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -658,42 +666,174 @@ class _Diputados extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               for (final x in con)
+                _DiputadosPartido(
+                  partido: x.partido,
+                  nombreBoe: x.nombre,
+                  escanos: x.escanos,
+                  electos:
+                      listas?.electos(r.id, x.partido, x.escanos) ?? const [],
+                ),
+              for (final rn in renuncias)
                 Padding(
-                  padding: const EdgeInsets.symmetric(vertical: 6),
-                  child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Padding(
-                        padding: const EdgeInsets.only(top: 4),
-                        child: PuntoPartido(
-                          _partido(context, x.partido),
-                          size: 14,
-                        ),
-                      ),
-                      const SizedBox(width: 10),
-                      Expanded(
-                        child: Text(
-                          '${_partido(context, x.partido)?.nombreCompleto ?? x.nombre}: '
-                          '${x.escanos == 1 ? 'el número 1 de su lista' : 'los números 1 a ${x.escanos} de su lista'}',
-                          style: tt.bodyLarge,
-                        ),
-                      ),
-                    ],
+                  padding: const EdgeInsets.only(top: 6),
+                  child: Text(
+                    '${rn.nombre} ha renunciado al escaño. ${rn.nota}',
+                    style: tt.bodyMedium,
                   ),
                 ),
               const Divider(),
               Text(
-                'Las listas son cerradas: entra la gente de cada lista en su '
-                'orden, según los escaños de su partido. Las listas son las que '
-                'publicó el BOE. Hasta que la Junta Electoral Provincial '
-                'proclama a los electos, son «electos previstos». Si alguien '
-                'renuncia, entra el siguiente de su lista.',
+                listas == null
+                    ? 'Las listas son cerradas: entra la gente de cada lista en '
+                          'su orden, según los escaños de su partido.'
+                    : 'Electos previstos: las listas son cerradas y entran los '
+                          'primeros de cada una, en el orden publicado en el BOE. '
+                          'Serán oficiales cuando la Junta Electoral Provincial '
+                          'los proclame tras el escrutinio. Si alguien renuncia, '
+                          'entra el siguiente de su lista.',
                 style: tt.bodyMedium?.copyWith(color: t.suave),
               ),
+              if (listas != null &&
+                  (listas.porProvincia[r.id]?.isNotEmpty ?? false))
+                Align(
+                  alignment: Alignment.centerLeft,
+                  child: TextButton.icon(
+                    icon: const Icon(Icons.format_list_numbered),
+                    label: const Text('Ver todas las listas de la provincia'),
+                    onPressed: () => Navigator.of(context).push(
+                      MaterialPageRoute(
+                        builder: (_) => ListasScreen(listas, r.id),
+                      ),
+                    ),
+                  ),
+                ),
             ],
           ),
         ),
       ],
+    );
+  }
+}
+
+class _DiputadosPartido extends StatelessWidget {
+  final String partido;
+  final String nombreBoe;
+  final int escanos;
+  final List<Electo> electos;
+  const _DiputadosPartido({
+    required this.partido,
+    required this.nombreBoe,
+    required this.escanos,
+    required this.electos,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final tt = Theme.of(context).textTheme;
+    final t = Tinta.of(context);
+    final nombre = _partido(context, partido)?.nombreCompleto ?? nombreBoe;
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 6),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Padding(
+            padding: const EdgeInsets.only(top: 4),
+            child: PuntoPartido(_partido(context, partido), size: 14),
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  electos.isEmpty
+                      ? '$nombre: ${escanos == 1 ? 'el número 1 de su lista' : 'los números 1 a $escanos de su lista'}'
+                      : '$nombre · $escanos ${escanos == 1 ? 'escaño' : 'escaños'}',
+                  style: tt.bodyLarge?.copyWith(fontWeight: FontWeight.w700),
+                ),
+                for (final el in electos)
+                  Text(
+                    el.suplente
+                        ? '${el.nombre} (suplente ${el.puesto})'
+                        : '${el.puesto}. ${el.nombre}',
+                    style: tt.bodyLarge,
+                  ),
+                if (electos.isNotEmpty && electos.length < escanos)
+                  Text(
+                    'Faltan nombres en la lista publicada.',
+                    style: tt.bodyMedium?.copyWith(color: t.suave),
+                  ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Todas las listas al Congreso de una provincia, tal como salen en el BOE.
+class ListasScreen extends StatelessWidget {
+  final Candidaturas listas;
+  final String provincia;
+  const ListasScreen(this.listas, this.provincia, {super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final tt = Theme.of(context).textTheme;
+    final t = Tinta.of(context);
+    final cs = listas.porProvincia[provincia] ?? const <Candidatura>[];
+    return Scaffold(
+      appBar: AppBar(title: Text('Listas de ${nombreTerritorio(provincia)}')),
+      body: ListView(
+        padding: margenLista(context, 20, 8, 20),
+        children: [
+          Text(
+            'Las ${cs.length} candidaturas al Congreso que se presentaron en '
+            '${nombreTerritorio(provincia)}, en el orden del BOE.',
+            style: tt.bodyLarge,
+          ),
+          if (listas.nota.isNotEmpty) ...[
+            const SizedBox(height: 8),
+            Text(listas.nota, style: tt.bodyMedium?.copyWith(color: t.suave)),
+          ],
+          for (final c in cs) ...[
+            TituloSeccion(
+              c.partido == null
+                  ? c.nombre
+                  : (_partido(context, c.partido!)?.nombreCompleto ?? c.nombre),
+            ),
+            if (c.partido != null &&
+                normalizar(
+                      _partido(context, c.partido!)?.nombreCompleto ?? '',
+                    ) !=
+                    normalizar(c.nombre))
+              Text(
+                'En el BOE: ${c.nombre}',
+                style: tt.bodyMedium?.copyWith(color: t.suave),
+              ),
+            for (var i = 0; i < c.titulares.length; i++)
+              Text('${i + 1}. ${c.titulares[i]}', style: tt.bodyLarge),
+            if (c.suplentes.isNotEmpty) ...[
+              const SizedBox(height: 6),
+              Text(
+                'Suplentes',
+                style: tt.bodyMedium?.copyWith(
+                  color: t.suave,
+                  fontWeight: FontWeight.w700,
+                ),
+              ),
+              for (var i = 0; i < c.suplentes.length; i++)
+                Text('${i + 1}. ${c.suplentes[i]}', style: tt.bodyMedium),
+            ],
+          ],
+          if (listas.fuentes.isNotEmpty) ...[
+            const TituloSeccion('Fuentes'),
+            ListaFuentes(listas.fuentes),
+          ],
+        ],
+      ),
     );
   }
 }

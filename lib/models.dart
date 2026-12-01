@@ -603,8 +603,116 @@ class Eleccion {
   );
 }
 
+/// Lista de una candidatura al Congreso en una provincia, en su orden.
+class Candidatura {
+  final String nombre; // tal como sale en el BOE
+  final String? partido; // id de congreso.json
+  final List<String> titulares;
+  final List<String> suplentes;
+
+  Candidatura({
+    required this.nombre,
+    required this.partido,
+    required this.titulares,
+    required this.suplentes,
+  });
+
+  factory Candidatura.fromJson(Map<String, dynamic> j) => Candidatura(
+    nombre: j['candidatura'] as String,
+    partido: j['partido'] as String?,
+    titulares: ((j['titulares'] as List?) ?? const []).cast<String>(),
+    suplentes: ((j['suplentes'] as List?) ?? const []).cast<String>(),
+  );
+}
+
+/// Alguien de una lista que deja su escaño (con su fuente oficial).
+class Renuncia {
+  final String provincia;
+  final String nombre;
+  final String nota;
+  Renuncia({required this.provincia, required this.nombre, required this.nota});
+
+  factory Renuncia.fromJson(Map<String, dynamic> j) => Renuncia(
+    provincia: j['provincia'] as String,
+    nombre: j['nombre'] as String,
+    nota: (j['nota'] as String?) ?? '',
+  );
+}
+
+/// Un escaño: quién lo ocupa y, si alguien renunció antes, a quién sustituye.
+class Electo {
+  final String nombre;
+  final int puesto; // 1, 2, 3… en su lista
+  final bool suplente;
+  const Electo(this.nombre, this.puesto, {this.suplente = false});
+}
+
+/// Listas al Congreso publicadas en el BOE para unas elecciones.
+class Candidaturas {
+  final String eleccion;
+  final String nota;
+  final List<Fuente> fuentes;
+  final Map<String, List<Candidatura>> porProvincia;
+  final List<Renuncia> renuncias;
+
+  Candidaturas({
+    required this.eleccion,
+    required this.nota,
+    required this.fuentes,
+    required this.porProvincia,
+    required this.renuncias,
+  });
+
+  factory Candidaturas.fromJson(Map<String, dynamic> j) => Candidaturas(
+    eleccion: j['eleccion'] as String,
+    nota: (j['nota'] as String?) ?? '',
+    fuentes: _fuentes(j['fuentes']),
+    porProvincia: {
+      for (final e in ((j['provincias'] as Map?) ?? const {}).entries)
+        e.key as String: [
+          for (final c in e.value as List)
+            Candidatura.fromJson(c as Map<String, dynamic>),
+        ],
+    },
+    renuncias: [
+      for (final r in (j['renuncias'] as List?) ?? const [])
+        Renuncia.fromJson(r as Map<String, dynamic>),
+    ],
+  );
+
+  Candidatura? de(String provincia, String partido) =>
+      porProvincia[provincia]?.where((c) => c.partido == partido).firstOrNull;
+
+  List<Renuncia> renunciasDe(String provincia, Candidatura c) => [
+    for (final r in renuncias)
+      if (r.provincia == provincia &&
+          (c.titulares.contains(r.nombre) || c.suplentes.contains(r.nombre)))
+        r,
+  ];
+
+  /// Quién ocupa los [escanos] de un partido: los primeros de su lista, en
+  /// orden, saltando a quien haya renunciado (y, si se acaban los titulares,
+  /// los suplentes).
+  List<Electo> electos(String provincia, String partido, int escanos) {
+    final c = de(provincia, partido);
+    if (c == null) return const [];
+    final fuera = {for (final r in renunciasDe(provincia, c)) r.nombre};
+    final r = <Electo>[];
+    for (var i = 0; i < c.titulares.length && r.length < escanos; i++) {
+      if (!fuera.contains(c.titulares[i])) r.add(Electo(c.titulares[i], i + 1));
+    }
+    for (var i = 0; i < c.suplentes.length && r.length < escanos; i++) {
+      if (!fuera.contains(c.suplentes[i])) {
+        r.add(Electo(c.suplentes[i], i + 1, suplente: true));
+      }
+    }
+    return r;
+  }
+}
+
 class Datos {
   final List<Eleccion> elecciones;
+  final Candidaturas? candidaturas;
   final Temas temas;
   final Gobierno gobierno;
   final Congreso congreso;
@@ -614,6 +722,7 @@ class Datos {
 
   Datos({
     this.elecciones = const [],
+    this.candidaturas,
     required this.temas,
     required this.gobierno,
     required this.congreso,
