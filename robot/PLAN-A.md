@@ -12,23 +12,56 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
 3. Antes de nada, crea en `main` el archivo `robot/registro/DIA.md` con la línea
    «En curso» y súbelo. Así el plan B sabe que hoy ya hay quien trabaja.
    Después lee `robot/GUIA-REDACCION.md` entera. Es obligatoria.
-4. Reúne lo ocurrido desde la última entrada:
-   - BOE: `robot/bruto/DIA.json` (lo deja el robot de GitHub a las 7:20,
-     con reintentos a las 7:50 y 8:20). boe.es está bloqueado desde la nube,
-     así que si no está, pide a GitHub que lo descargue:
+4. Reúne lo ocurrido desde la última entrada, en tres niveles. Empieza
+   siempre por lo que ya está descargado (gratis, no gasta búsquedas):
+   - `robot/bruto/DIA.json`: el BOE del día (lo deja el robot de GitHub a las
+     7:20, con reintentos a las 7:50 y 8:20). Mira también su sección I de
+     «Comunidad Autónoma de…»: son leyes autonómicas. boe.es está bloqueado
+     desde la nube, así que si no está, pide a GitHub que lo descargue:
      `gh api -X POST repos/fmateosguillen/bitacora/actions/workflows/robot.yml/dispatches -f ref=main -f 'inputs[paso]=recoger'`,
      espera unos 2 minutos y haz `git pull`. Si sigue sin estar, anótalo en
      el registro y sigue con el resto de fuentes.
-   - Congreso y Senado: votaciones y leyes aprobadas (congreso.es, senado.es).
-   - Gobierno: La Moncloa (referencias del Consejo de Ministros) y cambios de
-     cargos.
-   - Partidos y actualidad política: busca en prensa de líneas distintas (El
-     País, elDiario.es, Público, El Confidencial, La Vanguardia, 20minutos, El
-     Mundo, ABC, La Razón, El Español, EFE, Europa Press). Solo medios
-   españoles: nunca enlaces a medios de otros países (.mx, .ar, .co…).
-5. Aplica la regla de oro: solo entra lo que tenga documento oficial, o tres
-   medios de líneas distintas más el propio protagonista. Nada de rumores ni
-   encuestas. Ante la duda, fuera.
+   - `robot/bruto/DIA-oficial.json` (lo deja el mismo paso de GitHub): lo publicado ayer y hoy en los canales
+     oficiales de `robot/fuentes_oficiales.json` (Consejo de Ministros,
+     boletines y gobiernos y parlamentos autonómicos). Cada elemento trae ya su
+     `territorio`. Abre el enlace antes de usarlo.
+
+   Después busca en la web, con unas **15 búsquedas como mucho** en total:
+   - **Estado** (unas 5): votaciones y leyes del Congreso y el Senado,
+     Consejo de Ministros, cambios de cargos, decisiones de los partidos.
+   - **Comunidades** (unas 7): una búsqueda por cada grupo, con el nombre de
+     las comunidades y «Consejo de Gobierno», «parlamento», «ley» o
+     «presupuestos» y la fecha. Grupos: Andalucía y Extremadura; Cataluña,
+     Baleares y Comunidad Valenciana; Madrid y Castilla-La Mancha; Castilla y
+     León, Galicia y Asturias; País Vasco, Navarra, La Rioja y Cantabria;
+     Aragón y Murcia; Canarias, Ceuta y Melilla. Si un día pasa poco a nivel
+     nacional, dedica más a este nivel.
+   - **Provincias y capitales** (unas 3): solo si alguna búsqueda anterior
+     apunta a algo (presupuestos de una diputación, moción de censura en una
+     capital, cambio de alcalde).
+
+   Fuentes de prensa, siempre españolas y de líneas distintas:
+   - Nacionales: El País, elDiario.es, Público, El Confidencial, La
+     Vanguardia, 20minutos, El Mundo, ABC, La Razón, El Español, El
+     Periódico, RTVE, Cadena SER, COPE, Onda Cero, EFE, Europa Press.
+   - Regionales y locales (ejemplos, no lista cerrada): Diario de Sevilla, Sur,
+     Ideal, Heraldo de Aragón, La Nueva España, Diario de Mallorca, Canarias7,
+     El Diario Montañés, La Tribuna, El Norte de Castilla, Diario de León,
+     Ara, El Periódico, Levante-EMV, Las Provincias, Hoy, La Voz de Galicia,
+     Faro de Vigo, Telemadrid, La Verdad, Diario de Navarra, El Correo, Deia,
+     Naiz, La Rioja, El Faro de Ceuta, El Faro de Melilla, y las televisiones
+     autonómicas (Canal Sur, 3Cat, À Punt, TVG, EITB, Telemadrid…).
+   - Nunca medios de fuera de España (.mx, .ar, .co…, ni Infobae).
+5. Aplica la regla de oro de la guía (sección 2): camino A (documento oficial,
+   basta uno), B (palabra del propio protagonista en su canal oficial más un
+   medio, solo para lo que decide sobre sí mismo) o C (tres medios de líneas
+   distintas, una agencia cuenta una vez). Nada de rumores ni encuestas. Ante
+   la duda, fuera. Antes de descartar algo que solo cuenta un medio, mira si
+   el protagonista lo ha publicado en su web oficial (camino B) o si hay un
+   documento oficial (camino A): muchos descartes se salvan así.
+
+   Un día normal debería dar entre 3 y 8 hechos sumando los tres niveles. Si
+   salen menos, que sea porque no ha pasado más, no porque no se ha buscado.
 6. Escribe la entrada nueva al principio de `entradas` en `data/bitacora.json`
    (número = el mayor + 1, `fecha` = `DIA`), con el formato de las entradas que
    ya hay y todos los campos de la guía, incluido `territorios`. Si algo cambia
@@ -52,6 +85,8 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
    Javi.
 8. Siempre, haya entrada o no, completa `robot/registro/DIA.md` en `main` con
    qué fuentes has revisado, qué has incluido y qué has descartado y por qué.
+   Anota también cuántas búsquedas has hecho por nivel (estado, comunidades,
+   provincias) y qué canales de `DIA-oficial.json` han fallado.
    Ese archivo le dice al plan B que hoy no hace falta.
 
 9. Los lunes, y siempre que la prensa hable de un partido nuevo, revisa si
@@ -76,8 +111,12 @@ Son para no perder lo que pase durante el día. Deben ser rápidas y gastar poco
 1. No vuelvas a leer el BOE ni hagas el repaso completo. Busca solo novedades
    políticas desde la hora de la última pasada (mira `robot/registro/DIA.md`):
    votaciones o leyes aprobadas hoy, Consejo de Ministros, cambios de cargos,
-   acuerdos o anuncios oficiales de partidos.
-2. Haz pocas búsquedas (unas 5) y lee solo lo necesario para confirmar.
+   acuerdos o anuncios oficiales de partidos, y Consejos de Gobierno o plenos
+   autonómicos de hoy.
+2. Haz pocas búsquedas (unas 5: 3 de nivel estatal y 2 de comunidades) y lee
+   solo lo necesario para confirmar. Repasa también lo descartado por la
+   mañana: si ya hay documento oficial o comunicado del protagonista, puede
+   entrar ahora.
 3. Si nada cumple la regla de oro, añade una línea a `robot/registro/DIA.md`
    («15:00: sin novedades») y termina. No escribas nada más.
 4. Si hay novedades:
@@ -97,3 +136,12 @@ Son para no perder lo que pase durante el día. Deben ser rápidas y gastar poco
   firmas de herramientas, ni en commits ni en el PR.
 - No toques el código de la app ni los colores. Solo `data/` y `robot/`.
 - Para GitHub usa solo `gh api` (REST). `gh pr` y `gh issue` no funcionan en la nube.
+
+## Mantener los canales oficiales
+
+`robot/fuentes_oficiales.json` lista los canales RSS oficiales que GitHub
+descarga gratis cada mañana en `robot/bruto/DIA-oficial.json`. Para comprobar
+que siguen funcionando, o buscar canales nuevos, lanza el robot de GitHub
+Actions con el paso `probar-fuentes`: no guarda nada, solo lo muestra. Un canal
+solo se añade si esa prueba lo lee bien. Si `DIA-oficial.json` trae un canal en
+`errores` varios días seguidos, anótalo en el registro para quitarlo.
