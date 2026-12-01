@@ -129,7 +129,8 @@ class _ConstitucionScreenState extends State<ConstitucionScreen> {
                   'Prueba con otra palabra, por ejemplo «trabajo», «elecciones» '
                   'o el número de un artículo.',
             ),
-          for (final a in resultados.take(60)) FilaArticulo(c, a),
+          for (final a in resultados.take(60))
+            FilaArticulo(c, a, volver: 'Constitución'),
         ] else ...[
           const SizedBox(height: 12),
           _TarjetaReformas(c),
@@ -253,6 +254,8 @@ class _FilaParte extends StatelessWidget {
                         p.nombre,
                         style: Theme.of(context).textTheme.titleMedium,
                       ),
+                      if (p.resumen.isNotEmpty)
+                        Text(p.resumen, style: const TextStyle(fontSize: 16)),
                       Text(
                         p.rango(c),
                         style: TextStyle(color: t.suave, fontSize: 15),
@@ -298,7 +301,7 @@ class ParteScreen extends StatelessWidget {
         hijos.add(TituloSeccion(g));
       }
       grupo = g;
-      hijos.add(FilaArticulo(c, a));
+      hijos.add(FilaArticulo(c, a, volver: p.nombre));
     }
     return Scaffold(
       appBar: AppBar(
@@ -329,7 +332,10 @@ class ParteScreen extends StatelessWidget {
 class FilaArticulo extends StatelessWidget {
   final Constitucion c;
   final Articulo a;
-  const FilaArticulo(this.c, this.a, {super.key});
+
+  /// Texto del botón de volver en el artículo: de dónde viene la persona.
+  final String volver;
+  const FilaArticulo(this.c, this.a, {super.key, required this.volver});
 
   @override
   Widget build(BuildContext context) {
@@ -340,9 +346,11 @@ class FilaArticulo extends StatelessWidget {
       child: Card(
         child: InkWell(
           borderRadius: BorderRadius.circular(6),
-          onTap: () => Navigator.of(
-            context,
-          ).push(MaterialPageRoute<void>(builder: (_) => ArticuloScreen(c, a))),
+          onTap: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(
+              builder: (_) => ArticuloScreen(c, a, volver: volver),
+            ),
+          ),
           child: Padding(
             padding: const EdgeInsets.fromLTRB(16, 12, 8, 12),
             child: Row(
@@ -381,7 +389,8 @@ class FilaArticulo extends StatelessWidget {
 class ArticuloScreen extends StatefulWidget {
   final Constitucion c;
   final Articulo a;
-  const ArticuloScreen(this.c, this.a, {super.key});
+  final String volver;
+  const ArticuloScreen(this.c, this.a, {super.key, required this.volver});
 
   @override
   State<ArticuloScreen> createState() => _ArticuloScreenState();
@@ -392,7 +401,9 @@ class _ArticuloScreenState extends State<ArticuloScreen> {
   bool _verAntes = false;
 
   void _ir(Articulo otro) => Navigator.of(context).pushReplacement(
-    MaterialPageRoute<void>(builder: (_) => ArticuloScreen(widget.c, otro)),
+    MaterialPageRoute<void>(
+      builder: (_) => ArticuloScreen(widget.c, otro, volver: widget.volver),
+    ),
   );
 
   @override
@@ -408,10 +419,7 @@ class _ArticuloScreenState extends State<ArticuloScreen> {
     final siguiente = i < c.articulos.length - 1 ? c.articulos[i + 1] : null;
 
     return Scaffold(
-      appBar: AppBar(
-        leadingWidth: 220,
-        leading: BotonVolver(parte?.nombre ?? 'Volver'),
-      ),
+      appBar: AppBar(leadingWidth: 220, leading: BotonVolver(widget.volver)),
       body: ListView(
         padding: margenLista(context, 16, 4, 16),
         children: [
@@ -431,6 +439,16 @@ class _ArticuloScreenState extends State<ArticuloScreen> {
           const SizedBox(height: 14),
           SegmentedButton<bool>(
             showSelectedIcon: false,
+            style: SegmentedButton.styleFrom(
+              selectedBackgroundColor: t.acento.withValues(alpha: 0.22),
+              selectedForegroundColor: t.texto,
+              foregroundColor: t.texto,
+              side: BorderSide(color: t.linea, width: 1.5),
+              textStyle: const TextStyle(
+                fontSize: 16,
+                fontWeight: FontWeight.w800,
+              ),
+            ),
             segments: const [
               ButtonSegment(value: false, label: Text('Explicado fácil')),
               ButtonSegment(value: true, label: Text('Texto oficial')),
@@ -464,7 +482,7 @@ class _ArticuloScreenState extends State<ArticuloScreen> {
             ),
           ),
           if (r != null) ...[
-            TituloSeccion('Último cambio: ${fechaCorta(r.fecha)}'),
+            const TituloSeccion('Último cambio'),
             Container(
               padding: const EdgeInsets.only(left: 12),
               decoration: BoxDecoration(
@@ -474,7 +492,11 @@ class _ArticuloScreenState extends State<ArticuloScreen> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(r.nombre, style: tt.titleMedium),
-                  const SizedBox(height: 4),
+                  Text(
+                    'Publicada en el BOE el ${fechaLarga(r.fecha).toLowerCase()}',
+                    style: TextStyle(color: t.suave, fontSize: 14),
+                  ),
+                  const SizedBox(height: 6),
                   if (r.cambio.isNotEmpty) Text(r.cambio, style: tt.bodyLarge),
                   if (r.como.isNotEmpty) ...[
                     const SizedBox(height: 8),
@@ -612,7 +634,8 @@ class ReformasScreen extends StatelessWidget {
             ],
             const SizedBox(height: 6),
             for (final id in r.articulos)
-              if (c.articulo(id) case final a?) FilaArticulo(c, a),
+              if (c.articulo(id) case final a?)
+                FilaArticulo(c, a, volver: 'Reformas'),
             ListaFuentes([
               Fuente(nombre: '${r.nombre} (BOE)', url: r.url, tipo: 'oficial'),
               for (final f in r.fuentes)
