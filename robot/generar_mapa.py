@@ -45,6 +45,9 @@ ETIQUETAS = {"ceuta": ("Ceuta", RECUADROS["ceuta"]),
              "melilla": ("Melilla", RECUADROS["melilla"])}
 
 
+SIN_LIMITES = {"48916": "Ziortza-Bolibar"}
+
+
 def ampliar(anillos, caja):
     """Encaja la forma en la parte de abajo de su recuadro (arriba va el nombre)."""
     xs = [c for a in anillos for c in a[0::2]]
@@ -137,6 +140,11 @@ def main():
         indice.append([ine, nombre])
         porprov.setdefault(prov, []).append(
             {"ine": ine, "nombre": nombre, "anillos": anillos(g, 6)})
+    # Municipios que existen en los resultados pero no tienen límites propios en
+    # es-atlas (se crearon después): van al buscador aunque no salgan pintados.
+    for ine, nombre in SIN_LIMITES.items():
+        if ine not in {m[0] for m in indice}:
+            indice.append([ine, nombre])
     indice.sort()
     escribir(destino / "municipios.json", {"fuente": "IGN (vía es-atlas, MIT)",
                                            "municipios": indice})

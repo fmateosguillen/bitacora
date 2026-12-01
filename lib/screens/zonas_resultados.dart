@@ -1002,6 +1002,13 @@ class MunicipioScreen extends StatelessWidget {
                       'solos, sin actualizar la app.',
                       style: tt.bodyLarge,
                     )
+                  else if (v.resultados.isEmpty)
+                    Text(
+                      'Sin datos: la mesa de este pueblo aún no estaba '
+                      'escrutada en el recuento provisional. Saldrá cuando '
+                      'se publiquen los resultados definitivos.',
+                      style: tt.bodyLarge,
+                    )
                   else ...[
                     if (v.participacion != null)
                       Text(
