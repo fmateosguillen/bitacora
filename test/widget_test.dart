@@ -6,6 +6,7 @@ import 'package:bitacora/territorios.dart';
 import 'package:bitacora/data_repo.dart';
 import 'package:bitacora/models.dart';
 import 'package:bitacora/programas.dart';
+import 'package:bitacora/screens/inicio_screen.dart';
 import 'package:bitacora/version_nueva.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -192,6 +193,13 @@ void main() {
     expect(m.coincide(palabrasBusqueda('Millón')), isTrue);
     expect(m.coincide(palabrasBusqueda('vivienda pensiones')), isFalse);
     expect(m.coincide(palabrasBusqueda('ill')), isFalse);
+  });
+
+  test('El inicio saluda según la hora', () {
+    expect(InicioScreen.saludo(DateTime(2026, 12, 1, 8)), 'Buenos días');
+    expect(InicioScreen.saludo(DateTime(2026, 12, 1, 16)), 'Buenas tardes');
+    expect(InicioScreen.saludo(DateTime(2026, 12, 1, 23)), 'Buenas noches');
+    expect(InicioScreen.saludo(DateTime(2026, 12, 1, 3)), 'Buenas noches');
   });
 }
 

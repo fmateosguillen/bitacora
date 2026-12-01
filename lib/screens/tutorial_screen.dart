@@ -28,6 +28,13 @@ class _TutorialScreenState extends State<TutorialScreen> {
 
   static final _pasos = <_Paso>[
     const _Paso(
+      Icons.home_outlined,
+      'Inicio',
+      'Es tu punto de partida. Ahí están todas las secciones, cada una con una '
+          'frase que explica para qué sirve. Si te pierdes, toca «Inicio» en la '
+          'barra de abajo y vuelves aquí.',
+    ),
+    const _Paso(
       Icons.today_outlined,
       'Hoy',
       'Cada mañana, lo importante de la política en pocas tarjetas. Toca una '
@@ -52,15 +59,15 @@ class _TutorialScreenState extends State<TutorialScreen> {
           'investidura… Tócala para ver qué significa cada paso.',
     ),
     const _Paso(
-      Icons.menu_book_outlined,
-      'Bitácora',
-      'Todo lo ocurrido, día a día. Busca como lo dirías: «vivienda en '
+      Icons.search,
+      'Buscar',
+      'Abre la Bitácora: todo lo ocurrido, día a día. Busca como lo dirías: «vivienda en '
           'Sevilla», «qué pasó con el PSOE» o «leyes con Rajoy». También hay '
           'filtros por tema, partido, zona y fechas.',
     ),
     const _Paso(
       Icons.explore_outlined,
-      'Rumbo',
+      'Promesas',
       'Lo que prometió cada partido y si lo cumple: verde si está cumplido, '
           'amarillo si va a medias y gris si no se ha cumplido.',
     ),
