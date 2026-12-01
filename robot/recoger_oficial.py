@@ -67,8 +67,39 @@ def hijo(el, *nombres):
     return None
 
 
+def entradas_regex(xml: bytes):
+    """Para canales con XML mal formado: saca <item> con expresiones regulares."""
+    s = xml.decode("utf-8", "replace")
+    for bloque in re.findall(r"<(?:item|entry)\b.*?</(?:item|entry)>", s, re.S | re.I):
+        def campo(*nombres):
+            for n in nombres:
+                m = re.search(rf"<{n}\b[^>]*>(.*?)</{n}>", bloque, re.S | re.I)
+                if m:
+                    return re.sub(r"^<!\[CDATA\[|\]\]>$", "", m.group(1).strip())
+            return ""
+        enlace = campo("link")
+        if not enlace:
+            m = re.search(r'<link[^>]+href="([^"]+)"', bloque, re.I)
+            enlace = m.group(1) if m else ""
+        yield {
+            "titulo": limpio(campo("title")),
+            "url": unescape(enlace).strip(),
+            "resumen": limpio(campo("description", "summary", "content"))[:MAX_RESUMEN],
+            "fecha": fecha(campo("pubDate", "dc:date", "published", "updated")),
+        }
+
+
+def titulo_canal(xml: bytes) -> str:
+    m = re.search(rb"<title[^>]*>(.*?)</title>", xml, re.S | re.I)
+    return limpio(m.group(1).decode("utf-8", "replace")) if m else ""
+
+
 def entradas(xml: bytes):
-    raiz = ET.fromstring(xml)
+    try:
+        raiz = ET.fromstring(xml)
+    except ET.ParseError:
+        yield from entradas_regex(xml)
+        return
     for el in raiz.iter():
         if sin_ns(el.tag) not in ("item", "entry"):
             continue
@@ -96,7 +127,8 @@ def main():
     items, errores = [], []
     for f in fuentes:
         try:
-            todas = list(entradas(descargar(f["url"])))
+            crudo = descargar(f["url"])
+            todas = list(entradas(crudo))
         except Exception as e:
             errores.append({"fuente": f["nombre"], "error": f"{type(e).__name__}: {e}"[:200]})
             print(f"ERROR  {f['nombre']}: {type(e).__name__}: {e}")
@@ -106,6 +138,7 @@ def main():
         ultima = fechas[-1].isoformat() if fechas else "sin fecha"
         print(f"OK     {f['nombre']}: {len(todas)} elementos, último {ultima}, {len(recientes)} recientes")
         if probar:
+            print(f"         canal: {titulo_canal(crudo)[:100]}")
             for x in todas[:3]:
                 print(f"         · {x['fecha']} {x['titulo'][:110]} <{x['url']}>")
         for x in recientes[:MAX_POR_CANAL]:
