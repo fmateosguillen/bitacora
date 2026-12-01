@@ -273,6 +273,13 @@ class _MapaEspana extends StatelessWidget {
                     ? m.comunidades
                     : const [],
                 recuadro: soloProvincias == null ? m.recuadroCanarias : null,
+                recuadros: [
+                  for (final r in m.recuadros)
+                    if (soloProvincias == null ||
+                        soloProvincias!.contains(r.id))
+                      r,
+                ],
+                lineaRecuadro: t.suave,
                 descripcion:
                     'Mapa de ${soloProvincias == null ? 'España' : 'la comunidad'} '
                     'por provincias, cada una del color del partido más '

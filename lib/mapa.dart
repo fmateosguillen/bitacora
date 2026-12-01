@@ -44,13 +44,29 @@ Path _path(List anillos) {
 Rect _union(Iterable<Forma> fs) =>
     fs.map((f) => f.limites).reduce((a, b) => a.expandToInclude(b));
 
+/// Recuadro con una zona ampliada (Ceuta, Melilla): se toca entero.
+class RecuadroMapa {
+  final String id;
+  final String etiqueta;
+  final Rect caja;
+  const RecuadroMapa(this.id, this.etiqueta, this.caja);
+}
+
 class MapaEspana {
   final List<Forma> provincias;
   final List<Path> comunidades;
   final Path recuadroCanarias;
+  final List<RecuadroMapa> recuadros;
   final Rect limites;
-  MapaEspana(this.provincias, this.comunidades, this.recuadroCanarias)
-    : limites = _union(provincias).inflate(60);
+  MapaEspana(
+    this.provincias,
+    this.comunidades,
+    this.recuadroCanarias,
+    this.recuadros,
+  ) : limites = recuadros
+          .map((r) => r.caja)
+          .fold(_union(provincias), (a, b) => a.expandToInclude(b))
+          .inflate(60);
 }
 
 class MapaProvincia {
@@ -152,6 +168,19 @@ class Mapas {
       ],
       [for (final c in j['comunidades'] as List) _path(c['anillos'])],
       recuadro,
+      [
+        for (final r in (j['recuadros'] as List?) ?? const [])
+          RecuadroMapa(
+            r['id'] as String,
+            r['etiqueta'] as String,
+            Rect.fromLTRB(
+              (r['caja'][0] as num).toDouble(),
+              (r['caja'][1] as num).toDouble(),
+              (r['caja'][2] as num).toDouble(),
+              (r['caja'][3] as num).toDouble(),
+            ),
+          ),
+      ],
     );
   }
 
@@ -307,6 +336,8 @@ class MapaInteractivo extends StatefulWidget {
   final Color borde;
   final List<Path> bordesGruesos;
   final Path? recuadro;
+  final List<RecuadroMapa> recuadros;
+  final Color lineaRecuadro;
   final String? resaltado;
   final void Function(Forma f)? alTocar;
   final String descripcion;
@@ -321,6 +352,8 @@ class MapaInteractivo extends StatefulWidget {
     required this.descripcion,
     this.bordesGruesos = const [],
     this.recuadro,
+    this.recuadros = const [],
+    this.lineaRecuadro = const Color(0xFF8A8F98),
     this.resaltado,
     this.alTocar,
   });
@@ -393,6 +426,14 @@ class _MapaInteractivoState extends State<MapaInteractivo> {
                           ? null
                           : (d) {
                               final p = d.localPosition / escala + l.topLeft;
+                              for (final r in widget.recuadros) {
+                                if (!r.caja.contains(p)) continue;
+                                final f = widget.formas
+                                    .where((f) => f.id == r.id)
+                                    .firstOrNull;
+                                if (f != null) widget.alTocar!(f);
+                                return;
+                              }
                               for (final f in widget.formas) {
                                 if (f.limites.contains(p) &&
                                     f.contorno.contains(p)) {
@@ -411,6 +452,8 @@ class _MapaInteractivoState extends State<MapaInteractivo> {
                           borde: widget.borde,
                           bordesGruesos: widget.bordesGruesos,
                           recuadro: widget.recuadro,
+                          recuadros: widget.recuadros,
+                          lineaRecuadro: widget.lineaRecuadro,
                           resaltado: widget.resaltado,
                           zoom: _zoom,
                         ),
@@ -470,6 +513,8 @@ class _PintaMapa extends CustomPainter {
   final Color borde;
   final List<Path> bordesGruesos;
   final Path? recuadro;
+  final List<RecuadroMapa> recuadros;
+  final Color lineaRecuadro;
   final String? resaltado;
   final double zoom;
 
@@ -481,6 +526,8 @@ class _PintaMapa extends CustomPainter {
     required this.borde,
     required this.bordesGruesos,
     required this.recuadro,
+    required this.recuadros,
+    required this.lineaRecuadro,
     required this.resaltado,
     required this.zoom,
   });
@@ -512,13 +559,31 @@ class _PintaMapa extends CustomPainter {
     for (final b in bordesGruesos) {
       canvas.drawPath(b, gruesa);
     }
-    if (recuadro != null) {
-      canvas.drawPath(
-        recuadro!,
-        Paint()
-          ..style = PaintingStyle.stroke
-          ..color = borde
-          ..strokeWidth = px(1),
+    final marco = Paint()
+      ..style = PaintingStyle.stroke
+      ..color = lineaRecuadro
+      ..strokeWidth = px(1);
+    if (recuadro != null) canvas.drawPath(recuadro!, marco);
+    for (final r in recuadros) {
+      canvas.drawRRect(
+        RRect.fromRectAndRadius(r.caja, Radius.circular(px(6))),
+        marco,
+      );
+      // El nombre, en píxeles de pantalla legibles sea cual sea el zoom.
+      final tp = TextPainter(
+        text: TextSpan(
+          text: r.etiqueta,
+          style: TextStyle(
+            color: lineaRecuadro,
+            fontSize: px(13),
+            fontWeight: FontWeight.w700,
+          ),
+        ),
+        textDirection: TextDirection.ltr,
+      )..layout();
+      tp.paint(
+        canvas,
+        Offset(r.caja.center.dx - tp.width / 2, r.caja.top + px(4)),
       );
     }
     final r = formas.where((f) => f.id == resaltado).firstOrNull;
