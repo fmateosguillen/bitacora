@@ -1,0 +1,20 @@
+{
+ "nota": "Canales RSS/Atom de webs oficiales españolas que lee robot/recoger_oficial.py cada mañana. Solo direcciones comprobadas con robot/descubrir_fuentes.py y el paso «probar-fuentes» del robot. Nunca añadir una a mano sin probarla.",
+ "fuentes": [
+  {"nombre": "La Moncloa: Referencias del Consejo de Ministros", "url": "https://www.lamoncloa.gob.es/Paginas/rss.aspx?tipo=16", "territorio": "estado", "tipo": "gobierno"},
+  {"nombre": "La Moncloa: Resúmenes del Consejo de Ministros", "url": "https://www.lamoncloa.gob.es/Paginas/rss.aspx?tipo=15", "territorio": "estado", "tipo": "gobierno"},
+  {"nombre": "La Moncloa: Noticias del Presidente del Gobierno", "url": "https://www.lamoncloa.gob.es/Paginas/rss.aspx?tipo=20", "territorio": "estado", "tipo": "gobierno"},
+  {"nombre": "La Moncloa: Noticias de los Ministerios", "url": "https://www.lamoncloa.gob.es/Paginas/rss.aspx?tipo=2", "territorio": "estado", "tipo": "gobierno"},
+  {"nombre": "BOIB (Illes Balears)", "url": "https://www.caib.es/eboibfront/indexrss.do?lang=es", "territorio": "baleares", "tipo": "boletin"},
+  {"nombre": "Govern de les Illes Balears: notícies", "url": "https://www.caib.es/govern/rss.do?lang=es", "territorio": "baleares", "tipo": "gobierno"},
+  {"nombre": "DOE (Extremadura): Disposiciones generales", "url": "https://doe.juntaex.es/rss/rss.php?seccion=1", "territorio": "extremadura", "tipo": "boletin"},
+  {"nombre": "DOE (Extremadura): Autoridades y personal", "url": "https://doe.juntaex.es/rss/rss.php?seccion=2", "territorio": "extremadura", "tipo": "boletin"},
+  {"nombre": "Asamblea de Extremadura: agenda", "url": "https://www.asambleaex.es/rssagenda", "territorio": "extremadura", "tipo": "parlamento"},
+  {"nombre": "Parlamento de Canarias: noticias", "url": "https://www.parcan.es/noticias/canalrss", "territorio": "canarias", "tipo": "parlamento"},
+  {"nombre": "Cortes de Castilla-La Mancha", "url": "https://www.cortesclm.es/index.php?format=feed&type=rss", "territorio": "castilla-la-mancha", "tipo": "parlamento"},
+  {"nombre": "Junta de Castilla-La Mancha: noticias", "url": "https://www.castillalamancha.es/actualidad/noticias-rss", "territorio": "castilla-la-mancha", "tipo": "gobierno"},
+  {"nombre": "Xunta de Galicia: notas de prensa", "url": "https://www.xunta.gal/novas_rss.htm", "territorio": "galicia", "tipo": "gobierno"},
+  {"nombre": "Parlamento de La Rioja: leyes aprobadas", "url": "https://www.parlamento-larioja.org/recursos-de-informacion/leyes-aprobadas/ultimas-leyes-aprobadas/RSS", "territorio": "la-rioja", "tipo": "parlamento"},
+  {"nombre": "Parlamento de La Rioja: noticias", "url": "https://www.parlamento-larioja.org/comunicacion/noticias/noticias-de-actualidad/RSS", "territorio": "la-rioja", "tipo": "parlamento"}
+ ]
+}
