@@ -1,6 +1,9 @@
 name: Robot diario
 
 # 1. «recoger» (7:20 en invierno): descarga el BOE del día, sin IA y gratis.
+#    GitHub no garantiza que las tareas programadas salten a su hora (a veces
+#    se retrasan o se saltan), así que se reintenta a las 7:50 y 8:20. Si el
+#    BOE de hoy ya está guardado, el reintento no hace nada.
 # 2. Plan A: una tarea diaria en la nube de Claude (con la suscripción de Javi)
 #    redacta la entrada y abre un PR para aprobar. Deja robot/registro/DIA.md.
 # 3. «plan-b» (11:40 en invierno): solo si el plan A no ha dejado su registro.
@@ -10,6 +13,8 @@ name: Robot diario
 on:
   schedule:
     - cron: '20 6 * * *'
+    - cron: '50 6 * * *'
+    - cron: '20 7 * * *'
     - cron: '40 10 * * *'
   workflow_dispatch:
     inputs:
@@ -35,13 +40,17 @@ env:
 
 jobs:
   recoger:
-    if: github.event.schedule == '20 6 * * *' || inputs.paso == 'recoger'
+    if: (github.event_name == 'schedule' && github.event.schedule != '40 10 * * *') || inputs.paso == 'recoger'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Descargar el BOE
         run: |
           DIA="${{ inputs.dia }}"; [ -z "$DIA" ] && DIA=$(TZ=Europe/Madrid date +%F)
+          if [ "${{ github.event_name }}" = schedule ] && [ -f "robot/bruto/$DIA.json" ]; then
+            echo "El BOE del $DIA ya está guardado. Nada que hacer."
+            exit 0
+          fi
           python3 robot/recoger_boe.py "$DIA"
           git add robot/bruto
           if ! git diff --cached --quiet; then

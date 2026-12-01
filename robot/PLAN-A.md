@@ -13,8 +13,12 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
    «En curso» y súbelo. Así el plan B sabe que hoy ya hay quien trabaja.
    Después lee `robot/GUIA-REDACCION.md` entera. Es obligatoria.
 4. Reúne lo ocurrido desde la última entrada:
-   - BOE: `robot/bruto/DIA.json` si existe (lo deja el robot de GitHub a las
-     7:20). Si no, consulta el sumario en boe.es.
+   - BOE: `robot/bruto/DIA.json` (lo deja el robot de GitHub a las 7:20,
+     con reintentos a las 7:50 y 8:20). boe.es está bloqueado desde la nube,
+     así que si no está, pide a GitHub que lo descargue:
+     `gh api -X POST repos/fmateosguillen/bitacora/actions/workflows/robot.yml/dispatches -f ref=main -f 'inputs[paso]=recoger'`,
+     espera unos 2 minutos y haz `git pull`. Si sigue sin estar, anótalo en
+     el registro y sigue con el resto de fuentes.
    - Congreso y Senado: votaciones y leyes aprobadas (congreso.es, senado.es).
    - Gobierno: La Moncloa (referencias del Consejo de Ministros) y cambios de
      cargos.
