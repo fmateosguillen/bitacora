@@ -42,6 +42,7 @@ class InicioScreen extends StatelessWidget {
     return ListView(
       padding: margenLista(context),
       children: [
+        const AvisoVersionNueva(),
         Text(
           '${saludo(DateTime.now())}. ¿Qué quieres saber?',
           style: tt.headlineSmall,
@@ -257,6 +258,52 @@ class BotonVolver extends StatelessWidget {
         style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700),
       ),
       onPressed: () => Navigator.of(context).maybePop(),
+    );
+  }
+}
+
+/// Aviso de versión nueva de la app, con su botón para descargarla.
+/// Sale arriba del todo en el inicio, que es lo primero que se ve.
+class AvisoVersionNueva extends StatelessWidget {
+  const AvisoVersionNueva({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final st = AppScope.of(context);
+    final tt = Theme.of(context).textTheme;
+    if (st.versionNueva == null) return const SizedBox.shrink();
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 12),
+      child: Card(
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(16, 12, 8, 4),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text('Hay una versión nueva de la app', style: tt.titleMedium),
+              const SizedBox(height: 4),
+              const Text(
+                'Descárgala e instálala encima de esta: no pierdes '
+                'nada de lo que tienes.',
+              ),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.end,
+                children: [
+                  TextButton(
+                    onPressed: st.descartarVersion,
+                    child: const Text('Ahora no'),
+                  ),
+                  FilledButton.icon(
+                    icon: const Icon(Icons.download),
+                    label: const Text('Descargar'),
+                    onPressed: () => abrirEnlace(context, st.versionNueva!.url),
+                  ),
+                ],
+              ),
+            ],
+          ),
+        ),
+      ),
     );
   }
 }
