@@ -1,0 +1,158 @@
+name: Aprobar solas las entradas del robot
+
+# Las propuestas de las tres pasadas del robot (ramas robot/DIA,
+# robot/DIA-tarde y robot/DIA-noche) se aprueban solas si:
+#   1. solo tocan data/bitacora.json (y, si acaso, robot/registro/),
+#   2. solo cambian la entrada de ese día,
+#   3. cumplen las comprobaciones de robot/validar_entrada.py (fuentes
+#      españolas, regla de oro, enlaces que existen, formato, temas…),
+#   4. y pasan los tests de la app.
+# Si algo falla, el PR se queda abierto, se explica el motivo en un
+# comentario y se abre un aviso para Javi. Cualquier otro PR (código de la
+# app, workflows, partidos nuevos, gobierno…) lo sigue aprobando Javi.
+#
+# Seguridad: usa pull_request_target, así que este archivo y el script de
+# comprobación salen siempre de main. De la rama del robot solo se lee
+# data/bitacora.json, nunca se ejecuta su código.
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+    branches: [main]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: aprobar-robot-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  aprobar:
+    if: >-
+      startsWith(github.event.pull_request.head.ref, 'robot/') &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login == github.repository_owner &&
+      !github.event.pull_request.draft
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR: ${{ github.event.pull_request.number }}
+      RAMA: ${{ github.event.pull_request.head.ref }}
+      SHA: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - name: Copia de main (no de la rama del robot)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: ¿Es una entrada diaria y solo toca datos de la Bitácora?
+        id: mirar
+        run: |
+          DIA=$(echo "$RAMA" | sed -nE 's#^robot/([0-9]{4}-[0-9]{2}-[0-9]{2})(-tarde|-noche)?$#\1#p')
+          echo "dia=$DIA" >> "$GITHUB_OUTPUT"
+          if [ -z "$DIA" ]; then
+            echo "La rama $RAMA no es de una pasada diaria. La revisa Javi."
+            echo "seguir=no" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          gh api "repos/${{ github.repository }}/pulls/$PR/files?per_page=100" --jq '.[].filename' > archivos.txt
+          cat archivos.txt
+          OTROS=$(grep -vxE 'data/bitacora\.json|robot/registro/[^/]+\.md' archivos.txt || true)
+          if [ -n "$OTROS" ]; then
+            {
+              echo "Esta propuesta del robot toca archivos que no son la Bitácora del día, así que **no se aprueba sola**. Revísala tú:"
+              echo
+              echo "$OTROS" | sed 's/^/- `/; s/$/`/'
+              echo
+              echo "---"
+              echo "_Comprobación automática de Bitácora_"
+            } > comentario.md
+            gh api "repos/${{ github.repository }}/issues/$PR/comments" -F body=@comentario.md >/dev/null
+            gh api -X POST "repos/${{ github.repository }}/issues/$PR/assignees" -f 'assignees[]=fmateosguillen' >/dev/null || true
+            echo "seguir=no" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          echo "seguir=si" >> "$GITHUB_OUTPUT"
+
+      - name: Traer solo el JSON propuesto
+        if: steps.mirar.outputs.seguir == 'si'
+        run: |
+          git fetch -q origin "$SHA"
+          git show "$SHA:data/bitacora.json" > "$RUNNER_TEMP/propuesta.json"
+
+      - name: Comprobar la entrada (fuentes, regla de oro, formato)
+        if: steps.mirar.outputs.seguir == 'si'
+        id: validar
+        run: |
+          set +e
+          python3 robot/validar_entrada.py "${{ steps.mirar.outputs.dia }}" data/bitacora.json "$RUNNER_TEMP/propuesta.json" > motivos.txt 2>&1
+          echo "codigo=$?" >> "$GITHUB_OUTPUT"
+          cat motivos.txt
+
+      - uses: subosito/flutter-action@v2
+        if: steps.validar.outputs.codigo == '0'
+        with:
+          flutter-version: '3.50.1'
+          channel: stable
+          cache: true
+
+      - name: Tests de la app con la entrada nueva
+        if: steps.validar.outputs.codigo == '0'
+        id: tests
+        run: |
+          cp "$RUNNER_TEMP/propuesta.json" data/bitacora.json
+          flutter pub get
+          set +e
+          flutter test > tests.txt 2>&1
+          CODIGO=$?
+          tail -n 40 tests.txt
+          echo "codigo=$CODIGO" >> "$GITHUB_OUTPUT"
+          git checkout data/bitacora.json
+
+      - name: Aprobar y publicar
+        if: steps.tests.outputs.codigo == '0'
+        id: publicar
+        run: |
+          TITULO=$(gh api "repos/${{ github.repository }}/pulls/$PR" --jq .title)
+          set +e
+          gh api -X PUT "repos/${{ github.repository }}/pulls/$PR/merge" \
+            -f merge_method=squash -f sha="$SHA" \
+            -f commit_title="$TITULO (#$PR)" \
+            -f commit_message="Aprobada sola: ha pasado las comprobaciones automáticas." > fusion.txt 2>&1
+          CODIGO=$?
+          cat fusion.txt
+          if [ $CODIGO -eq 0 ]; then
+            gh api "repos/${{ github.repository }}/issues/$PR/comments" \
+              -f body=$'Ha pasado todas las comprobaciones (fuentes españolas, regla de oro, enlaces, formato y tests) y se ha publicado sola.\n\n---\n_Comprobación automática de Bitácora_' >/dev/null
+          fi
+          echo "codigo=$CODIGO" >> "$GITHUB_OUTPUT"
+
+      - name: Si algo ha fallado, explicarlo y avisar a Javi
+        if: >-
+          !cancelled() && steps.mirar.outputs.seguir == 'si' &&
+          steps.publicar.outputs.codigo != '0'
+        run: |
+          DIA="${{ steps.mirar.outputs.dia }}"
+          {
+            echo "Esta propuesta del robot **no se ha aprobado sola**. Se queda esperando a que la revises."
+            echo
+            if [ "${{ steps.validar.outputs.codigo }}" != "0" ] && [ -s motivos.txt ]; then
+              echo "Motivos:"; echo; cat motivos.txt
+            elif [ "${{ steps.tests.outputs.codigo }}" != "0" ] && [ -s tests.txt ]; then
+              echo "Los tests de la app fallan con la entrada nueva:"; echo; echo '```'; grep -E 'Expected|Actual|reason|FAILED|\[E\]' tests.txt | head -n 30; echo '```'
+            elif [ -s fusion.txt ]; then
+              echo "GitHub no ha dejado publicarla (puede que choque con otro cambio):"; echo; echo '```'; cat fusion.txt; echo '```'
+            else
+              echo "La comprobación ha fallado por un error inesperado."
+            fi
+            echo
+            echo "Detalles: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo
+            echo "---"
+            echo "_Comprobación automática de Bitácora_"
+          } > comentario.md
+          gh api "repos/${{ github.repository }}/issues/$PR/comments" -F body=@comentario.md >/dev/null
+          gh api -X POST "repos/${{ github.repository }}/issues/$PR/assignees" -f 'assignees[]=fmateosguillen' >/dev/null || true
+          bash robot/avisar.sh "La Bitácora del $DIA necesita tu revisión" \
+            "Una propuesta del robot no ha pasado las comprobaciones automáticas y no se ha publicado sola. Mira el motivo y apruébala o recházala: https://github.com/${{ github.repository }}/pull/$PR"
