@@ -27,6 +27,11 @@ void main() {
           for (final p in c.provincias) p.id,
       };
       expect(ids, provincias);
+      // Ceuta y Melilla van en su recuadro, que se puede tocar.
+      expect(
+        {for (final r in espana['recuadros'] as List) r['id']},
+        {'ceuta', 'melilla'},
+      );
       expect(provinciaPorIne.values.toSet(), provincias);
       for (final id in provincias) {
         expect(
@@ -40,6 +45,19 @@ void main() {
                   as Map<String, dynamic>)['municipios']
               as List;
       expect(ms.length, greaterThan(8000));
+      // Todo municipio con votos se puede encontrar en el buscador.
+      final enIndice = {for (final m in ms) m[0]};
+      for (final f in Directory('data/municipios/2026-generales').listSync()) {
+        final d =
+            jsonDecode(File(f.path).readAsStringSync()) as Map<String, dynamic>;
+        for (final m in d['municipios'] as List) {
+          expect(
+            enIndice,
+            contains(m['ine']),
+            reason: '${m['ine']} sin nombre',
+          );
+        }
+      }
       for (final m in ms) {
         expect(provinciaPorIne[(m[0] as String).substring(0, 2)], isNotNull);
       }
