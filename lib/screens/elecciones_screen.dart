@@ -1,11 +1,17 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'package:shared_preferences/shared_preferences.dart';
+
 import '../app_state.dart';
+import '../busqueda.dart';
+import '../mapa.dart';
 import '../models.dart';
 import '../territorios.dart';
 import '../theme.dart';
 import '../widgets/comunes.dart';
 import 'gobierno_screen.dart';
+
+part 'zonas_resultados.dart';
 
 String _miles(int n) {
   final s = n.toString();
@@ -18,74 +24,6 @@ String _miles(int n) {
 }
 
 String _coma(double v) => v.toStringAsFixed(2).replaceAll('.', ',');
-
-/// Resultados de unas elecciones, provincia a provincia.
-class ProvinciasScreen extends StatelessWidget {
-  final Eleccion eleccion;
-  const ProvinciasScreen(this.eleccion, {super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    final st = AppScope.of(context);
-    final tt = Theme.of(context).textTheme;
-    final t = Tinta.of(context);
-    final e = eleccion;
-    final mias = <String>{
-      for (final id in st.territoriosSeguidos)
-        if (e.provincia(id) != null)
-          id
-        else
-          ...?comunidades
-              .where((c) => c.id == id)
-              .firstOrNull
-              ?.provincias
-              .map((p) => p.id),
-    };
-    return Scaffold(
-      appBar: AppBar(title: const Text('Resultados por provincia')),
-      body: ListView(
-        padding: margenLista(context, 16, 8, 16),
-        children: [
-          Text(e.titulo, style: tt.headlineSmall),
-          if (e.nota.isNotEmpty) ...[
-            const SizedBox(height: 8),
-            Text(e.nota, style: tt.bodyMedium?.copyWith(color: t.suave)),
-          ],
-          const SizedBox(height: 8),
-          Text(
-            'Cada provincia elige un número fijo de diputados según su '
-            'población. Toca una para ver cuántos votos sacó cada partido.',
-            style: tt.bodyLarge,
-          ),
-          const SizedBox(height: 8),
-          Align(
-            alignment: Alignment.centerLeft,
-            child: TextButton.icon(
-              icon: const Icon(Icons.account_balance_outlined),
-              label: const Text('Ver el resultado de toda España'),
-              onPressed: () => Navigator.of(
-                context,
-              ).push(MaterialPageRoute(builder: (_) => const GobiernoScreen())),
-            ),
-          ),
-          if (mias.isNotEmpty) ...[
-            const TituloSeccion('Tu zona'),
-            for (final id in mias) _FilaProvincia(e, id),
-          ],
-          for (final c in comunidades) ...[
-            TituloSeccion(c.nombre),
-            for (final p in c.provincias)
-              if (e.provincia(p.id) != null) _FilaProvincia(e, p.id),
-          ],
-          if (e.fuentes.isNotEmpty) ...[
-            const TituloSeccion('Fuentes'),
-            ListaFuentes(e.fuentes),
-          ],
-        ],
-      ),
-    );
-  }
-}
 
 class _FilaProvincia extends StatelessWidget {
   final Eleccion e;
@@ -211,9 +149,8 @@ class ProvinciaScreen extends StatelessWidget {
       body: ListView(
         padding: margenLista(context, 20, 8, 20),
         children: [
+          MigasZona(e, comunidad: com, provincia: id),
           Text(nombreTerritorio(id), style: tt.headlineSmall),
-          if (com != null && !com.uniprovincial)
-            Text(com.nombre, style: tt.titleMedium?.copyWith(color: t.suave)),
           const SizedBox(height: 8),
           Text(
             'Elige ${r.escanos} ${r.escanos == 1 ? 'diputado' : 'diputados'} '
@@ -249,6 +186,7 @@ class ProvinciaScreen extends StatelessWidget {
               style: tt.bodyMedium?.copyWith(color: t.suave),
             ),
           ],
+          _MapaYPueblos(e, id),
           const TituloSeccion('Votos por partido'),
           Padding(
             padding: const EdgeInsets.only(bottom: 4),
@@ -335,6 +273,9 @@ class ProvinciaScreen extends StatelessWidget {
                 ),
               ),
             ),
+          _Diputados(e, r),
+          const TituloSeccion('Pueblos'),
+          _ListaPueblos(e, id),
           if (e.fuentes.isNotEmpty) ...[
             const TituloSeccion('Fuentes'),
             ListaFuentes(e.fuentes),
