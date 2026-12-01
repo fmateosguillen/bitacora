@@ -11,19 +11,49 @@ la primera, sin buscar nada.
 
 ## 2. La regla de oro (verdad)
 
-- Un hecho entra solo si lo respalda **un documento oficial** (BOE, Congreso,
-  Senado, La Moncloa, Ministerio del Interior, Casa Real, Tribunal
-  Constitucional) o si lo confirman **al menos tres medios de líneas editoriales
-  distintas y el propio protagonista**.
-- Sello `oficial` si hay documento oficial; si no, `contrastado`.
-- Nunca: rumores, fuentes anónimas, «según ha podido saber», encuestas,
-  filtraciones, tuits sin confirmar, opiniones de tertulianos.
-- Cada hecho enlaza sus fuentes. El documento oficial va primero.
+Un hecho entra solo por uno de estos tres caminos. Si no cumple ninguno, fuera.
+
+**A. Documento oficial** (sello `oficial`). Basta uno, si dice exactamente lo
+que contamos. Vale cualquier institución pública española:
+- Estado: BOE, Congreso, Senado, La Moncloa y ministerios, Ministerio del
+  Interior, Junta Electoral, Casa Real, Tribunal Constitucional, tribunales.
+- Comunidades: su boletín oficial (BOJA, DOGC, BOCM, DOGV, DOG, BOPV…), su
+  Gobierno (referencia del Consejo de Gobierno, notas oficiales) y su
+  parlamento.
+- Provincias y municipios: boletín oficial de la provincia (BOP), diputaciones,
+  cabildos, consells insulares y ayuntamientos (actas, notas oficiales).
+El documento oficial va el primero en `fuentes`, con `tipo: oficial`.
+
+**B. Palabra del protagonista + un medio** (sello `contrastado`). Solo para lo
+que el protagonista decide o anuncia **sobre sí mismo**: un partido convoca su
+congreso o fija la fecha de su gestora, presenta candidato, nombra portavoz,
+rompe o firma un acuerdo; un cargo anuncia su dimisión. Hace falta:
+- el comunicado o la rueda de prensa en la web o el canal oficial del propio
+  partido o persona, con enlace (`tipo: protagonista`), y
+- al menos un medio español que lo cuente (`tipo: prensa`).
+No sirve para lo que un partido dice **de otros** (acusaciones, críticas,
+supuestos pactos ajenos): eso necesita el camino A o el C.
+
+**C. Tres medios de líneas distintas** (sello `contrastado`). Al menos tres
+medios españoles de líneas editoriales distintas que lo cuenten, con el
+protagonista citado con nombre y apellidos (sus palabras, no «fuentes de»).
+- Una agencia (EFE, Europa Press, Servimedia) cuenta como un medio, aunque la
+  publiquen varios periódicos: tres periódicos con la misma nota de EFE son
+  **un** medio.
+- Para hechos de una comunidad o provincia, valen los medios regionales y
+  locales (ver PLAN-A), siempre que sean de grupos distintos.
+
+**Nunca**, por ningún camino: rumores, fuentes anónimas, «según ha podido
+saber», encuestas, filtraciones, tuits sin confirmar, opiniones de tertulianos,
+lo que publica un solo medio.
+
+- Cada hecho enlaza todas sus fuentes, de la más fuerte a la más débil.
 - **Solo fuentes españolas**: organismos oficiales de España y medios con
   sede en España. Nunca medios de otros países (aunque escriban en español,
-  como los de México o Argentina), ni agencias extranjeras.
+  como los de México o Argentina, o Infobae), ni agencias extranjeras.
 - Si un dato no está claro, no se escribe. Mejor una entrada corta que una
-  inventada. **Nunca inventes cifras, fechas, nombres ni enlaces.**
+  inventada. **Nunca inventes cifras, fechas, nombres ni enlaces.** Cada enlace
+  tiene que haberse abierto y leído, no sacado de memoria.
 
 ## 3. Neutralidad
 
@@ -71,8 +101,12 @@ la primera, sin buscar nada.
   que se nombran en el título, el resumen o «qué significa», en el orden de la
   lista oficial. Una norma del Gobierno que no nombra partidos no lleva ninguno.
   (Un test lo comprueba: si nombras un partido sin etiquetarlo, falla.)
-- `territorios`: `estado` si afecta a todo el país; si no, el identificador de la
-  comunidad o de la provincia (ver `lib/territorios.dart`).
+- `territorios`: a quién afecta, no dónde ocurre. `estado` si afecta a todo el
+  país (aunque pase en Madrid: el Congreso, la Moncloa). Una norma o decisión
+  de una comunidad lleva el id de la comunidad (`andalucia`); la de una
+  diputación o un ayuntamiento, el de su provincia (`sevilla`). Si afecta a
+  varias, pon todas. Ids válidos: los de `lib/territorios.dart` (un test lo
+  comprueba). Nunca mezcles `estado` con otros.
 - `id`: `AAAA-MM-DD-palabra-clave`, en minúsculas y sin tildes.
 
 ## 6. Qué entra del BOE cada día
@@ -86,6 +120,35 @@ No entra: oposiciones y plazas concretas, subvenciones a una sola entidad,
 correcciones de erratas, nombramientos de funcionarios, convenios técnicos,
 anuncios de contratación, normas técnicas que no notará casi nadie. Ante la
 duda, fuera: mejor 2 hechos importantes que 10 de relleno.
+
+Las leyes y decretos-ley de las comunidades también salen en la sección I del
+BOE (departamento «Comunidad Autónoma de…»), a veces semanas después de su
+boletín. Si ya se contó con su boletín autonómico, no se repite.
+
+## 6 bis. Qué entra de comunidades, provincias y municipios
+
+La app deja elegir zona, así que lo regional y lo local cuenta tanto como lo
+nacional para quien vive allí. Con las mismas reglas de verdad y neutralidad.
+
+Entra:
+- Comunidades: leyes autonómicas y normas urgentes (decretos-ley),
+  presupuestos, cambios de presidente o consejeros, acuerdos de gobierno entre
+  partidos, votaciones importantes del parlamento autonómico, convocatoria de
+  elecciones autonómicas, ayudas, impuestos o servicios que nota mucha gente
+  (sanidad, educación, vivienda, transporte).
+- Provincias y municipios: solo capitales de provincia, ciudades de más de
+  100.000 habitantes, diputaciones, cabildos y consells. Presupuestos, cambios
+  de alcalde o presidente, mociones de censura, ordenanzas o impuestos que
+  nota mucha gente (IBI, basura, transporte, zonas de bajas emisiones).
+
+No entra: lo mismo que en el BOE (oposiciones, subvenciones a una entidad,
+nombramientos de funcionarios, contratos…), inauguraciones, visitas, actos
+protocolarios, agendas, declaraciones sin decisión detrás, ni la vida interna
+de partidos en un municipio pequeño.
+
+Lo autonómico y lo local se escribe igual que lo nacional: «La Junta de
+Andalucía (el Gobierno andaluz)…», explicando qué es cada institución la
+primera vez.
 
 ## 7. El resumen del día
 

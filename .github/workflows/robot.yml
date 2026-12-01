@@ -1,6 +1,7 @@
 name: Robot diario
 
-# 1. «recoger» (7:20 en invierno): descarga el BOE del día, sin IA y gratis.
+# 1. «recoger» (7:20 en invierno): descarga el BOE del día y los canales
+#    oficiales (Moncloa, comunidades), sin IA y gratis.
 # 2. Plan A: una tarea diaria en la nube de Claude (con la suscripción de Javi)
 #    redacta la entrada y abre un PR para aprobar. Deja robot/registro/DIA.md.
 # 3. «plan-b» (11:40 en invierno): solo si el plan A no ha dejado su registro.
@@ -43,6 +44,7 @@ jobs:
         run: |
           DIA="${{ inputs.dia }}"; [ -z "$DIA" ] && DIA=$(TZ=Europe/Madrid date +%F)
           python3 robot/recoger_boe.py "$DIA"
+          python3 robot/recoger_oficial.py "$DIA" || echo "Canales oficiales: fallo, sigo sin ellos"
           git add robot/bruto
           if ! git diff --cached --quiet; then
             git commit -m "BOE del $DIA para el robot"
