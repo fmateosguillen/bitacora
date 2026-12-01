@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../app_state.dart';
 import '../theme.dart';
 import '../widgets/comunes.dart';
+import 'constitucion_screen.dart';
 import 'elecciones_screen.dart';
 import 'leyes_screen.dart';
 import 'partidos_screen.dart';
@@ -101,6 +102,12 @@ class InicioScreen extends StatelessWidget {
           titulo: 'Leyes y votaciones',
           texto: 'Qué se aprueba y quién vota qué.',
           alTocar: () => abrir(const PantallaSeccion(child: LeyesScreen())),
+        ),
+        TarjetaSeccion(
+          icono: Icons.history_edu_outlined,
+          titulo: 'Constitución',
+          texto: 'La ley de leyes, artículo a artículo y explicada fácil.',
+          alTocar: () => abrir(const ConstitucionScreen()),
         ),
         TarjetaSeccion(
           icono: Icons.explore_outlined,
