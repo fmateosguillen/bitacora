@@ -1,0 +1,289 @@
+#!/usr/bin/env python3
+"""Comprueba una propuesta del robot antes de aprobarla sola.
+
+Uso: python3 robot/validar_entrada.py DIA data/bitacora.json NUEVA.json
+
+- DIA: la fecha de la rama (robot/DIA, robot/DIA-tarde, robot/DIA-noche).
+- data/bitacora.json: la versión que hay ahora en main.
+- NUEVA.json: la versión que propone el robot.
+
+Solo puede cambiar la entrada del DIA (nueva o ampliada). Las demás deben
+quedar igual. Cada hecho de ese día debe cumplir la guía de redacción en lo
+que se puede comprobar con una máquina. Si algo falla, escribe los motivos
+(en castellano llano) y termina con código 1: entonces la propuesta espera a
+que Javi la revise.
+
+Este archivo se ejecuta siempre desde main, nunca desde la rama del robot.
+"""
+import json
+import re
+import socket
+import sys
+import urllib.request
+from pathlib import Path
+from urllib.parse import urlparse
+
+RAIZ = Path(__file__).resolve().parent.parent
+
+TIPOS = {"elecciones", "gobierno", "partidos", "ley", "boe", "votacion"}
+SELLOS = {"oficial", "contrastado"}
+TIPOS_FUENTE = {"oficial", "prensa"}
+
+# Organismos oficiales de España. Cualquier dominio .gob.es también vale.
+OFICIALES = {
+    "boe.es", "congreso.es", "senado.es", "lamoncloa.gob.es", "casareal.es",
+    "tribunalconstitucional.es", "juntaelectoralcentral.es", "poderjudicial.es",
+    "infoelectoral.interior.gob.es", "interior.gob.es", "ine.es",
+    "resultados.elecciones.gob.es", "elecciones.gob.es",
+}
+
+# Medios españoles con dominio que no es .es (los .es, .cat, .eus y .gal ya
+# se consideran españoles). Si el robot usa un medio que no está aquí, la
+# propuesta espera a Javi; si es español, se añade a esta lista.
+MEDIOS_ESPANOLES = {
+    "elpais.com", "elmundo.es", "abc.es", "larazon.es", "elespanol.com",
+    "elconfidencial.com", "lavanguardia.com", "20minutos.es", "europapress.es",
+    "efe.com", "publico.es", "eldiario.es", "rtve.es", "cadenaser.com",
+    "ondacero.es", "cope.es", "elperiodico.com", "lavozdegalicia.es",
+    "theobjective.com", "vozpopuli.com", "eldebate.com", "eleconomista.es",
+    "expansion.com", "cincodias.elpais.com", "infolibre.es", "newtral.es",
+    "maldita.es", "elplural.com", "okdiario.com", "libertaddigital.com",
+    "esdiario.com", "huffingtonpost.es", "telecinco.es", "antena3.com",
+    "lasexta.com", "cuatro.com", "eitb.eus", "ccma.cat", "naiz.eus",
+    "elcorreo.com", "diariovasco.com", "elnortedecastilla.es", "lasprovincias.es",
+    "ideal.es", "diariosur.es", "laverdad.es", "hoy.es", "larioja.com",
+    "heraldo.es", "levante-emv.com", "informacion.es", "lne.es", "farodevigo.es",
+    "laopiniondemalaga.es", "diariodesevilla.es", "diariodecadiz.es",
+    "eldiariomontanes.es", "elcomercio.es", "canarias7.es", "eldia.es",
+    "diariodemallorca.es", "ultimahora.es", "naciodigital.cat", "ara.cat",
+    "elnacional.cat", "estrelladigital.es", "politicaelectoral.com",
+    "diariodeleon.es", "elfolio.es", "jerezsinfronteras.es",
+    "benaventedigital.es", "lainformacion.com", "elsaltodiario.com",
+    "eljueves.es", "magnet.xataka.com", "efeagro.com", "servimedia.es",
+}
+
+# Palabras que la guía prohíbe (adjetivos y coloquialismos).
+PROHIBIDAS = [
+    "polémic", "histórico", "histórica", "duro golpe", "escándalo", "por fin",
+    "sorprendente", "brutal", "decretazo", "ultraderecha", "sanchismo",
+    "según ha podido saber", "fuentes cercanas", "encuesta",
+]
+
+errores: list[str] = []
+
+
+def dominio(url: str) -> str:
+    d = (urlparse(url).hostname or "").lower()
+    return d[4:] if d.startswith("www.") else d
+
+
+def termina_en(d: str, conjunto: set[str]) -> bool:
+    return any(d == x or d.endswith("." + x) for x in conjunto)
+
+
+def es_oficial(d: str) -> bool:
+    return d.endswith(".gob.es") or termina_en(d, OFICIALES)
+
+
+def es_espanol(d: str) -> bool:
+    if es_oficial(d) or termina_en(d, MEDIOS_ESPANOLES):
+        return True
+    return d.endswith((".es", ".cat", ".eus", ".gal"))
+
+
+def enlace_vivo(url: str) -> bool:
+    """Falso solo si la página claramente no existe (404/410 o dominio caído).
+    Muchas webs bloquean a los robots (403, 429…): eso no cuenta como fallo."""
+    for metodo in ("HEAD", "GET"):
+        req = urllib.request.Request(url, method=metodo, headers={
+            "User-Agent": "Mozilla/5.0 (Bitacora; comprobacion de enlaces)"})
+        try:
+            with urllib.request.urlopen(req, timeout=20):
+                return True
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                if metodo == "HEAD":
+                    continue
+                return False
+            return True
+        except urllib.error.URLError as e:
+            # Dominio que no existe: el enlace es inventado o está mal.
+            if isinstance(e.reason, socket.gaierror):
+                return False
+            return True
+        except Exception:
+            return True
+    return True
+
+
+def ids_territorios() -> set[str]:
+    txt = (RAIZ / "lib/territorios.dart").read_text(encoding="utf-8")
+    ids = set(re.findall(r"(?:Comunidad|Territorio)\(\s*'([a-z0-9-]+)'", txt))
+    return ids | {"estado"}
+
+
+def comprobar_hecho(h: dict, dia: str, temas: dict, partidos: set, terr: set,
+                    comprobar_enlaces: bool) -> None:
+    hid = h.get("id", "(sin id)")
+    pre = f"Hecho «{hid}»: "
+    for campo in ("id", "tipo", "titulo", "resumen", "queSignifica", "sello",
+                  "fuentes", "temas", "subtemas", "etiquetas", "territorios",
+                  "partidos"):
+        if campo not in h:
+            errores.append(pre + f"le falta el campo «{campo}».")
+    if errores and any(e.startswith(pre) for e in errores):
+        return
+    if not re.fullmatch(rf"{dia}-[a-z0-9-]+", h["id"]):
+        errores.append(pre + f"el id debe empezar por {dia}- y ir en minúsculas sin tildes.")
+    if h["tipo"] not in TIPOS:
+        errores.append(pre + f"tipo «{h['tipo']}» no válido.")
+    for campo in ("titulo", "resumen", "queSignifica"):
+        if not isinstance(h[campo], str) or len(h[campo].strip()) < 10:
+            errores.append(pre + f"«{campo}» está vacío o es demasiado corto.")
+    if len(h["titulo"].split()) > 15:
+        errores.append(pre + "el título pasa de 15 palabras.")
+    texto = f"{h['titulo']} {h['resumen']} {h['queSignifica']}".lower()
+    for p in PROHIBIDAS:
+        if p in texto:
+            errores.append(pre + f"usa una expresión que la guía prohíbe: «{p}».")
+    if not 1 <= len(h["temas"]) <= 3:
+        errores.append(pre + "debe tener de 1 a 3 temas.")
+    for t in h["temas"]:
+        if t not in temas:
+            errores.append(pre + f"tema «{t}» no existe en temas.json.")
+    todos_sub = set().union(*temas.values()) if temas else set()
+    for s in h["subtemas"]:
+        if s not in todos_sub and s not in temas:
+            errores.append(pre + f"subtema «{s}» no existe en temas.json.")
+    if not 3 <= len(h["etiquetas"]) <= 8:
+        errores.append(pre + "debe tener de 3 a 8 etiquetas.")
+    if not h["territorios"]:
+        errores.append(pre + "le falta el territorio.")
+    for t in h["territorios"]:
+        if t not in terr:
+            errores.append(pre + f"territorio «{t}» no existe.")
+    for p in h["partidos"]:
+        if p not in partidos:
+            errores.append(pre + f"partido «{p}» no existe en congreso.json.")
+
+    # Fuentes: solo españolas, enlaces reales y la regla de oro.
+    sello = h["sello"]
+    if sello not in SELLOS:
+        errores.append(pre + f"sello «{sello}» no válido.")
+    fuentes = h["fuentes"]
+    if not fuentes:
+        errores.append(pre + "no tiene fuentes.")
+        return
+    dominios = set()
+    oficiales = 0
+    for f in fuentes:
+        url = f.get("url", "")
+        d = dominio(url)
+        if not url.startswith("https://") or not d:
+            errores.append(pre + f"enlace no válido: {url}")
+            continue
+        if not f.get("nombre"):
+            errores.append(pre + f"la fuente {url} no tiene nombre.")
+        if f.get("tipo") not in TIPOS_FUENTE:
+            errores.append(pre + f"la fuente {url} tiene un tipo no válido.")
+        if not es_espanol(d):
+            errores.append(pre + f"fuente que no consta como española: {d} "
+                           "(si es un medio español, añádelo a MEDIOS_ESPANOLES).")
+        if f.get("tipo") == "oficial":
+            if es_oficial(d):
+                oficiales += 1
+            else:
+                errores.append(pre + f"{d} está marcada como oficial y no es un organismo oficial.")
+        dominios.add(d)
+        if comprobar_enlaces and not enlace_vivo(url):
+            errores.append(pre + f"el enlace no existe (404 o web caída): {url}")
+    if sello == "oficial" and oficiales == 0:
+        errores.append(pre + "tiene sello oficial pero ninguna fuente oficial.")
+    if sello == "contrastado" and oficiales == 0 and len(dominios) < 3:
+        errores.append(pre + "tiene sello contrastado pero no tres medios distintos "
+                       f"(tiene {len(dominios)}). La regla de oro pide tres.")
+    if fuentes and fuentes[0].get("tipo") != "oficial" and oficiales:
+        errores.append(pre + "el documento oficial debe ir el primero en las fuentes.")
+
+
+def main() -> int:
+    if len(sys.argv) < 4:
+        print(__doc__)
+        return 2
+    dia, base_ruta, nueva_ruta = sys.argv[1], sys.argv[2], sys.argv[3]
+    comprobar_enlaces = "--sin-enlaces" not in sys.argv
+    base = json.loads(Path(base_ruta).read_text(encoding="utf-8"))
+    try:
+        nueva = json.loads(Path(nueva_ruta).read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        print(f"- El archivo no es un JSON válido: {e}")
+        return 1
+
+    temas = {t["id"]: {s["id"] for s in t.get("subtemas", [])}
+             for t in json.loads((RAIZ / "data/temas.json").read_text(encoding="utf-8"))["temas"]}
+    partidos = {p["id"] for p in json.loads(
+        (RAIZ / "data/congreso.json").read_text(encoding="utf-8"))["partidos"]}
+    terr = ids_territorios()
+
+    if set(nueva) - {"actualizado", "entradas"} != set(base) - {"actualizado", "entradas"}:
+        errores.append("Cambia campos generales de bitacora.json además de las entradas.")
+    for k in set(base) - {"actualizado", "entradas"}:
+        if nueva.get(k) != base.get(k):
+            errores.append(f"Cambia el campo general «{k}».")
+
+    viejas = {e["fecha"]: e for e in base["entradas"]}
+    nuevas = {}
+    for e in nueva.get("entradas", []):
+        if e.get("fecha") in nuevas:
+            errores.append(f"Hay dos entradas con fecha {e.get('fecha')}.")
+        nuevas[e.get("fecha")] = e
+
+    for f, e in viejas.items():
+        if f == dia:
+            continue
+        if nuevas.get(f) != e:
+            errores.append(f"Cambia o borra la entrada del {f}, que no es la de hoy.")
+    for f in nuevas:
+        if f not in viejas and f != dia:
+            errores.append(f"Añade una entrada de otro día ({f}).")
+
+    hoy = nuevas.get(dia)
+    if hoy is None:
+        errores.append(f"No hay entrada del {dia}.")
+    else:
+        fechas = [e.get("fecha") for e in nueva["entradas"]]
+        if fechas != sorted(fechas, reverse=True):
+            errores.append("Las entradas no están ordenadas de la más nueva a la más vieja.")
+        if dia not in viejas:
+            mayor = max((e["numero"] for e in base["entradas"]), default=0)
+            if hoy.get("numero") != mayor + 1:
+                errores.append(f"La entrada debe llevar el número {mayor + 1}.")
+        elif hoy.get("numero") != viejas[dia].get("numero"):
+            errores.append("Cambia el número de la entrada de hoy.")
+        if not isinstance(hoy.get("resumen"), str) or len(hoy["resumen"].strip()) < 10:
+            errores.append("La entrada no tiene resumen del día.")
+        hechos = hoy.get("hechos") or []
+        if not hechos:
+            errores.append("La entrada no tiene hechos.")
+        vistos = set()
+        todos_ids = {h["id"] for f, e in nuevas.items() if f != dia for h in e.get("hechos", [])}
+        antes = {h["id"]: h for h in (viejas.get(dia) or {}).get("hechos", [])}
+        for h in hechos:
+            if h.get("id") in vistos or h.get("id") in todos_ids:
+                errores.append(f"El id «{h.get('id')}» está repetido.")
+            vistos.add(h.get("id"))
+            # Lo que ya estaba publicado y no cambia no se vuelve a revisar.
+            if antes.get(h.get("id")) == h:
+                continue
+            comprobar_hecho(h, dia, temas, partidos, terr, comprobar_enlaces)
+
+    if errores:
+        for e in errores:
+            print(f"- {e}")
+        return 1
+    print("Todo correcto.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

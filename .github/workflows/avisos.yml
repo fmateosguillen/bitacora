@@ -15,6 +15,10 @@ on:
         description: 'Mandar un aviso de prueba'
         type: boolean
         default: true
+      commit:
+        description: 'Commit de main del que avisar (lo usa la aprobación automática)'
+        required: false
+        default: ''
 
 permissions:
   contents: read
@@ -34,7 +38,9 @@ jobs:
         env:
           FCM_CUENTA_SERVICIO: ${{ secrets.FCM_CUENTA_SERVICIO }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if [ -n "${{ inputs.commit }}" ]; then
+            python3 robot/avisar_push.py "${{ inputs.commit }}^" "${{ inputs.commit }}"
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             python3 robot/avisar_push.py --prueba
           else
             python3 robot/avisar_push.py "${{ github.event.before }}" "${{ github.sha }}"
