@@ -158,7 +158,7 @@ class Congreso {
 
 class Hecho {
   final String id;
-  final String tipo; // elecciones | gobierno | partidos | ley | boe
+  final String tipo; // elecciones | gobierno | partidos | ley | boe | votacion
   final List<String> partidos;
   final String titulo;
   final String resumen;
