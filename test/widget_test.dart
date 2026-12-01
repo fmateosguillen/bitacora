@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:bitacora/busqueda.dart';
+import 'package:bitacora/constitucion.dart';
 import 'package:bitacora/territorios.dart';
 import 'package:bitacora/data_repo.dart';
 import 'package:bitacora/models.dart';
@@ -200,6 +201,39 @@ void main() {
     expect(InicioScreen.saludo(DateTime(2026, 12, 1, 16)), 'Buenas tardes');
     expect(InicioScreen.saludo(DateTime(2026, 12, 1, 23)), 'Buenas noches');
     expect(InicioScreen.saludo(DateTime(2026, 12, 1, 3)), 'Buenas noches');
+  });
+
+  test('La Constitución se lee y el buscador la entiende', () {
+    final c = Constitucion.fromJson(
+      jsonDecode(File('data/constitucion.json').readAsStringSync())
+          as Map<String, dynamic>,
+    );
+    expect(c.articulos.where((a) => a.numero != null), hasLength(169));
+    expect(c.partes.map((p) => p.id), contains('tx'));
+    // Cada reforma explica qué cambió y cómo, y sus artículos lo saben.
+    expect(c.reformas, isNotEmpty);
+    for (final r in c.reformas) {
+      expect(r.cambio, isNotEmpty, reason: r.norma);
+      expect(r.como, isNotEmpty, reason: r.norma);
+      for (final id in r.articulos) {
+        expect(c.articulo(id)!.reformado, isTrue);
+      }
+    }
+    expect(c.ultimaReforma(c.articulo('a49')!)!.fecha.year, 2024);
+    expect(c.articulo('a1')!.reformado, isFalse);
+    // Todos tienen explicación y texto oficial.
+    for (final a in c.articulos) {
+      expect(a.explicacion, isNotEmpty, reason: a.id);
+      expect(a.texto, isNotEmpty, reason: a.id);
+    }
+    // Sin tildes ni mayúsculas, y por número.
+    expect(c.buscar('HUELGA').map((a) => a.id), contains('a28'));
+    expect(c.buscar('vivienda').first.id, 'a47');
+    expect(c.buscar('mocion de censura').first.id, 'a113');
+    expect(c.buscar('artículo 49').single.id, 'a49');
+    expect(c.buscar('135').single.id, 'a135');
+    expect(c.buscar('formentera').map((a) => a.id), contains('a69'));
+    expect(c.buscar('   '), isEmpty);
   });
 }
 
