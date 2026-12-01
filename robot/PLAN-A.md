@@ -39,9 +39,17 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
    con `robot/convertir_resultados.py`. Si no hay nada relevante, no
    crees entrada.
 7. Si hay entrada: ejecuta `flutter test` (Flutter está en /opt/flutter/bin; si
-   no está, valida al menos que el JSON se lee), crea la rama `robot/DIA`,
-   haz commit y abre un PR a `main` titulado «Bitácora del DIA» con un resumen
-   de cada hecho y sus fuentes, para que Javi lo apruebe.
+   no está, valida al menos que el JSON se lee) y la comprobación automática:
+   `git show origin/main:data/bitacora.json > /tmp/base.json && python3 robot/validar_entrada.py DIA /tmp/base.json data/bitacora.json --sin-enlaces`.
+   Corrige lo que diga hasta que salga «Todo correcto». Después crea la rama
+   `robot/DIA`, haz commit (solo `data/bitacora.json`) y abre un PR a `main`
+   titulado «Bitácora del DIA» con un resumen de cada hecho y sus fuentes.
+   **Se publica solo**: el workflow «Aprobar solas las entradas del robot»
+   repite las comprobaciones (también que los enlaces existen) y, si todo
+   pasa, lo fusiona sin esperar a Javi. Si falla, se queda abierto y a Javi
+   le llega un aviso. Por eso los cambios en `data/gobierno.json`,
+   `data/congreso.json` u otros archivos van en un PR aparte, que sí revisa
+   Javi.
 8. Siempre, haya entrada o no, completa `robot/registro/DIA.md` en `main` con
    qué fuentes has revisado, qué has incluido y qué has descartado y por qué.
    Ese archivo le dice al plan B que hoy no hace falta.
@@ -56,7 +64,8 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
    - Para cada uno, añádelo en una rama `robot/partidos-DIA` con sus siglas,
      nombre completo, `escanos: 0`, sus fuentes y el color mayoritario de su
      logo (búscalo tú en su web; si no lo encuentras, déjalo sin color).
-     Abre un PR «Partidos nuevos (DIA)» para que Javi lo apruebe.
+     Abre un PR «Partidos nuevos (DIA)» para que Javi lo apruebe (este no se
+     publica solo).
    - Anota la fecha de la revisión y lo encontrado en
      `robot/registro/partidos.md`, aunque no haya nada nuevo.
 
@@ -77,6 +86,8 @@ Son para no perder lo que pase durante el día. Deben ser rápidas y gastar poco
    - Si ya está aprobado, o no hubo entrada por la mañana, crea la rama
      `robot/DIA-tarde` o `robot/DIA-noche` y abre un PR que añada los hechos a
      la entrada de hoy (o la cree si no existe).
+   - Pasa antes `robot/validar_entrada.py` igual que en el paso 7. Estos PR
+     también se publican solos si pasan las comprobaciones.
    - Anota en el registro qué has añadido.
 
 ## Reglas de los commits
