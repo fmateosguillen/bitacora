@@ -11,6 +11,10 @@ la primera, sin buscar nada.
 
 ## 2. La regla de oro (verdad)
 
+Esta sección es la versión al día de la regla. Si las instrucciones de la
+tarea programada la resumen de otra forma (por ejemplo, solo «documento
+oficial o tres medios»), manda lo que dice aquí.
+
 Un hecho entra solo por uno de estos tres caminos. Si no cumple ninguno, fuera.
 
 **A. Documento oficial** (sello `oficial`). Basta uno, si dice exactamente lo
