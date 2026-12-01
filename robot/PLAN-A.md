@@ -121,3 +121,12 @@ Son para no perder lo que pase durante el día. Deben ser rápidas y gastar poco
   firmas de herramientas, ni en commits ni en el PR.
 - No toques el código de la app ni los colores. Solo `data/` y `robot/`.
 - Para GitHub usa solo `gh api` (REST). `gh pr` y `gh issue` no funcionan en la nube.
+
+## Mantener los canales oficiales
+
+`robot/fuentes_oficiales.json` lista los canales RSS oficiales que GitHub
+descarga gratis cada mañana en `robot/bruto/DIA-oficial.json`. Para comprobar
+que siguen funcionando, o buscar canales nuevos, lanza el robot de GitHub
+Actions con el paso `probar-fuentes`: no guarda nada, solo lo muestra. Un canal
+solo se añade si esa prueba lo lee bien. Si `DIA-oficial.json` trae un canal en
+`errores` varios días seguidos, anótalo en el registro para quitarlo.
