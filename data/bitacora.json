@@ -1,6 +1,60 @@
 {
-  "actualizado": "2026-11-30T17:00:00+01:00",
+  "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
+    {
+      "fecha": "2026-12-01",
+      "numero": 3,
+      "resumen": "Vox dice que ya ha hablado con el PP para empezar a negociar el nuevo Gobierno. Aún no hay ningún acuerdo.",
+      "hechos": [
+        {
+          "id": "2026-12-01-vox-pp-negociar",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp",
+            "vox"
+          ],
+          "titulo": "Abascal dice que ha hablado con Feijóo para negociar el Gobierno",
+          "resumen": "El líder de Vox, Santiago Abascal, contó el lunes 30 de noviembre que ya ha hablado con el líder del PP, Alberto Núñez Feijóo. Quieren empezar a negociar «pronto» el nuevo Gobierno. Abascal pidió al PP aceptar su «programa de mínimos»: «prioridad nacional, desregulación, remigración y rebajas fiscales».",
+          "queSignifica": "Es el primer paso de una negociación, no un acuerdo. Abascal no aclaró si Vox quiere entrar en el Gobierno o solo apoyar a Feijóo: dijo que «todo está abierto». El PP aún no ha anunciado qué tipo de acuerdo busca. Lo publicaremos aquí cuando sea oficial.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "El Español: Abascal espera negociar «pronto» el Gobierno con Feijóo",
+              "url": "https://www.elespanol.com/espana/politica/20261130/abascal-advierte-sanchez-pasar-pagina-no-impunidad-espera-negociar-pronto-gobierno-feijoo/1003744478191_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: Abascal reclama a Feijóo «prioridad nacional, remigración y rebajas fiscales»",
+              "url": "https://www.eldiario.es/politica/abascal-evita-desvelar-si-pedira-entrar-gobierno-reclama-feijoo-prioridad-nacional-remigracion-rebajas-fiscales_1_13705192.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Diario de León (EFE): Abascal ya ha hablado con Feijóo para negociar «pronto»",
+              "url": "https://www.diariodeleon.es/nacional/261201/2104774/abascal-marca-lineas-rojas-remigracion-prioridad-nacional.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno"
+          ],
+          "subtemas": [
+            "pactos",
+            "investidura"
+          ],
+          "etiquetas": [
+            "Santiago Abascal",
+            "Alberto Núñez Feijóo",
+            "negociación",
+            "nuevo Gobierno",
+            "prioridad nacional",
+            "rebajas fiscales"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        }
+      ]
+    },
     {
       "fecha": "2026-11-30",
       "numero": 2,
