@@ -2,6 +2,83 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-02",
+      "numero": 4,
+      "resumen": "El Gobierno en funciones lleva al Tribunal Constitucional parte de la ley de universidades de Andalucía. Galicia publica su ley de educación digital, que mete en una ley la prohibición del móvil en clase.",
+      "hechos": [
+        {
+          "id": "2026-12-02-recurso-ley-universitaria-andalucia",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "El Gobierno recurre ante el Constitucional la ley universitaria andaluza",
+          "resumen": "El Consejo de Ministros (la reunión semanal del Gobierno) acordó el martes 1 de diciembre recurrir parte de la Ley 1/2026 Universitaria para Andalucía. Lo hará ante el Tribunal Constitucional, que decide si una ley respeta la Constitución. El Gobierno dice que la ley invade la autonomía de las universidades y competencias que solo son del Estado, como la Seguridad Social y las leyes laborales.",
+          "queSignifica": "De momento no cambia nada para estudiantes ni profesores andaluces. Ahora decidirá el Tribunal Constitucional, y eso suele tardar meses o años. El Gobierno está «en funciones»: sigue en el cargo solo para el día a día hasta que haya nuevo Gobierno, pero puede presentar este tipo de recursos.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "La Moncloa: Referencia del Consejo de Ministros del 1 de diciembre de 2026",
+              "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261201-referencia-rueda-de-prensa-ministros.aspx",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "La Moncloa: El Gobierno acuerda interponer un recurso de inconstitucionalidad contra la ley universitaria de Andalucía",
+              "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/011226-rueda-prensa-ministros.aspx",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "educacion",
+            "territorial",
+            "justicia"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "universidad",
+            "Andalucía",
+            "Tribunal Constitucional",
+            "recurso de inconstitucionalidad",
+            "Ley 1/2026",
+            "Consejo de Ministros"
+          ],
+          "territorios": [
+            "andalucia"
+          ]
+        },
+        {
+          "id": "2026-12-02-ley-educacion-digital-galicia",
+          "tipo": "ley",
+          "partidos": [],
+          "titulo": "Galicia publica su ley de educación digital en los colegios",
+          "resumen": "El Diario Oficial de Galicia (DOG) publicó el martes 1 de diciembre la Ley 5/2026 de educación digital. Fija los derechos y deberes de alumnos, profesores, centros y familias con la tecnología. También regula el uso de la inteligencia artificial (IA) en la enseñanza.",
+          "queSignifica": "Afecta a los colegios e institutos públicos y concertados de Galicia, no a las universidades. La prohibición del móvil en clase, que ya estaba en un decreto, pasa a estar en una ley. Los alumnos solo podrán usar el móvil para aprender a partir de 3.º de la ESO y con un profesor que lo supervise.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "DOG: Lei 5/2026, do 25 de novembro, de educación dixital de Galicia",
+              "url": "https://www.xunta.gal/dog/Publicados/2026/20261201/AnuncioC3B0-251126-0001_gl.html",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "educacion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "móviles",
+            "colegios",
+            "institutos",
+            "inteligencia artificial",
+            "Galicia",
+            "Ley 5/2026",
+            "pantallas"
+          ],
+          "territorios": [
+            "galicia"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-01",
       "numero": 3,
       "resumen": "El BOE publica el cese de Sánchez, que sigue en funciones hasta que haya nuevo Gobierno. Vox dice que ya ha hablado con el PP para empezar a negociar; aún no hay acuerdo.",
