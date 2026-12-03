@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-03",
       "numero": 5,
-      "resumen": "Baleares estrena en el BOE dos leyes: una cambia cómo se reparten los bienes de un matrimonio y otra hace que la ayuda a Palma por ser la capital se actualice cada año. El paro registrado baja en noviembre, según el Ministerio de Trabajo.",
+      "resumen": "Baleares estrena en el BOE dos leyes: una cambia cómo se reparten los bienes de un matrimonio y otra hace que la ayuda a Palma por ser la capital se actualice cada año. El paro registrado baja en noviembre, según el Ministerio de Trabajo. El Rey pide en Bruselas que la Unión Europea ayude a proteger la frontera de Ceuta.",
       "hechos": [
         {
           "id": "2026-12-03-regimen-matrimonio-baleares",
@@ -108,6 +108,50 @@
             "noviembre",
             "oficinas de empleo",
             "SEPE"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-03-rey-ceuta-bruselas",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "El Rey pide en Bruselas que Europa proteja la frontera de Ceuta",
+          "resumen": "El Rey Felipe VI habló el jueves 3 de diciembre ante el Comité Europeo de las Regiones, en Bruselas. Llamó «gravísimo atentado contra nuestras fronteras» a la entrada de miles de personas en Ceuta este verano, que «en cuestión de horas, duplicaron su población». Dijo que las fronteras de cada país de la Unión Europea (UE) son la frontera de toda la UE.",
+          "queSignifica": "El Comité Europeo de las Regiones reúne a presidentes autonómicos y alcaldes de toda la UE para dar su opinión sobre las leyes europeas. Ceuta se estrena en él como miembro de pleno derecho. El Rey no decide la política de fronteras: la deciden el Gobierno y la UE. Su discurso pide que la UE ayude más a vigilar las fronteras de Ceuta y Melilla.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Público (EFE): Felipe VI califica de «gravísimo atentado» la entrada masiva de migrantes en Ceuta",
+              "url": "https://www.publico.es/internacional/felipe-vi-califica-gravisimo-atentado-entrada-masiva-migrantes-ceuta.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Informativos Telecinco (Europa Press): El Rey califica en Bruselas de «gravísimo atentado contra nuestras fronteras» lo ocurrido en Ceuta este verano",
+              "url": "https://www.telecinco.es/noticias/espana/20261203/rey-felipe-vi-califica-bruselas-gravisimo-atentado-nuestras-fronteras-ocurrido-ceuta-frontera-union-europea_18_020890577.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: El Rey respalda a Ceuta y Melilla en Bruselas: «Que nadie subestime nuestra fuerza»",
+              "url": "https://www.eldebate.com/espana/casa-real/20261203/rey-respalda-ceuta-melilla-bruselas-nadie-subestime-nuestra-fuerza_488189.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "inmigracion",
+            "europa"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Felipe VI",
+            "Rey",
+            "Ceuta",
+            "Melilla",
+            "frontera",
+            "Bruselas",
+            "Comité Europeo de las Regiones",
+            "inmigración"
           ],
           "territorios": [
             "estado"
