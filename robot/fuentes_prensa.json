@@ -1,0 +1,110 @@
+{
+ "nota": "Canales RSS de medios españoles que lee robot/recoger_prensa.py (en GitHub Actions, gratis) para saber de qué habla hoy la prensa. Solo sirven para DESCUBRIR noticias: para publicar hay que abrir cada noticia y cumplir la regla de oro. Solo medios con sede en España. «linea» agrupa de forma aproximada para buscar coincidencias entre medios distintos; «grupo» evita contar dos veces la misma empresa. Comprobar con el paso «probar-prensa» del robot antes de añadir uno. Probados el 3-dic-2026: RTVE (canal sin actualizar desde agosto), El Periódico, EFE y Público (bloquean a GitHub) no sirven por ahora.",
+ "fuentes": [
+  {
+   "nombre": "El País",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada",
+   "web": "https://elpais.com/espana/",
+   "linea": "progresista",
+   "grupo": "prisa"
+  },
+  {
+   "nombre": "elDiario.es",
+   "url": "https://www.eldiario.es/rss/politica/",
+   "web": "https://www.eldiario.es/politica/",
+   "linea": "progresista",
+   "grupo": "eldiario"
+  },
+  {
+   "nombre": "infoLibre",
+   "url": "https://www.infolibre.es/rss/",
+   "web": "https://www.infolibre.es/",
+   "linea": "progresista",
+   "grupo": "infolibre"
+  },
+  {
+   "nombre": "Cadena SER",
+   "url": "https://cadenaser.com/arc/outboundfeeds/rss/?outputType=xml",
+   "web": "https://cadenaser.com/",
+   "linea": "progresista",
+   "grupo": "prisa"
+  },
+  {
+   "nombre": "El Mundo",
+   "url": "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml",
+   "web": "https://www.elmundo.es/espana.html",
+   "linea": "conservadora",
+   "grupo": "unidad-editorial"
+  },
+  {
+   "nombre": "ABC",
+   "url": "https://www.abc.es/rss/2.0/espana/",
+   "web": "https://www.abc.es/espana/",
+   "linea": "conservadora",
+   "grupo": "vocento"
+  },
+  {
+   "nombre": "La Razón",
+   "url": "https://www.larazon.es/espana/?outputType=xml",
+   "web": "https://www.larazon.es/espana/",
+   "linea": "conservadora",
+   "grupo": "planeta"
+  },
+  {
+   "nombre": "El Español",
+   "url": "https://www.elespanol.com/rss/espana/",
+   "web": "https://www.elespanol.com/espana/",
+   "linea": "conservadora",
+   "grupo": "el-espanol"
+  },
+  {
+   "nombre": "El Debate",
+   "url": "https://www.eldebate.com/rss/espana.xml",
+   "web": "https://www.eldebate.com/espana/",
+   "linea": "conservadora",
+   "grupo": "el-debate"
+  },
+  {
+   "nombre": "The Objective",
+   "url": "https://theobjective.com/espana/feed/",
+   "web": "https://theobjective.com/espana/",
+   "linea": "conservadora",
+   "grupo": "the-objective"
+  },
+  {
+   "nombre": "COPE",
+   "url": "https://www.cope.es/api/es/actualidad/espana/news/rss.xml",
+   "web": "https://www.cope.es/actualidad/espana",
+   "linea": "conservadora",
+   "grupo": "cope"
+  },
+  {
+   "nombre": "El Confidencial",
+   "url": "https://rss.elconfidencial.com/espana/",
+   "web": "https://www.elconfidencial.com/espana/",
+   "linea": "centro",
+   "grupo": "el-confidencial"
+  },
+  {
+   "nombre": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/rss/politica.xml",
+   "web": "https://www.lavanguardia.com/politica",
+   "linea": "centro",
+   "grupo": "godo"
+  },
+  {
+   "nombre": "20minutos",
+   "url": "https://www.20minutos.es/rss/nacional/",
+   "web": "https://www.20minutos.es/nacional/",
+   "linea": "centro",
+   "grupo": "20minutos"
+  },
+  {
+   "nombre": "Europa Press",
+   "url": "https://www.europapress.es/rss/rss.aspx?ch=00066",
+   "web": "https://www.europapress.es/nacional/",
+   "linea": "agencia",
+   "grupo": "europa-press"
+  }
+ ]
+}
