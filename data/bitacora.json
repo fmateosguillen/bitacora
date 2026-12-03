@@ -2,6 +2,120 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-03",
+      "numero": 5,
+      "resumen": "Baleares estrena en el BOE dos leyes: una cambia cómo se reparten los bienes de un matrimonio y otra hace que la ayuda a Palma por ser la capital se actualice cada año. El paro registrado baja en noviembre, según el Ministerio de Trabajo.",
+      "hechos": [
+        {
+          "id": "2026-12-03-regimen-matrimonio-baleares",
+          "tipo": "ley",
+          "partidos": [],
+          "titulo": "Baleares aprueba una ley sobre los bienes de los matrimonios",
+          "resumen": "El BOE publica hoy la Ley 6/2026 de Baleares, del régimen patrimonial del matrimonio. El Parlamento balear la aprobó y salió en el boletín de las islas (BOIB) el martes 17 de noviembre. Ordena el derecho civil propio de las islas sobre el dinero y los bienes de los casados.",
+          "queSignifica": "Si te casas en Baleares sin pactar nada, cada uno sigue siendo dueño de lo suyo (separación de bienes), como hasta ahora. Es nuevo que, si muere tu pareja, puedes seguir en la vivienda familiar durante un año. Quien ha trabajado para la familia tiene derecho a una compensación económica si el matrimonio se rompe. Hay reglas propias para Mallorca y Menorca y para Ibiza y Formentera.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: Ley 6/2026, de 13 de noviembre, del régimen patrimonial del matrimonio (Illes Balears)",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25364",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "BOIB núm. 147, de 17 de noviembre de 2026: Ley 6/2026",
+              "url": "https://www.boe.es/ccaa/boib/2026/147/i65917-65948.pdf",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "igualdad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "matrimonio",
+            "separación de bienes",
+            "viudedad",
+            "vivienda familiar",
+            "derecho civil",
+            "Baleares",
+            "Ley 6/2026"
+          ],
+          "territorios": [
+            "baleares"
+          ]
+        },
+        {
+          "id": "2026-12-03-ley-capitalidad-palma",
+          "tipo": "ley",
+          "partidos": [],
+          "titulo": "Baleares reforma la ley que da dinero extra a Palma",
+          "resumen": "El BOE publica hoy la Ley 5/2026 de Baleares, que cambia la ley de capitalidad de Palma de 2006. Esa ley compensa a Palma por ser la capital de las islas. Desde 2006 fijaba un mínimo de 30 millones de euros al año, que no había cambiado.",
+          "queSignifica": "La ley dice que esa ayuda mínima se actualizará sola cada año, según los precios y la población de Palma. Tampoco se podrá pagar con otras subvenciones. Palma ha ganado unos 104.000 vecinos en 20 años y la ley recuerda que la ciudad vive una «emergencia residencial» en vivienda. Afecta sobre todo a los vecinos de Palma.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: Ley 5/2026, de 13 de noviembre, de modificación de la Ley de capitalidad de Palma",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25363",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "BOIB núm. 147, de 17 de noviembre de 2026: Ley 5/2026",
+              "url": "https://www.boe.es/ccaa/boib/2026/147/i65949-65972.pdf",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "territorial",
+            "vivienda"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Palma",
+            "capitalidad",
+            "Mallorca",
+            "financiación",
+            "vivienda",
+            "Ley 5/2026",
+            "Baleares"
+          ],
+          "territorios": [
+            "baleares"
+          ]
+        },
+        {
+          "id": "2026-12-03-paro-noviembre",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "El paro registrado baja en 4.234 personas en noviembre",
+          "resumen": "El Ministerio de Trabajo publicó el miércoles 2 de diciembre los datos del paro de noviembre. Hay 2.418.399 personas apuntadas como paradas en las oficinas de empleo. Son 4.234 menos que en octubre y 6.562 menos que hace un año.",
+          "queSignifica": "El paro registrado cuenta a quienes se apuntan en el servicio de empleo buscando trabajo. Según el Ministerio, es la cifra más baja en un mes de noviembre desde 2007. La bajada respecto a hace un año es pequeña: menos de 3 de cada 1.000 parados.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "La Moncloa: El paro baja en 4.234 personas en noviembre y se sitúa en 2.418.399",
+              "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/trabajo14/Paginas/2026/021226-datos-paro-registrado-noviembre.aspx",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "empleo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "paro",
+            "desempleo",
+            "trabajo",
+            "noviembre",
+            "oficinas de empleo",
+            "SEPE"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-02",
       "numero": 4,
       "resumen": "El Gobierno en funciones lleva al Tribunal Constitucional parte de la ley de universidades de Andalucía. Galicia publica su ley de educación digital, que mete en una ley la prohibición del móvil en clase.",
