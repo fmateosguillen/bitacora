@@ -20,7 +20,7 @@ Un hecho entra solo por uno de estos tres caminos. Si no cumple ninguno, fuera.
 **A. Documento oficial** (sello `oficial`). Basta uno, si dice exactamente lo
 que contamos. Vale cualquier institución pública española:
 - Estado: BOE, Congreso, Senado, La Moncloa y ministerios, Ministerio del
-  Interior, Junta Electoral, Casa Real, Tribunal Constitucional, tribunales.
+  Interior, Junta Electoral, Casa Real (casareal.es), Tribunal Constitucional, tribunales.
 - Comunidades: su boletín oficial (BOJA, DOGC, BOCM, DOGV, DOG, BOPV…), su
   Gobierno (referencia del Consejo de Gobierno, notas oficiales) y su
   parlamento.
@@ -95,6 +95,23 @@ En todos los casos:
   juzgado o, si no, con el nombre neutro más usado («caso Leire Díez»).
 - Nada de detalles personales que no afecten al caso.
 - `temas`: `justicia` y, si se investiga corrupción, `corrupcion`.
+
+## 2 ter. Casa Real, altas instituciones y España fuera
+
+Entran los discursos y declaraciones públicas del Rey, de los presidentes del
+Congreso, el Senado, el Tribunal Constitucional y el CGPJ, y del Defensor del
+Pueblo, cuando hablan de un asunto político de actualidad (fronteras,
+Constitución, Gobierno, relaciones con otros países). También lo que hacen el
+Gobierno y estas instituciones fuera de España cuando es sobre España
+(Bruselas, cumbres, acuerdos con otros países). No entran la agenda, las
+audiencias de cortesía ni los actos protocolarios sin mensaje político.
+
+- Camino A si la institución publica el texto (casareal.es, congreso.es…);
+  si no, camino C, con las mismas palabras textuales en los tres medios.
+- Se cuenta qué dijo, con sus palabras entre comillas, dónde y ante quién.
+- «Qué significa» explica qué papel tiene esa institución: por ejemplo, que
+  el Rey no decide la política de fronteras, la decide el Gobierno.
+- `tipo`: `gobierno`. `temas`: el del asunto (`inmigracion`, `europa`…).
 
 ## 3. Neutralidad
 
