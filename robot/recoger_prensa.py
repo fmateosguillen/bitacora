@@ -50,7 +50,7 @@ VACIAS = set(
     tiene tienen tener hace hacen hacer dice dicen decir puede pueden poder sera
     seran ser estar esta estan fue fueron sido habia hay han haber
     ha he hemos este anos ano dias dia semana mes meses vez veces
-    pide piden responde asegura afirma critica exige reclama advierte
+    antes despues durante pide piden responde asegura afirma critica exige reclama advierte
     directo ultima hora noticias noticia video fotos foto claves cosas
     espana espanol espanola gobierno presidente ministro ministra partido
     """.split()
@@ -62,8 +62,19 @@ def plano(s: str) -> str:
     return "".join(c for c in s if unicodedata.category(c) != "Mn")
 
 
+def raiz_palabra(p: str) -> str:
+    """Raíz aproximada: «jueza», «juez» y «jueces» cuentan igual; «investigada» e «investigación», también."""
+    for fin in ("es", "as", "os", "a", "o", "s"):
+        if len(p) > 4 and p.endswith(fin):
+            p = p[: -len(fin)]
+            break
+    return p[:7]
+
+
 def palabras(titulo: str) -> set[str]:
-    return {p for p in re.findall(r"[a-z0-9ñ]+", plano(titulo)) if len(p) >= 3 and p not in VACIAS}
+    return {
+        raiz_palabra(p) for p in re.findall(r"[a-z0-9ñ]+", plano(titulo)) if len(p) >= 3 and p not in VACIAS
+    }
 
 
 def momento(s: str | None) -> dt.datetime | None:
@@ -107,29 +118,27 @@ def leer_canal(xml: bytes):
 
 
 def agrupar(items: list[dict]) -> list[dict]:
-    """Une titulares de medios distintos que comparten palabras clave."""
-    padre = list(range(len(items)))
+    """Une titulares de medios distintos que comparten palabras clave.
 
-    def raiz(i):
-        while padre[i] != i:
-            padre[i] = padre[padre[i]]
-            i = padre[i]
-        return i
-
+    Un titular entra en el primer tema donde se parece a alguno de sus
+    titulares; si no se parece a ninguno, abre un tema nuevo.
+    """
     claves = [palabras(x["titulo"]) for x in items]
+
+    def parecidos(a: set, b: set) -> bool:
+        comunes = len(a & b)
+        return comunes >= 2 and comunes / max(1, min(len(a), len(b))) >= 0.25
+
+    grupos: list[list[int]] = []
     for i in range(len(items)):
-        for j in range(i + 1, len(items)):
-            if items[i]["grupo"] == items[j]["grupo"]:
-                continue
-            a, b = claves[i], claves[j]
-            comunes = len(a & b)
-            if comunes >= 2 and comunes / max(1, min(len(a), len(b))) >= 0.25:
-                padre[raiz(i)] = raiz(j)
-    grupos: dict[int, list[int]] = {}
-    for i in range(len(items)):
-        grupos.setdefault(raiz(i), []).append(i)
+        for g in grupos:
+            if any(parecidos(claves[j], claves[i]) for j in g):
+                g.append(i)
+                break
+        else:
+            grupos.append([i])
     temas = []
-    for indices in grupos.values():
+    for indices in grupos:
         medios = sorted({items[i]["medio"] for i in indices})
         empresas = {items[i]["grupo"] for i in indices}
         lineas = sorted({items[i]["linea"] for i in indices})
