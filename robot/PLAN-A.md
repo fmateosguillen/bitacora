@@ -26,9 +26,16 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
      boletines y gobiernos y parlamentos autonómicos). Cada elemento trae ya su
      `territorio`. Abre el enlace antes de usarlo.
 
-   Después busca en la web, con unas **15 búsquedas como mucho** en total:
-   - **Estado** (unas 5): votaciones y leyes del Congreso y el Senado,
-     Consejo de Ministros, cambios de cargos, decisiones de los partidos.
+   Después busca en la web, con unas **16 búsquedas como mucho** en total:
+   - **Estado** (unas 6): votaciones y leyes del Congreso y el Senado,
+     Consejo de Ministros, cambios de cargos, decisiones de los partidos, y
+     una búsqueda de tribunales y Fiscalía (Supremo, Audiencia Nacional,
+     Anticorrupción, informes de la UCO o la UDEF) sobre cargos públicos o
+     partidos (guía, sección 2 bis).
+   - Pon siempre la fecha completa en la búsqueda («3 de diciembre de 2026»)
+     y descarta lo que no sea de ayer o de hoy. Si una búsqueda devuelve
+     sobre todo noticias antiguas, repítela una vez con otras palabras
+     (por ejemplo, «última hora» y el nombre de un medio de la lista).
    - **Comunidades** (unas 7): una búsqueda por cada grupo, con el nombre de
      las comunidades y «Consejo de Gobierno», «parlamento», «ley» o
      «presupuestos» y la fecha. Grupos: Andalucía y Extremadura; Cataluña,
@@ -111,9 +118,11 @@ Son para no perder lo que pase durante el día. Deben ser rápidas y gastar poco
 1. No vuelvas a leer el BOE ni hagas el repaso completo. Busca solo novedades
    políticas desde la hora de la última pasada (mira `robot/registro/DIA.md`):
    votaciones o leyes aprobadas hoy, Consejo de Ministros, cambios de cargos,
-   acuerdos o anuncios oficiales de partidos, y Consejos de Gobierno o plenos
-   autonómicos de hoy.
-2. Haz pocas búsquedas (unas 5: 3 de nivel estatal y 2 de comunidades) y lee
+   acuerdos o anuncios oficiales de partidos, tribunales, Fiscalía e
+   investigaciones policiales que afecten a cargos públicos o partidos
+   (guía, sección 2 bis), y Consejos de Gobierno o plenos autonómicos de hoy.
+   Pon la fecha completa en cada búsqueda.
+2. Haz pocas búsquedas (unas 5: 3 de nivel estatal, una de ellas de tribunales, y 2 de comunidades) y lee
    solo lo necesario para confirmar. Repasa también lo descartado por la
    mañana: si ya hay documento oficial o comunicado del protagonista, puede
    entrar ahora.
