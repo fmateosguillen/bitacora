@@ -48,7 +48,7 @@ protagonista citado con nombre y apellidos (sus palabras, no «fuentes de»).
   locales (ver PLAN-A), siempre que sean de grupos distintos.
 
 **Nunca**, por ningún camino: rumores, fuentes anónimas, «según ha podido
-saber», encuestas, filtraciones, tuits sin confirmar, opiniones de tertulianos,
+saber», encuestas, filtraciones (salvo la excepción de la sección 2 bis), tuits sin confirmar, opiniones de tertulianos,
 lo que publica un solo medio.
 
 - Cada hecho enlaza todas sus fuentes, de la más fuerte a la más débil.
@@ -58,6 +58,43 @@ lo que publica un solo medio.
 - Si un dato no está claro, no se escribe. Mejor una entrada corta que una
   inventada. **Nunca inventes cifras, fechas, nombres ni enlaces.** Cada enlace
   tiene que haberse abierto y leído, no sacado de memoria.
+
+## 2 bis. Tribunales, Fiscalía e investigaciones policiales
+
+Entran cuando afectan a cargos públicos, partidos o al Gobierno, de cualquier
+partido y con el mismo criterio para todos. Se buscan todos los días (ver
+PLAN-A), no solo cuando el caso toca a un partido concreto.
+
+**Decisiones de un juez o de la Fiscalía** (citar a declarar, investigar a
+alguien, archivar, abrir juicio, sentencia, que el Supremo acepte o no un
+caso): entran por el camino A si las publica el Poder Judicial
+(poderjudicial.es), el Tribunal Constitucional o la Fiscalía (fiscal.es), o
+por el camino C si las cuentan tres medios de líneas distintas.
+
+**Informes de la policía o la Guardia Civil** (UCO, UDEF…) entregados a un
+juez: no son una decisión judicial y suelen conocerse porque los medios
+acceden a ellos. Solo entran, por el camino C, si se cumple todo esto:
+- Tres medios de líneas distintas cuentan lo mismo, y entre ellos hay al
+  menos uno de línea progresista y uno de línea conservadora (ejemplos:
+  elDiario.es, El País o Público por un lado; El Mundo, ABC o El Español por
+  otro; EFE o Europa Press como agencia).
+- Solo se cuenta lo que coincide en los tres: quién entrega el informe, a qué
+  juez, qué pide. Nada de frases sueltas del informe que solo cite un medio.
+- El resumen dice claramente que es un informe policial, que no es una
+  acusación de un juez y si hay o no alguien investigado (imputado) por ello.
+- Se incluye la respuesta de la persona o el partido señalado, con sus
+  palabras y su nombre (comunicado o declaración). Si no ha respondido, se
+  dice: «X no ha respondido todavía».
+- «Qué significa» explica qué puede pasar después (por ejemplo: el juez
+  decide si lo manda al Tribunal Supremo, porque el presidente del Gobierno
+  solo puede ser investigado allí).
+
+En todos los casos:
+- Presunción de inocencia: «investigado», nunca «culpable», «corrupto» ni
+  «trama» o «cloaca» como palabra nuestra. El caso se nombra como lo hace el
+  juzgado o, si no, con el nombre neutro más usado («caso Leire Díez»).
+- Nada de detalles personales que no afecten al caso.
+- `temas`: `justicia` y, si se investiga corrupción, `corrupcion`.
 
 ## 3. Neutralidad
 
