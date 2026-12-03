@@ -11,12 +11,18 @@ name: Aprobar solas las entradas del robot (y avisar de los PR a revisar)
 # comentario y se abre un aviso para Javi. Cualquier otro PR (código de la
 # app, workflows, partidos nuevos, gobierno…) lo sigue aprobando Javi.
 #
-# Seguridad: usa pull_request_target, así que este archivo y el script de
-# comprobación salen siempre de main. De la rama del robot solo se lee
-# data/bitacora.json, nunca se ejecuta su código.
+# Seguridad: el script de comprobación sale siempre de main (checkout de
+# main). De la rama del robot solo se lee data/bitacora.json, nunca se
+# ejecuta su código. Solo actúa con PR de ramas de este mismo repositorio
+# (los de copias ajenas reciben un permiso de solo lectura y se ignoran).
+#
+# Antes usaba «pull_request_target», pero desde el 2-dic-2026 GitHub lo
+# bloquea por defecto en los repositorios públicos (el run sale como
+# «startup failure» y no se ejecuta nada). Por eso ahora es «pull_request».
+# No lo vuelvas a cambiar a pull_request_target.
 
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened, ready_for_review, closed]
     branches: [main]
 
@@ -176,6 +182,7 @@ jobs:
   # además una incidencia «aviso», que sí llega al móvil.
   avisar-revision:
     if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
       !startsWith(github.event.pull_request.head.ref, 'robot/') &&
       !github.event.pull_request.draft &&
       (github.event.action == 'opened' || github.event.action == 'ready_for_review' || github.event.action == 'reopened')
@@ -198,7 +205,7 @@ jobs:
 
   # Cuando un PR se cierra (aprobado o no), su aviso ya no hace falta.
   cerrar-aviso:
-    if: github.event.action == 'closed'
+    if: github.event.action == 'closed' && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
