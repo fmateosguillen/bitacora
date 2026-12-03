@@ -26,6 +26,8 @@ PORTADAS = {
     ],
     "estado": [
         "https://www.lamoncloa.gob.es/",
+        "https://www.casareal.es/",
+        "https://www.casareal.es/ES/Actividades/Paginas/actividades_discursos.aspx",
         "https://www.congreso.es/",
         "https://www.senado.es/",
         "https://www.juntaelectoralcentral.es/",

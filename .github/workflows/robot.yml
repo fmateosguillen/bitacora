@@ -7,6 +7,10 @@ name: Robot diario
 #    Si el BOE de hoy ya está guardado, el reintento no hace nada.
 # 2. Plan A: una tarea diaria en la nube de Claude (con la suscripción de Javi)
 #    redacta la entrada y abre un PR para aprobar. Deja robot/registro/DIA.md.
+# 1 bis. «prensa» (14:25 y 20:25 en invierno, y también dentro de «recoger»):
+#    titulares de medios españoles de robot/fuentes_prensa.json, agrupados por
+#    tema, en robot/bruto/DIA-prensa.json. Gratis: así el robot sabe de qué
+#    habla hoy la prensa sin gastar búsquedas antes de sus pasadas.
 # 3. «plan-b» (11:40 en invierno): solo si el plan A no ha dejado su registro.
 #    Usa Claude Haiku con tope de 1,50 $/mes y solo si existe el secreto
 #    ANTHROPIC_API_KEY. Sin ese secreto no hace nada.
@@ -17,10 +21,12 @@ on:
     - cron: '50 6 * * *'
     - cron: '20 7 * * *'
     - cron: '40 10 * * *'
+    - cron: '25 13 * * *'
+    - cron: '25 19 * * *'
   workflow_dispatch:
     inputs:
       paso:
-        description: 'recoger, plan-b, prueba-aviso, probar-fuentes o candidaturas'
+        description: 'recoger, prensa, plan-b, prueba-aviso, probar-fuentes, probar-prensa o candidaturas'
         default: 'recoger'
       dia:
         description: 'AAAA-MM-DD (vacío = hoy)'
@@ -44,7 +50,7 @@ env:
 
 jobs:
   recoger:
-    if: (github.event_name == 'schedule' && github.event.schedule != '40 10 * * *') || inputs.paso == 'recoger'
+    if: (github.event_name == 'schedule' && contains(fromJSON('["20 6 * * *","50 6 * * *","20 7 * * *"]'), github.event.schedule)) || inputs.paso == 'recoger'
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
@@ -59,6 +65,7 @@ jobs:
           fi
           python3 robot/recoger_boe.py "$DIA"
           python3 robot/recoger_oficial.py "$DIA" || echo "Canales oficiales: fallo, sigo sin ellos"
+          python3 robot/recoger_prensa.py "$DIA" || echo "Titulares de prensa: fallo, sigo sin ellos"
           python3 robot/recoger_candidaturas.py "$DIA" "$DIA" || echo "Candidaturas: fallo, sigo sin ellas"
           if [ -n "$(git status --porcelain robot/bruto/candidaturas)" ]; then
             if python3 robot/convertir_candidaturas.py; then
@@ -70,7 +77,22 @@ jobs:
           fi
           git add robot/bruto
           if ! git diff --cached --quiet; then
-            git commit -m "BOE y canales oficiales del $DIA para el robot"
+            git commit -m "BOE, canales oficiales y titulares del $DIA para el robot"
+            git pull --rebase -q origin main && git push
+          fi
+
+  prensa:
+    if: (github.event_name == 'schedule' && contains(fromJSON('["25 13 * * *","25 19 * * *"]'), github.event.schedule)) || inputs.paso == 'prensa'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Titulares de la prensa española
+        run: |
+          DIA="${{ inputs.dia }}"; [ -z "$DIA" ] && DIA=$(TZ=Europe/Madrid date +%F)
+          python3 robot/recoger_prensa.py "$DIA"
+          git add robot/bruto
+          if ! git diff --cached --quiet; then
+            git commit -m "Titulares de prensa del $DIA para el robot"
             git pull --rebase -q origin main && git push
           fi
 
@@ -180,3 +202,13 @@ jobs:
         run: python3 robot/recoger_oficial.py --probar
       - name: Buscar canales nuevos en las webs oficiales (no guarda nada)
         run: python3 robot/descubrir_fuentes.py
+
+  probar-prensa:
+    if: inputs.paso == 'probar-prensa'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comprobar los canales de prensa (no guarda nada)
+        run: python3 robot/recoger_prensa.py --probar
+      - name: Buscar canales en la web de cada medio (no guarda nada)
+        run: python3 robot/recoger_prensa.py --descubrir
