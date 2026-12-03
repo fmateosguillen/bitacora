@@ -158,6 +158,14 @@ class AjustesScreen extends StatelessWidget {
         ),
         ListTile(
           contentPadding: EdgeInsets.zero,
+          leading: const Icon(Icons.privacy_tip_outlined),
+          title: const Text('Política de privacidad'),
+          subtitle: const Text('No pedimos cuenta ni guardamos datos tuyos'),
+          trailing: const Icon(Icons.open_in_new),
+          onTap: () => abrirEnlace(context, privacidadUrl),
+        ),
+        ListTile(
+          contentPadding: EdgeInsets.zero,
           leading: Icon(
             st.actualizando ? Icons.sync : Icons.cloud_done_outlined,
           ),
@@ -185,7 +193,9 @@ class AjustesScreen extends StatelessWidget {
         const SizedBox(height: 16),
         Center(
           child: Text(
-            'Bitácora $versionApp · el diario de a bordo de la política española',
+            'Bitácora $versionApp · el diario de a bordo de la política española\n'
+            'Proyecto independiente. No es una app oficial del Gobierno ni de '
+            'ninguna institución.',
             textAlign: TextAlign.center,
             style: TextStyle(color: t.suave, fontSize: 13),
           ),
@@ -227,6 +237,18 @@ class MetodologiaScreen extends StatelessWidget {
           p(
             'El dato está confirmado por varios medios. En cuanto se publique el '
             'documento oficial, lo cambiamos por ese.',
+          ),
+          const TituloSeccion('Quién hace Bitácora'),
+          p(
+            'Bitácora es un proyecto independiente y sin ánimo de lucro. No es '
+            'una app oficial: no representa al Gobierno, a las Cortes ni a '
+            'ninguna institución o partido, y no recibe dinero de ninguno.',
+          ),
+          p(
+            'La información oficial sale de fuentes públicas, sobre todo el '
+            'Boletín Oficial del Estado (boe.es), el Congreso (congreso.es), el '
+            'Senado (senado.es) y La Moncloa (lamoncloa.gob.es). Cada hecho '
+            'enlaza a su documento original.',
           ),
           const TituloSeccion('Neutralidad'),
           p(
