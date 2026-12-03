@@ -26,16 +26,42 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
      boletines y gobiernos y parlamentos autonómicos). Cada elemento trae ya su
      `territorio`. Abre el enlace antes de usarlo.
 
-   Después busca en la web, con unas **16 búsquedas como mucho** en total:
-   - **Estado** (unas 6): votaciones y leyes del Congreso y el Senado,
+   - `robot/bruto/DIA-prensa.json` (lo deja el mismo paso de GitHub, y se
+     renueva a las 14:25 y 20:25): titulares de unos 20 medios españoles de
+     líneas distintas de las últimas 30 horas. En `temas` vienen ya
+     agrupados los que hablan de lo mismo, con cuántos grupos de medios lo
+     cuentan (`grupos`) y de qué líneas. **Repasa siempre todos los temas
+     con 3 grupos o más**: son lo que ha pasado hoy. Son solo pistas: abre
+     las noticias y aplica la regla de oro antes de publicar. Echa también
+     un vistazo rápido a `titulares` por si algo importante solo sale en un
+     medio y merece una búsqueda. Si el archivo
+     no está o es viejo, pídelo con el mismo dispatch que el BOE pero con
+     `-f 'inputs[paso]=prensa'`.
+
+   Después busca en la web, con unas **14 búsquedas como mucho** en total.
+   Cómo buscar (comprobado el 3-dic: la búsqueda normal devuelve casi siempre
+   noticias de meses atrás o de otros países, aunque pongas la fecha):
+   - **Barrido del día** (2 búsquedas, siempre las primeras, en modo
+     **ampliado**: `mode: "extended"` de WebSearch). Por ejemplo «última hora
+     política España hoy» con la fecha completa, y «temas del día EFE» o «las
+     noticias más importantes del» con la fecha. Saca de ahí la lista de lo
+     que ha pasado y compárala con los `temas` de la prensa.
+   - **Confirmar** cada candidato con búsquedas concretas (nombre de la
+     persona o institución, lugar y una palabra clave). Usa el modo normal; si
+     devuelve sobre todo cosas antiguas, repítela una vez en modo ampliado.
+     No gastes más de 4 búsquedas ampliadas por pasada.
+   - **Estado** (unas 5): votaciones y leyes del Congreso y el Senado,
      Consejo de Ministros, cambios de cargos, decisiones de los partidos, y
      una búsqueda de tribunales y Fiscalía (Supremo, Audiencia Nacional,
      Anticorrupción, informes de la UCO o la UDEF) sobre cargos públicos o
-     partidos (guía, sección 2 bis).
+     partidos (guía, sección 2 bis). Mira también la **Casa Real y las altas
+     instituciones** (discursos y actos del Rey, presidentes del Congreso, el
+     Senado, el Tribunal Constitucional o el CGPJ, Defensor del Pueblo) y lo
+     que haga España fuera (Bruselas, cumbres, relaciones con otros países)
+     cuando sea sobre España (guía, sección 2 ter). Muchas de estas búsquedas
+     ya se ahorran con el barrido y la prensa.
    - Pon siempre la fecha completa en la búsqueda («3 de diciembre de 2026»)
-     y descarta lo que no sea de ayer o de hoy. Si una búsqueda devuelve
-     sobre todo noticias antiguas, repítela una vez con otras palabras
-     (por ejemplo, «última hora» y el nombre de un medio de la lista).
+     y descarta lo que no sea de ayer o de hoy.
    - **Comunidades** (unas 7): una búsqueda por cada grupo, con el nombre de
      las comunidades y «Consejo de Gobierno», «parlamento», «ley» o
      «presupuestos» y la fecha. Grupos: Andalucía y Extremadura; Cataluña,
@@ -69,6 +95,9 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
 
    Un día normal debería dar entre 3 y 8 hechos sumando los tres niveles. Si
    salen menos, que sea porque no ha pasado más, no porque no se ha buscado.
+   Antes de cerrar, vuelve a los `temas` de la prensa con 3 grupos o más:
+   cada uno tiene que estar en la entrada o en el registro con el motivo del
+   descarte.
 6. Escribe la entrada nueva al principio de `entradas` en `data/bitacora.json`
    (número = el mayor + 1, `fecha` = `DIA`), con el formato de las entradas que
    ya hay y todos los campos de la guía, incluido `territorios`. Si algo cambia
@@ -92,8 +121,9 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
    Javi.
 8. Siempre, haya entrada o no, completa `robot/registro/DIA.md` en `main` con
    qué fuentes has revisado, qué has incluido y qué has descartado y por qué.
-   Anota también cuántas búsquedas has hecho por nivel (estado, comunidades,
-   provincias) y qué canales de `DIA-oficial.json` han fallado.
+   Anota también cuántas búsquedas has hecho por nivel (barrido, estado,
+   comunidades, provincias), cuántas en modo ampliado, y qué canales de
+   `DIA-oficial.json` y `DIA-prensa.json` han fallado.
    Ese archivo le dice al plan B que hoy no hace falta.
 
 9. Los lunes, y siempre que la prensa hable de un partido nuevo, revisa si
@@ -116,14 +146,20 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
 Son para no perder lo que pase durante el día. Deben ser rápidas y gastar poco.
 
 1. No vuelvas a leer el BOE ni hagas el repaso completo. Busca solo novedades
-   políticas desde la hora de la última pasada (mira `robot/registro/DIA.md`):
-   votaciones o leyes aprobadas hoy, Consejo de Ministros, cambios de cargos,
-   acuerdos o anuncios oficiales de partidos, tribunales, Fiscalía e
-   investigaciones policiales que afecten a cargos públicos o partidos
-   (guía, sección 2 bis), y Consejos de Gobierno o plenos autonómicos de hoy.
-   Pon la fecha completa en cada búsqueda.
-2. Haz pocas búsquedas (unas 5: 3 de nivel estatal, una de ellas de tribunales, y 2 de comunidades) y lee
-   solo lo necesario para confirmar. Repasa también lo descartado por la
+   desde la hora de la última pasada (mira `robot/registro/DIA.md`).
+   Empieza por `robot/bruto/DIA-prensa.json` (gratis, se renueva a las 14:25
+   y a las 20:25; mira su campo `generado`): repasa los `temas` con 3 grupos
+   o más que no estén ya en la entrada de hoy ni descartados en el registro.
+   Si el archivo es de antes de las 14:00 (tarde) o de las 20:00 (noche),
+   pídelo con el dispatch `-f 'inputs[paso]=prensa'`, espera 2 minutos y haz
+   `git pull`; si sigue sin llegar, sigue sin él.
+2. Haz pocas búsquedas (unas 5): 1 barrido del día en modo **ampliado**
+   (`mode: "extended"`, «última hora política España» con la fecha), y el
+   resto en modo normal para confirmar lo que salga del barrido o de la
+   prensa, más una de tribunales y una de comunidades si no ha salido nada.
+   Como mucho 2 búsquedas ampliadas por pasada. Ten en cuenta también
+   Casa Real y altas instituciones (guía, sección 2 ter). Lee solo lo
+   necesario para confirmar. Repasa también lo descartado por la
    mañana: si ya hay documento oficial o comunicado del protagonista, puede
    entrar ahora.
 3. Si nada cumple la regla de oro, añade una línea a `robot/registro/DIA.md`
