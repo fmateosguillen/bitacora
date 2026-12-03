@@ -499,6 +499,9 @@ class EtiquetasTema extends StatelessWidget {
 /// Dirección del código de la app.
 const repoUrl = 'https://github.com/fmateosguillen/bitacora';
 
+/// Política de privacidad pública (la misma que figura en Google Play).
+const privacidadUrl = '$repoUrl/blob/main/docs/privacidad.md';
+
 /// Número de compilación que pone GitHub Actions (o «local»).
 const numeroCompilacion = String.fromEnvironment(
   'BUILD',
