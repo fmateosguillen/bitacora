@@ -1,0 +1,47 @@
+name: Vigilar procesos que no arrancan
+
+# Si GitHub no deja ni arrancar un proceso automático («startup failure»),
+# ese proceso no puede avisar por sí mismo. Este vigilante lo detecta y abre
+# un aviso para Javi (le llega al móvil por la app de GitHub).
+# Gratis: el repositorio es público.
+
+on:
+  workflow_run:
+    workflows:
+      - "Aprobar solas las entradas del robot (y avisar de los PR a revisar)"
+      - "Comprobar datos"
+      - "Avisos al móvil"
+      - "Robot diario"
+      - "APK Android"
+    types: [completed]
+  schedule:
+    - cron: '0 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+  issues: write
+
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar procesos que no arrancaron en las últimas 26 horas
+        run: |
+          DESDE=$(date -u -d '26 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          gh api "repos/$GH_REPO/actions/runs?status=startup_failure&created=>=$DESDE&per_page=100" \
+            --jq '.workflow_runs[] | [.name, .html_url] | @tsv' > fallos.tsv
+          cat fallos.tsv
+          cut -f1 fallos.tsv | sort -u | while read -r NOMBRE; do
+            [ -n "$NOMBRE" ] || continue
+            ENLACES=$(awk -F'\t' -v n="$NOMBRE" '$1==n {print "- " $2}' fallos.tsv)
+            bash robot/avisar.sh "Un proceso automático no ha podido arrancar: $NOMBRE" \
+              "GitHub no ha dejado ni empezar este proceso («startup failure»), así que no ha hecho su trabajo. Suele pasar cuando GitHub cambia sus normas. Pídele a Claude que lo mire.
+
+          $ENLACES"
+          done
