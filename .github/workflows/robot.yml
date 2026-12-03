@@ -212,3 +212,7 @@ jobs:
         run: python3 robot/recoger_prensa.py --probar
       - name: Buscar canales en la web de cada medio (no guarda nada)
         run: python3 robot/recoger_prensa.py --descubrir
+      - name: Ver los temas del día (no guarda nada)
+        run: |
+          python3 robot/recoger_prensa.py
+          python3 -c "import json,glob;d=json.load(open(sorted(glob.glob('robot/bruto/*-prensa.json'))[-1]));[print(t['grupos'],', '.join(t['lineas']),'|',t['titulares'][0]['titulo'][:120]) for t in d['temas'][:40]]"
