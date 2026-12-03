@@ -32,7 +32,9 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
      agrupados los que hablan de lo mismo, con cuántos grupos de medios lo
      cuentan (`grupos`) y de qué líneas. **Repasa siempre todos los temas
      con 3 grupos o más**: son lo que ha pasado hoy. Son solo pistas: abre
-     las noticias y aplica la regla de oro antes de publicar. Si el archivo
+     las noticias y aplica la regla de oro antes de publicar. Echa también
+     un vistazo rápido a `titulares` por si algo importante solo sale en un
+     medio y merece una búsqueda. Si el archivo
      no está o es viejo, pídelo con el mismo dispatch que el BOE pero con
      `-f 'inputs[paso]=prensa'`.
 
