@@ -2,6 +2,148 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-04",
+      "numero": 6,
+      "resumen": "La Fiscalía pide oír a tres implicados del caso Leire Díez antes de decidir si se investiga a Sánchez. PP y Vox crean un equipo para negociar el nuevo Gobierno.",
+      "hechos": [
+        {
+          "id": "2026-12-04-fiscalia-caso-leire-diez",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "La Fiscalía pide oír a tres implicados antes de decidir sobre Sánchez",
+          "resumen": "La Fiscalía Anticorrupción ha respondido el jueves 3 de diciembre al informe de la UCO sobre el caso Leire Díez. Pide al juez Santiago Pedraz que antes tomen declaración a Santos Cerdán, Leire Díez y el empresario Javier Pérez Dolset. Después se valorará si se pide investigar a Pedro Sánchez, presidente del Gobierno en funciones. Por ahora la Fiscalía no pide investigarle: dice que «no basta con sospechas, conjeturas o alusiones indirectas».",
+          "queSignifica": "Sánchez no está investigado. Un presidente del Gobierno solo puede ser investigado por el Tribunal Supremo. Para eso, el juez tendría que enviarle un escrito explicando los indicios (una «exposición razonada»). Según El Debate, el juez prevé citar a los tres después de Navidad, así que la decisión tardará semanas.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: La Fiscalía rechaza por ahora imputar a Pedro Sánchez en el caso de Leire Díez",
+              "url": "https://www.eldiario.es/politica/fiscalia-rechaza-momento-imputacion-pedro-sanchez-caso-leire-diez-pedia-uco_1_13713748.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: Anticorrupción pide al juez que cite a Cerdán, Leire Díez y Pérez Dolset",
+              "url": "https://www.elespanol.com/espana/tribunales/20261203/anticorrupcion-pedira-declaren-senalan-sanchez-mensajes-decidir-pide-imputacion/1003744481623_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: Anticorrupción pide oír a Cerdán, Leire Díez y Dolset antes de valorar si imputar a Sánchez",
+              "url": "https://theobjective.com/espana/tribunales/2026-12-03/anticurrpcion-pide-oir-a-cerdan-leire-diez-y-dolset-antes-de-valorar-si-imputar-a-sanchez/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: La Audiencia Nacional prevé citar a Cerdán, Leire Díez y Pérez Dolset antes de decidir",
+              "url": "https://www.eldebate.com/espana/20261204/audiencia-nacional-preve-citar-cerdan-leire-diez-perez-dolset-principios-ano-antes-decidir-imputa-sanchez_488462.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "corrupcion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Pedro Sánchez",
+            "Fiscalía Anticorrupción",
+            "caso Leire Díez",
+            "Santos Cerdán",
+            "juez Pedraz",
+            "Audiencia Nacional",
+            "Tribunal Supremo"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-04-pp-vox-equipo-negociador",
+          "tipo": "partidos",
+          "partidos": [
+            "pp",
+            "vox"
+          ],
+          "titulo": "PP y Vox crean un equipo para negociar el nuevo Gobierno",
+          "resumen": "Alberto Núñez Feijóo (PP) y Santiago Abascal (Vox) se reunieron el miércoles 2 de diciembre en un hotel de Madrid. Es su primera reunión en persona desde las elecciones. El jueves, los dos partidos anunciaron en un comunicado casi igual que crean un «equipo negociador, de carácter reducido». Dicen que las conversaciones serán con «la más absoluta discreción».",
+          "queSignifica": "Es el primer paso para que Feijóo pueda ser elegido presidente en el Congreso. Esa votación se llama investidura: los diputados votan si dan su apoyo a un candidato. PP y Vox no dirán quién negocia ni qué acuerdan hasta el final. Su objetivo, dicen, es un Gobierno estable «lo más pronto posible», sin fecha fijada.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: Feijóo y Abascal pactan mantener en secreto sus equipos negociadores",
+              "url": "https://www.eldiario.es/politica/feijoo-abascal-pactan-mantener-secreto-equipos-negociadores-conversaciones-gobierno-conjunto_1_13713368.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: Primera reunión y primer acuerdo de Feijóo y Abascal",
+              "url": "https://www.elespanol.com/espana/politica/20261203/primera-reunion-primer-acuerdo-feijoo-abascal-crean-equipo-negociador-formar-nuevo-gobierno/1003744482056_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: Feijóo y Abascal se reúnen y crean un equipo negociador",
+              "url": "https://theobjective.com/espana/politica/2026-12-03/feijoo-abascal-pacto/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno"
+          ],
+          "subtemas": [
+            "investidura",
+            "pactos"
+          ],
+          "etiquetas": [
+            "Feijóo",
+            "Abascal",
+            "negociación",
+            "nuevo Gobierno",
+            "investidura",
+            "pacto PP Vox"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-04-clm-carrera-profesional-sanitaria",
+          "tipo": "ley",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox"
+          ],
+          "titulo": "Castilla-La Mancha aprueba recuperar la carrera profesional sanitaria",
+          "resumen": "Las Cortes de Castilla-La Mancha (el parlamento regional) aprobaron el jueves 3 de diciembre la ley de recuperación de la carrera profesional sanitaria. Votó a favor el PSOE, con sus 17 escaños; PP y Vox se abstuvieron o votaron en contra según los artículos. El mismo día aprobaron la ley que acompaña a los presupuestos, con cambios en impuestos y normas administrativas.",
+          "queSignifica": "La carrera profesional es un sistema de grados que reconoce, y paga, la experiencia del personal del Servicio de Salud de Castilla-La Mancha (Sescam). Estaba parada desde 2012. Según el consejero de Sanidad, será para todas las categorías, fijos y temporales. El PP habla de «uso electoralista» y Vox dice que no es una recuperación completa.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Cortes de Castilla-La Mancha: Las Cortes aprueban las leyes de recuperación de la carrera profesional sanitaria y de acompañamiento de Presupuestos",
+              "url": "https://www.cortesclm.es/index.php/8-noticias-general/1449-las-cortes-regionales-aprueban-las-leyes-de-recuperacion-de-la-carrera-profesional-sanitaria-y-de-acompanamiento-de-presupuestos",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "El Debate: La carrera profesional sanitaria regresa a Castilla-La Mancha tras su paralización en 2012",
+              "url": "https://www.eldebate.com/espana/castilla-la-mancha/20261204/reconocimiento-carrera-profesional-sanitaria-regresa-castilla-mancha-paralizacion-2012_488412.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "sanidad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Castilla-La Mancha",
+            "carrera profesional",
+            "Sescam",
+            "sanitarios",
+            "Cortes regionales",
+            "ley de acompañamiento"
+          ],
+          "territorios": [
+            "castilla-la-mancha"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-03",
       "numero": 5,
       "resumen": "Baleares estrena en el BOE dos leyes: una cambia cómo se reparten los bienes de un matrimonio y otra hace que la ayuda a Palma por ser la capital se actualice cada año. El paro registrado baja en noviembre, según el Ministerio de Trabajo. El Rey pide en Bruselas que la Unión Europea ayude a proteger la frontera de Ceuta.",
