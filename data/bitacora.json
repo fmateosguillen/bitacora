@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-04",
       "numero": 6,
-      "resumen": "La Fiscalía pide oír a tres implicados del caso Leire Díez antes de decidir si se investiga a Sánchez. PP y Vox crean un equipo para negociar el nuevo Gobierno.",
+      "resumen": "La Fiscalía pide oír a tres implicados del caso Leire Díez antes de decidir si se investiga a Sánchez. PP y Vox crean un equipo para negociar el nuevo Gobierno. Ione Belarra dejará la dirección de Podemos en marzo.",
       "hechos": [
         {
           "id": "2026-12-04-fiscalia-caso-leire-diez",
@@ -139,6 +139,47 @@
           ],
           "territorios": [
             "castilla-la-mancha"
+          ]
+        },
+        {
+          "id": "2026-12-04-belarra-deja-direccion-podemos",
+          "tipo": "partidos",
+          "partidos": [
+            "podemos"
+          ],
+          "titulo": "Ione Belarra dejará la dirección de Podemos",
+          "resumen": "Ione Belarra, secretaria general de Podemos, anunció el viernes 4 de diciembre en un vídeo en sus redes sociales que dejará la dirección del partido. Convoca una asamblea extraordinaria en marzo, en la que los inscritos elegirán a la nueva dirección, y no se presentará. Hasta entonces sigue como secretaria general. Dijo que dirigir Podemos ha sido «uno de los mayores honores de mi vida».",
+          "queSignifica": "Podemos se quedó sin diputados en las elecciones generales de noviembre. La asamblea ciudadana es el órgano en el que votan los inscritos del partido para elegir a su líder y su equipo. Hasta marzo no se sabrá quién dirige Podemos.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: Belarra anuncia que dejará el liderazgo de Podemos y convoca un congreso extraordinario en marzo",
+              "url": "https://www.eldiario.es/politica/convoca-congreso-extraordinario-marzo-sustituir-belarra-lider_1_13717107.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: Belarra anuncia que deja el liderazgo de Podemos tras desaparecer del Congreso el 29-N",
+              "url": "https://www.eldebate.com/espana/20261204/belarra-anuncia-deja-liderazgo-podemos-desaparecer-congreso-29n_488669.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Estrella Digital: Ione Belarra deja Podemos tras quedarse fuera del Congreso el 29-N",
+              "url": "https://www.estrelladigital.es/espana/ione-belarra-deja-podemos-fuera-congreso-29n-asamblea-marzo/20261204144607454613.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "partidos"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Ione Belarra",
+            "Podemos",
+            "asamblea ciudadana",
+            "dimisión"
+          ],
+          "territorios": [
+            "estado"
           ]
         }
       ]
