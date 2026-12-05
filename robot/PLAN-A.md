@@ -38,6 +38,13 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
      no está o es viejo, pídelo con el mismo dispatch que el BOE pero con
      `-f 'inputs[paso]=prensa'`.
 
+   - `robot/registro/fechas-clave.md` (gratis): fechas en que empieza a
+     aplicarse algo de una ley ya publicada (guía, sección 2 quater). Si hoy
+     es el día de una de ellas, o el de su aviso, prepara el hecho con la ley
+     (camino A) y márcalo como hecho en esa tabla. Añade a la tabla cada
+     fecha nueva que encuentres al leer el BOE o las noticias (con el enlace
+     a la ley y el artículo). Se sube a `main` igual que el registro del día.
+
    Después busca en la web, con unas **14 búsquedas como mucho** en total.
    Cómo buscar (comprobado el 3-dic: la búsqueda normal devuelve casi siempre
    noticias de meses atrás o de otros países, aunque pongas la fecha):
@@ -60,6 +67,12 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
      que haga España fuera (Bruselas, cumbres, relaciones con otros países)
      cuando sea sobre España (guía, sección 2 ter). Muchas de estas búsquedas
      ya se ahorran con el barrido y la prensa.
+   - **Fechas que llegan** (1, solo los lunes, en modo ampliado): qué
+     cambia esta semana o este mes por leyes ya aprobadas, por ejemplo
+     «entra en vigor» o «a partir del» con las fechas de la semana. Lo que
+     salga se comprueba en el BOE y se apunta en `robot/registro/fechas-clave.md`.
+     Cuenta dentro de las 14 y de las 4 ampliadas. Es la única búsqueda
+     que mira hacia delante: no descartes lo que salga por no ser de hoy.
    - Pon siempre la fecha completa en la búsqueda («3 de diciembre de 2026»)
      y descarta lo que no sea de ayer o de hoy.
    - **Comunidades** (unas 7): una búsqueda por cada grupo, con el nombre de
@@ -190,6 +203,9 @@ Son para no perder lo que pase durante el día. Deben ser rápidas y gastar poco
    - Si ya está aprobado, o no hubo entrada por la mañana, crea la rama
      `robot/DIA-tarde` o `robot/DIA-noche` y abre un PR que añada los hechos a
      la entrada de hoy (o la cree si no existe).
+     Si esa rama ya existe en GitHub y su PR está fusionado o cerrado (por
+     ejemplo, por un hecho añadido a mano), créala de nuevo desde `main` y
+     súbela con `git push --force-with-lease`; luego abre un PR nuevo.
    - Pasa antes `robot/validar_entrada.py` igual que en el paso 7. Estos PR
      también se publican solos si pasan las comprobaciones.
    - Anota en el registro qué has añadido.
