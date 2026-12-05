@@ -168,6 +168,9 @@ class Hecho {
   final List<String> subtemas;
   final List<String> etiquetas;
   final List<String> territorios; // «estado», una comunidad o una provincia
+  // Solo en hechos contrastados: el documento oficial que se espera y que el
+  // robot busca cada mañana durante un mes («el decreto en el DOE»…).
+  final String? documentoEsperado;
   DateTime fecha;
 
   Hecho({
@@ -184,6 +187,7 @@ class Hecho {
     this.subtemas = const [],
     this.etiquetas = const [],
     this.territorios = const ['estado'],
+    this.documentoEsperado,
   });
 
   factory Hecho.fromJson(Map<String, dynamic> j, DateTime fecha) => Hecho(
@@ -201,6 +205,7 @@ class Hecho {
     territorios: ((j['territorios'] as List?) ?? const ['estado'])
         .cast<String>(),
     etiquetas: ((j['etiquetas'] as List?) ?? const []).cast<String>(),
+    documentoEsperado: j['documentoEsperado'] as String?,
   );
 }
 

@@ -8,7 +8,10 @@ Uso: python3 robot/validar_entrada.py DIA data/bitacora.json NUEVA.json
 - NUEVA.json: la versión que propone el robot.
 
 Solo puede cambiar la entrada del DIA (nueva o ampliada). Las demás deben
-quedar igual. Cada hecho de ese día debe cumplir la guía de redacción en lo
+quedar igual, con una excepción: el seguimiento de un hecho contrastado que
+tiene `documentoEsperado` (de los últimos 30 días). Ahí solo se permite
+quitar ese campo y, si el documento ya ha salido, poner su enlace oficial
+el primero en `fuentes` y cambiar el sello a «oficial». Cada hecho de ese día debe cumplir la guía de redacción en lo
 que se puede comprobar con una máquina. Si algo falla, escribe los motivos
 (en castellano llano) y termina con código 1: entonces la propuesta espera a
 que Javi la revise.
@@ -19,6 +22,7 @@ import json
 import re
 import socket
 import sys
+from datetime import date
 import urllib.request
 from pathlib import Path
 from urllib.parse import urlparse
@@ -28,6 +32,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 TIPOS = {"elecciones", "gobierno", "partidos", "ley", "boe", "votacion"}
 SELLOS = {"oficial", "contrastado"}
 TIPOS_FUENTE = {"oficial", "protagonista", "prensa"}
+DIAS_SEGUIMIENTO = 30  # días que se busca el documento oficial esperado
 
 # Organismos oficiales de España. Cualquier dominio .gob.es también vale.
 OFICIALES = {
@@ -256,6 +261,76 @@ def comprobar_hecho(h: dict, dia: str, temas: dict, partidos: set, terr: set,
                            "protagonista más un medio.")
     if fuentes and fuentes[0].get("tipo") != "oficial" and oficiales:
         errores.append(pre + "el documento oficial debe ir el primero en las fuentes.")
+    doc = h.get("documentoEsperado")
+    if doc is not None:
+        if sello != "contrastado":
+            errores.append(pre + "solo un hecho contrastado puede llevar «documentoEsperado».")
+        if not isinstance(doc, str) or not 10 <= len(doc.strip()) <= 120:
+            errores.append(pre + "«documentoEsperado» debe decir qué documento se "
+                           "espera, en 10 a 120 caracteres (p. ej. «el decreto en "
+                           "el Diario Oficial de Extremadura (DOE)»).")
+
+
+def comprobar_seguimiento(fecha: str, dia: str, vieja: dict, nueva: dict | None,
+                          comprobar_enlaces: bool) -> None:
+    """Una entrada de otro día solo puede cambiar por el seguimiento del
+    documento oficial esperado (ver la cabecera)."""
+    pre = f"Entrada del {fecha}: "
+    if nueva is None:
+        errores.append(pre + "la borra, y no es la de hoy.")
+        return
+    if {k: v for k, v in nueva.items() if k != "hechos"} != \
+            {k: v for k, v in vieja.items() if k != "hechos"}:
+        errores.append(pre + "cambia algo más que los hechos, y no es la de hoy.")
+        return
+    hv, hn = vieja.get("hechos", []), nueva.get("hechos", [])
+    if [h.get("id") for h in hv] != [h.get("id") for h in hn]:
+        errores.append(pre + "añade, quita o reordena hechos, y no es la de hoy.")
+        return
+    try:
+        dias = (date.fromisoformat(dia) - date.fromisoformat(fecha)).days
+    except ValueError:
+        dias = DIAS_SEGUIMIENTO + 1
+    for a, b in zip(hv, hn):
+        if a == b:
+            continue
+        hpre = f"Hecho «{a.get('id')}» (del {fecha}): "
+        if not a.get("documentoEsperado"):
+            errores.append(hpre + "cambia un hecho de otro día que no esperaba "
+                           "documento oficial.")
+            continue
+        if "documentoEsperado" in b:
+            errores.append(hpre + "al hacerle seguimiento hay que quitar "
+                           "«documentoEsperado».")
+            continue
+        resto_a = {k: v for k, v in a.items()
+                   if k not in ("documentoEsperado", "sello", "fuentes")}
+        resto_b = {k: v for k, v in b.items() if k not in ("sello", "fuentes")}
+        if resto_a != resto_b:
+            errores.append(hpre + "cambia campos que el seguimiento no puede tocar "
+                           "(solo sello, fuentes y «documentoEsperado»).")
+            continue
+        if b.get("sello") == a.get("sello") and b.get("fuentes") == a.get("fuentes"):
+            continue  # solo deja de buscarse: vale
+        if dias > DIAS_SEGUIMIENTO + 1:
+            errores.append(hpre + f"tiene más de {DIAS_SEGUIMIENTO} días: ya no se le "
+                           "hace seguimiento (solo se puede quitar «documentoEsperado»).")
+            continue
+        fv, fn = a.get("fuentes", []), b.get("fuentes", [])
+        if b.get("sello") != "oficial" or len(fn) != len(fv) + 1 or fn[1:] != fv:
+            errores.append(hpre + "si ha salido el documento, hay que poner su "
+                           "enlace el primero en las fuentes, dejar las demás "
+                           "igual y cambiar el sello a «oficial».")
+            continue
+        f = fn[0]
+        url = f.get("url", "")
+        d = dominio(url)
+        if (f.get("tipo") != "oficial" or not url.startswith("https://")
+                or not d or not es_oficial(d) or not f.get("nombre")):
+            errores.append(hpre + f"la fuente nueva no es un documento oficial "
+                           f"español con nombre y enlace válido: {url}")
+        elif comprobar_enlaces and not enlace_vivo(url):
+            errores.append(hpre + f"el enlace no existe (404 o web caída): {url}")
 
 
 def main() -> int:
@@ -290,18 +365,22 @@ def main() -> int:
             errores.append(f"Hay dos entradas con fecha {e.get('fecha')}.")
         nuevas[e.get("fecha")] = e
 
+    seguimientos = False
     for f, e in viejas.items():
         if f == dia:
             continue
         if nuevas.get(f) != e:
-            errores.append(f"Cambia o borra la entrada del {f}, que no es la de hoy.")
+            seguimientos = True
+            comprobar_seguimiento(f, dia, e, nuevas.get(f), comprobar_enlaces)
     for f in nuevas:
         if f not in viejas and f != dia:
             errores.append(f"Añade una entrada de otro día ({f}).")
 
     hoy = nuevas.get(dia)
     if hoy is None:
-        errores.append(f"No hay entrada del {dia}.")
+        # Sin entrada de hoy solo vale una propuesta de seguimiento.
+        if not seguimientos:
+            errores.append(f"No hay entrada del {dia}.")
     else:
         fechas = [e.get("fecha") for e in nueva["entradas"]]
         if fechas != sorted(fechas, reverse=True):
