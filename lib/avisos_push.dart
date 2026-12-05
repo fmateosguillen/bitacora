@@ -95,8 +95,10 @@ class AvisosPush {
     final id = m.data['id'];
     if (id is! String || id.isEmpty || id == 'prueba') return;
     var h = _buscar?.call(id);
-    if (h == null) {
-      // La noticia es nueva: bajamos los datos antes de abrirla.
+    // La noticia es nueva: bajamos los datos antes de abrirla. Si acaba de
+    // publicarse, GitHub puede tardar un poco en servirla: un segundo intento.
+    for (var i = 0; h == null && i < 2; i++) {
+      if (i > 0) await Future<void>.delayed(const Duration(seconds: 5));
       await _alLlegar?.call();
       h = _buscar?.call(id);
     }
