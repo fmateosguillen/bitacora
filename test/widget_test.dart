@@ -56,7 +56,12 @@ void main() {
 
     final s = b.interpretar('dimisión del PSOE');
     expect(s.filtros.partidos, {'psoe'});
-    expect(b.buscar(s.filtros, s.palabras).first.id, startsWith('2026-11-30'));
+    // No vale exigir que sea el primero: cualquier noticia más reciente
+    // sobre la dirección del PSOE (gestora, primarias…) sale antes.
+    expect(
+      b.buscar(s.filtros, s.palabras).map((h) => h.id),
+      contains('2026-11-30-sanchez'),
+    );
 
     final senado = b.interpretar('Senado');
     expect(
