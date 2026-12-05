@@ -42,10 +42,7 @@ class HechoScreen extends StatelessWidget {
           Text(hecho.queSignifica, style: tt.bodyLarge),
           const TituloSeccion('Fuentes'),
           Text(
-            hecho.sello == 'oficial'
-                ? 'Dato tomado de un documento oficial.'
-                : 'Dato confirmado por varios medios. Cuando se publique el '
-                      'documento oficial, lo enlazaremos aquí.',
+            notaFuentes(hecho),
             style: tt.bodyMedium?.copyWith(color: t.suave),
           ),
           const SizedBox(height: 4),
@@ -54,4 +51,22 @@ class HechoScreen extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Explica de dónde sale el dato. Solo promete enlazar un documento oficial
+/// cuando el hecho dice cuál se espera (`documentoEsperado`): el robot lo
+/// busca cada mañana durante un mes y, si sale, lo añade y cambia el sello.
+String notaFuentes(Hecho h) {
+  if (h.sello == 'oficial') {
+    return 'Dato tomado de un documento oficial: es el primer enlace.';
+  }
+  final protagonista = h.fuentes.any((f) => f.tipo == 'protagonista');
+  final base = protagonista
+      ? 'Lo ha anunciado el propio protagonista en su canal oficial y lo '
+            'cuenta la prensa.'
+      : 'Lo cuentan varios medios de líneas editoriales distintas.';
+  final doc = h.documentoEsperado?.trim();
+  if (doc == null || doc.isEmpty) return base;
+  return '$base Falta que se publique $doc. Lo buscamos cada mañana '
+      'durante un mes y, si sale, lo enlazaremos aquí.';
 }
