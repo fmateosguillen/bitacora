@@ -35,7 +35,8 @@ class _BitacoraScreenState extends State<BitacoraScreen> {
     ..territorios = {...a.territorios, ...b.territorios}
     ..sello = a.sello ?? b.sello
     ..desde = a.desde ?? b.desde
-    ..hasta = a.hasta ?? b.hasta;
+    ..hasta = a.hasta ?? b.hasta
+    ..pistas = b.pistas;
 
   @override
   Widget build(BuildContext context) {
@@ -59,7 +60,7 @@ class _BitacoraScreenState extends State<BitacoraScreen> {
         Text(
           'Todo lo ocurrido desde las elecciones del 29 de noviembre de 2026. '
           'Pregunta como lo dirías: «qué pasó con el PSOE», «Senado», '
-          '«vivienda con Rajoy».',
+          '«vivienda con Rajoy», «ayer», «29 de noviembre».',
           style: TextStyle(color: t.suave, fontSize: 16),
         ),
         const SizedBox(height: 12),
