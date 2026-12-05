@@ -64,6 +64,59 @@ void main() {
       contains('2026-11-29-senado'),
     );
 
+    // Lo que antes no encontraba (revisión del buscador, 5-dic-2026).
+    final b5 = Buscador(d, hoy: DateTime(2026, 12, 5));
+    List<String> ids(String q) {
+      final i = b5.interpretar(q);
+      return b5.buscar(i.filtros, i.palabras).map((h) => h.id).toList();
+    }
+
+    // «Rey» y «Ceuta» no se quedan fuera por cómo está etiquetado el hecho.
+    expect(ids('el Rey'), contains('2026-12-03-rey-ceuta-bruselas'));
+    expect(ids('Ceuta'), contains('2026-12-03-rey-ceuta-bruselas'));
+    // «BOE» encuentra todo lo publicado en el BOE, no solo el tipo «boe».
+    expect(ids('BOE'), contains('2026-12-05-clm-ley-vivienda-suelo'));
+    // «fiscal» encuentra la Fiscalía.
+    expect(ids('fiscal'), contains('2026-12-04-fiscalia-caso-leire-diez'));
+    // Fechas: «29 de noviembre» no es el partido «29».
+    final n29 = b5.interpretar('29 de noviembre');
+    expect(n29.filtros.partidos, isEmpty);
+    expect(n29.filtros.desde, DateTime(2026, 11, 29));
+    expect(ids('29-N'), contains('2026-11-29-senado'));
+    expect(b5.interpretar('ayer').filtros.desde, DateTime(2026, 12, 4));
+    expect(b5.interpretar('noviembre').filtros.hasta, DateTime(2026, 11, 30));
+    // «puede» es un verbo; el partido PUEDE solo en mayúsculas.
+    expect(
+      b5.interpretar('qué puede hacer el Gobierno').filtros.partidos,
+      isEmpty,
+    );
+    // «qué pasó con Sánchez» busca a Sánchez, no toda su época.
+    final conS = b5.interpretar('qué pasó con Sánchez');
+    expect(conS.filtros.desde, isNull);
+    expect(
+      ids('qué pasó con Sánchez'),
+      contains('2026-12-02-informe-uco-sanchez'),
+    );
+    expect(b5.interpretar('vivienda con Rajoy').filtros.periodo, 'rajoy');
+    // Nombres sueltos y apodos de partidos.
+    expect(
+      ids('Ione Belarra').first,
+      '2026-12-04-belarra-deja-direccion-podemos',
+    );
+    expect(b5.interpretar('socialistas').filtros.partidos, {'psoe'});
+    expect(b5.interpretar('Bildu').filtros.partidos, {'bildu'});
+    expect(ids('Cerdán'), contains('2026-12-04-fiscalia-caso-leire-diez'));
+    // Sin acentos, con guiones o sin ellos.
+    expect(b5.interpretar('castilla la mancha').filtros.territorios, {
+      'castilla-la-mancha',
+    });
+    // Lo marcado a mano en Filtros sigue siendo estricto.
+    final manual = Filtros()..temas = {'justicia'};
+    expect(
+      b5.buscar(manual, const []).every((h) => h.temas.contains('justicia')),
+      isTrue,
+    );
+
     // Zonas: provincia, comunidad y que no se confunda con un partido.
     final sev = b.interpretar('vivienda en Sevilla');
     expect(sev.filtros.territorios, {'sevilla'});
