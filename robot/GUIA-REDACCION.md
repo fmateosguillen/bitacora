@@ -166,6 +166,22 @@ audiencias de cortesía ni los actos protocolarios sin mensaje político.
   varias, pon todas. Ids válidos: los de `lib/territorios.dart` (un test lo
   comprueba). Nunca mezcles `estado` con otros.
 - `id`: `AAAA-MM-DD-palabra-clave`, en minúsculas y sin tildes.
+- `documentoEsperado` (opcional, solo con sello `contrastado`): qué documento
+  oficial concreto va a publicarse y aún no ha salido, dicho para cualquiera y
+  con el artículo delante, porque la app lo muestra tal cual en «Fuentes»
+  («Falta que se publique …»). Ejemplos: «el decreto en el Diario Oficial de
+  Extremadura (DOE)», «la ley en el BOE», «la resolución del Tribunal Supremo
+  en la web del Poder Judicial», «el acuerdo en la web del Congreso». De 10 a
+  120 caracteres.
+  - Ponlo solo si es seguro que ese documento existirá y se podrá enlazar: una
+    norma aprobada que falta publicar en su boletín, una decisión de un
+    tribunal o del Congreso que se publicará en su web. Si no sabes cuál
+    sería, no lo pongas: la app no promete nada.
+  - Nunca en lo que no tiene ni tendrá documento oficial: decisiones internas
+    de partidos, declaraciones, entrevistas, informes policiales (no se
+    publican), negociaciones.
+  - Con este campo, la app dice que lo buscamos cada mañana durante un mes. Por
+    eso la pasada de la mañana lo busca de verdad (PLAN-A, paso 6 bis).
 
 ## 6. Qué entra del BOE cada día
 

@@ -107,7 +107,27 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
    el PR con el enlace: `data/elecciones.json` se rehace desde el PC de Javi
    con `robot/convertir_resultados.py`. Si no hay nada relevante, no
    crees entrada.
-7. Si hay entrada: ejecuta `flutter test` (Flutter está en /opt/flutter/bin; si
+6 bis. **Seguimiento del documento oficial esperado.** Repasa los hechos de
+   los últimos 30 días de `data/bitacora.json` que tienen `documentoEsperado`
+   (la app le dice a la gente que los buscamos cada mañana, así que hay que
+   hacerlo de verdad). Para cada uno:
+   - Búscalo primero en lo gratis: `robot/bruto/DIA.json` (BOE, también su
+     sección I de comunidades) y `robot/bruto/DIA-oficial.json` (boletines y
+     gobiernos autonómicos). Como mucho **1 búsqueda en modo normal** en total
+     para todos los pendientes, y solo si hay alguno de más de 2 días.
+   - Si ha salido y dice lo mismo que el hecho: pon el enlace (abierto y leído)
+     el **primero** en `fuentes`, con `tipo: oficial` y un nombre claro, deja
+     las demás fuentes igual, cambia `sello` a `oficial` y quita
+     `documentoEsperado`. No toques nada más del hecho (título, textos…): la
+     comprobación automática lo rechazaría. Si el documento cambia algo
+     importante del hecho, no lo toques y anótalo en el registro para Javi.
+   - Si tiene más de 30 días y no ha salido: quita `documentoEsperado` (la app
+     deja de prometer el enlace) y anótalo en el registro.
+   - Estos cambios van en el mismo PR del día (`robot/DIA`). Si hoy no hay
+     entrada, abre igualmente `robot/DIA` solo con el seguimiento, titulado
+     «Bitácora del DIA: documentos oficiales». Se publican solos si pasan las
+     comprobaciones.
+7. Si hay entrada (o seguimiento del paso 6 bis): ejecuta `flutter test` (Flutter está en /opt/flutter/bin; si
    no está, valida al menos que el JSON se lee) y la comprobación automática:
    `git show origin/main:data/bitacora.json > /tmp/base.json && python3 robot/validar_entrada.py DIA /tmp/base.json data/bitacora.json --sin-enlaces`.
    Corrige lo que diga hasta que salga «Todo correcto». Después crea la rama
