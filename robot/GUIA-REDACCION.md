@@ -113,6 +113,28 @@ audiencias de cortesía ni los actos protocolarios sin mensaje político.
   el Rey no decide la política de fronteras, la decide el Gobierno.
 - `tipo`: `gobierno`. `temas`: el del asunto (`inmigracion`, `europa`…).
 
+## 2 quater. Fechas que llegan: leyes ya aprobadas que empiezan a aplicarse
+
+Muchas leyes no cambian nada el día que salen en el BOE: dan un plazo (seis
+meses, un año) y la gente lo nota cuando se acaba. Ese día, y no el del BOE, es
+cuando la prensa habla de ellas (ejemplo: la ley de atención a la clientela,
+publicada el 27-dic-2025, con obligaciones desde el 28-dic-2026).
+
+- Entran por el camino A: el enlace a la ley en el BOE (o al boletín
+  autonómico) va el primero, y el artículo que fija la fecha tiene que estar
+  leído. Una nota oficial del ministerio o de una consejería ayuda, pero no
+  sustituye a la ley.
+- Solo cuando afecta a mucha gente en su vida diaria (facturas, atención al
+  cliente, impuestos, permisos, multas, transporte…), con la misma vara que
+  la sección 6.
+- Como mucho dos veces por ley: un aviso cuando la prensa empieza a hablar de
+  ello (hasta un mes antes) y el día que empieza a aplicarse («Desde hoy…»).
+  El segundo enlaza la ley igual y no repite el texto entero del primero.
+- El título dice qué cambia para la gente, no el nombre de la ley.
+- `tipo`: `ley`. `temas`: el del asunto (`consumo`, `impuestos`…).
+- Cada fecha que se encuentre se apunta en `robot/registro/fechas-clave.md`
+  (PLAN-A, paso 4) para no tener que buscarla otra vez.
+
 ## 3. Neutralidad
 
 - No calificamos: nada de «polémico», «histórico», «duro golpe», «escándalo»,
