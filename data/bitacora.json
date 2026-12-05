@@ -2,6 +2,128 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-05",
+      "numero": 7,
+      "resumen": "El Tribunal Supremo no tramitará la querella de Vox contra Sánchez y Bolaños por el caso Leire Díez. El BOE publica la ley de vivienda de Castilla-La Mancha y ayudas de Extremadura para la cereza y el cereal.",
+      "hechos": [
+        {
+          "id": "2026-12-05-supremo-querella-vox-sanchez",
+          "tipo": "gobierno",
+          "partidos": [
+            "vox"
+          ],
+          "titulo": "El Supremo no tramitará la querella de Vox contra Sánchez y Bolaños",
+          "resumen": "El Tribunal Supremo ha rechazado el viernes 4 de diciembre tramitar la querella de Vox contra Pedro Sánchez, presidente del Gobierno en funciones, y el ministro Félix Bolaños. Vox pedía investigarles por organización criminal y tráfico de influencias, a partir del informe de la UCO sobre el caso Leire Díez. Lo firma Andrés Martínez Arrieta, presidente de la Sala de lo Penal, en una providencia (una decisión breve del tribunal).",
+          "queSignifica": "El Supremo dice que el escrito es «una transcripción parcial de un informe policial» y no cuenta los hechos como exige la ley. No entra a valorar si hay delito. Recuerda a Vox que ya es acusación popular en el caso, que lleva el juez Santiago Pedraz en la Audiencia Nacional, y que puede pedir allí lo que quiera. Abrir otra causa en el Supremo duplicaría la investigación. Sánchez y Bolaños no están investigados.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: El Supremo rechaza de plano la petición de Vox de imputar a Sánchez y Bolaños por el informe de la UCO",
+              "url": "https://www.eldiario.es/politica/supremo-rechaza-plano-peticion-vox-imputar-sanchez-bolanos-informe-uco_1_13717204.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Estrella Digital: El Supremo rechaza tramitar la querella de Vox contra Sánchez y Bolaños",
+              "url": "https://www.estrelladigital.es/espana/tribunales/supremo-rechaza-querella-vox-sanchez-bolanos-informe-uco-caso-leire/20261204153100454614.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Liberal: El Supremo rechaza la querella de Vox contra Sánchez y Bolaños y remite al partido al juez Pedraz",
+              "url": "https://www.elliberal.cat/2026/12/04/supremo-rechaza-querella-vox-sanchez-bolanos-uco/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "corrupcion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Tribunal Supremo",
+            "Pedro Sánchez",
+            "Félix Bolaños",
+            "querella",
+            "caso Leire Díez",
+            "Martínez Arrieta",
+            "juez Pedraz",
+            "UCO"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-05-clm-ley-vivienda-suelo",
+          "tipo": "ley",
+          "partidos": [],
+          "titulo": "El BOE publica la ley de vivienda y suelo de Castilla-La Mancha",
+          "resumen": "El BOE publica hoy la Ley 7/2026 de Castilla-La Mancha, de medidas urgentes para la vivienda y el suelo. La aprobaron las Cortes regionales (el parlamento de la comunidad) y es del 23 de octubre. Busca que haya más vivienda protegida y que los trámites urbanísticos sean más rápidos.",
+          "queSignifica": "La ley crea un Registro de Viviendas Protegidas y regula los parques públicos de vivienda social, pensados sobre todo para jóvenes y personas vulnerables. Permite construir más alto o más denso si lo que se añade es vivienda protegida. También deja usar para vivienda protegida parcelas que eran para oficinas o servicios privados. Los ayuntamientos pequeños recibirán ayuda técnica para hacer sus planes urbanísticos.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: Ley 7/2026, de 23 de octubre, de medidas urgentes para la movilización de suelo, el impulso de la vivienda y la simplificación urbanística de Castilla-La Mancha",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25580",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "vivienda"
+          ],
+          "subtemas": [
+            "alquiler",
+            "compra"
+          ],
+          "etiquetas": [
+            "Castilla-La Mancha",
+            "vivienda protegida",
+            "vivienda social",
+            "suelo",
+            "urbanismo",
+            "Cortes regionales"
+          ],
+          "territorios": [
+            "castilla-la-mancha"
+          ]
+        },
+        {
+          "id": "2026-12-05-extremadura-ayudas-cereza-cereal",
+          "tipo": "ley",
+          "partidos": [],
+          "titulo": "Extremadura aprueba ayudas para la cereza, el cereal y las abejas",
+          "resumen": "El BOE publica hoy una norma urgente de la Junta de Extremadura (decreto-ley 6/2026, del 27 de octubre). Da ayudas a los productores de cereza del norte de Cáceres que perdieron fruta por las lluvias de mayo. También da una ayuda de emergencia a agricultores de cereal y apicultores por la subida de los fertilizantes y el gasóleo. La Asamblea de Extremadura (el parlamento regional) le dio el visto bueno en noviembre.",
+          "queSignifica": "La cereza da trabajo a unas 4.000 familias en Extremadura, sobre todo en el Valle del Jerte. Cobrarán la ayuda las explotaciones con más del 30 % de la fruta dañada en las zonas señaladas. La ayuda al cereal y a la miel responde a la subida de precios por la crisis de Oriente Próximo y el cierre del estrecho de Ormuz.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: Decreto-ley 6/2026, de 27 de octubre, de ayuda extraordinaria a explotaciones de cereza y ayuda de emergencia (Extremadura)",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25581",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "empleo"
+          ],
+          "subtemas": [
+            "autonomos"
+          ],
+          "etiquetas": [
+            "Extremadura",
+            "cereza",
+            "Valle del Jerte",
+            "cereal",
+            "apicultura",
+            "ayudas",
+            "agricultura",
+            "fertilizantes"
+          ],
+          "territorios": [
+            "extremadura"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-04",
       "numero": 6,
       "resumen": "La Fiscalía pide oír a tres implicados del caso Leire Díez antes de decidir si se investiga a Sánchez. PP y Vox crean un equipo para negociar el nuevo Gobierno. Ione Belarra dejará la dirección de Podemos en marzo.",
