@@ -92,8 +92,16 @@ class AppState extends ChangeNotifier {
     return null;
   }
 
-  Future<bool> actualizar() async {
-    if (actualizando) return false;
+  Future<bool>? _enCurso;
+
+  /// Descarga los datos nuevos. Si ya hay una descarga en marcha, espera a
+  /// esa en vez de volver al momento: así, al abrir la app desde un aviso, la
+  /// noticia nueva se busca cuando los datos ya han llegado.
+  Future<bool> actualizar() => _enCurso ??= _descargar().whenComplete(() {
+    _enCurso = null;
+  });
+
+  Future<bool> _descargar() async {
     actualizando = true;
     notifyListeners();
     final nuevos = await repo.actualizar();
