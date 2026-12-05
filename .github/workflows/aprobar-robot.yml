@@ -3,7 +3,8 @@ name: Aprobar solas las entradas del robot (y avisar de los PR a revisar)
 # Las propuestas de las tres pasadas del robot (ramas robot/DIA,
 # robot/DIA-tarde y robot/DIA-noche) se aprueban solas si:
 #   1. solo tocan data/bitacora.json (y, si acaso, robot/registro/),
-#   2. solo cambian la entrada de ese día,
+#   2. solo cambian la entrada de ese día (o, en días anteriores, el
+#      seguimiento del documento oficial esperado: ver validar_entrada.py),
 #   3. cumplen las comprobaciones de robot/validar_entrada.py (fuentes
 #      españolas, regla de oro, enlaces que existen, formato, temas…),
 #   4. y pasan los tests de la app.

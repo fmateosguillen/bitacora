@@ -235,8 +235,12 @@ class MetodologiaScreen extends StatelessWidget {
           Row(children: const [Sello('contrastado')]),
           const SizedBox(height: 6),
           p(
-            'El dato está confirmado por varios medios. En cuanto se publique el '
-            'documento oficial, lo cambiamos por ese.',
+            'Aún no hay documento oficial: lo cuentan varios medios de líneas '
+            'distintas, o el propio protagonista y la prensa. Si se espera un '
+            'documento concreto (un decreto en el BOE o en un boletín '
+            'autonómico, una resolución de un tribunal…), lo indicamos en '
+            'Fuentes, lo buscamos cada mañana durante un mes y, si sale, lo '
+            'enlazamos y el sello pasa a «Oficial».',
           ),
           const TituloSeccion('Quién hace Bitácora'),
           p(
