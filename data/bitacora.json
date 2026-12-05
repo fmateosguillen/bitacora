@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-05",
       "numero": 7,
-      "resumen": "El Tribunal Supremo no tramitará la querella de Vox contra Sánchez y Bolaños por el caso Leire Díez. El BOE publica la ley de vivienda de Castilla-La Mancha y ayudas de Extremadura para la cereza y el cereal.",
+      "resumen": "El Tribunal Supremo no tramitará la querella de Vox contra Sánchez y Bolaños por el caso Leire Díez. El BOE publica la ley de vivienda de Castilla-La Mancha y ayudas de Extremadura para la cereza y el cereal. El PSOE aprueba una gestora presidida por Francina Armengol.",
       "hechos": [
         {
           "id": "2026-12-05-supremo-querella-vox-sanchez",
@@ -159,6 +159,52 @@
             "consumidores",
             "teléfono",
             "bancos"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-05-psoe-gestora-armengol",
+          "tipo": "partidos",
+          "partidos": [
+            "psoe"
+          ],
+          "titulo": "El PSOE aprueba una gestora presidida por Francina Armengol",
+          "resumen": "El Comité Federal del PSOE, su órgano de dirección más amplio entre congresos, aprobó el sábado 5 de diciembre por unanimidad una comisión gestora. La preside Francina Armengol, presidenta del Congreso, y la coordina Rebeca Torró. Armengol prometió «partirse la cara» por el partido y dio un «gracias enorme» a Pedro Sánchez.",
+          "queSignifica": "Una gestora es una dirección provisional: lleva el partido mientras no tiene secretario general, tras la salida de Sánchez. No se ha fijado todavía la fecha del congreso en el que la militancia elegirá a su nuevo líder. El PSOE debate si hacerlo pronto o después de las elecciones autonómicas y municipales de mayo. Para la gente no cambia nada directamente.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: El PSOE aprueba su gestora y Armengol promete \"pie en pared\" con PP y Vox",
+              "url": "https://www.eldiario.es/politica/comite-federal-psoe-aprueba-unanimidad-nueva-gestora_1_13718938.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: El PSOE aprueba la gestora que preside Armengol y aparca el choque por las primarias",
+              "url": "https://theobjective.com/espana/politica/2026-12-05/psoe-gestora-armengol-choque-primarias-sanchez/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Progreso (agencias, EFE): Armengol promete \"partirse la cara\" en el PSOE y da un \"gracias enorme\" a Sánchez",
+              "url": "https://elprogreso.es/espana/comite-federal-psoe-aprueba-unanimidad-comision-gestora-presidida-armengol/202612051159042018865.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "partidos"
+          ],
+          "subtemas": [
+            "liderazgo"
+          ],
+          "etiquetas": [
+            "PSOE",
+            "gestora",
+            "Francina Armengol",
+            "Rebeca Torró",
+            "Comité Federal",
+            "Pedro Sánchez",
+            "congreso extraordinario"
           ],
           "territorios": [
             "estado"
