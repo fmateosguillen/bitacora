@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-07",
       "numero": 8,
-      "resumen": "La Junta Electoral de Melilla rechaza las quejas de PP y Vox sobre las elecciones generales: no habrá que repetir la votación y el PSOE conserva el escaño.",
+      "resumen": "La Junta Electoral de Melilla rechaza las quejas de PP y Vox sobre las elecciones generales, y los dos partidos anuncian que recurrirán a la Junta Electoral Central y pedirán una comisión de investigación en el Congreso.",
       "hechos": [
         {
           "id": "2026-12-07-junta-electoral-melilla",
@@ -48,6 +48,58 @@
             "escaño",
             "Feijóo",
             "reclamación"
+          ],
+          "territorios": [
+            "melilla"
+          ]
+        },
+        {
+          "id": "2026-12-07-pp-vox-impugnacion-melilla",
+          "tipo": "elecciones",
+          "partidos": [
+            "pp",
+            "vox",
+            "psoe"
+          ],
+          "titulo": "PP y Vox recurrirán el resultado de Melilla y piden investigar el sistema electoral",
+          "resumen": "El PP y Vox anunciaron el lunes 7 de diciembre, en una nota conjunta, que impugnarán (recurrirán) ante la Junta Electoral Central el resultado de las elecciones generales en Melilla, que ganó el PSOE. También acuerdan pedir en el Congreso, al inicio de la legislatura, una comisión de investigación sobre las garantías del sistema electoral.",
+          "queSignifica": "La Junta Electoral Central es el órgano más alto que vigila las elecciones en toda España; el día antes, la Junta Electoral de Zona de Melilla había rechazado sus quejas. Una comisión de investigación es un grupo de diputados que estudia un asunto y llama a declarar a quien considere. Según la nota, revisaría el censo electoral (la lista de quién puede votar), el voto desde el extranjero y la forma de conseguir la nacionalidad española. Para crearla hace falta mayoría en el pleno del Congreso. El PSOE, en un comunicado recogido por El Español, lo llama «política de tierra quemada».",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Partido Popular: PP y VOX impulsarán una Comisión de Investigación sobre las garantías del sistema electoral",
+              "url": "https://www.pp.es/actualidad/articulos/pp-y-vox-impulsaran-una-comision-de-investigacion-sobre-las-garantias-del-sistema-electoral/",
+              "tipo": "protagonista"
+            },
+            {
+              "nombre": "elDiario.es: PP y Vox impugnarán el resultado en Melilla y crearán una comisión de investigación electoral",
+              "url": "https://www.eldiario.es/politica/pp-vox-impugnaran-jec-elecciones-melilla-gano-psoe_1_13720728.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: PP y Vox crearán una comisión para investigar las 'trampas' del sistema electoral e impugnarán el resultado de Melilla",
+              "url": "https://www.elespanol.com/espana/politica/20261207/pp-vox-recurriran-resultado-melilla-crearan-comision-investigacion-solidez-sistema-electoral/1003744486128_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: «No vamos a aceptar que se siembren dudas en el sistema electoral»: el PSOE atribuye al PP una «política de tierra quemada»",
+              "url": "https://www.elespanol.com/espana/politica/20261207/no-vamos-aceptar-siembren-dudas-sistema-electoral-psoe-atribuye-pp-politica-tierra-quemada/1003744486397_0.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "elecciones"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Melilla",
+            "Junta Electoral Central",
+            "29-N",
+            "impugnación",
+            "comisión de investigación",
+            "censo electoral",
+            "voto exterior",
+            "acuerdo PP-Vox"
           ],
           "territorios": [
             "melilla"
