@@ -2,6 +2,60 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-07",
+      "numero": 8,
+      "resumen": "La Junta Electoral de Melilla rechaza las quejas de PP y Vox sobre las elecciones generales: no habrá que repetir la votación y el PSOE conserva el escaño.",
+      "hechos": [
+        {
+          "id": "2026-12-07-junta-electoral-melilla",
+          "tipo": "elecciones",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox"
+          ],
+          "titulo": "La Junta Electoral de Melilla rechaza las quejas de PP y Vox",
+          "resumen": "La Junta Electoral de Zona de Melilla rechazó el domingo 6 de diciembre las reclamaciones de PP y Vox sobre las elecciones generales del 29-N. Los dos partidos hablaban de irregularidades en algunas mesas. La Junta no ve motivos para repetir la votación, y el escaño de Melilla en el Congreso sigue siendo del PSOE.",
+          "queSignifica": "La Junta Electoral de Zona es el órgano que vigila las elecciones y el recuento en cada territorio. Vox pedía anular al menos cinco mesas, y la Junta responde que eso no le corresponde. Los posibles delitos, dice, deben llevarse a los juzgados. El PSOE ganó en Melilla al PP por casi 4.800 votos. Alberto Núñez Feijóo, líder del PP, pidió investigar lo ocurrido; el PP puede recurrir y no descarta ir a los tribunales. El PSOE de Melilla niega que hubiera compra de votos.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "La Voz del Sur: La Junta Electoral rechaza repetir las elecciones en Melilla como pedían PP y Vox tras la victoria del PSOE",
+              "url": "https://www.lavozdelsur.es/actualidad/politica/elecciones-generales/la-junta-electoral-rechaza-repetir-las-elecciones-en-melilla-como-pedian-pp-y-vox-tras-la-victoria-del-psoe.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: La Junta Electoral tumba las denuncias de PP y Vox por los resultados electorales en Melilla",
+              "url": "https://theobjective.com/espana/politica/2026-12-06/junta-electoral-tumba-denuncias-pp-vox-elecciones-melilla/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: La Junta Electoral de Melilla rechaza las quejas de PP y Vox y el PSOE conserva el escaño",
+              "url": "https://www.democrata.es/elecciones-generales-espana/melilla-junta-electoral-pp-vox-29n/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "elecciones"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Melilla",
+            "Junta Electoral",
+            "29-N",
+            "repetir elecciones",
+            "recuento",
+            "escaño",
+            "Feijóo",
+            "reclamación"
+          ],
+          "territorios": [
+            "melilla"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-05",
       "numero": 7,
       "resumen": "El Tribunal Supremo no tramitará la querella de Vox contra Sánchez y Bolaños por el caso Leire Díez. El BOE publica la ley de vivienda de Castilla-La Mancha y ayudas de Extremadura para la cereza y el cereal. El PSOE aprueba una gestora presidida por Francina Armengol.",
