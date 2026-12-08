@@ -107,7 +107,17 @@ jobs:
       - name: ¿Ha trabajado hoy el plan A?
         id: mirar
         run: |
-          DIA="${{ inputs.dia }}"; [ -z "$DIA" ] && DIA=$(TZ=Europe/Madrid date +%F)
+          DIA="${{ inputs.dia }}"
+          if [ -z "$DIA" ]; then
+            DIA=$(TZ=Europe/Madrid date +%F)
+            # GitHub a veces lanza esta comprobación (prevista a las 11:40) con
+            # horas de retraso. Si llega de madrugada, antes de la pasada de las
+            # 8:44, lo que toca mirar es el día anterior, no el que acaba de empezar.
+            if [ "$(TZ=Europe/Madrid date +%-H)" -lt 10 ]; then
+              DIA=$(TZ=Europe/Madrid date -d yesterday +%F)
+              echo "Comprobación con retraso: miro el $DIA."
+            fi
+          fi
           echo "dia=$DIA" >> "$GITHUB_OUTPUT"
           if [ -f "robot/registro/$DIA.md" ] || git ls-remote --exit-code origin "refs/heads/robot/$DIA" >/dev/null; then
             echo "El plan A ya ha trabajado hoy. Nada que hacer."
