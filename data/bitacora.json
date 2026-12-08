@@ -2,6 +2,51 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-08",
+      "numero": 9,
+      "resumen": "Día festivo con poca actividad política. En Galicia, la Xunta declara la emergencia para recuperar los helicópteros de urgencias del 061, parados porque la empresa perdió su licencia.",
+      "hechos": [
+        {
+          "id": "2026-12-08-galicia-helicopteros-061",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "La Xunta declara la emergencia para recuperar los helicópteros sanitarios",
+          "resumen": "La Xunta de Galicia (el Gobierno gallego) declaró el lunes 7 de diciembre la emergencia para recuperar cuanto antes el transporte sanitario en helicóptero. Los helicópteros medicalizados del 061 llevan varios días sin volar. La empresa que daba el servicio ha perdido su licencia para operar en España.",
+          "queSignifica": "El 061 es el teléfono de urgencias sanitarias de Galicia. Mientras no vuelvan los helicópteros, las urgencias se cubren con ambulancias medicalizadas y el mismo equipo médico. Si hace falta, se usan los helicópteros de Gardacostas de la Xunta y los de Castilla y León en las zonas cercanas. Declarar la emergencia permite a la Xunta contratar el servicio más rápido que por la vía normal. No ha dado una fecha para que vuelva.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Xunta de Galicia: A Xunta formaliza a declaración da emerxencia para restablecer o servizo de transporte sanitario aéreo o antes posible",
+              "url": "https://www.xunta.gal/notas-de-prensa/-/nova/031062/xunta-formaliza-declaracion-emerxencia-para-restablecer-servizo-transporte-sanitario",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Nós Diario: O Goberno galego declara a emerxencia para restabelecer o transporte sanitario aéreo tras catro días co servizo inoperativo",
+              "url": "https://www.nosdiario.gal/politica/xunta-declara-emerxencia-restabelecer-transporte-sanitario-aereo-catro-dias-co-servizo-inoperativo/20261207142529273983.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "sanidad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Galicia",
+            "Xunta",
+            "helicóptero",
+            "061",
+            "urgencias",
+            "ambulancias",
+            "emergencia",
+            "Gómez Caamaño"
+          ],
+          "territorios": [
+            "galicia"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-07",
       "numero": 8,
       "resumen": "La Junta Electoral de Melilla rechaza las quejas de PP y Vox sobre las elecciones generales, y los dos partidos anuncian que recurrirán a la Junta Electoral Central y pedirán una comisión de investigación en el Congreso.",
