@@ -23,7 +23,10 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
      el registro y sigue con el resto de fuentes.
    - `robot/bruto/DIA-oficial.json` (lo deja el mismo paso de GitHub): lo publicado ayer y hoy en los canales
      oficiales de `robot/fuentes_oficiales.json` (Consejo de Ministros,
-     boletines y gobiernos y parlamentos autonómicos). Cada elemento trae ya su
+     notas de los ministerios, boletines y gobiernos y parlamentos
+     autonómicos; se renueva también a las 14:25 y 20:25). Repasa **todas**
+     las notas de ministerios y consejerías con la guía, sección 6 ter: es la
+     forma gratis de no perder lo que el Gobierno anuncia fuera del BOE. Cada elemento trae ya su
      `territorio`. Abre el enlace antes de usarlo.
 
    - `robot/bruto/DIA-prensa.json` (lo deja el mismo paso de GitHub, y se
@@ -56,7 +59,7 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
    - **Confirmar** cada candidato con búsquedas concretas (nombre de la
      persona o institución, lugar y una palabra clave). Usa el modo normal; si
      devuelve sobre todo cosas antiguas, repítela una vez en modo ampliado.
-     No gastes más de 4 búsquedas ampliadas por pasada.
+     No gastes más de 5 búsquedas ampliadas en la pasada de la mañana.
    - **Estado** (unas 5): votaciones y leyes del Congreso y el Senado,
      Consejo de Ministros, cambios de cargos, decisiones de los partidos, y
      una búsqueda de tribunales y Fiscalía (Supremo, Audiencia Nacional,
@@ -71,10 +74,21 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
      cambia esta semana o este mes por leyes ya aprobadas, por ejemplo
      «entra en vigor» o «a partir del» con las fechas de la semana. Lo que
      salga se comprueba en el BOE y se apunta en `robot/registro/fechas-clave.md`.
-     Cuenta dentro de las 14 y de las 4 ampliadas. Es la única búsqueda
+     Cuenta dentro de las 14 y de las 5 ampliadas. Es la única búsqueda
      que mira hacia delante: no descartes lo que salga por no ser de hoy.
-   - Pon siempre la fecha completa en la búsqueda («3 de diciembre de 2026»)
-     y descarta lo que no sea de ayer o de hoy.
+   - **Ministerios y consejerías** (2, guía sección 6 ter): 1 en modo
+     **ampliado** sobre lo que han lanzado, anunciado o presentado los
+     ministerios del Gobierno en los últimos 3 días (campañas, programas,
+     ayudas, contratos, aplicaciones), por ejemplo «ministerio lanza» o
+     «ministerio presenta» con las fechas; y 1 en modo normal sobre las
+     consejerías de las comunidades («consejería anuncia», «la Junta lanza»,
+     con las fechas). Cuentan dentro de las 14.
+   - Pon siempre la fecha completa en la búsqueda («3 de diciembre de 2026»).
+   - **Hasta 3 días atrás**: entra lo ocurrido hoy, ayer y los dos días
+     anteriores (a veces la prensa tarda en contarlo), siempre que no esté
+     ya en `data/bitacora.json` ni descartado en el registro de esos días.
+     Va en la entrada de hoy y el hecho dice qué día pasó («El miércoles 2
+     de diciembre, el Ministerio…»). Lo de antes, fuera.
    - **Comunidades** (unas 7): una búsqueda por cada grupo, con el nombre de
      las comunidades y «Consejo de Gobierno», «parlamento», «ley» o
      «presupuestos» y la fecha. Grupos: Andalucía y Extremadura; Cataluña,
@@ -97,6 +111,8 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
      Faro de Vigo, Telemadrid, La Verdad, Diario de Navarra, El Correo, Deia,
      Naiz, La Rioja, El Faro de Ceuta, El Faro de Melilla, y las televisiones
      autonómicas (Canal Sur, 3Cat, À Punt, TVG, EITB, Telemadrid…).
+   - Ayuntamientos: no se buscan a propósito. Solo si la noticia es grande,
+     sale en varios periódicos y cumple la regla de oro (guía, 6 ter).
    - Nunca medios de fuera de España (.mx, .ar, .co…, ni Infobae).
 5. Aplica la regla de oro de la guía (sección 2): camino A (documento oficial,
    basta uno), B (palabra del propio protagonista en su canal oficial más un
@@ -182,7 +198,9 @@ Son para no perder lo que pase durante el día. Deben ser rápidas y gastar poco
    desde la hora de la última pasada (mira `robot/registro/DIA.md`).
    Empieza por `robot/bruto/DIA-prensa.json` (gratis, se renueva a las 14:25
    y a las 20:25; mira su campo `generado`): repasa los `temas` con 3 grupos
-   o más que no estén ya en la entrada de hoy ni descartados en el registro.
+   o más que no estén ya en la entrada de hoy ni descartados en el registro,
+   y las notas nuevas de ministerios y consejerías de
+   `robot/bruto/DIA-oficial.json` (también se renueva a las 14:25 y 20:25).
    Si el archivo es de antes de las 14:00 (tarde) o de las 20:00 (noche),
    pídelo con el dispatch `-f 'inputs[paso]=prensa'`, espera 2 minutos y haz
    `git pull`; si sigue sin llegar, sigue sin él.
@@ -191,7 +209,9 @@ Son para no perder lo que pase durante el día. Deben ser rápidas y gastar poco
    resto en modo normal para confirmar lo que salga del barrido o de la
    prensa, más una de tribunales y una de comunidades si no ha salido nada.
    Como mucho 2 búsquedas ampliadas por pasada. Ten en cuenta también
-   Casa Real y altas instituciones (guía, sección 2 ter). Lee solo lo
+   Casa Real y altas instituciones (guía, sección 2 ter) y lo que anuncien
+   ministerios y consejerías (guía, sección 6 ter); vale lo de hasta 3 días
+   atrás de la pasada de la mañana. Lee solo lo
    necesario para confirmar. Repasa también lo descartado por la
    mañana: si ya hay documento oficial o comunicado del protagonista, puede
    entrar ahora.

@@ -89,8 +89,9 @@ PORTADAS = {
     ],
 }
 
-# Canales que se prueban tal cual (por ejemplo, los demás «tipo» de La Moncloa).
-CANALES = [f"https://www.lamoncloa.gob.es/Paginas/rss.aspx?tipo={n}" for n in range(1, 61)]
+# Canales que se prueban tal cual. (9-dic-2026: todos los «tipo» de 1 a 60 de
+# La Moncloa traen solo 4 elementos; no hay un canal con todas las notas.)
+CANALES: list[str] = []
 
 ALT = re.compile(r"<link[^>]+>", re.I)
 

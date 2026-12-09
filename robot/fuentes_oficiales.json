@@ -26,6 +26,36 @@
    "tipo": "gobierno"
   },
   {
+   "nombre": "Ministerio para la Transición Ecológica: sala de prensa",
+   "url": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias.newsfeed.rss.xml",
+   "territorio": "estado",
+   "tipo": "gobierno"
+  },
+  {
+   "nombre": "Junta de Andalucía: Gobierno al día",
+   "url": "https://www.juntadeandalucia.es/presidencia/portavoz/rss?seccion=gobiernoaldia",
+   "territorio": "andalucia",
+   "tipo": "gobierno"
+  },
+  {
+   "nombre": "Gobierno de Canarias: noticias",
+   "url": "https://www3.gobiernodecanarias.org/noticias/feed/",
+   "territorio": "canarias",
+   "tipo": "gobierno"
+  },
+  {
+   "nombre": "Gobierno de Castilla-La Mancha: notas de prensa",
+   "url": "https://www.castillalamancha.es/notas-de-prensa/rss.xml",
+   "territorio": "castilla-la-mancha",
+   "tipo": "gobierno"
+  },
+  {
+   "nombre": "Gobierno Vasco (Irekia): noticias",
+   "url": "https://www.irekia.euskadi.eus/es/news.rss",
+   "territorio": "pais-vasco",
+   "tipo": "gobierno"
+  },
+  {
    "nombre": "BOIB (Illes Balears)",
    "url": "https://www.caib.es/eboibfront/indexrss.do?lang=es",
    "territorio": "baleares",
