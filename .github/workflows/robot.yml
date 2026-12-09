@@ -9,7 +9,7 @@ name: Robot diario
 #    redacta la entrada y abre un PR para aprobar. Deja robot/registro/DIA.md.
 # 1 bis. «prensa» (14:25 y 20:25 en invierno, y también dentro de «recoger»):
 #    titulares de medios españoles de robot/fuentes_prensa.json, agrupados por
-#    tema, en robot/bruto/DIA-prensa.json. Gratis: así el robot sabe de qué
+#    tema, en robot/bruto/DIA-prensa.json, y otra vez los canales oficiales. Gratis: así el robot sabe de qué
 #    habla hoy la prensa sin gastar búsquedas antes de sus pasadas.
 # 3. «plan-b» (11:40 en invierno): solo si el plan A no ha dejado su registro.
 #    Usa Claude Haiku con tope de 1,50 $/mes y solo si existe el secreto
@@ -86,13 +86,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Titulares de la prensa española
+      - name: Titulares de la prensa española y canales oficiales
         run: |
           DIA="${{ inputs.dia }}"; [ -z "$DIA" ] && DIA=$(TZ=Europe/Madrid date +%F)
           python3 robot/recoger_prensa.py "$DIA"
+          # También las notas de ministerios y consejerías publicadas durante
+          # el día, para las pasadas de la tarde y la noche (gratis).
+          python3 robot/recoger_oficial.py "$DIA" || echo "Canales oficiales: fallo, sigo sin ellos"
           git add robot/bruto
           if ! git diff --cached --quiet; then
-            git commit -m "Titulares de prensa del $DIA para el robot"
+            git commit -m "Titulares de prensa y canales oficiales del $DIA para el robot"
             git pull --rebase -q origin main && git push
           fi
 

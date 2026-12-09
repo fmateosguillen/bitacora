@@ -707,7 +707,7 @@
     {
       "fecha": "2026-12-02",
       "numero": 4,
-      "resumen": "El Gobierno en funciones lleva al Tribunal Constitucional parte de la ley de universidades de Andalucía. Galicia publica su ley de educación digital, que mete en una ley la prohibición del móvil en clase.",
+      "resumen": "El Gobierno en funciones lleva al Tribunal Constitucional parte de la ley de universidades de Andalucía. Galicia publica su ley de educación digital, que mete en una ley la prohibición del móvil en clase. El Ministerio de Memoria Democrática lanza «Kill Democracy», un juego gratis para móviles sobre cómo una democracia se convierte en dictadura.",
       "hechos": [
         {
           "id": "2026-12-02-recurso-ley-universitaria-andalucia",
@@ -822,6 +822,60 @@
             "Tribunal Supremo",
             "Fiscalía Anticorrupción",
             "aforamiento"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-02-videojuego-kill-democracy",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "El Gobierno lanza «Kill Democracy», un juego sobre cómo cae una democracia",
+          "resumen": "El Ministerio de Política Territorial y Memoria Democrática, de Ángel Víctor Torres, lanzó el miércoles 2 de diciembre «Kill Democracy», un juego gratis para móviles. En él, el jugador funda un partido, llega al poder y aplica más de 80 medidas hasta convertir el país en una dictadura. El Gobierno dice que sirve para que los jóvenes aprendan a reconocer las señales del autoritarismo. Es parte de «España en Libertad. 50 años», el programa por el medio siglo desde el final de la dictadura, y salió tres días después de las elecciones generales.",
+          "queSignifica": "No cambia ninguna ley: es una campaña del Gobierno pagada con dinero público. El juego lo hizo la agencia BBDO España dentro de un contrato de 4,67 millones de euros sin IVA, firmado en julio de 2025 y prorrogado en febrero de 2026 por la misma cantidad. Ese contrato paga toda la campaña sobre la democracia, no solo el juego. El Ministerio no ha dicho cuánto costó el juego por sí solo. Aparte, pagó 10.769 euros con IVA a la misma agencia por la guía para profesores, pensada para clases de 4.º de ESO a 2.º de Bachillerato.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "España en Libertad (Gobierno de España): guía docente de Kill Democracy",
+              "url": "https://espanaenlibertad.gob.es/sites/default/files/2026-12/Gui%CC%81a%20Docente_Kill%20democracy_0.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "La Voz del Sur: 'Kill Democracy', así es el videojuego lanzado por el Gobierno de España",
+              "url": "https://www.lavozdelsur.es/actualidad/politica/kill-democracy-asi-es-el-videojuego-lanzado-por-el-gobierno-de-espana-tras-el-29n-sobre-los-riesgos-para-la-democracia.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Vandal (El Español): contratos y coste de Kill Democracy, el juego del Gobierno",
+              "url": "https://vandal.elespanol.com/noticia/2026343020/polemica-por-kill-democracy-el-videojuego-del-gobierno-de-espana-dudas-sobre-su-coste-y-acusaciones-de-plagio/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "OKDiario: el Gobierno lanza 'Kill Democracy', un videojuego que convierte España en una dictadura",
+              "url": "https://okdiario.com/espana/gobierno-lanza-debacle-electoral-kill-democracy-videojuego-que-convierte-espana-dictadura-21356615",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Progreso: el Gobierno lanza un videojuego en el que el objetivo es acabar con la democracia",
+              "url": "https://www.elprogreso.es/sociedad/videojuego-kill-democracy-gobierno-espanol-concienciacion-democratica/202612032213002018539.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno",
+            "educacion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Kill Democracy",
+            "videojuego",
+            "España en Libertad",
+            "memoria democrática",
+            "Ángel Víctor Torres",
+            "campaña institucional",
+            "contratos públicos",
+            "autoritarismo"
           ],
           "territorios": [
             "estado"

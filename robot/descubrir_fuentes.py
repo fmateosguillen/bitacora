@@ -53,7 +53,45 @@ PORTADAS = {
     "la-rioja": ["https://web.larioja.org/bor-portada", "https://www.parlamento-larioja.org/", "https://www.larioja.org/"],
     "ceuta": ["https://www.ceuta.es/ceuta/bocce", "https://www.ceuta.es/"],
     "melilla": ["https://bomemelilla.es/", "https://www.melilla.es/"],
+    # Ministerios (9-dic-2026: «Kill Democracy» solo salió en la web del
+    # ministerio; el canal de La Moncloa trae solo 4 notas destacadas).
+    "ministerios": [
+        "https://www.exteriores.gob.es/", "https://www.mjusticia.gob.es/",
+        "https://www.defensa.gob.es/", "https://www.hacienda.gob.es/",
+        "https://www.interior.gob.es/", "https://www.transportes.gob.es/",
+        "https://www.educacionfpydeportes.gob.es/", "https://www.mites.gob.es/",
+        "https://www.mintur.gob.es/", "https://www.mapa.gob.es/",
+        "https://mpt.gob.es/", "https://www.miteco.gob.es/",
+        "https://www.cultura.gob.es/", "https://economia.gob.es/",
+        "https://www.sanidad.gob.es/", "https://www.dsca.gob.es/",
+        "https://www.ciencia.gob.es/", "https://www.igualdad.gob.es/",
+        "https://www.inclusion.gob.es/", "https://www.mivau.gob.es/",
+        "https://digital.gob.es/", "https://www.juventudeinfancia.gob.es/",
+        "https://espanaenlibertad.gob.es/",
+        "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/Paginas/index.aspx",
+    ],
+    # Salas de prensa de los gobiernos autonómicos (consejerías).
+    "consejerias": [
+        "https://www.juntadeandalucia.es/presidencia/portavoz/",
+        "https://www.juntadeandalucia.es/organismos/sobrejunta/actualidad.html",
+        "https://www.aragon.es/-/noticias", "https://www.asturias.es/actualidad",
+        "https://www.caib.es/govern/rss.do?lang=es",
+        "https://www.gobiernodecanarias.org/noticias/",
+        "https://www.cantabria.es/noticias",
+        "https://www.castillalamancha.es/actualidad/noticias-rss",
+        "https://comunicacion.jcyl.es/web/es/noticias.html",
+        "https://govern.cat/salapremsa/", "https://www.gva.es/es/inicio/area_de_prensa",
+        "https://www.juntaex.es/w/noticias", "https://www.comunidad.madrid/noticias",
+        "https://www.carm.es/web/pagina?IDCONTENIDO=10&IDTIPO=180",
+        "https://www.navarra.es/es/noticias", "https://www.irekia.euskadi.eus/es/news",
+        "https://www.larioja.org/actualidad", "https://www.ceuta.es/ceuta/noticias",
+        "https://www.melilla.es/melillaportal/contenedor.jsp?seccion=s_lnot_d4_v1.jsp",
+    ],
 }
+
+# Canales que se prueban tal cual. (9-dic-2026: todos los «tipo» de 1 a 60 de
+# La Moncloa traen solo 4 elementos; no hay un canal con todas las notas.)
+CANALES: list[str] = []
 
 ALT = re.compile(r"<link[^>]+>", re.I)
 
@@ -76,7 +114,24 @@ def canales(base: str, html: str):
         yield urllib.parse.urljoin(base, m.group(1)), "(enlace)"
 
 
+def probar_canal(url: str) -> None:
+    try:
+        _, _, txt = leer(url)
+    except Exception as e:
+        print(f"[canal] {url} -> ERROR {type(e).__name__}")
+        return
+    items = re.findall(r"<(?:item|entry)\b", txt, re.I)
+    if not items:
+        return
+    t = re.search(r"<title[^>]*>(.*?)</title>", txt, re.S | re.I)
+    fechas = re.findall(r"<(?:pubDate|updated|dc:date)[^>]*>([^<]+)<", txt, re.I)
+    print(f"[canal] {url} -> {len(items)} elementos · {(t.group(1).strip() if t else '')[:80]}"
+          f" · primero {fechas[0].strip()[:30] if fechas else 'sin fecha'}")
+
+
 def main():
+    for url in CANALES:
+        probar_canal(url)
     for terr, urls in PORTADAS.items():
         for url in urls:
             try:
@@ -88,6 +143,10 @@ def main():
             print(f"[{terr}] {url} -> {codigo} ({len(vistos)} canales)")
             for href, t in vistos[:15]:
                 print(f"    {href}  {t}")
+            if terr in ("ministerios", "consejerias"):
+                for href, _ in vistos[:15]:
+                    if href.startswith("http") and not re.search(r"twitter|facebook|linkedin|\.css", href):
+                        probar_canal(href)
 
 
 if __name__ == "__main__":

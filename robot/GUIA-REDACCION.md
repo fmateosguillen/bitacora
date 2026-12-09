@@ -246,6 +246,45 @@ Lo autonómico y lo local se escribe igual que lo nacional: «La Junta de
 Andalucía (el Gobierno andaluz)…», explicando qué es cada institución la
 primera vez.
 
+## 6 ter. Ministerios y consejerías: lo que hace el Gobierno fuera del BOE
+
+Mucho de lo que hace un gobierno no sale en el BOE ni en el Consejo de
+Ministros: lo anuncia un ministerio o una consejería en su web o en una
+rueda de prensa (9-dic-2026: el juego «Kill Democracy» del Ministerio de
+Memoria Democrática se escapó por eso). Entra, de cualquier ministerio del
+Gobierno de España y de cualquier consejería de las 17 comunidades, Ceuta y
+Melilla, con la misma vara para todos:
+- Campañas, programas, planes, aplicaciones, juegos, webs o materiales que
+  lanza el gobierno, sobre todo si van dirigidos a la gente (jóvenes,
+  colegios, mayores…) o si la prensa habla de ellos.
+- Ayudas, becas, bonos y convocatorias abiertas a mucha gente (no las de una
+  sola entidad).
+- Contratos o gastos de dinero público de más de 1 millón de euros, o que
+  la prensa discute aunque sean menores.
+- Cambios de servicios públicos que nota la gente (cita previa, horarios,
+  trámites nuevos, cierres o aperturas).
+- Datos oficiales que el ministerio presenta como noticia (paro, afiliación,
+  turismo, listas de espera…), si no salen ya por otra vía.
+
+No entra: agenda, visitas, inauguraciones, reuniones de cortesía,
+declaraciones sin decisión detrás, ni notas que solo repiten algo ya contado.
+
+Cómo se cuenta:
+- Camino A si el ministerio o la consejería lo publica (sus webs .gob.es o
+  de la comunidad cuentan como oficiales). Si no, camino C.
+- Si hay dinero público, se dice cuánto y de dónde sale el dato (contrato,
+  presupuesto, nota oficial). Si no hay cifra oficial, se dice así («El
+  Ministerio no ha dicho cuánto ha costado»). Nunca se da como coste una
+  cifra que solo circula en redes o que cuenta un solo medio.
+- Si hay críticas de partidos, entran con la regla de la sección 3: la
+  crítica y la respuesta, con nombre y palabras de cada uno.
+- `tipo`: `gobierno`. `temas`: el del asunto; `territorios`: `estado` o la
+  comunidad.
+
+Ayuntamientos: no se buscan a propósito (gastaría demasiado). Solo entran,
+como en la sección 6 bis, si la noticia es grande, sale en varios periódicos
+y cumple la regla de oro.
+
 ## 7. El resumen del día
 
 Cada entrada lleva un `resumen` de 1 o 2 frases con lo más importante del día,
