@@ -2,6 +2,115 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-09",
+      "numero": 10,
+      "resumen": "Vox recurre el voto desde el extranjero en todas las provincias y el Congreso retrasa la entrega de credenciales a los diputados. El ministro en funciones Ernest Urtasun renuncia a su escaño.",
+      "hechos": [
+        {
+          "id": "2026-12-09-vox-recursos-voto-exterior",
+          "tipo": "elecciones",
+          "partidos": [
+            "psoe",
+            "vox"
+          ],
+          "titulo": "Los recursos de Vox retrasan la entrega de credenciales a los diputados",
+          "resumen": "Vox ha recurrido ante las juntas electorales de las provincias el recuento del voto de los españoles que viven en el extranjero (voto CERA). Dice que ese voto creció de forma «desproporcionada» a favor del PSOE. Mientras no se resuelven los recursos, el Congreso paró el miércoles 9 de diciembre la entrega de credenciales a los nuevos diputados. Algunas juntas, como las de A Coruña y Gipuzkoa, ya han rechazado los recursos.",
+          "queSignifica": "La credencial es el documento que acredita a cada persona elegida como diputado. La entregan las juntas electorales, que son las que vigilan que las elecciones se hagan según la ley. Si una junta rechaza el recurso, Vox puede llevarlo a la Junta Electoral Central y, después, a los tribunales. El Congreso volverá a recibir credenciales a partir del jueves 10, a medida que haya resultados firmes. Por ahora sigue prevista la sesión en la que se forman las nuevas Cortes, el miércoles 23 de diciembre.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: Vox bloquea la entrega de credenciales a los nuevos diputados por su recurso sin pruebas contra el voto exterior",
+              "url": "https://www.eldiario.es/politica/vox-recurre-recuento-voto-exterior-provincias-e-insiste-pruebas-sospechas-cera_1_13723909.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "RTVC (nota de EFE): El Congreso suspende la entrega de credenciales de diputados tras los recursos de Vox",
+              "url": "https://rtvc.es/congreso-credenciales-recursos-vox-9-diciembre-2026/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Folio: Vox frena la entrega de credenciales a los 350 diputados",
+              "url": "https://elfolio.es/recursos-de-vox-contra-el-voto-exterior/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: El Congreso frena la acreditación por recursos de Vox",
+              "url": "https://www.democrata.es/politica/el-congreso-paraliza-la-acreditacion-de-diputados-por-los-recursos-de-vox-al-voto-exterior/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "elecciones",
+            "cortes"
+          ],
+          "subtemas": [
+            "resultados"
+          ],
+          "etiquetas": [
+            "voto CERA",
+            "voto exterior",
+            "credenciales",
+            "Junta Electoral",
+            "recurso",
+            "diputados",
+            "Buxadé",
+            "ley de nietos"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-09-urtasun-renuncia-escano",
+          "tipo": "partidos",
+          "partidos": [
+            "fa"
+          ],
+          "titulo": "Ernest Urtasun renuncia a su escaño de diputado",
+          "resumen": "Ernest Urtasun, ministro de Cultura en funciones, anunció el miércoles 9 de diciembre que no recogerá su acta de diputado. Fue elegido el 29-N como número dos de la lista del Frente Amplio por Barcelona, que encabeza Ada Colau. Lo explicó en una carta en sus redes sociales: «Es bueno que esta nueva etapa no la protagonicemos quienes lideramos la anterior desde el Gobierno».",
+          "queSignifica": "Urtasun deja la primera línea de la política, pero sigue de ministro en funciones: se queda en el cargo solo para el día a día hasta que haya nuevo Gobierno. Su escaño no se pierde: lo ocupará la siguiente persona de la lista del Frente Amplio por Barcelona. El Frente Amplio mantiene así los mismos diputados.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: Urtasun renuncia a recoger su acta de diputado en el Congreso aunque seguirá en la dirección de los Comuns",
+              "url": "https://www.eldiario.es/politica/urtasun-renuncia-recoger-acta-diputado-congreso-seguira-direccion-comuns_1_13725023.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: Ernest Urtasun abandona la primera línea política y no recogerá su acta como diputado",
+              "url": "https://www.elespanol.com/espana/20261209/ernest-urtasun-abandona-primera-linea-politica-no-recogera-acta-diputado-saber-dejar-paso/1003744488653_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: Ernest Urtasun deja la primera línea política y no recogerá el acta de diputado",
+              "url": "https://www.eldebate.com/espana/20261209/ernest-urtasun-deja-politica-no-recogera-acta-diputado_490041.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "partidos",
+            "cortes"
+          ],
+          "subtemas": [
+            "liderazgo"
+          ],
+          "etiquetas": [
+            "Urtasun",
+            "Frente Amplio",
+            "Comuns",
+            "Ada Colau",
+            "Barcelona",
+            "escaño",
+            "renuncia",
+            "ministro de Cultura"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-08",
       "numero": 9,
       "resumen": "Día festivo con poca actividad política. En Galicia, la Xunta declara la emergencia para recuperar los helicópteros de urgencias del 061, parados porque la empresa perdió su licencia.",
