@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-10",
       "numero": 11,
-      "resumen": "El Gobierno recurre ante el Constitucional dos convocatorias de ayudas al cine de Castilla y León, y Sánchez y Feijóo se reunirán el lunes 14 para empezar el traspaso de poderes.",
+      "resumen": "Sánchez y Feijóo se reunirán el lunes 14 para empezar el traspaso de poderes, la UE retrasa a enero la negociación de su presupuesto y el juez del caso Leire Díez cita a tres investigados.",
       "hechos": [
         {
           "id": "2026-12-10-reunion-sanchez-feijoo-traspaso",
@@ -130,6 +130,102 @@
           ],
           "territorios": [
             "andalucia"
+          ]
+        },
+        {
+          "id": "2026-12-10-ue-aplaza-cumbre-presupuesto",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp"
+          ],
+          "titulo": "La UE retrasa a enero la negociación de su presupuesto",
+          "resumen": "Pedro Sánchez, presidente del Gobierno en funciones, pidió por carta el jueves 10 de diciembre a António Costa, presidente del Consejo Europeo, aplazar la negociación del presupuesto de la Unión Europea (UE). Costa lo ha aceptado: ese debate pasa de la cumbre de diciembre a otra en enero. Sánchez escribe que debe «respetar escrupulosamente la ley» de su país y «garantizar un traspaso de poder ejemplar».",
+          "queSignifica": "El Consejo Europeo reúne a los jefes de Gobierno de los países de la UE. Ahora negocian el presupuesto de la UE para 2028-2034, que fija cuánto dinero reparte durante siete años. Sánchez dice que la ley impide a un Gobierno en funciones «adoptar ninguna decisión que vaya más allá del despacho ordinario». Así, lo negociará el nuevo presidente: Alberto Núñez Feijóo, líder del PP, si el Congreso le elige en la votación de investidura. Costa dice que habló antes con Feijóo y que el acuerdo «sigue siendo tan urgente como siempre».",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "El Español: Costa aplaza a enero la negociación del Presupuesto de la UE tras pedírselo Sánchez por carta",
+              "url": "https://www.elespanol.com/espana/politica/20261210/sanchez-pide-retrasar-enero-consejo-europeo-presidente-funciones-no-puede-tomar-decisiones/1003744489384_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: El presidente del Consejo Europeo acuerda posponer la cumbre a enero",
+              "url": "https://www.eldiario.es/politica/sanchez-pide-posponer-consejo-europeo-diciembre-finales-enero-acuda-feijoo-presidente_1_13727093.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: Costa aplaza el debate del presupuesto tras la petición de España",
+              "url": "https://www.eldebate.com/espana/20261210/costa-convierte-consejo-europeo-cena-despedida-sanchez-peticion-aplazamiento-espana_490311.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "europa",
+            "gobierno"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Consejo Europeo",
+            "António Costa",
+            "Pedro Sánchez",
+            "Feijóo",
+            "presupuesto europeo",
+            "Bruselas",
+            "traspaso de poderes"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-10-pedraz-cita-caso-leire-diez",
+          "tipo": "gobierno",
+          "partidos": [
+            "psoe"
+          ],
+          "titulo": "El juez cita en enero a tres investigados del caso Leire Díez",
+          "resumen": "El juez de la Audiencia Nacional Santiago Pedraz ha citado a declarar como investigados a tres personas del caso Leire Díez. Son el empresario Javier Pérez Dolset (13 de enero), Leire Díez (18 de enero) y Santos Cerdán, ex secretario de Organización del PSOE (20 de enero). También da al PSOE hasta el 21 de diciembre para entregar papeles sobre los abogados que contrató. Si no, podría mandar el asunto a otro juzgado por un posible delito de desobediencia grave.",
+          "queSignifica": "«Investigado» quiere decir que el juez estudia su papel en el caso; no es una condena. Pedraz sigue el criterio de la Fiscalía Anticorrupción y por ahora no pide investigar a Pedro Sánchez, como proponía un informe de la UCO de la Guardia Civil. Sánchez no está investigado. Solo el Tribunal Supremo puede investigar a un presidente del Gobierno: tras las tres declaraciones, el juez decidirá si le envía un escrito con los indicios (una «exposición razonada»). Las fuentes consultadas no recogen todavía la respuesta del PSOE.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: El juez Pedraz sigue el criterio de Anticorrupción y rechaza de momento investigar a Pedro Sánchez",
+              "url": "https://www.eldiario.es/politica/juez-pedraz-sigue-criterio-anticorrupcion-rechaza-investigar-pedro-sanchez_1_13716587.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: El juez advierte al PSOE y cita a Leire, Dolset y Cerdán en enero",
+              "url": "https://www.elespanol.com/espana/tribunales/20261210/juez-advierte-psoe-comete-delito-sigue-sin-entregar-documentacion-cita-leire-dolset-cerdan-enero/1003744489433_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Telemadrid (Servimedia): Pedraz cita a declarar a Pérez Dolset, Cerdán y Leire Díez",
+              "url": "https://www.telemadrid.es/programas/120-minutos/pedraz-cita-declarar-perez-dolset_1_2867269.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Público: El juez Pedraz cita a declarar en enero a Santos Cerdán, Leire Díez y Pérez Dolset",
+              "url": "https://www.publico.es/politica/tribunales/juez-pedraz-cita-declarar-enero-santos-cerdan-leire-diez-perez-dolset.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "corrupcion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "caso Leire Díez",
+            "juez Pedraz",
+            "Santos Cerdán",
+            "Pérez Dolset",
+            "Audiencia Nacional",
+            "Pedro Sánchez",
+            "Tribunal Supremo",
+            "PSOE"
+          ],
+          "territorios": [
+            "estado"
           ]
         }
       ]
