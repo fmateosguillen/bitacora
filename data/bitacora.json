@@ -2,6 +2,139 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-10",
+      "numero": 11,
+      "resumen": "El Gobierno recurre ante el Constitucional dos convocatorias de ayudas al cine de Castilla y León, y Sánchez y Feijóo se reunirán el lunes 14 para empezar el traspaso de poderes.",
+      "hechos": [
+        {
+          "id": "2026-12-10-reunion-sanchez-feijoo-traspaso",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp"
+          ],
+          "titulo": "Sánchez recibirá a Feijóo el lunes para el traspaso de poderes",
+          "resumen": "Pedro Sánchez, presidente del Gobierno en funciones, recibirá a Alberto Núñez Feijóo, líder del PP, el lunes 14 de diciembre en La Moncloa. La cita es a las 10:00. «En funciones» quiere decir que sigue en el cargo solo para el día a día hasta que haya nuevo Gobierno. Lo comunicaron La Moncloa y el PP el miércoles 9. La reunión servirá para empezar el traspaso de poderes.",
+          "queSignifica": "El traspaso de poderes es el relevo ordenado entre el Gobierno que se va y el que llega: información, cuentas y asuntos pendientes. El PP ha entregado al Gobierno un documento con 93 peticiones, como no comprometer gastos ni nombramientos. La portavoz del Gobierno, Elma Saiz, dice que cumplen «escrupulosamente con la legalidad vigente». Añade que no atenderán peticiones fuera de ese marco. La portavoz del PP en el Congreso, Ester Muñoz, dice que las intenciones del Gobierno «no son buenas».",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "La Moncloa: rueda de prensa tras el Consejo de Ministros del 9 de diciembre (traspaso de poderes)",
+              "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/091226-rueda-prensa-ministros.aspx?qfr=15",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "El Español: Feijóo irá a «escuchar» a la cita con Sánchez e insistirá en las 93 peticiones",
+              "url": "https://www.elespanol.com/espana/politica/20261210/feijoo-ira-escuchar-cita-sanchez-insistira-peticiones-exigira-firmeza-bruselas-defensa-campo/1003744488739_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: Sánchez y Feijóo se reunirán el lunes en la Moncloa",
+              "url": "https://www.eldebate.com/espana/20261209/sanchez-feijoo-reuniran-moncloa-lunes-10-horas-traspaso-poderes_489844.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: Sánchez y Feijóo se reunirán el lunes en Moncloa para abordar el traspaso de poderes",
+              "url": "https://www.democrata.es/politica/sanchez-feijoo-reunion-traspaso-poderes-29n/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: última hora de la actualidad política del 9 de diciembre",
+              "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13723211.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno"
+          ],
+          "subtemas": [
+            "investidura"
+          ],
+          "etiquetas": [
+            "traspaso de poderes",
+            "Pedro Sánchez",
+            "Feijóo",
+            "La Moncloa",
+            "nuevo Gobierno",
+            "Elma Saiz",
+            "Ester Muñoz"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-10-gobierno-recurre-ayudas-cine-castilla-leon",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "El Gobierno recurre ayudas al cine de Castilla y León",
+          "resumen": "El Consejo de Ministros acordó el miércoles 9 de diciembre recurrir ante el Tribunal Constitucional dos convocatorias de ayudas al cine. Son de la Consejería de Cultura, Turismo y Deporte de la Junta de Castilla y León, del 7 de octubre. Pagan cortometrajes, largometrajes y pilotos de series. El Gobierno recurre la regla que prohíbe usar ese dinero en «adoctrinamiento ideológico, propaganda partidista o apoyo expreso a opciones políticas concretas».",
+          "queSignifica": "La portavoz del Gobierno en funciones, Elma Saiz, dice que esa regla limita la libertad de expresión y la creación artística. Añadió que «una democracia plural debe proteger también las expresiones culturales incómodas, críticas o discrepantes». La Constitución (artículo 161.2) dice que, con el recurso, esa regla queda suspendida. El Tribunal tiene como mucho cinco meses para mantener o levantar la suspensión. Afecta a quien pida estas ayudas en Castilla y León. Las fuentes consultadas aún no recogen la respuesta de la Junta.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "La Moncloa: El Gobierno impugna ante el Constitucional dos convocatorias de ayudas al cine de Castilla y León",
+              "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/091226-rueda-prensa-ministros.aspx?qfr=15",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "La Moncloa: Referencia del Consejo de Ministros del 9 de diciembre de 2026",
+              "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261209-referencia-rueda-de-prensa-ministros.aspx?qfr=16",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "territorial",
+            "justicia"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "cine",
+            "ayudas",
+            "Tribunal Constitucional",
+            "Junta de Castilla y León",
+            "libertad de expresión",
+            "Elma Saiz",
+            "subvenciones"
+          ],
+          "territorios": [
+            "castilla-y-leon"
+          ]
+        },
+        {
+          "id": "2026-12-10-andalucia-ayudas-victimas-urda",
+          "tipo": "ley",
+          "partidos": [],
+          "titulo": "Andalucía aprueba ayudas para las víctimas del tren de Urda",
+          "resumen": "El Parlamento de Andalucía dio el visto bueno el miércoles 9 de diciembre a una norma urgente de la Junta (decreto-ley). Da ayudas y apoyo a las víctimas del accidente de tren del 28 de octubre en Urda (Toledo). La defendió Antonio Sanz, vicepresidente primero de la Junta y consejero de Presidencia, Sanidad y Emergencias.",
+          "queSignifica": "Cualquier víctima que demuestre un daño o una secuela por el accidente tendrá derecho a una ayuda. Vale aunque ese daño no esté en la tabla del seguro obligatorio de viajeros. También pueden pedirla las parejas de hecho, quienes vivieron en Andalucía los cinco años anteriores y los vecinos de Ceuta y Melilla. Habrá una ventanilla única, apoyo psicológico y seguimiento sanitario. Las víctimas del accidente de Adamuz podrán pedirlas en una convocatoria extraordinaria.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Junta de Andalucía: El Parlamento convalida el decreto ley de ayudas a las víctimas del accidente ferroviario de Urda",
+              "url": "https://www.juntadeandalucia.es/presidencia/portavoz/221164/parlamento/convalida/decreto/ley/ayudas/victimas/accidente/ferroviario/urda",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "seguridad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Urda",
+            "Adamuz",
+            "accidente de tren",
+            "víctimas",
+            "ayudas",
+            "Antonio Sanz",
+            "decreto-ley"
+          ],
+          "territorios": [
+            "andalucia"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-09",
       "numero": 10,
       "resumen": "Vox recurre el voto desde el extranjero en todas las provincias y el Congreso retrasa la entrega de credenciales a los diputados. El ministro en funciones Ernest Urtasun renuncia a su escaño.",
