@@ -2,6 +2,117 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-11",
+      "numero": 12,
+      "resumen": "El Tribunal Constitucional estudiará la queja del Senado contra el Gobierno por la ausencia de tres ministros. El presidente de Castilla-La Mancha anuncia ayudas a la vivienda y rebajas de impuestos, y Tráfico recuerda que los patinetes sin certificar no podrán circular desde el 22 de enero.",
+      "hechos": [
+        {
+          "id": "2026-12-11-constitucional-conflicto-senado-gobierno",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "El Constitucional estudiará la queja del Senado contra el Gobierno",
+          "resumen": "El BOE publica hoy que el Tribunal Constitucional admite a trámite un conflicto entre el Senado y el Gobierno. El Senado había pedido que los ministros de Interior, Defensa y Asuntos Exteriores acudieran a sus comisiones. El Consejo de Ministros rechazó esa petición el 6 de octubre. El Tribunal tomó la decisión el 1 de diciembre.",
+          "queSignifica": "Un «conflicto entre órganos constitucionales» es una pelea entre dos instituciones del Estado sobre quién puede hacer qué. Admitirlo a trámite no da la razón a nadie: solo significa que el Tribunal lo va a estudiar. Al final dirá si el Gobierno tenía que mandar a esos ministros al Senado. No cambia nada en la vida diaria de la gente.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: Conflicto entre órganos constitucionales n.º 7378-2026",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26019",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "cortes",
+            "justicia"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Tribunal Constitucional",
+            "Senado",
+            "Consejo de Ministros",
+            "comparecencias",
+            "ministros",
+            "conflicto de atribuciones"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-11-castilla-la-mancha-debate-estado-region-vivienda",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "García-Page anuncia ayudas a la vivienda y rebajas de impuestos",
+          "resumen": "El presidente de Castilla-La Mancha, Emiliano García-Page, abrió el jueves 10 de diciembre el debate sobre el estado de la región en las Cortes regionales, en Toledo. Anunció 50 millones de euros para construir 700 viviendas de alquiler y otros 50 millones para rehabilitar viviendas. También anunció 25 millones en ayudas al alquiler para febrero y marzo.",
+          "queSignifica": "El debate sobre el estado de la región es la sesión anual en la que el presidente cuenta lo que ha hecho y lo que piensa hacer. Si tienes menos de 36 años, las deducciones por vivienda aprobadas este año se aplicarán desde el 1 de enero de 2026. Los jóvenes que compren casa en pueblos de menos de 10.000 habitantes podrán pedir hasta 15.000 €. Quien tenga una empleada del hogar podrá desgravar el 20 % de lo que paga a la Seguridad Social. Son anuncios: cada ayuda tendrá que salir en el Diario Oficial de Castilla-La Mancha.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Gobierno de Castilla-La Mancha: García-Page anuncia una inversión de más de 100 millones de euros y deducciones fiscales para la vivienda",
+              "url": "https://www.castillalamancha.es/node/1013617",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Gobierno de Castilla-La Mancha: García-Page asegura que Castilla-La Mancha «va a ir a más»",
+              "url": "https://www.castillalamancha.es/node/1013627",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "vivienda",
+            "impuestos"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Emiliano García-Page",
+            "debate del estado de la región",
+            "alquiler",
+            "vivienda",
+            "jóvenes",
+            "deducciones",
+            "IRPF",
+            "Toledo"
+          ],
+          "territorios": [
+            "castilla-la-mancha"
+          ]
+        },
+        {
+          "id": "2026-12-11-patinetes-sin-certificar-22-enero",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Los patinetes sin certificar no podrán circular desde el 22 de enero",
+          "resumen": "La Dirección General de Tráfico (DGT), del Ministerio del Interior, recordó el jueves 10 de diciembre que el plazo de adaptación acaba el viernes 22 de enero de 2027. Afecta a los vehículos de movilidad personal (VMP), como los patinetes eléctricos, vendidos antes del 22 de enero de 2024 sin certificado. Desde ese día solo podrán circular los modelos certificados.",
+          "queSignifica": "Si tienes un patinete eléctrico, mira si lleva de fábrica una placa con su número de certificado y su número de serie. También puedes buscar tu marca y modelo en la lista de la web de la DGT. Según Tráfico, los que no estén certificados «podrán ser requisados por las policías locales para su desguace». Esto vale aunque el patinete esté registrado y asegurado.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "La Moncloa (Interior): La moratoria para circular con un VMP sin certificación finaliza el 22 de enero",
+              "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/2026/101226-moratoria-vmp-dgt.aspx?qfr=2",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "seguridad",
+            "consumo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "patinetes eléctricos",
+            "VMP",
+            "DGT",
+            "Tráfico",
+            "certificado",
+            
+            "movilidad"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-10",
       "numero": 11,
       "resumen": "Sánchez y Feijóo se reunirán el lunes 14 para empezar el traspaso de poderes, la UE retrasa a enero la negociación de su presupuesto y el juez del caso Leire Díez cita a tres investigados.",
