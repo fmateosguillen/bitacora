@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-11",
       "numero": 12,
-      "resumen": "El Tribunal Constitucional estudiará la queja del Senado contra el Gobierno por la ausencia de tres ministros. El presidente de Castilla-La Mancha anuncia ayudas a la vivienda y rebajas de impuestos, y Tráfico recuerda que los patinetes sin certificar no podrán circular desde el 22 de enero.",
+      "resumen": "El Tribunal Constitucional estudiará la queja del Senado contra el Gobierno por la ausencia de tres ministros. El presidente de Castilla-La Mancha anuncia ayudas a la vivienda y rebajas de impuestos, y Tráfico recuerda que los patinetes sin certificar no podrán circular desde el 22 de enero. Por la tarde, la Junta Electoral Central rechaza repetir las elecciones en Melilla.",
       "hechos": [
         {
           "id": "2026-12-11-constitucional-conflicto-senado-gobierno",
@@ -103,11 +103,62 @@
             "DGT",
             "Tráfico",
             "certificado",
-            
             "movilidad"
           ],
           "territorios": [
             "estado"
+          ]
+        },
+        {
+          "id": "2026-12-11-junta-electoral-central-melilla",
+          "tipo": "elecciones",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox"
+          ],
+          "titulo": "La Junta Electoral Central rechaza repetir las elecciones en Melilla",
+          "resumen": "La Junta Electoral Central rechazó el viernes 11 de diciembre los recursos de PP y Vox contra el resultado de las elecciones generales del 29-N en Melilla. Dice que no se han aportado pruebas de las irregularidades que denunciaban. También rechazó doce recursos de Vox sobre el voto desde el extranjero, por presentarse fuera de plazo.",
+          "queSignifica": "La Junta Electoral Central es el órgano más alto que vigila las elecciones en toda España. Con esta decisión, el PSOE conserva en Melilla su diputado y sus dos senadores. PP y Vox pedían repetir la votación por una supuesta compra de votos y por electores que, según ellos, no viven en la ciudad. Todavía pueden recurrir a los tribunales. La Junta seguirá estudiando el sábado otros recursos de Vox sobre el voto desde el extranjero.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: La Junta Electoral rechaza por unanimidad el recurso de Vox y PP para repetir las elecciones en Melilla",
+              "url": "https://www.eldiario.es/politica/junta-electoral-rechaza-unanimidad-recurso-vox-pp-repetir-elecciones-melilla_1_13730201.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: La Junta Electoral rechaza los recursos de PP y Vox sobre las elecciones en Melilla y otros doce sobre el voto exterior",
+              "url": "https://www.eldebate.com/espana/20261211/junta-electoral-rechaza-recursos-pp-vox-sobre-elecciones-melilla-otros-doce-sobre-voto-exterior_490748.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: La Junta Electoral Central rechaza los recursos de PP y Vox contra el resultado de las elecciones en Melilla",
+              "url": "https://www.democrata.es/elecciones-generales-espana/junta-electoral-central-recursos-pp-vox-resultado-elecciones-melilla-29n/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "infoLibre: La Junta Electoral rechaza los recursos de PP y Vox sobre el voto en Melilla por falta de pruebas",
+              "url": "https://www.infolibre.es/justicia/junta-electoral-rechaza-recursos-pp-vox-voto-melilla-falta-pruebas_1_2242383.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "elecciones"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Melilla",
+            "Junta Electoral Central",
+            "29-N",
+            "repetir elecciones",
+            "voto exterior",
+            "CERA",
+            "recurso",
+            "escaño"
+          ],
+          "territorios": [
+            "melilla"
           ]
         }
       ]
