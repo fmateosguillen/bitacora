@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-11",
- "generado": "2026-12-11 00:35 (hora peninsular)",
+ "generado": "2026-12-11 01:18 (hora peninsular)",
  "nota": "Solo pistas. Para publicar, abre las noticias y aplica la regla de oro.",
  "temas": [
   {
@@ -147,7 +147,7 @@
    ]
   },
   {
-   "grupos": 9,
+   "grupos": 8,
    "lineas": [
     "centro",
     "conservadora",
@@ -159,7 +159,6 @@
     "El Español",
     "El Mundo",
     "El País",
-    "La Vanguardia",
     "The Objective",
     "elDiario.es",
     "infoLibre"
@@ -168,9 +167,9 @@
     "sanchez",
     "psoe",
     "sucesor",
-    "lopez",
     "oscar",
-    "renunci"
+    "lopez",
+    "rosari"
    ],
    "titulares": [
     {
@@ -238,7 +237,7 @@
     "polici",
     "crisi",
     "parte",
-    "agredir"
+    "detenid"
    ],
    "titulares": [
     {
@@ -306,7 +305,7 @@
     "negocia",
     "page",
     "line",
-    "entendi"
+    "total"
    ],
    "titulares": [
     {
@@ -352,67 +351,6 @@
    ]
   },
   {
-   "grupos": 6,
-   "lineas": [
-    "centro",
-    "conservadora",
-    "progresista"
-   ],
-   "medios": [
-    "20minutos",
-    "Cadena SER",
-    "El Debate",
-    "El Español",
-    "La Vanguardia",
-    "The Objective"
-   ],
-   "palabras": [
-    "eur",
-    "000",
-    "puigdem",
-    "govern",
-    "2027",
-    "presupu"
-   ],
-   "titulares": [
-    {
-     "medio": "Cadena SER",
-     "titulo": "El Ayuntamiento de Huesca presenta un presupuesto de 66,4 millones de euros para 2027 con una apuesta decidida por la reforma de vías públicas",
-     "url": "https://cadenaser.com/aragon/2026/12/10/el-ayuntamiento-de-huesca-presenta-un-presupuesto-de-664-millones-de-euros-para-2027-con-una-apuesta-decidida-por-la-reforma-de-vias-publicas-radio-huesca/"
-    },
-    {
-     "medio": "El Español",
-     "titulo": "El presupuesto de San Javier crece un 6,5% en 2027 y destinará 2,1 millones en rehabilitar el Estadio Pitín",
-     "url": "https://www.elespanol.com/espana/murcia/20261209/presupuesto-san-javier-crece-destinara-millones-rehabilitar-estadio-pitin/1003744488558_0.html"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "Una constructora demanda al Ayuntamiento de Jácome por una deuda de más de 737.000 euros",
-     "url": "https://www.eldebate.com/espana/galicia/20261210/constructora-demanda-ayuntamiento-jacome-deuda-737000-euros_490427.html"
-    },
-    {
-     "medio": "The Objective",
-     "titulo": "Puigdemont insiste al Govern de Illa para que pague los 13.000 euros de su acto en Barcelona",
-     "url": "https://theobjective.com/espana/cataluna/2026-12-10/puigdemont-govern-illa-acto-barcelona/"
-    },
-    {
-     "medio": "La Vanguardia",
-     "titulo": "Puigdemont acusa al Govern de rechazar su conferencia con una decisión política",
-     "url": "https://www.lavanguardia.com/politica/20261210/11705231/puigdemont-acusa-govern-rechazar-conferencia-decision-politica.html"
-    },
-    {
-     "medio": "La Vanguardia",
-     "titulo": "El Govern rechaza pagar la conferencia de Puigdemont del día 17 al considerar que es “acto de partido”",
-     "url": "https://www.lavanguardia.com/politica/20261209/11704353/govern-rechaza-pagar-conferencia-puigdemont-dia-17-considerar-acto-partido.html"
-    },
-    {
-     "medio": "20minutos",
-     "titulo": "Justicia da un plazo de un mes para recoger el dinero 'olvidado' en los juzgados: desde un céntimo a 244.000 euros",
-     "url": "https://www.20minutos.es/nacional/justicia-da-un-plazo-un-mes-para-recoger-dinero-olvidado-los-juzgados-desde-un-centimo-244-000-euros_7071810_0.html"
-    }
-   ]
-  },
-  {
    "grupos": 5,
    "lineas": [
     "agencia",
@@ -431,8 +369,8 @@
    "palabras": [
     "ley",
     "memori",
-    "amnisti",
     "democra",
+    "amnisti",
     "derogar",
     "derogac"
    ],
@@ -483,6 +421,56 @@
    "grupos": 5,
    "lineas": [
     "centro",
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "20minutos",
+    "Cadena SER",
+    "El Debate",
+    "La Vanguardia",
+    "The Objective"
+   ],
+   "palabras": [
+    "eur",
+    "000",
+    "ayuntam",
+    "govern",
+    "puigdem",
+    "vias"
+   ],
+   "titulares": [
+    {
+     "medio": "Cadena SER",
+     "titulo": "El Ayuntamiento de Huesca presenta un presupuesto de 66,4 millones de euros para 2027 con una apuesta decidida por la reforma de vías públicas",
+     "url": "https://cadenaser.com/aragon/2026/12/10/el-ayuntamiento-de-huesca-presenta-un-presupuesto-de-664-millones-de-euros-para-2027-con-una-apuesta-decidida-por-la-reforma-de-vias-publicas-radio-huesca/"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "Una constructora demanda al Ayuntamiento de Jácome por una deuda de más de 737.000 euros",
+     "url": "https://www.eldebate.com/espana/galicia/20261210/constructora-demanda-ayuntamiento-jacome-deuda-737000-euros_490427.html"
+    },
+    {
+     "medio": "The Objective",
+     "titulo": "Puigdemont insiste al Govern de Illa para que pague los 13.000 euros de su acto en Barcelona",
+     "url": "https://theobjective.com/espana/cataluna/2026-12-10/puigdemont-govern-illa-acto-barcelona/"
+    },
+    {
+     "medio": "La Vanguardia",
+     "titulo": "Puigdemont acusa al Govern de rechazar su conferencia con una decisión política",
+     "url": "https://www.lavanguardia.com/politica/20261210/11705231/puigdemont-acusa-govern-rechazar-conferencia-decision-politica.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "Justicia da un plazo de un mes para recoger el dinero 'olvidado' en los juzgados: desde un céntimo a 244.000 euros",
+     "url": "https://www.20minutos.es/nacional/justicia-da-un-plazo-un-mes-para-recoger-dinero-olvidado-los-juzgados-desde-un-centimo-244-000-euros_7071810_0.html"
+    }
+   ]
+  },
+  {
+   "grupos": 5,
+   "lineas": [
+    "centro",
     "conservadora"
    ],
    "medios": [
@@ -494,8 +482,8 @@
    ],
    "palabras": [
     "tercer",
-    "grad",
     "recurre",
+    "grad",
     "ainho",
     "fiscali",
     "mugic"
@@ -543,10 +531,10 @@
    "palabras": [
     "vox",
     "feijo",
+    "fundaci",
     "alianz",
     "defiend",
-    "fundaci",
-    "dilem"
+    "afd"
    ],
    "titulares": [
     {
@@ -584,12 +572,12 @@
     "The Objective"
    ],
    "palabras": [
-    "elector",
     "junt",
-    "fiscali",
+    "elector",
     "munoz",
+    "fiscali",
     "posible",
-    "ester"
+    "delit"
    ],
    "titulares": [
     {
@@ -628,8 +616,8 @@
    ],
    "palabras": [
     "hombr",
-    "emili",
     "delgad",
+    "emili",
     "verdad",
     "heteros",
     "libr"
@@ -675,7 +663,7 @@
     "denunci",
     "absoluc",
     "advocad",
-    "batall"
+    "les"
    ],
    "titulares": [
     {
@@ -713,12 +701,12 @@
     "infoLibre"
    ],
    "palabras": [
-    "eje",
-    "quiere",
-    "roma",
     "abascal",
+    "roma",
+    "quiere",
+    "eje",
     "feijo",
-    "europ"
+    "reaccio"
    ],
    "titulares": [
     {
@@ -757,8 +745,8 @@
    "palabras": [
     "vox",
     "exterio",
-    "ofensiv",
     "voto",
+    "ofensiv",
     "diputad",
     "recurs"
    ],
@@ -799,9 +787,9 @@
    "palabras": [
     "amnisti",
     "salvad",
-    "erc",
-    "jove",
     "proc",
+    "jove",
+    "erc",
     "catalan"
    ],
    "titulares": [
@@ -823,43 +811,6 @@
    ]
   },
   {
-   "grupos": 3,
-   "lineas": [
-    "centro",
-    "conservadora"
-   ],
-   "medios": [
-    "COPE",
-    "El Español",
-    "La Vanguardia"
-   ],
-   "palabras": [
-    "zapater",
-    "liban",
-    "joy",
-    "abre",
-    "tesi",
-    "descart"
-   ],
-   "titulares": [
-    {
-     "medio": "El Español",
-     "titulo": "El origen libanés de las joyas de Zapatero abre la tesis de un pago del chavismo sin descartar la versión del regalo saudí",
-     "url": "https://www.elespanol.com/espana/20261210/origen-libanes-joyas-zapatero-desmonta-version-regalo-saudi-refuerza-tesis-pago-chavismo/1003744488624_0.html"
-    },
-    {
-     "medio": "COPE",
-     "titulo": "La Policía concluye que las joyas de Zapatero provienen de una joyería del Líbano",
-     "url": "https://www.cope.es/actualidad/espana/noticias/policia-concluye-joyas-zapatero-provienen-joyeria-libano-20261209_3490733.html"
-    },
-    {
-     "medio": "La Vanguardia",
-     "titulo": "La UDEF sitúa en el Líbano al fabricante de las joyas de Rodríguez Zapatero",
-     "url": "https://www.lavanguardia.com/politica/20261209/11704328/udef-situa-localia-libano-fabricante-joyas-rodriguez-zapatero.html"
-    }
-   ]
-  },
-  {
    "grupos": 2,
    "lineas": [
     "conservadora",
@@ -870,12 +821,12 @@
     "El País"
    ],
    "palabras": [
-    "minanc",
     "intent",
-    "asi",
     "sito",
+    "asi",
     "cayo",
-    "cabezaz"
+    "minanc",
+    "capo"
    ],
    "titulares": [
     {
@@ -903,10 +854,10 @@
    "palabras": [
     "espanol",
     "militar",
-    "ucrani",
-    "combati",
+    "instrui",
     "ultrade",
-    "instrui"
+    "ucrani",
+    "combati"
    ],
    "titulares": [
     {
@@ -934,10 +885,10 @@
    "palabras": [
     "elector",
     "victori",
-    "vox",
     "fergie",
-    "chamber",
-    "gente"
+    "gente",
+    "vox",
+    "pais"
    ],
    "titulares": [
     {
@@ -963,12 +914,12 @@
     "elDiario.es"
    ],
    "palabras": [
-    "diciemb",
     "2026",
-    "juev",
+    "diciemb",
     "resulta",
     "comprob",
-    "actuali"
+    "juev",
+    "contad"
    ],
    "titulares": [
     {
@@ -1006,42 +957,6 @@
   {
    "grupos": 2,
    "lineas": [
-    "conservadora",
-    "progresista"
-   ],
-   "medios": [
-    "El Mundo",
-    "elDiario.es"
-   ],
-   "palabras": [
-    "diputad",
-    "renunci",
-    "congres",
-    "recoger",
-    "urtasun",
-    "acta"
-   ],
-   "titulares": [
-    {
-     "medio": "elDiario.es",
-     "titulo": "Urtasun renuncia a recoger su acta de diputado en el Congreso aunque seguirá en la dirección de los Comuns",
-     "url": "https://www.eldiario.es/politica/urtasun-renuncia-recoger-acta-diputado-congreso-seguira-direccion-comuns_1_13725023.html"
-    },
-    {
-     "medio": "El Mundo",
-     "titulo": "El 'popular' Carlos Velázquez, alcalde de Toledo, primer electo en recoger su acta de diputado en el Congreso",
-     "url": "https://www.elmundo.es/espana/2026/12/10/6b1a9cd621efa093268b45a5.html"
-    },
-    {
-     "medio": "El Mundo",
-     "titulo": "El ministro Urtasun renuncia a ser diputado para dejar que otras personas lideren la nueva etapa que se abre en la izquierda",
-     "url": "https://www.elmundo.es/espana/2026/12/09/6b1998d4e4d4d804758b45a2.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
     "centro",
     "progresista"
    ],
@@ -1050,12 +965,12 @@
     "infoLibre"
    ],
    "palabras": [
-    "suprem",
     "tribuna",
-    "vox",
+    "suprem",
     "29n",
-    "impugna",
-    "llegan"
+    "niet",
+    "ley",
+    "vox"
    ],
    "titulares": [
     {
@@ -1081,11 +996,11 @@
     "El Mundo"
    ],
    "palabras": [
-    "renunci",
     "candida",
-    "rosari",
+    "renunci",
     "psib",
     "govern",
+    "rosari",
     "sanchez"
    ],
    "titulares": [
@@ -1112,11 +1027,11 @@
     "ABC"
    ],
    "palabras": [
-    "fech",
-    "andaluc",
     "ave",
+    "andaluc",
+    "fech",
     "senalar",
-    "gavir",
+    "tren",
     "recuper"
    ],
    "titulares": [
@@ -1145,10 +1060,10 @@
    "palabras": [
     "guardi",
     "civil",
-    "fugo",
     "valenci",
-    "carcel",
-    "picasse"
+    "pres",
+    "picasse",
+    "carcel"
    ],
    "titulares": [
     {
@@ -1174,11 +1089,11 @@
    ],
    "palabras": [
     "eisenko",
-    "netanya",
-    "primer",
     "nuev",
+    "primer",
     "israel",
-    "comprom"
+    "netanya",
+    "gadi"
    ],
    "titulares": [
     {
@@ -1210,45 +1125,15 @@
    ],
    "medios": [
     "ABC",
-    "El Mundo"
-   ],
-   "palabras": [
-    "frente",
-    "diputad",
-    "anunci",
-    "parlame",
-    "ampli",
-    "grup"
-   ],
-   "titulares": [
-    {
-     "medio": "El Mundo",
-     "titulo": "El Frente Amplio constata que Compromís irá por libre en el Congreso y anuncia un grupo parlamentario de 10 diputados",
-     "url": "https://www.elmundo.es/espana/2026/12/10/6b1a9abae85ece15618b458a.html"
-    },
-    {
-     "medio": "ABC",
-     "titulo": "Frente Amplio anuncia un grupo parlamentario de diez diputados y evita más fugas de socios regionalistas",
-     "url": "https://www.abc.es/espana/frente-amplio-anuncia-grupo-parlamentario-diez-diputados-20261210170642-nt.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "conservadora"
-   ],
-   "medios": [
-    "ABC",
     "El Debate"
    ],
    "palabras": [
-    "cordob",
     "gaspar",
     "azahar",
     "cabalga",
+    "cordob",
     "rey",
-    "dormir"
+    "podre"
    ],
    "titulares": [
     {
@@ -1276,9 +1161,9 @@
     "afea",
     "diputad",
     "nunez",
+    "sociali",
     "machism",
-    "abengoz",
-    "eso"
+    "abengoz"
    ],
    "titulares": [
     {
@@ -1308,12 +1193,12 @@
     "El Debate"
    ],
    "palabras": [
-    "hombre",
     "muere",
+    "hombre",
+    "coche",
     "salaman",
     "camion",
-    "coche",
-    "flotand"
+    "caramin"
    ],
    "titulares": [
     {
@@ -1345,10 +1230,10 @@
    "palabras": [
     "cordob",
     "centr",
-    "andaluc",
-    "recibe",
     "eur",
-    "junt"
+    "junt",
+    "recibe",
+    "millon"
    ],
    "titulares": [
     {
@@ -1375,10 +1260,10 @@
    "palabras": [
     "vox",
     "moren",
-    "marc",
     "distanc",
-    "actual",
-    "sant"
+    "sant",
+    "fernand",
+    "marc"
    ],
    "titulares": [
     {
@@ -1400,26 +1285,26 @@
    ],
    "medios": [
     "COPE",
-    "El Debate"
+    "El Español"
    ],
    "palabras": [
-    "proxim",
-    "diciemb",
-    "palc",
-    "nou",
-    "puigdem",
-    "autoinv"
+    "joy",
+    "zapater",
+    "liban",
+    "regal",
+    "tesi",
+    "saudi"
    ],
    "titulares": [
     {
-     "medio": "El Debate",
-     "titulo": "Puigdemont se 'autoinvita' al palco del Camp Nou el próximo 19 de diciembre",
-     "url": "https://www.eldebate.com/espana/cataluna/20261210/puigdemont-asistira-palco-camp-nou-proximo-19-diciembre_490424.html"
+     "medio": "El Español",
+     "titulo": "El origen libanés de las joyas de Zapatero abre la tesis de un pago del chavismo sin descartar la versión del regalo saudí",
+     "url": "https://www.elespanol.com/espana/20261210/origen-libanes-joyas-zapatero-desmonta-version-regalo-saudi-refuerza-tesis-pago-chavismo/1003744488624_0.html"
     },
     {
      "medio": "COPE",
-     "titulo": "Los días 28 y 29 de diciembre son las fechas que se barajan para la ronda de consultas de cara a la investidura del próximo presidente del Gobierno",
-     "url": "https://www.cope.es/actualidad/espana/noticias/rey-fija-dias-28-29-diciembre-ronda-consultas-investidura-proximo-presidente-gobierno-20261209_3490737.html"
+     "titulo": "La Policía concluye que las joyas de Zapatero provienen de una joyería del Líbano",
+     "url": "https://www.cope.es/actualidad/espana/noticias/policia-concluye-joyas-zapatero-provienen-joyeria-libano-20261209_3490733.html"
     }
    ]
   },
@@ -1435,10 +1320,10 @@
    "palabras": [
     "valenci",
     "detenid",
+    "400",
+    "seis",
     "eur",
-    "taller",
-    "desfalc",
-    "400"
+    "000"
    ],
    "titulares": [
     {
@@ -1465,10 +1350,10 @@
    "palabras": [
     "recibe",
     "rey",
-    "marc",
     "motoriz",
-    "marquez",
-    "escolt"
+    "real",
+    "escolt",
+    "alto"
    ],
    "titulares": [
     {
@@ -1660,14 +1545,6 @@
    "hora": "09/12 22:51",
    "titulo": "Vox deja el Congreso en vilo con su ofensiva contra el voto exterior",
    "url": "https://www.eldiario.es/politica/vox-deja-congreso-vilo-ofensiva-voto-exterior_1_13725517.html"
-  },
-  {
-   "medio": "elDiario.es",
-   "linea": "progresista",
-   "grupo": "eldiario",
-   "hora": "09/12 19:00",
-   "titulo": "Urtasun renuncia a recoger su acta de diputado en el Congreso aunque seguirá en la dirección de los Comuns",
-   "url": "https://www.eldiario.es/politica/urtasun-renuncia-recoger-acta-diputado-congreso-seguira-direccion-comuns_1_13725023.html"
   },
   {
    "medio": "infoLibre",
@@ -1905,9 +1782,9 @@
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "10/12 23:43",
-   "titulo": "Ebrima Tunkara se desmarca de las comparaciones con Lamine Yamal: \"Somos jugadores muy distintos\"",
-   "url": "https://cadenaser.com/nacional/2026/12/10/ebrima-tunkara-se-desmarca-de-las-comparaciones-con-lamine-yamal-somos-jugadores-muy-distintos-cadena-ser/"
+   "hora": "11/12 00:53",
+   "titulo": "Vinícius, un soldado de Mourinho: el brasileño descarta salir en enero y no repetirá los desplantes contra Xabi Alonso",
+   "url": "https://cadenaser.com/nacional/2026/12/10/vinicius-un-soldado-de-mourinho-el-brasileno-descarta-salir-en-enero-y-no-repetira-los-desplantes-contra-xabi-alonso-cadena-ser/"
   },
   {
    "medio": "Cadena SER",
@@ -1916,6 +1793,22 @@
    "hora": "10/12 13:04",
    "titulo": "Kubo lidera la remontada de la Real y evita el bochorno ante el Torreense (3-2)",
    "url": "https://cadenaser.com/euskadi/2026/12/10/un-partido-trampa-para-una-real-sociedad-en-un-momento-de-dudas-sigue-en-directo-el-partido-de-europa-league-frente-al-torreense-en-carrusel-radio-san-sebastian/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "11/12 00:34",
+   "titulo": "La Cámara de Comercio de España en Francia nombra personalidad del año al presidente de Prisa, Joseph Oughourlian",
+   "url": "https://cadenaser.com/nacional/2026/12/10/la-camara-de-comercio-de-espana-en-francia-nombra-personalidad-del-ano-al-presidente-de-prisa-joseph-oughourlian-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "10/12 23:43",
+   "titulo": "Ebrima Tunkara se desmarca de las comparaciones con Lamine Yamal: \"Somos jugadores muy distintos\"",
+   "url": "https://cadenaser.com/nacional/2026/12/10/ebrima-tunkara-se-desmarca-de-las-comparaciones-con-lamine-yamal-somos-jugadores-muy-distintos-cadena-ser/"
   },
   {
    "medio": "Cadena SER",
@@ -2204,22 +2097,6 @@
    "hora": "10/12 21:22",
    "titulo": "\"Bite Express\" abre sus puertas en Alcázar de San Juan",
    "url": "https://cadenaser.com/castillalamancha/2026/12/10/bite-express-abre-sus-puertas-en-alcazar-de-san-juan-ser-alcazar/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "10/12 12:33",
-   "titulo": "PRISA Media lidera la radio en la Región de Murcia con 321.000 oyentes y la SER logra su mejor dato en cuatro años",
-   "url": "https://cadenaser.com/murcia/2026/12/10/prisa-media-lidera-la-radio-en-la-region-de-murcia-con-321000-oyentes-y-la-ser-logra-su-mejor-dato-en-cuatro-anos-radio-murcia/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "10/12 21:27",
-   "titulo": "La gran amenaza de la criptografía cuántica que pone en alerta a la humanidad: “En un año pueden desaparecer nuestros ahorros”",
-   "url": "https://cadenaser.com/nacional/2026/12/10/la-gran-amenaza-de-la-criptografia-cuantica-que-pone-en-alerta-a-la-humanidad-en-un-ano-pueden-desaparecer-nuestros-ahorros-cadena-ser/"
   },
   {
    "medio": "El Mundo",
@@ -2545,6 +2422,14 @@
    "medio": "ABC",
    "linea": "conservadora",
    "grupo": "vocento",
+   "hora": "11/12 00:35",
+   "titulo": "La vuelta de los conciertos al Bernabéu dependerá de una autorización municipal",
+   "url": "https://www.abc.es/espana/madrid/vuelta-conciertos-bernabeu-dependera-autorizacion-municipal-20261210135648-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
    "hora": "10/12 22:59",
    "titulo": "Horario, itinerario y estrenos de la procesión de la Virgen de Belén en Córdoba",
    "url": "https://www.abc.es/espana/andalucia/cordoba/semana-santa/horario-itinerario-estrenos-procesion-virgen-belen-cordoba-20261210071815-nts.html"
@@ -2732,14 +2617,6 @@
    "hora": "10/12 21:37",
    "titulo": "Núñez acusa a Page de no tener «palabra ni conciencia» y dice que es «la hora del cambio»",
    "url": "https://www.abc.es/espana/castilla-la-mancha/nunez-acusa-page-tener-palabra-conciencia-dice-20261210194806-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "10/12 19:47",
-   "titulo": "Frente Amplio anuncia un grupo parlamentario de diez diputados y evita más fugas de socios regionalistas",
-   "url": "https://www.abc.es/espana/frente-amplio-anuncia-grupo-parlamentario-diez-diputados-20261210170642-nt.html"
   },
   {
    "medio": "La Razón",
@@ -3052,22 +2929,6 @@
    "hora": "09/12 19:38",
    "titulo": "Ernest Urtasun abandona la primera línea política y no recogerá su acta como diputado: \"Hay que saber dejar paso\"",
    "url": "https://www.elespanol.com/espana/20261209/ernest-urtasun-abandona-primera-linea-politica-no-recogera-acta-diputado-saber-dejar-paso/1003744488653_0.html"
-  },
-  {
-   "medio": "El Español",
-   "linea": "conservadora",
-   "grupo": "el-espanol",
-   "hora": "09/12 18:48",
-   "titulo": "El presupuesto de San Javier crece un 6,5% en 2027 y destinará 2,1 millones en rehabilitar el Estadio Pitín",
-   "url": "https://www.elespanol.com/espana/murcia/20261209/presupuesto-san-javier-crece-destinara-millones-rehabilitar-estadio-pitin/1003744488558_0.html"
-  },
-  {
-   "medio": "El Español",
-   "linea": "conservadora",
-   "grupo": "el-espanol",
-   "hora": "09/12 18:37",
-   "titulo": "Los altos cargos de la Junta seguirán cobrando la ayuda de hasta 2.000 euros de alquiler que creó el PSOE hace 25 años",
-   "url": "https://www.elespanol.com/espana/andalucia/20261209/altos-cargos-junta-seguiran-cobrando-ayuda-euros-alquiler-creo-psoe-hace-anos/1003744488461_0.html"
   },
   {
    "medio": "El Debate",
@@ -3606,14 +3467,6 @@
    "url": "https://www.cope.es/actualidad/espana/noticias/policia-concluye-joyas-zapatero-provienen-joyeria-libano-20261209_3490733.html"
   },
   {
-   "medio": "COPE",
-   "linea": "conservadora",
-   "grupo": "cope",
-   "hora": "09/12 19:10",
-   "titulo": "Los días 28 y 29 de diciembre son las fechas que se barajan para la ronda de consultas de cara a la investidura del próximo presidente del Gobierno",
-   "url": "https://www.cope.es/actualidad/espana/noticias/rey-fija-dias-28-29-diciembre-ronda-consultas-investidura-proximo-presidente-gobierno-20261209_3490737.html"
-  },
-  {
    "medio": "El Confidencial",
    "linea": "centro",
    "grupo": "el-confidencial",
@@ -3956,54 +3809,6 @@
    "hora": "09/12 20:12",
    "titulo": "El PP catalán ofrece a Illa llegar a pactos sobre Rodalies y la financiación autonómica",
    "url": "https://www.lavanguardia.com/politica/20261209/11704395/pp-catalan-ofrece-illa-llegar-pactos-sobre-rodalies-financiacion-autonomica.html"
-  },
-  {
-   "medio": "La Vanguardia",
-   "linea": "centro",
-   "grupo": "godo",
-   "hora": "09/12 19:17",
-   "titulo": "El PP consigue apoyos en Bruselas para aplazar la ratificación del acuerdo sobre Gibraltar",
-   "url": "https://www.lavanguardia.com/politica/20261209/11704386/pp-consigue-apoyos-bruselas-aplazar-ratificacion-acuerdo-sobre-gibraltar.html"
-  },
-  {
-   "medio": "La Vanguardia",
-   "linea": "centro",
-   "grupo": "godo",
-   "hora": "09/12 19:00",
-   "titulo": "Urtasun renuncia a su escaño para “dar paso a nuevos perfiles” en la izquierda",
-   "url": "https://www.lavanguardia.com/politica/20261209/11704316/urtasun-renuncia-escano-dar-paso-nuevos-perfiles-izquierda.html"
-  },
-  {
-   "medio": "La Vanguardia",
-   "linea": "centro",
-   "grupo": "godo",
-   "hora": "09/12 18:45",
-   "titulo": "El Govern rechaza pagar la conferencia de Puigdemont del día 17 al considerar que es “acto de partido”",
-   "url": "https://www.lavanguardia.com/politica/20261209/11704353/govern-rechaza-pagar-conferencia-puigdemont-dia-17-considerar-acto-partido.html"
-  },
-  {
-   "medio": "La Vanguardia",
-   "linea": "centro",
-   "grupo": "godo",
-   "hora": "09/12 18:40",
-   "titulo": "El conseller balear de Cultura se desmarca de Feijóo y defiende usar el catalán en el Congreso",
-   "url": "https://www.lavanguardia.com/politica/20261209/11704288/conseller-balear-cultura-desmarca-feijoo-defiende-catalan-congreso.html"
-  },
-  {
-   "medio": "La Vanguardia",
-   "linea": "centro",
-   "grupo": "godo",
-   "hora": "09/12 18:39",
-   "titulo": "Una propuesta en el Parlament busca recuperar el teatro del Casino del Masnou",
-   "url": "https://www.lavanguardia.com/local/maresme/20261209/11704342/propuesta-parlament-busca-recuperar-teatro-casino-masnou.html"
-  },
-  {
-   "medio": "La Vanguardia",
-   "linea": "centro",
-   "grupo": "godo",
-   "hora": "09/12 18:36",
-   "titulo": "La UDEF sitúa en el Líbano al fabricante de las joyas de Rodríguez Zapatero",
-   "url": "https://www.lavanguardia.com/politica/20261209/11704328/udef-situa-localia-libano-fabricante-joyas-rodriguez-zapatero.html"
   },
   {
    "medio": "20minutos",
