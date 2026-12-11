@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-11",
       "numero": 12,
-      "resumen": "El Tribunal Constitucional estudiará la queja del Senado contra el Gobierno por la ausencia de tres ministros. El presidente de Castilla-La Mancha anuncia ayudas a la vivienda y rebajas de impuestos, y Tráfico recuerda que los patinetes sin certificar no podrán circular desde el 22 de enero. Por la tarde, la Junta Electoral Central rechaza repetir las elecciones en Melilla.",
+      "resumen": "El Tribunal Constitucional estudiará la queja del Senado contra el Gobierno por la ausencia de tres ministros. El presidente de Castilla-La Mancha anuncia ayudas a la vivienda y rebajas de impuestos, y Tráfico recuerda que los patinetes sin certificar no podrán circular desde el 22 de enero. Por la tarde, la Junta Electoral Central rechaza repetir las elecciones en Melilla. Por la noche, la Audiencia Nacional frena de forma provisional el intento del Gobierno de cerrar la Fundación Franco.",
       "hechos": [
         {
           "id": "2026-12-11-constitucional-conflicto-senado-gobierno",
@@ -159,6 +159,55 @@
           ],
           "territorios": [
             "melilla"
+          ]
+        },
+        {
+          "id": "2026-12-11-audiencia-nacional-fundacion-franco",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "La Audiencia Nacional frena de forma provisional el cierre de la Fundación Franco",
+          "resumen": "La Sala de lo Contencioso-Administrativo de la Audiencia Nacional suspendió de forma cautelar la resolución del Ministerio de Cultura, del 14 de abril de 2026, que pedía a la Justicia extinguir la Fundación Nacional Francisco Franco. Lo hace mientras estudia el recurso de la propia fundación contra esa resolución, y condena en costas a la Administración. Se conoció el viernes 11 de diciembre.",
+          "queSignifica": "«Cautelar» quiere decir provisional: el tribunal no dice todavía si la fundación debe desaparecer, solo que el proceso queda parado hasta que decida si el Ministerio actuó bien. Según el auto, si el juicio civil para cerrarla terminara antes, una sentencia a favor de la fundación ya no serviría de nada. El Gobierno pidió su cierre en abril al entender, con la Ley de Memoria Democrática, que hace apología del franquismo. La fundación celebra la decisión. La decisión aún se puede recurrir.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: La Audiencia Nacional suspende la orden de Cultura que impulsaba la extinción de la Fundación Nacional Francisco Franco",
+              "url": "https://www.eldiario.es/sociedad/audiencia-nacional-suspende-orden-cultura-impulsaba-extincion-fundacion-nacional-francisco-franco_1_13730878.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Francisco Franco",
+              "url": "https://www.eldebate.com/espana/20261211/audiencia-nacional-suspende-cautelarmente-extincion-fundacion-francisco-franco_490860.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Vozpópuli: La Audiencia Nacional suspende cautelarmente la resolución de Cultura para extinguir la Fundación Francisco Franco",
+              "url": "https://www.vozpopuli.com/espana/la-audiencia-nacional-suspende-cautelarmente-la-resolucion-de-cultura-para-extinguir-la-fundacion-francisco-franco.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "infoLibre: La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Francisco Franco",
+              "url": "https://www.infolibre.es/politica/audiencia-nacional-suspende-cautelarmente-extincion-fundacion-francisco-franco_1_2242410.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "gobierno"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Fundación Franco",
+            "Audiencia Nacional",
+            "Ministerio de Cultura",
+            "memoria democrática",
+            "franquismo",
+            "medida cautelar",
+            "extinción",
+            "recurso"
+          ],
+          "territorios": [
+            "estado"
           ]
         }
       ]
