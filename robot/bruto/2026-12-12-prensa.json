@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-12",
- "generado": "2026-12-12 07:38 (hora peninsular)",
+ "generado": "2026-12-12 08:45 (hora peninsular)",
  "nota": "Solo pistas. Para publicar, abre las noticias y aplica la regla de oro.",
  "temas": [
   {
@@ -26,9 +26,9 @@
    ],
    "palabras": [
     "feijo",
+    "delcy",
     "sancion",
     "sanchez",
-    "delcy",
     "rodrigu",
     "aplazar"
    ],
@@ -165,10 +165,10 @@
    "palabras": [
     "franc",
     "fundaci",
-    "audienc",
     "naciona",
-    "suspend",
-    "extinci"
+    "audienc",
+    "extinci",
+    "suspend"
    ],
    "titulares": [
     {
@@ -235,8 +235,8 @@
     "feijo",
     "plen",
     "interna",
-    "program",
-    "vox"
+    "avanzan",
+    "program"
    ],
    "titulares": [
     {
@@ -301,10 +301,10 @@
    "palabras": [
     "vox",
     "elector",
-    "junt",
     "exterio",
-    "recurs",
-    "psoe"
+    "junt",
+    "psoe",
+    "rechaz"
    ],
    "titulares": [
     {
@@ -319,7 +319,7 @@
     },
     {
      "medio": "El Español",
-     "titulo": "El PSOE habría obtenido el 35,2% del voto exterior frente al 30% del PP y el 14,9% de Vox y el 5,1% del Frente Amplio",
+     "titulo": "El PSOE habría obtenido el 35,2% del voto exterior frente al 30% del PP, el 14,9% de Vox y el 5,1% del Frente Amplio",
      "url": "https://www.elespanol.com/espana/politica/20261212/psoe-obtenido-voto-exterior-frente-pp-vox-frente-amplio/1003744491959_0.html"
     },
     {
@@ -369,9 +369,9 @@
     "puigdem",
     "catalun",
     "regres",
-    "carl",
+    "barcelo",
     "vuelve",
-    "proc"
+    "carl"
    ],
    "titulares": [
     {
@@ -386,12 +386,17 @@
     },
     {
      "medio": "ABC",
+     "titulo": "Puigdemont regresa a España, en directo: llegada a Barcelona tras su amnistía, recibimiento en el Parlament y última hora de su vuelta hoy",
+     "url": "https://www.abc.es/espana/cataluna/puigdemont-regresa-espana-directo-llegada-barcelona-tras-20261212075956-di.html"
+    },
+    {
+     "medio": "ABC",
      "titulo": "Puigdemont vuelve a una Cataluña sin mayoría independentista y con el soberanismo fragmentado",
      "url": "https://www.abc.es/espana/cataluna/puigdemont-vuelve-cataluna-mayoria-independentista-soberanismo-fragmentado-20261212012219-nt.html"
     },
     {
      "medio": "El Español",
-     "titulo": "Puigdemont regresa a España, en directo | Última hora y reacciones a la llegada del 'expresident' a Cataluña tras la amnistía",
+     "titulo": "Puigdemont regresa a España, en directo | El 'expresident' ya está de camino a Cataluña tras la amnistía",
      "url": "https://www.elespanol.com/espana/20261212/puigdemont-vuelve-espana-directo-ultima-hora-reacciones-regreso-expresident-cataluna-amnistia/1003744492090_10.html"
     },
     {
@@ -401,18 +406,13 @@
     },
     {
      "medio": "The Objective",
-     "titulo": "Puigdemont abandona su casa de Waterloo (Bélgica) antes de tomar el vuelo a Barcelona",
-     "url": "https://theobjective.com/espana/cataluna/2026-12-11/puigdemont-abandona-belgica-regreso-cataluna/"
+     "titulo": "Puigdemont parte de Bruselas rumbo a Barcelona nueve años después",
+     "url": "https://theobjective.com/espana/politica/2026-12-12/puigdemont-bruselas-cataluna/"
     },
     {
-     "medio": "La Vanguardia",
-     "titulo": "Llegada de Carles Puigdemont a Barcelona, en directo: última hora de su horario y actos previstos",
-     "url": "https://www.lavanguardia.com/politica/20261212/11706432/llegada-carles-puigdemont-barcelona-catalunya-amnistia-actos-reacciones-ultima-hora-hoy-en-directo.html"
-    },
-    {
-     "medio": "La Vanguardia",
-     "titulo": "Puigdemont vuelve a Catalunya",
-     "url": "https://www.lavanguardia.com/politica/20261212/11706306/puigdemont-vuelve-catalunya.html"
+     "medio": "The Objective",
+     "titulo": "Puigdemont busca un baño de masas en Barcelona: fletan autobuses desde los pueblos",
+     "url": "https://theobjective.com/espana/cataluna/2026-12-12/puigdemont-masas-barcelona-autobuses/"
     }
    ]
   },
@@ -433,8 +433,8 @@
     "franqui",
     "vox",
     "salid",
-    "memori",
     "democra",
+    "memori",
     "casill"
    ],
    "titulares": [
@@ -525,8 +525,8 @@
     "agresio",
     "sexual",
     "algecir",
-    "landalu",
     "andaluz",
+    "landalu",
     "denunci"
    ],
    "titulares": [
@@ -568,8 +568,8 @@
     "intxaur",
     "expedie",
     "feijo",
-    "nuev",
     "jec",
+    "nuev",
     "silvi"
    ],
    "titulares": [
@@ -602,11 +602,11 @@
     "infoLibre"
    ],
    "palabras": [
+    "elector",
+    "recurs",
     "junt",
     "melill",
     "vox",
-    "recurs",
-    "elector",
     "rechaz"
    ],
    "titulares": [
@@ -682,43 +682,6 @@
   {
    "grupos": 3,
    "lineas": [
-    "centro",
-    "progresista"
-   ],
-   "medios": [
-    "20minutos",
-    "Cadena SER",
-    "El Confidencial"
-   ],
-   "palabras": [
-    "real",
-    "generac",
-    "academi",
-    "marc",
-    "barbate",
-    "pesc"
-   ],
-   "titulares": [
-    {
-     "medio": "Cadena SER",
-     "titulo": "Radiografía real del viñedo del Marco, el futuro de la pesca en Barbate y el empuje del relevo generacional",
-     "url": "https://cadenaser.com/andalucia/2026/12/11/radiografia-real-del-vinedo-del-marco-el-futuro-de-la-pesca-en-barbate-y-el-empuje-del-relevo-generacional-radio-jerez/"
-    },
-    {
-     "medio": "El Confidencial",
-     "titulo": "La Real Academia y Cajasol se alían para la gran exposición sobre la Generación del 27",
-     "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-12/la-real-academia-y-cajasol-se-alian-para-la-gran-exposicion-sobre-la-generacion-del-27_4481426/"
-    },
-    {
-     "medio": "20minutos",
-     "titulo": "Carmen Iglesias abandona su cargo como directora de la Real Academia de la Historia tras 12 años al frente de la institución",
-     "url": "https://www.20minutos.es/nacional/carmen-iglesias-abandona-su-cargo-como-directora-real-academia-historia-tras-12-anos-frente-institucion_7072497_0.html"
-    }
-   ]
-  },
-  {
-   "grupos": 3,
-   "lineas": [
     "conservadora"
    ],
    "medios": [
@@ -732,7 +695,7 @@
     "cayetan",
     "toled",
     "venezue",
-    "corin"
+    "machad"
    ],
    "titulares": [
     {
@@ -755,37 +718,6 @@
   {
    "grupos": 2,
    "lineas": [
-    "centro",
-    "progresista"
-   ],
-   "medios": [
-    "El País",
-    "La Vanguardia"
-   ],
-   "palabras": [
-    "feijo",
-    "alvarez",
-    "toled",
-    "credenc",
-    "present",
-    "exterio"
-   ],
-   "titulares": [
-    {
-     "medio": "El País",
-     "titulo": "Álvarez de Toledo presenta las credenciales de Feijóo en el exterior: un giro radical respecto a Sánchez",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/alvarez-de-toledo-presenta-las-credenciales-de-feijoo-en-el-exterior-un-giro-radical-respecto-a-sanchez.html"
-    },
-    {
-     "medio": "La Vanguardia",
-     "titulo": "Álvarez de Toledo llega a Venezuela para mostrar el respaldo de Feijóo a la oposición venezolana",
-     "url": "https://www.lavanguardia.com/politica/20261212/11706709/alvarez-toledo-llega-venezuela-mostrar-respaldo-feijoo-oposicion-venezolana.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
     "conservadora",
     "progresista"
    ],
@@ -794,12 +726,12 @@
     "elDiario.es"
    ],
    "palabras": [
-    "pasapor",
-    "begon",
     "opone",
-    "hazteoi",
-    "peticio",
-    "gomez"
+    "begon",
+    "pasapor",
+    "gomez",
+    "eleccio",
+    "hazteoi"
    ],
    "titulares": [
     {
@@ -825,12 +757,12 @@
     "elDiario.es"
    ],
    "palabras": [
-    "ayus",
-    "atic",
     "juez",
+    "atic",
+    "ayus",
+    "algun",
     "hubo",
-    "comprar",
-    "pregunt"
+    "indicac"
    ],
    "titulares": [
     {
@@ -856,12 +788,12 @@
     "infoLibre"
    ],
    "palabras": [
-    "melill",
     "irregul",
     "cens",
-    "revis",
+    "melill",
     "juec",
-    "cuestio"
+    "hubo",
+    "victori"
    ],
    "titulares": [
     {
@@ -889,10 +821,10 @@
    "palabras": [
     "hogar",
     "mitad",
-    "necesar",
     "enquist",
-    "energet",
-    "gast"
+    "necesar",
+    "gast",
+    "energet"
    ],
    "titulares": [
     {
@@ -915,26 +847,26 @@
    ],
    "medios": [
     "20minutos",
-    "infoLibre"
+    "Cadena SER"
    ],
    "palabras": [
-    "barcelo",
-    "madrid",
-    "critic",
-    "ciudad",
-    "dialog",
-    "prioriz"
+    "denunci",
+    "atender",
+    "xativ",
+    "persona",
+    "hospita",
+    "amor"
    ],
    "titulares": [
     {
-     "medio": "infoLibre",
-     "titulo": "Barcelona-Madrid, un diálogo crítico entre dos ciudades",
-     "url": "https://www.infolibre.es/opinion/columnas/el-barrio-es-nuestro/barcelona-madrid-dialogo-critico-ciudades_132_2242276.html"
+     "medio": "Cadena SER",
+     "titulo": "Amor Amorós denuncia la falta de personal en el hospital de Xàtiva: \"Tres hospitales no se pueden atender con el mismo personal que uno\"",
+     "url": "https://cadenaser.com/comunitat-valenciana/2026/12/12/amor-amoros-denuncia-la-falta-de-personal-en-el-hospital-de-xativa-tres-hospitales-no-se-pueden-atender-con-el-mismo-personal-que-uno-radio-xativa/"
     },
     {
      "medio": "20minutos",
-     "titulo": "Transportes desafía la apuesta por priorizar el mantenimiento y encarga un estudio para conectar Teruel con el AVE Madrid-Barcelona",
-     "url": "https://www.20minutos.es/nacional/transportes-desafia-apuesta-por-priorizar-mantenimiento-encarga-un-estudio-para-conectar-teruel-con-ave-madrid-barcelona_7072167_0.html"
+     "titulo": "Médicos sin Fronteras denuncia que la ayuda humanitaria cuenta con el mismo dinero que en 2017 para atender al doble de personas",
+     "url": "https://www.20minutos.es/nacional/medicos-sin-fronteras-denuncia-que-ayuda-humanitaria-cuenta-con-mismo-dinero-que-2017-para-atender-doble-personas_7071055_0.html"
     }
    ]
   },
@@ -951,10 +883,10 @@
    "palabras": [
     "extrem",
     "derech",
-    "creo",
-    "canton",
-    "eric",
-    "pronunc"
+    "sois",
+    "generac",
+    "pronunc",
+    "creo"
    ],
    "titulares": [
     {
@@ -1016,12 +948,12 @@
     "Cadena SER"
    ],
    "palabras": [
-    "pone",
     "prueb",
+    "pone",
     "huesc",
     "ambicio",
-    "pist",
-    "lobe"
+    "magi",
+    "pist"
    ],
    "titulares": [
     {
@@ -1047,12 +979,12 @@
     "La Vanguardia"
    ],
    "palabras": [
-    "esteban",
     "aitor",
+    "esteban",
     "pnv",
-    "sospech",
+    "29n",
     "rechaz",
-    "siempre"
+    "avis"
    ],
    "titulares": [
     {
@@ -1079,10 +1011,10 @@
    ],
    "palabras": [
     "nieve",
-    "vuelven",
     "norte",
-    "fin",
     "lluvi",
+    "fin",
+    "vuelven",
     "estacio"
    ],
    "titulares": [
@@ -1110,11 +1042,11 @@
    ],
    "palabras": [
     "permane",
-    "ultim",
+    "cort",
     "sanchez",
-    "diputac",
-    "reunir",
-    "decret"
+    "decret",
+    "ultim",
+    "diputac"
    ],
    "titulares": [
     {
@@ -1141,11 +1073,11 @@
    ],
    "palabras": [
     "autonom",
-    "designa",
     "senador",
-    "canari",
-    "angel",
-    "victor"
+    "designa",
+    "victor",
+    "valbuen",
+    "canari"
    ],
    "titulares": [
     {
@@ -1174,9 +1106,9 @@
     "navidad",
     "puebl",
     "bonit",
-    "metr",
-    "altur",
-    "castill"
+    "ferrer",
+    "rocher",
+    "murall"
    ],
    "titulares": [
     {
@@ -1205,9 +1137,9 @@
     "eur",
     "millon",
     "228",
-    "nuev",
-    "metr",
-    "583"
+    "acces",
+    "madrid",
+    "transfo"
    ],
    "titulares": [
     {
@@ -1233,11 +1165,11 @@
     "El Debate"
    ],
    "palabras": [
-    "primer",
     "histori",
-    "almerie",
-    "convert",
+    "primer",
     "oceanog",
+    "convert",
+    "almerie",
     "hizo"
    ],
    "titulares": [
@@ -1266,10 +1198,10 @@
    "palabras": [
     "vox",
     "pact",
-    "inminen",
-    "enfri",
-    "acuerd",
-    "caos"
+    "desastr",
+    "sanchez",
+    "llegar",
+    "inminen"
    ],
    "titulares": [
     {
@@ -1294,12 +1226,12 @@
     "El Mundo"
    ],
    "palabras": [
-    "alcalde",
     "algecir",
-    "cupul",
+    "alcalde",
     "presunt",
-    "jose",
-    "landalu"
+    "landalu",
+    "querell",
+    "ignaci"
    ],
    "titulares": [
     {
@@ -1324,12 +1256,12 @@
     "El Español"
    ],
    "palabras": [
-    "milei",
     "meloni",
-    "agend",
+    "milei",
+    "burnham",
     "interna",
-    "aceler",
-    "feijo"
+    "agend",
+    "contact"
    ],
    "titulares": [
     {
@@ -1355,11 +1287,11 @@
    ],
    "palabras": [
     "nuev",
-    "psoe",
     "monter",
+    "psoe",
+    "andaluz",
     "busqued",
-    "viacruc",
-    "pie"
+    "senad"
    ],
    "titulares": [
     {
@@ -1371,6 +1303,36 @@
      "medio": "El Debate",
      "titulo": "Montero critica ahora que Canal Sur emita las campanadas desde Ceuta cuando con el PSOE se fueron a Nueva York",
      "url": "https://www.eldebate.com/espana/andalucia/20261212/montero-critica-ahora-canal-sur-emita-campanadas-desde-ceuta-cuando-psoe-fueron-nueva-york_490602.html"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
+    "centro"
+   ],
+   "medios": [
+    "20minutos",
+    "El Confidencial"
+   ],
+   "palabras": [
+    "real",
+    "academi",
+    "cajasol",
+    "generac",
+    "gran",
+    "exposic"
+   ],
+   "titulares": [
+    {
+     "medio": "El Confidencial",
+     "titulo": "La Real Academia y Cajasol se alían para la gran exposición sobre la Generación del 27",
+     "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-12/la-real-academia-y-cajasol-se-alian-para-la-gran-exposicion-sobre-la-generacion-del-27_4481426/"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "Carmen Iglesias abandona su cargo como directora de la Real Academia de la Historia tras 12 años al frente de la institución",
+     "url": "https://www.20minutos.es/nacional/carmen-iglesias-abandona-su-cargo-como-directora-real-academia-historia-tras-12-anos-frente-institucion_7072497_0.html"
     }
    ]
   }
@@ -1828,6 +1790,70 @@
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
+   "hora": "11/12 21:51",
+   "titulo": "Evacuados 17 pasajeros del tren Santander-Bilbao tras quedar detenido cerca de Heras",
+   "url": "https://cadenaser.com/cantabria/2026/12/11/un-tren-que-realiza-el-recorrido-santander-bilbao-queda-detenido-cerca-de-heras-con-30-pasajeros-dentro-radio-santander/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "12/12 08:26",
+   "titulo": "Nuestra cultura",
+   "url": "https://cadenaser.com/nacional/2026/12/12/nuestra-cultura-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "12/12 08:15",
+   "titulo": "El Hospital de Antequera aborda la relación entre las enfermedades sistémicas y la COVID-19",
+   "url": "https://cadenaser.com/andalucia/2026/12/12/el-hospital-de-antequera-aborda-la-relacion-entre-las-enfermedades-sistemicas-y-la-covid-19-ser-antequera/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "12/12 08:13",
+   "titulo": "La \"carcoma\" silenciosa de la educación pública: cómo las condiciones laborales del profesorado afectan a la calidad educativa",
+   "url": "https://cadenaser.com/galicia/2026/12/12/la-carcoma-silenciosa-de-la-educacion-publica-como-las-condiciones-laborales-del-profesorado-afectan-a-la-calidad-educativa-radio-coruna/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "12/12 08:00",
+   "titulo": "Los Premios Andalucía de Tauromaquia y la Navidad Taurina de Lances de Futuro copan El Toreo de este sábado",
+   "url": "https://cadenaser.com/andalucia/2026/12/12/los-premios-andalucia-de-tauromaquia-y-la-navidad-taurina-de-lances-de-futuro-copan-el-toreo-de-este-sabado-radio-sevilla/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "12/12 08:00",
+   "titulo": "Amor Amorós denuncia la falta de personal en el hospital de Xàtiva: \"Tres hospitales no se pueden atender con el mismo personal que uno\"",
+   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/12/amor-amoros-denuncia-la-falta-de-personal-en-el-hospital-de-xativa-tres-hospitales-no-se-pueden-atender-con-el-mismo-personal-que-uno-radio-xativa/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "12/12 07:37",
+   "titulo": "La historia que esconde la empanada del Pórtico de la Gloria: cuando la gastronomía se convierte en arte",
+   "url": "https://cadenaser.com/galicia/2026/12/12/la-historia-que-esconde-la-empanada-del-portico-de-la-gloria-cuando-la-gastronomia-se-convierte-en-arte-radio-coruna/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "12/12 07:36",
+   "titulo": "Ni siquiera Dzodic es intocable para García Pimienta",
+   "url": "https://cadenaser.com/andalucia/2026/12/12/ni-siquiera-dzodic-es-intocable-para-garcia-pimienta-ser-almeria/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
    "hora": "12/12 07:33",
    "titulo": "El Camino se pone en marcha: UP2U arrancó su aventura gallega con más de 15 km y 120 personas compartiendo la experiencia",
    "url": "https://cadenaser.com/canarias/2026/12/12/el-camino-se-pone-en-marcha-up2u-arranco-su-aventura-gallega-con-mas-de-15-km-y-120-personas-compartiendo-la-experiencia-ser-las-palmas/"
@@ -2081,70 +2107,6 @@
    "url": "https://cadenaser.com/nacional/2026/12/11/un-tiroteo-en-un-centro-islamico-en-milwaukee-estados-unidos-deja-multiples-victimas-cadena-ser/"
   },
   {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "11/12 22:32",
-   "titulo": "La clave no es el traspaso de poder..., ¡son las negociaciones a oscuras!",
-   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/11/la-clave-no-es-el-traspaso-de-poder-son-las-negociaciones-a-oscuras-radio-alicante/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "11/12 17:00",
-   "titulo": "Radiografía real del viñedo del Marco, el futuro de la pesca en Barbate y el empuje del relevo generacional",
-   "url": "https://cadenaser.com/andalucia/2026/12/11/radiografia-real-del-vinedo-del-marco-el-futuro-de-la-pesca-en-barbate-y-el-empuje-del-relevo-generacional-radio-jerez/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "11/12 22:28",
-   "titulo": "Tres nuevos Museos Vivos abrirán de forma permanente para compartir la memoria de los pueblos de la Ribera del Duero",
-   "url": "https://cadenaser.com/castillayleon/2026/12/11/tres-nuevos-museos-vivos-abriran-de-forma-permanente-para-compartir-la-memoria-de-los-pueblos-de-la-ribera-del-duero-radio-aranda/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "11/12 20:21",
-   "titulo": "Educación cesa al inspector jefe de Huesca",
-   "url": "https://cadenaser.com/aragon/2026/12/11/educacion-cesa-al-inspector-jefe-de-huesca-radio-huesca/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "11/12 22:08",
-   "titulo": "La exposición 'Dreamwork' habla sobre la herencia y la permanencia en el Helga de Alvear",
-   "url": "https://cadenaser.com/extremadura/2026/12/11/la-exposicion-dreamwork-habla-sobre-la-herencia-y-la-permanencia-en-el-helga-de-alvear-ser-caceres/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "11/12 21:51",
-   "titulo": "Un tren que realizaba el recorrido Santander-Bilbao queda detenido cerca de Heras con 30 pasajeros en su interior",
-   "url": "https://cadenaser.com/cantabria/2026/12/11/un-tren-que-realiza-el-recorrido-santander-bilbao-queda-detenido-cerca-de-heras-con-30-pasajeros-dentro-radio-santander/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "11/12 21:48",
-   "titulo": "Ángel Azábal reivindica el legado de Francisco Giner de los Ríos",
-   "url": "https://cadenaser.com/andalucia/2026/12/11/angel-azabal-reivindica-el-legado-de-francisco-giner-de-los-rios-radio-coca-ser-ronda/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "11/12 21:48",
-   "titulo": "El ingenioso truco sonoro con el que José María Forqué burló la censura franquista en 'Accidente 703'",
-   "url": "https://cadenaser.com/nacional/2026/12/11/el-ingenioso-truco-sonoro-con-el-que-jose-maria-forque-burlo-la-censura-franquista-en-accidente-703-cadena-ser/"
-  },
-  {
    "medio": "El Mundo",
    "linea": "conservadora",
    "grupo": "unidad-editorial",
@@ -2340,6 +2302,30 @@
    "medio": "ABC",
    "linea": "conservadora",
    "grupo": "vocento",
+   "hora": "12/12 08:14",
+   "titulo": "El patrimonio de Carles Puigdemont: una casa de 325.000 euros, 120.000 en el banco y una hipoteca de 100.000",
+   "url": "https://www.abc.es/espana/cataluna/patrimonio-carles-puigdemont-casa-325000-euros-120000-20261212070000-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "12/12 08:08",
+   "titulo": "Puigdemont regresa a España, en directo: llegada a Barcelona tras su amnistía, recibimiento en el Parlament y última hora de su vuelta hoy",
+   "url": "https://www.abc.es/espana/cataluna/puigdemont-regresa-espana-directo-llegada-barcelona-tras-20261212075956-di.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "12/12 08:00",
+   "titulo": "El refugio de Joan Manuel Serrat en Barcelona: un barrio obrero a los pies de Montjuïc donde vivió en su infancia y empezó en la música",
+   "url": "https://www.abc.es/espana/cataluna/refugio-joan-manuel-serrat-barcelona-barrio-obrero-20261212080000-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
    "hora": "12/12 07:03",
    "titulo": "Adif elimina varios límites de velocidad antes de reabrir la alta velocidad Madrid-Andalucía",
    "url": "https://www.abc.es/espana/andalucia/adif-elimina-varios-limites-velocidad-reabrir-alta-20261212070303-nts.html"
@@ -2351,14 +2337,6 @@
    "hora": "12/12 07:02",
    "titulo": "Las pérdidas económicas superarán los 400 millones si no vuelve el tren Madrid-Sevilla antes de Navidad",
    "url": "https://www.abc.es/espana/andalucia/perdidas-economicas-superaran-400-millones-vuelve-tren-20261212135557-nts.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "12/12 07:00",
-   "titulo": "El patrimonio de Carles Puigdemont: una casa de 325.000 euros, 120.000 en el banco y una hipoteca de 100.000",
-   "url": "https://www.abc.es/espana/cataluna/patrimonio-carles-puigdemont-casa-325000-euros-120000-20261212070000-nt.html"
   },
   {
    "medio": "ABC",
@@ -2521,22 +2499,6 @@
    "url": "https://www.abc.es/espana/madrid/vuelta-operacion-inmigrantes-asiaticos-20261212011433-nt.html"
   },
   {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "12/12 01:15",
-   "titulo": "Dos reinas, una misión, diez años después",
-   "url": "https://www.abc.es/espana/casa-real/dos-reinas-mision-diez-anos-despues-20261212011409-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "12/12 01:14",
-   "titulo": "El 'alumbrado' navideño en la casa de Mary Carmen, Vicente o Rafael: «La gente viene a ver nuestro espectáculo de 13.000 luces»",
-   "url": "https://www.abc.es/espana/madrid/vecinos-iluminan-madrid-hogares-vida-barrio-une-20261212011452-nt.html"
-  },
-  {
    "medio": "La Razón",
    "linea": "conservadora",
    "grupo": "planeta",
@@ -2661,7 +2623,7 @@
    "linea": "conservadora",
    "grupo": "el-espanol",
    "hora": "12/12 07:20",
-   "titulo": "Puigdemont regresa a España, en directo | Última hora y reacciones a la llegada del 'expresident' a Cataluña tras la amnistía",
+   "titulo": "Puigdemont regresa a España, en directo | El 'expresident' ya está de camino a Cataluña tras la amnistía",
    "url": "https://www.elespanol.com/espana/20261212/puigdemont-vuelve-espana-directo-ultima-hora-reacciones-regreso-expresident-cataluna-amnistia/1003744492090_10.html"
   },
   {
@@ -2677,7 +2639,7 @@
    "linea": "conservadora",
    "grupo": "el-espanol",
    "hora": "12/12 05:00",
-   "titulo": "El PSOE habría obtenido el 35,2% del voto exterior frente al 30% del PP y el 14,9% de Vox y el 5,1% del Frente Amplio",
+   "titulo": "El PSOE habría obtenido el 35,2% del voto exterior frente al 30% del PP, el 14,9% de Vox y el 5,1% del Frente Amplio",
    "url": "https://www.elespanol.com/espana/politica/20261212/psoe-obtenido-voto-exterior-frente-pp-vox-frente-amplio/1003744491959_0.html"
   },
   {
@@ -2709,7 +2671,7 @@
    "linea": "conservadora",
    "grupo": "el-espanol",
    "hora": "12/12 05:00",
-   "titulo": "El juez Ignacio de Torres, con 24 años de ejercicio y exdirigente de una asociación moderada, presidirá el juicio a Begoña",
+   "titulo": "Ignacio de Torres, 24 años juez y exportavoz de la Asociación Francisco de Vitoria, presidirá el juicio a Begoña Gómez",
    "url": "https://www.elespanol.com/espana/tribunales/20261212/juez-ignacio-torres-anos-ejercicio-exdirigente-asociacion-moderada-presidira-juicio-begona/1003744491030_0.html"
   },
   {
@@ -3220,6 +3182,22 @@
    "medio": "The Objective",
    "linea": "conservadora",
    "grupo": "the-objective",
+   "hora": "12/12 08:39",
+   "titulo": "Puigdemont parte de Bruselas rumbo a Barcelona nueve años después",
+   "url": "https://theobjective.com/espana/politica/2026-12-12/puigdemont-bruselas-cataluna/"
+  },
+  {
+   "medio": "The Objective",
+   "linea": "conservadora",
+   "grupo": "the-objective",
+   "hora": "12/12 08:33",
+   "titulo": "Un ministro de Delcy pide a Feijóo que no interfiera en el rumbo político de Venezuela",
+   "url": "https://theobjective.com/espana/politica/2026-12-12/ministro-delcy-feijoo-venezuela/"
+  },
+  {
+   "medio": "The Objective",
+   "linea": "conservadora",
+   "grupo": "the-objective",
    "hora": "12/12 05:25",
    "titulo": "Los dueños de Air Europa citaron a Zapatero y Bono en su mansión tras caerse la ‘vía Begoña’",
    "url": "https://theobjective.com/espana/2026-12-12/air-europa-zapatero-bono-mansion-begona/"
@@ -3361,22 +3339,6 @@
    "url": "https://theobjective.com/espana/politica/2026-12-11/gobierno-recurrira-paralizacion-disolucion-fundacion-franco/"
   },
   {
-   "medio": "The Objective",
-   "linea": "conservadora",
-   "grupo": "the-objective",
-   "hora": "11/12 20:53",
-   "titulo": "Puigdemont abandona su casa de Waterloo (Bélgica) antes de tomar el vuelo a Barcelona",
-   "url": "https://theobjective.com/espana/cataluna/2026-12-11/puigdemont-abandona-belgica-regreso-cataluna/"
-  },
-  {
-   "medio": "The Objective",
-   "linea": "conservadora",
-   "grupo": "the-objective",
-   "hora": "11/12 20:31",
-   "titulo": "Ayuso, proclamada única candidata del 18 Congreso del PP de Madrid",
-   "url": "https://theobjective.com/espana/madrid/2026-12-11/ayuso-unica-candidata-pp-de-madrid/"
-  },
-  {
    "medio": "COPE",
    "linea": "conservadora",
    "grupo": "cope",
@@ -3428,9 +3390,9 @@
    "medio": "El Confidencial",
    "linea": "centro",
    "grupo": "el-confidencial",
-   "hora": "12/12 07:00",
-   "titulo": "Colmenar, el pueblo malagueño que celebra una fiesta dedicada al mosto y la chacina el 13 de diciembre: degustaciones y tradición vinícola",
-   "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-12/colmenar-fiesta-mosto-chacina-malaga-axarquia-diciembre_4481574/"
+   "hora": "12/12 05:00",
+   "titulo": "‘El arte de juntarnos’: lamparones de bogavante y vino en el Ateneo de Madrid",
+   "url": "https://www.elconfidencial.com/espana/madrid/2026-12-12/arte-juntarnos-lamparones-bogavante-vino-ateneo_4482603/"
   },
   {
    "medio": "El Confidencial",
@@ -3439,6 +3401,14 @@
    "hora": "12/12 05:00",
    "titulo": "El Palacio del Capricho abre al público por primera vez en la historia con dos goyas originales",
    "url": "https://www.elconfidencial.com/espana/madrid/2026-12-12/palacio-capricho-goyas-originales-abre-publico_4480596/"
+  },
+  {
+   "medio": "El Confidencial",
+   "linea": "centro",
+   "grupo": "el-confidencial",
+   "hora": "12/12 05:00",
+   "titulo": "La mayor obra editorial sobre el estilo más humilde nació en Palencia y concluye ahora tras 50.000 páginas y 30 años",
+   "url": "https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-12/la-mayor-obra-editorial-sobre-el-estilo-mas-humilde-nacio-en-palencia-y-concluye-ahora-tras-50-000-paginas-y-30-anos_4482462/"
   },
   {
    "medio": "El Confidencial",
@@ -3455,14 +3425,6 @@
    "hora": "12/12 05:00",
    "titulo": "Platos rotos en Sargadelos: el dueño dimite en plena guerra con Trabajo, pero sin soltar la empresa",
    "url": "https://www.elconfidencial.com/espana/galicia/2026-12-12/platos-rotos-sargadelos-dimision-guerra-trabajo_4482692/"
-  },
-  {
-   "medio": "El Confidencial",
-   "linea": "centro",
-   "grupo": "el-confidencial",
-   "hora": "12/12 05:00",
-   "titulo": "La mayor obra editorial sobre el estilo más humilde nació en Palencia y concluye ahora tras 50.000 páginas y 30 años",
-   "url": "https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-12/la-mayor-obra-editorial-sobre-el-estilo-mas-humilde-nacio-en-palencia-y-concluye-ahora-tras-50-000-paginas-y-30-anos_4482462/"
   },
   {
    "medio": "El Confidencial",
@@ -3508,9 +3470,17 @@
    "medio": "La Vanguardia",
    "linea": "centro",
    "grupo": "godo",
-   "hora": "12/12 07:08",
-   "titulo": "Llegada de Carles Puigdemont a Barcelona, en directo: última hora de su horario y actos previstos",
+   "hora": "12/12 08:36",
+   "titulo": "Carles Puigdemont regresa a Barcelona, última hora en directo: llegada y recibimiento hoy del expresident y actos",
    "url": "https://www.lavanguardia.com/politica/20261212/11706432/llegada-carles-puigdemont-barcelona-catalunya-amnistia-actos-reacciones-ultima-hora-hoy-en-directo.html"
+  },
+  {
+   "medio": "La Vanguardia",
+   "linea": "centro",
+   "grupo": "godo",
+   "hora": "12/12 07:12",
+   "titulo": "Vox juega fuerte",
+   "url": "https://www.lavanguardia.com/politica/20261212/11706433/vox-juega-fuerte.html"
   },
   {
    "medio": "La Vanguardia",
@@ -3565,7 +3535,7 @@
    "linea": "centro",
    "grupo": "godo",
    "hora": "12/12 00:05",
-   "titulo": "¿Y ahora qué? Los deberes del expresident",
+   "titulo": "¿Y ahora qué? Los deberes de Puigdemont",
    "url": "https://www.lavanguardia.com/politica/20261212/11706413/que-deberes-expresident-puigdemont.html"
   },
   {
@@ -3820,6 +3790,14 @@
    "medio": "20minutos",
    "linea": "centro",
    "grupo": "20minutos",
+   "hora": "12/12 07:44",
+   "titulo": "La España a la que vuelve Puigdemont: un país que crece con la migración, envejecido, sin casas y que vive a través del móvil",
+   "url": "https://www.20minutos.es/nacional/espana-que-vuelve-puigdemont-un-pais-que-crece-con-migracion-envejecido-sin-casas-que-vive-traves-movil_7071827_0.html"
+  },
+  {
+   "medio": "20minutos",
+   "linea": "centro",
+   "grupo": "20minutos",
    "hora": "11/12 22:34",
    "titulo": "Un acertante de Euromillones se lleva el bote de 157 millones de euros",
    "url": "https://www.20minutos.es/nacional/un-acertante-euromillones-se-lleva-bote-157-millones-euros_7072530_0.html"
@@ -4007,14 +3985,6 @@
    "hora": "11/12 12:07",
    "titulo": "Médicos sin Fronteras denuncia que la ayuda humanitaria cuenta con el mismo dinero que en 2017 para atender al doble de personas",
    "url": "https://www.20minutos.es/nacional/medicos-sin-fronteras-denuncia-que-ayuda-humanitaria-cuenta-con-mismo-dinero-que-2017-para-atender-doble-personas_7071055_0.html"
-  },
-  {
-   "medio": "20minutos",
-   "linea": "centro",
-   "grupo": "20minutos",
-   "hora": "11/12 11:54",
-   "titulo": "Transportes desafía la apuesta por priorizar el mantenimiento y encarga un estudio para conectar Teruel con el AVE Madrid-Barcelona",
-   "url": "https://www.20minutos.es/nacional/transportes-desafia-apuesta-por-priorizar-mantenimiento-encarga-un-estudio-para-conectar-teruel-con-ave-madrid-barcelona_7072167_0.html"
   },
   {
    "medio": "Europa Press",
