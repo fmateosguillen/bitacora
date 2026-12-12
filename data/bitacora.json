@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-12",
       "numero": 13,
-      "resumen": "Castilla-La Mancha sube un 20 % las ayudas a las personas en situación de dependencia y lo que paga a las residencias concertadas, según una ley que el BOE publica hoy.",
+      "resumen": "Castilla-La Mancha sube un 20 % las ayudas a las personas en situación de dependencia y lo que paga a las residencias concertadas, según una ley que el BOE publica hoy. Además, Carles Puigdemont vuelve a Cataluña nueve años después.",
       "hechos": [
         {
           "id": "2026-12-12-castilla-la-mancha-ley-dependencia",
@@ -37,6 +37,57 @@
           ],
           "territorios": [
             "castilla-la-mancha"
+          ]
+        },
+        {
+          "id": "2026-12-12-puigdemont-regresa-cataluna",
+          "tipo": "partidos",
+          "partidos": [
+            "junts"
+          ],
+          "titulo": "Carles Puigdemont vuelve a Cataluña nueve años después",
+          "resumen": "Carles Puigdemont, expresidente de la Generalitat y líder de Junts, aterrizó el sábado 12 de diciembre, hacia las 10:00, en el aeropuerto de Barcelona-El Prat. Llegó en un vuelo desde Bruselas, donde vivía desde octubre de 2017. Después fue al Parlament de Cataluña, que le preparó un acto de bienvenida. «Espero no tener que volver nunca más del exilio», dijo antes de salir.",
+          "queSignifica": "Puigdemont se marchó a Bélgica tras el referéndum del 1 de octubre de 2017 y la declaración de independencia, y tenía una causa abierta en el Tribunal Supremo. La ley de amnistía, aprobada en 2024, borra los delitos relacionados con el proceso independentista. Al aplicársela, ya no tiene orden de detención y puede volver sin ser detenido. No cambia nada en tu día a día, pero cierra uno de los asuntos que más han marcado la política española de los últimos años.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: Puigdemont regresa a Catalunya nueve años después: «Espero no tener que volver nunca más del exilio»",
+              "url": "https://www.eldiario.es/catalunya/puigdemont-emprende-viaje-regreso-catalunya-nueve-anos-belgica_1_13690321.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: El regreso de Puigdemont, en directo",
+              "url": "https://theobjective.com/espana/politica/2026-12-12/regreso-carles-puigdemont-espana/directo/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: Puigdemont regresa a España, en directo",
+              "url": "https://www.elespanol.com/espana/20261212/puigdemont-vuelve-espana-directo-ultima-hora-reacciones-regreso-expresident-cataluna-amnistia/1003744492090_10.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "infoLibre: El avión de Puigdemont aterriza en Barcelona",
+              "url": "https://www.infolibre.es/politica/avion-puigdemont-aterriza-barcelona_1_2242435.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "territorial",
+            "justicia"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Puigdemont",
+            "amnistía",
+            "regreso",
+            "exilio",
+            "Parlament",
+            "Junts",
+            "El Prat",
+            "procés"
+          ],
+          "territorios": [
+            "cataluna"
           ]
         }
       ]
