@@ -2,6 +2,66 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-13",
+      "numero": 14,
+      "resumen": "La Junta Electoral Central rechaza los recursos de Vox contra el recuento del voto exterior y ordena proclamar a los diputados elegidos el 29-N.",
+      "hechos": [
+        {
+          "id": "2026-12-13-junta-electoral-rechaza-recursos-vox-voto-exterior",
+          "tipo": "elecciones",
+          "partidos": [
+            "psoe",
+            "vox"
+          ],
+          "titulo": "La Junta Electoral Central rechaza los recursos de Vox sobre el voto exterior",
+          "resumen": "El sábado 12 de diciembre, la Junta Electoral Central rechazó los recursos de Vox contra el recuento del voto de los españoles que viven en el extranjero (voto CERA) en 35 provincias. Vox decía que ese voto había crecido demasiado a favor del PSOE. La Junta ordena que ya se proclame a los diputados elegidos el 29-N.",
+          "queSignifica": "La Junta Electoral Central es el órgano que vigila que las elecciones se hagan según la ley. Dice que un resultado distinto del esperado no prueba por sí solo que haya fraude, y que no ha visto pruebas suficientes. Con esto, el Congreso puede seguir entregando las credenciales, el documento que acredita a cada diputado. Vox todavía puede recurrir la proclamación ante el Tribunal Supremo. Sigue prevista para el miércoles 23 de diciembre la sesión en la que se forman las nuevas Cortes.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: La Junta Electoral Central rechaza todos los recursos de Vox sobre el voto CERA",
+              "url": "https://www.eldiario.es/politica/junta-electoral-central-rechaza-recursos-vox-voto-cera_1_13732187.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Libertad Digital: La Junta Electoral Central rechaza los recursos de Vox contra el escrutinio del voto exterior en 35 provincias",
+              "url": "https://www.libertaddigital.com/espana/politica/2026-12-12/la-junta-electoral-central-rechaza-los-recursos-de-vox-contra-el-escrutinio-del-voto-exterior-en-35-provincias-7504850/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Nacional.cat: La JEC tumba los últimos 35 recursos de Vox contra el voto exterior y ordena proclamar a los diputados electos",
+              "url": "https://www.elnacional.cat/es/politica/jec-tumba-ultimos-35-recursos-vox-contra-voto-exterior-ordena-proclamar-diputados-electos_1739406_102.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: La Junta Electoral rechaza los recursos de Vox sobre el voto exterior y ordena proclamar a los diputados electos",
+              "url": "https://www.elespanol.com/espana/20261212/junta-electoral-central-rechaza-treintena-recursos-vox-voto-exterior/1003744492440_0.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "elecciones",
+            "cortes"
+          ],
+          "subtemas": [
+            "resultados"
+          ],
+          "etiquetas": [
+            "voto CERA",
+            "voto exterior",
+            "Junta Electoral Central",
+            "recurso",
+            "diputados",
+            "credenciales",
+            "proclamación"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-12",
       "numero": 13,
       "resumen": "Castilla-La Mancha sube un 20 % las ayudas a las personas en situación de dependencia y lo que paga a las residencias concertadas, según una ley que el BOE publica hoy. Además, Carles Puigdemont vuelve a Cataluña nueve años después.",
