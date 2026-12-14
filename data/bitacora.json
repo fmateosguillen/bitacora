@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-14",
       "numero": 15,
-      "resumen": "Muere a los 85 años Pasqual Maragall, que fue alcalde de Barcelona en los Juegos Olímpicos y presidente de la Generalitat. La Generalitat le despide en su sede entre el martes 15 y el jueves 17. Sánchez y Feijóo se reúnen en La Moncloa y nombran a quién llevará el traspaso de poderes.",
+      "resumen": "Muere a los 85 años Pasqual Maragall, que fue alcalde de Barcelona en los Juegos Olímpicos y presidente de la Generalitat. La Generalitat le despide en su sede entre el martes 15 y el jueves 17. Sánchez y Feijóo se reúnen en La Moncloa y nombran a quién llevará el traspaso de poderes. La Fiscalía Anticorrupción pide que se investigue también a Zapatero por malversación en el caso de las joyas.",
       "hechos": [
         {
           "id": "2026-12-14-muere-pasqual-maragall",
@@ -107,6 +107,49 @@
             "Diego Rubio",
             "Alma Ezcurra",
             "Marta Varela"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-14-fiscalia-zapatero-joyas-malversacion",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "La Fiscalía pide investigar a Zapatero también por malversación",
+          "resumen": "La Fiscalía Anticorrupción ha recurrido el lunes 14 de diciembre una decisión del juez José Luis Calama. El juez no quiso investigar a José Luis Rodríguez Zapatero por malversación (usar mal dinero o bienes públicos). El caso trata de unas joyas guardadas en una caja fuerte de su despacho. Zapatero dice que se las regaló el rey de Arabia Saudí en 2007, cuando era presidente del Gobierno.",
+          "queSignifica": "Zapatero ya está investigado en este caso, pero no por malversación. El juez dice que hasta la ley de transparencia de 2013 quien recibía un regalo así podía quedárselo. La Fiscalía dice que en 2007 ya había dos leyes que obligaban a entregarlo al Estado, y llama a la decisión del juez «incoherente, improcedente e injustificada». Su abogado, Víctor Moreno Catena, se opone y dice que las joyas «no eran patrimonio público». Ahora el juez decide si cambia de opinión. Investigado no quiere decir culpable.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: La Fiscalía ve «improcedente» la negativa del juez a investigar a Zapatero por malversación en el caso de las joyas",
+              "url": "https://www.eldiario.es/politica/fiscalia-ve-improcedente-negativa-juez-investigar-zapatero-malversacion-caso-joyas_1_13735871.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate (con EFE): La Fiscalía Anticorrupción insiste en que se impute malversación a Zapatero por las joyas",
+              "url": "https://www.eldebate.com/espana/20261214/fiscalia-anticorrupcion-insiste-impute-malversacion-zapatero-joyas_491725.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: Anticorrupción insiste en que se impute por malversación a Zapatero en el caso de las joyas",
+              "url": "https://theobjective.com/espana/tribunales/2026-12-14/anticorrupcion-insiste-que-se-impute-malversacion-zapatero-joyas/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "corrupcion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Zapatero",
+            "joyas",
+            "malversación",
+            "Fiscalía Anticorrupción",
+            "Arabia Saudí",
+            "juez Calama",
+            "regalos"
           ],
           "territorios": [
             "estado"
