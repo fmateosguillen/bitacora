@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-14",
       "numero": 15,
-      "resumen": "Muere a los 85 años Pasqual Maragall, que fue alcalde de Barcelona en los Juegos Olímpicos y presidente de la Generalitat. La Generalitat le despide en su sede entre el martes 15 y el jueves 17.",
+      "resumen": "Muere a los 85 años Pasqual Maragall, que fue alcalde de Barcelona en los Juegos Olímpicos y presidente de la Generalitat. La Generalitat le despide en su sede entre el martes 15 y el jueves 17. Sánchez y Feijóo se reúnen en La Moncloa y nombran a quién llevará el traspaso de poderes.",
       "hechos": [
         {
           "id": "2026-12-14-muere-pasqual-maragall",
@@ -57,6 +57,59 @@
           ],
           "territorios": [
             "cataluna"
+          ]
+        },
+        {
+          "id": "2026-12-14-equipos-traspaso-sanchez-feijoo",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp",
+            "vox"
+          ],
+          "titulo": "Sánchez y Feijóo nombran sus equipos para el traspaso de poderes",
+          "resumen": "Pedro Sánchez, presidente del Gobierno en funciones, recibió el lunes 14 de diciembre en La Moncloa a Alberto Núñez Feijóo, líder del PP. Hablaron más de dos horas del traspaso de poderes. Por el Gobierno lo llevarán el ministro Félix Bolaños y Diego Rubio, jefe de gabinete de Sánchez. Por el PP, Alma Ezcurra y Marta Varela, jefa de gabinete de Feijóo.",
+          "queSignifica": "El traspaso de poderes es el relevo ordenado entre el Gobierno que se va y el que llega: información, cuentas y asuntos pendientes. Feijóo pidió información sobre los presupuestos, Gibraltar y Marruecos, entre otros asuntos. También ha ofrecido a Vox un sitio en ese equipo de trabajo. La Moncloa y el PP dicen que la reunión fue de «plena cordialidad institucional». No cambia nada en tu día a día hasta que haya nuevo Gobierno.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "La Moncloa: Pedro Sánchez mantiene un encuentro con Alberto Núñez Feijóo en La Moncloa",
+              "url": "https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2026/141226-sanchez-reuni-n-feijoo.aspx?qfr=20",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "infoLibre: Sánchez confirma a Bolaños y Rubio para negociar el traspaso y Feijóo anuncia que Vox también participará",
+              "url": "https://www.infolibre.es/politica/sanchez-confirma-bolanos-rubio-negociar-traspaso-feijoo-afirma-vox-participara_1_2242468.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Nacional: Feijóo incluye a Vox en el equipo negociador para el traspaso de poderes",
+              "url": "https://www.elnacional.cat/es/politica/feijoo-incluye-vox-equipo-negociador-traspaso-poderes-gobierno-sanchez_1740063_102.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "OKDiario: Vox acepta negociar la transición junto a Ezcurra y Varela, por el PP, y Bolaños y Diego Rubio, por Moncloa",
+              "url": "https://okdiario.com/espana/vox-acepta-negociar-transicion-junto-ezcurra-varela-pp-bolanos-diego-rubio-moncloa-21397446",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno"
+          ],
+          "subtemas": [
+            "investidura"
+          ],
+          "etiquetas": [
+            "traspaso de poderes",
+            "Pedro Sánchez",
+            "Feijóo",
+            "La Moncloa",
+            "Félix Bolaños",
+            "Diego Rubio",
+            "Alma Ezcurra",
+            "Marta Varela"
+          ],
+          "territorios": [
+            "estado"
           ]
         }
       ]
