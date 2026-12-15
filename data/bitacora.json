@@ -4,8 +4,41 @@
     {
       "fecha": "2026-12-15",
       "numero": 16,
-      "resumen": "Galicia publica su ley contra el acoso por internet. La Guardia Civil detiene a un concejal del PSOE en Zaragoza y a un excargo aragonés por el caso Forestalia. La Unión Europea paga 82,7 millones para atender a los migrantes de Ceuta, y Tráfico hace controles de alcohol y drogas toda la semana. Por la tarde, la Audiencia Nacional condena al exministro Fernández Díaz por Kitchen y el Constitucional suspende la ley madrileña del concebido no nacido.",
+      "resumen": "Galicia publica su ley contra el acoso por internet. La Guardia Civil detiene a un concejal del PSOE en Zaragoza y a un excargo aragonés por el caso Forestalia. La Unión Europea paga 82,7 millones para atender a los migrantes de Ceuta, y Tráfico hace controles de alcohol y drogas toda la semana. Por la tarde, la Audiencia Nacional condena al exministro Fernández Díaz por Kitchen y el Constitucional suspende la ley madrileña del concebido no nacido. Además, el Gobierno aprueba subir las pensiones un 3,5 % en 2027.",
       "hechos": [
+        {
+          "id": "2026-12-15-pensiones-2027-subida",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "El Gobierno sube las pensiones un 3,5 % para 2027",
+          "resumen": "El Consejo de Ministros aprobó el martes 15 de diciembre la subida de las pensiones para 2027 con una norma urgente del Gobierno (real decreto-ley). Las pensiones contributivas suben un 3,5 % desde el 1 de enero. Las mínimas suben en torno a un 8,8 %, y las no contributivas y el ingreso mínimo vital (IMV), un 14,1 %.",
+          "queSignifica": "Si cobras una pensión, la verás más alta desde enero. Afecta a más de 11,7 millones de pensionistas. El 3,5 % es lo que subieron los precios de media en el último año, para que no pierdan poder de compra. El Gobierno sigue en funciones (solo para el día a día hasta que haya nuevo Gobierno), así que la norma necesita el visto bueno de la Diputación Permanente del Congreso (un grupo reducido de diputados que actúa cuando no hay pleno) antes del 23 de diciembre.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "La Moncloa: El Gobierno aprueba la revalorización de casi 13 millones de pensiones y prestaciones en 2027",
+              "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/151226-rueda-prensa-ministros.aspx",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "pensiones",
+            "gobierno"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "pensiones",
+            "subida de pensiones",
+            "jubilación",
+            "pensión mínima",
+            "ingreso mínimo vital",
+            "Consejo de Ministros",
+            "Elma Saiz"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
         {
           "id": "2026-12-15-galicia-ley-acoso-violencia-digital",
           "tipo": "ley",
