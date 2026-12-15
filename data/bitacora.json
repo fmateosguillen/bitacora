@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-15",
       "numero": 16,
-      "resumen": "Galicia publica su ley contra el acoso por internet. La Guardia Civil detiene a un concejal del PSOE en Zaragoza y a un excargo aragonés por el caso Forestalia. La Unión Europea paga 82,7 millones para atender a los migrantes de Ceuta, y Tráfico hace controles de alcohol y drogas toda la semana.",
+      "resumen": "Galicia publica su ley contra el acoso por internet. La Guardia Civil detiene a un concejal del PSOE en Zaragoza y a un excargo aragonés por el caso Forestalia. La Unión Europea paga 82,7 millones para atender a los migrantes de Ceuta, y Tráfico hace controles de alcohol y drogas toda la semana. Por la tarde, la Audiencia Nacional condena al exministro Fernández Díaz por Kitchen y el Constitucional suspende la ley madrileña del concebido no nacido.",
       "hechos": [
         {
           "id": "2026-12-15-galicia-ley-acoso-violencia-digital",
@@ -147,6 +147,105 @@
           ],
           "territorios": [
             "estado"
+          ]
+        },
+        {
+          "id": "2026-12-15-kitchen-condena-fernandez-diaz",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp"
+          ],
+          "titulo": "Condenado a 12 años de cárcel el exministro Fernández Díaz por Kitchen",
+          "resumen": "La Audiencia Nacional condenó el martes 15 de diciembre a 12 años y 3 meses de cárcel a Jorge Fernández Díaz, ministro del Interior con Mariano Rajoy, y a su número dos, Francisco Martínez. Los comisarios Eugenio Pino, José Manuel Villarejo y Andrés Gómez Gordo reciben 11 años y 11 meses, y el exchófer de Luis Bárcenas, Sergio Ríos, 9 años y 3 meses. Los delitos son revelación de secretos, encubrimiento y malversación (usar dinero público para otro fin).",
+          "queSignifica": "La operación Kitchen fue un plan de la policía para quitarle a Luis Bárcenas, entonces tesorero del PP, papeles que podían perjudicar al partido en el caso Gürtel. El tribunal da por probado que existió. Absuelve a todos de organización criminal, cohecho y otros delitos, y a cuatro mandos policiales de todo. Los condenados deben pagar 50.000 € a Bárcenas, 25.000 € a su mujer y unos 58.000 € al Estado. Es una sentencia de primera instancia: se puede recurrir ante un tribunal superior.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: La Audiencia Nacional condena a 12 años de cárcel al exministro Fernández Díaz por la operación Kitchen",
+              "url": "https://www.eldiario.es/politica/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-operacion-kitchen_1_13738232.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: Condenados a 12 años de prisión el exministro Fernández Díaz y su 'número 2' por el espionaje contra Luis Bárcenas",
+              "url": "https://www.elespanol.com/espana/tribunales/20261215/condenados-anos-prision-exministro-fernandez-diaz-numero-espionaje-barcenas/1003744495558_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: La Audiencia Nacional condena a 12 años de cárcel a Fernández Díaz por 'Kitchen'",
+              "url": "https://theobjective.com/espana/tribunales/2026-12-15/audiencia-nacional-ncarcel-fernandez-diaz-kitchen/",
+              "tipo": "prensa"
+            }
+          ],
+          "documentoEsperado": "la sentencia de la Audiencia Nacional en la web del Poder Judicial",
+          "temas": [
+            "justicia",
+            "corrupcion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Kitchen",
+            "Fernández Díaz",
+            "Villarejo",
+            "Bárcenas",
+            "Audiencia Nacional",
+            "Interior",
+            "sentencia"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-15-constitucional-suspende-ley-no-nacido-madrid",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp"
+          ],
+          "titulo": "El Constitucional suspende la ley madrileña del concebido no nacido",
+          "resumen": "El Tribunal Constitucional (TC) admitió el martes 15 de diciembre el recurso del Gobierno contra la ley del concebido no nacido de la Comunidad de Madrid. Al admitirlo, la ley queda suspendida y no se puede aplicar. El TC también suspende dos convocatorias de ayudas al cine de la Junta de Castilla y León, que el Gobierno recurrió el 9 de diciembre.",
+          "queSignifica": "La ley madrileña, aprobada en julio, trataba al bebé que aún no ha nacido como un hijo más para pedir ayudas y becas desde que se acredita el embarazo. Mientras dure la suspensión, esas familias no pueden usarla. El Gobierno sostiene que decidir quién es un hijo a efectos legales es «competencia exclusiva del Estado». Isabel Díaz Ayuso, presidenta de Madrid (PP), criticó en X al Gobierno con estas palabras: «dando vergüenza hasta el último día». La suspensión dura en principio cinco meses, y luego el TC decide si la mantiene y, más adelante, si la ley es válida.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "infoLibre: El Constitucional suspende la ley del concebido no nacido de Ayuso",
+              "url": "https://www.infolibre.es/politica/constitucional-suspende-ley-concebido-no-nacido-ayuso_1_2242794.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: Sánchez bloquea a través del Tribunal Constitucional la ley del 'no nacido' de Ayuso y las ayudas al cine de Mañueco",
+              "url": "https://www.elespanol.com/espana/tribunales/20261215/sanchez-bloquea-traves-tribunal-constitucional-ley-no-nacido-ayuso-ayudas-cine-manueco/1003744495322_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: El Constitucional suspende la ley del concebido no nacido de la Comunidad de Madrid",
+              "url": "https://www.eldebate.com/espana/madrid/20261215/constitucional-suspende-ley-concebido-no-nacido-ayuso_491914.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: La reacción de Ayuso a la suspensión de la ley del concebido no nacido",
+              "url": "https://www.eldebate.com/espana/madrid/20261215/reaccion-ayuso-suspension-ley-concebido-no-nacido-dando-verguenza-hasta-ultimo-dia_491942.html",
+              "tipo": "prensa"
+            }
+          ],
+          "documentoEsperado": "la suspensión de la ley en el BOE",
+          "temas": [
+            "justicia",
+            "territorial",
+            "igualdad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Tribunal Constitucional",
+            "concebido no nacido",
+            "Ayuso",
+            "natalidad",
+            "ayudas",
+            "cine",
+            "Castilla y León"
+          ],
+          "territorios": [
+            "madrid",
+            "castilla-y-leon"
           ]
         }
       ]
