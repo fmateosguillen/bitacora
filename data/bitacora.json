@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-16",
       "numero": 17,
-      "resumen": "El Gobierno Vasco compra 510 pisos protegidos de alquiler en San Sebastián para que sigan siéndolo siempre, y sube un 0,5 % más el sueldo de sus empleados públicos.",
+      "resumen": "El Gobierno Vasco compra 510 pisos protegidos de alquiler en San Sebastián para que sigan siéndolo siempre, y sube un 0,5 % más el sueldo de sus empleados públicos. Además, la Fiscalía Europea pide quitar la inmunidad a Jorge Buxadé (Vox) y Frente Amplio elige a Ada Colau como portavoz en el Congreso.",
       "hechos": [
         {
           "id": "2026-12-16-gobierno-vasco-compra-viviendas-benta-berri",
@@ -73,6 +73,99 @@
           ],
           "territorios": [
             "pais-vasco"
+          ]
+        },
+        {
+          "id": "2026-12-16-fiscalia-europea-inmunidad-buxade",
+          "tipo": "partidos",
+          "partidos": [
+            "vox"
+          ],
+          "titulo": "La Fiscalía Europea pide quitar la inmunidad a Jorge Buxadé, de Vox",
+          "resumen": "La Fiscalía Europea, que investiga fraudes con dinero de la Unión Europea, ha pedido al Parlamento Europeo que levante la inmunidad del eurodiputado Jorge Buxadé, jefe de Vox en Bruselas. Quiere investigar contratos de asistentes locales de la delegación de Vox. Lo anunció el miércoles 16 de diciembre la presidenta del Parlamento Europeo, Roberta Metsola. Vox responde en un comunicado que todos esos contratos «son perfectamente legales» y que la investigación es «un último coletazo de persecución del Gobierno de Pedro Sánchez».",
+          "queSignifica": "Buxadé no está acusado por un juez ni investigado todavía. La Fiscalía pide permiso para investigarlo, porque un eurodiputado tiene inmunidad: no se le puede investigar sin que el Parlamento Europeo lo autorice. Primero lo estudia la comisión de Asuntos Jurídicos del Parlamento y después decide el Parlamento. La Fiscalía Europea es un organismo de la Unión Europea, no del Gobierno de España. No cambia nada en tu vida diaria.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: La Fiscalía Europea pide a la Eurocámara levantar la inmunidad al líder de Vox Jorge Buxadé para ser investigado",
+              "url": "https://www.eldiario.es/politica/fiscalia-europea-pide-eurocamara-levantar-inmunidad-lider-vox-jorge-buxade-investigado_1_13739940.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: La Fiscalía Antifraude Europea pide a la Eurocámara levantar la inmunidad de Buxadé para ser investigado",
+              "url": "https://www.elespanol.com/espana/politica/20261216/fiscalia-antifraude-europea-pide-eurocamara-levantar-inmunidad-buxade-investigado/1003744496599_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "infoLibre (con EFE): La Fiscalía antifraude de la UE pide retirar la inmunidad de Jorge Buxadé para investigarlo",
+              "url": "https://www.infolibre.es/politica/fiscalia-anti-fraude-ue-pide-retirar-inmunidad-jorge-buxade-investigarlo_1_2242845.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "europa"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Jorge Buxadé",
+            "Vox",
+            "Fiscalía Europea",
+            "inmunidad",
+            "Parlamento Europeo",
+            "eurodiputados",
+            "Roberta Metsola",
+            "suplicatorio"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-16-colau-portavoz-frente-amplio",
+          "tipo": "partidos",
+          "partidos": [
+            "fa"
+          ],
+          "titulo": "Frente Amplio elige a Ada Colau como su portavoz en el Congreso",
+          "resumen": "Frente Amplio ha elegido a Ada Colau como su portavoz en el Congreso para la legislatura que empieza. Lo decidió el miércoles 16 de diciembre en la primera reunión de sus diez diputados elegidos el 29-N, con los partidos que forman la coalición.",
+          "queSignifica": "El portavoz habla en nombre de su grupo en los debates más importantes del Congreso, como el de investidura (la votación en la que el Congreso elige al presidente del Gobierno). Frente Amplio dice que en los próximos días decidirá cómo funciona el grupo y qué papel tiene cada diputado. No cambia nada en tu vida diaria.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: El Frente Amplio designa a Colau como portavoz en el Congreso y ella promete no dar «ni un minuto de tregua» a Feijóo",
+              "url": "https://www.eldiario.es/politica/colau-promete-no-dara-minuto-tregua-feijoo-pies-barro-frente-psoe-descabezado_1_13741562.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: Frente Amplio confirma que Ada Colau será su portavoz en el Congreso",
+              "url": "https://www.eldebate.com/espana/20261216/frente-amplio-confirma-ada-colau-sera-portavoz-congreso_492579.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "infoLibre: Ada Colau será la portavoz de Frente Amplio en el Congreso",
+              "url": "https://www.infolibre.es/politica/ada-colau-sera-portavoz-frente-amplio-congreso_1_2242879.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "cortes",
+            "partidos"
+          ],
+          "subtemas": [
+            "congreso"
+          ],
+          "etiquetas": [
+            "Ada Colau",
+            "Frente Amplio",
+            "portavoz",
+            "Congreso",
+            "diputados",
+            "Sumar",
+            "Comunes"
+          ],
+          "territorios": [
+            "estado"
           ]
         }
       ]
