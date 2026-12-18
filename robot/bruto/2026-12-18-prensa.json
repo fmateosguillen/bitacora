@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-18",
- "generado": "2026-12-18 20:47 (hora peninsular)",
+ "generado": "2026-12-18 23:55 (hora peninsular)",
  "nota": "Solo pistas. Para publicar, abre las noticias y aplica la regla de oro.",
  "temas": [
   {
@@ -31,10 +31,10 @@
    "palabras": [
     "vox",
     "investi",
-    "alvise",
     "buxade",
-    "traspas",
-    "documen"
+    "alvise",
+    "documen",
+    "traspas"
    ],
    "titulares": [
     {
@@ -46,6 +46,11 @@
      "medio": "El País",
      "titulo": "Buxadé, tras el registro de Vox: “Si me hubiesen avisado, habría entregado la documentación y ya está”",
      "url": "https://elpais.com/espana/2026-12-17/buxade-tras-el-registro-de-vox-si-me-hubiesen-avisado-hubiese-entregado-la-documentacion-y-ya-esta.html"
+    },
+    {
+     "medio": "elDiario.es",
+     "titulo": "Fondos de Irán, traspasos a Disenso, cuentas opacas y Buxadé: la sospechosa relación de Vox con el dinero público",
+     "url": "https://www.eldiario.es/politica/fondos-iran-traspasos-disenso-cuentas-opacas-buxade-sospechosa-relacion-vox-dinero-publico_1_13745954.html"
     },
     {
      "medio": "elDiario.es",
@@ -64,23 +69,18 @@
     },
     {
      "medio": "Cadena SER",
+     "titulo": "¿Cómo afectan las últimas investigaciones sobre Vox a las negociaciones con el PP para formar gobierno?",
+     "url": "https://cadenaser.com/nacional/2026/12/18/como-afectan-las-ultimas-investigaciones-sobre-vox-a-las-negociaciones-con-el-pp-para-formar-gobierno-cadena-ser/"
+    },
+    {
+     "medio": "Cadena SER",
      "titulo": "El Gobierno remite a PP y Vox 28 documentos con solicitudes de Feijóo para el traspaso de poderes",
      "url": "https://cadenaser.com/nacional/2026/12/18/el-gobierno-remite-a-pp-y-vox-28-documentos-con-solicitudes-de-feijoo-para-el-traspaso-de-poderes-cadena-ser/"
-    },
-    {
-     "medio": "El Mundo",
-     "titulo": "Intocable Buxadé a la espera de Abascal: cierre de filas de Vox y sus socios europeos frente a la investigación judicial",
-     "url": "https://www.elmundo.es/espana/2026/12/17/6b24586bfdddff26688b45b3.html"
-    },
-    {
-     "medio": "El Mundo",
-     "titulo": "\"Haré campaña con las manos esposadas\": la investigación que no frenó el fenómeno Le Pen y que ahora alcanza a Vox",
-     "url": "https://www.elmundo.es/espana/2026/12/18/6b243cc0e4d4d851728b45ac.html"
     }
    ]
   },
   {
-   "grupos": 9,
+   "grupos": 8,
    "lineas": [
     "agencia",
     "centro",
@@ -94,16 +94,15 @@
     "El Mundo",
     "Europa Press",
     "La Razón",
-    "La Vanguardia",
     "The Objective",
     "elDiario.es"
    ],
    "palabras": [
     "cerdan",
-    "derech",
-    "serran",
     "juanfra",
-    "mano",
+    "serran",
+    "sant",
+    "politic",
     "diputad"
    ],
    "titulares": [
@@ -138,55 +137,48 @@
      "url": "https://www.elconfidencial.com/espana/2026-12-18/juan-francisco-serrano-deja-politica-1tps_4487739/"
     },
     {
-     "medio": "La Vanguardia",
-     "titulo": "Montse Lluís, la discreta hacedora de pactos y mano derecha de Abascal",
-     "url": "https://www.lavanguardia.com/politica/20261217/11710885/montse-lluis-discreta-hacedora-pactos-mano-derecha-abascal.html"
-    },
-    {
      "medio": "20minutos",
      "titulo": "El diputado del PSOE Juanfran Serrano, que fue mano derecha de Santos Cerdán, anuncia que deja la política",
      "url": "https://www.20minutos.es/nacional/diputado-psoe-juanfran-serrano-que-fue-mano-derecha-santos-cerdan-anuncia-que-deja-politica_7075395_0.html"
+    },
+    {
+     "medio": "Europa Press",
+     "titulo": "Deja la política el diputado del PSOE Juanfran Serrano, la mano derecha de Santos Cerdán",
+     "url": "https://www.europapress.es/nacional/noticia-deja-politica-diputado-psoe-juanfran-serrano-mano-derecha-santos-cerdan-20261218134605.html"
     }
    ]
   },
   {
-   "grupos": 6,
+   "grupos": 5,
    "lineas": [
-    "centro",
     "conservadora",
     "progresista"
    ],
    "medios": [
     "El Mundo",
     "El País",
-    "La Vanguardia",
     "The Objective",
     "elDiario.es",
     "infoLibre"
    ],
    "palabras": [
     "vox",
-    "negocia",
-    "europe",
     "diputad",
+    "negocia",
+    "buxade",
     "caso",
-    "buxade"
+    "europe"
    ],
    "titulares": [
     {
      "medio": "El País",
-     "titulo": "La Fiscalía Europea investiga a un diputado y exjefe de la Oficina Técnica de Vox",
+     "titulo": "La Fiscalía Europea investiga a un diputado electo y exjefe de la Oficina Técnica de Vox",
      "url": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html"
     },
     {
      "medio": "El País",
-     "titulo": "El diputado de Vox José María Sánchez oculta al Congreso que cobra del Parlamento Europeo",
+     "titulo": "El diputado de Vox José María Sánchez omite informar al Congreso que cobra del Parlamento Europeo",
      "url": "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html"
-    },
-    {
-     "medio": "El País",
-     "titulo": "Más de 10 horas para buscar correos en la sede de Vox que acrediten el desvío de fondos europeos para gastos del partido",
-     "url": "https://elpais.com/espana/2026-12-18/mas-de-10-horas-para-buscar-correos-en-la-sede-de-vox-que-acrediten-el-desvio-de-fondos-europeos-para-gastos-del-partido.html"
     },
     {
      "medio": "El País",
@@ -199,84 +191,24 @@
      "url": "https://www.eldiario.es/politica/consiste-levantamiento-inmunidad-buxade-parece-caso-condeno-le-pen_1_13744831.html"
     },
     {
-     "medio": "elDiario.es",
-     "titulo": "Volcado de correos y contratos incautados: las horas de la UDEF dentro de la sede de Vox",
-     "url": "https://www.eldiario.es/politica/volcado-correos-contratos-incautados-horas-udef-sede-vox_1_13745279.html"
-    },
-    {
      "medio": "infoLibre",
      "titulo": "PP y Vox negocian el poder sobre el terreno pantanoso de sus propios escándalos",
      "url": "https://www.infolibre.es/politica/pp-vox-negocian-terreno-pantanoso-propios-escandalos_1_2242932.html"
     },
     {
      "medio": "El Mundo",
-     "titulo": "La negociación de PP y Vox avanza con \"remigración\" y \"prioridad nacional\" antes de la encrucijada de los ministerios",
-     "url": "https://www.elmundo.es/espana/2026/12/17/6b244556fdddff0d728b45aa.html"
-    }
-   ]
-  },
-  {
-   "grupos": 6,
-   "lineas": [
-    "conservadora",
-    "progresista"
-   ],
-   "medios": [
-    "ABC",
-    "El Español",
-    "El Mundo",
-    "El País",
-    "La Razón",
-    "elDiario.es"
-   ],
-   "palabras": [
-    "ceut",
-    "numer",
-    "declar",
-    "interio",
-    "marlask",
-    "invasio"
-   ],
-   "titulares": [
-    {
-     "medio": "El País",
-     "titulo": "La ‘número dos’ de Interior declara que intentar parar la entrada masiva a Ceuta habría provocado “una masacre”",
-     "url": "https://elpais.com/espana/2026-12-18/la-numero-dos-de-interior-declara-que-la-situacion-de-ceuta-era-gestionable-y-que-informo-en-todo-momento-a-marlaska.html"
-    },
-    {
-     "medio": "elDiario.es",
-     "titulo": "La secretaria de Estado de Seguridad declara ante la Audiencia Nacional que el CNI no le alertó de la entrada masiva en Ceuta",
-     "url": "https://www.eldiario.es/politica/secretaria-seguridad-declara-audiencia-nacional-cni-no-le-alerto-entrada-masiva-ceuta_1_13746658.html"
+     "titulo": "EH Bildu intenta atraer a las izquierdas a Otegi: pide \"abonar el terreno\" mientras Podemos, Compromís y los regionalistas negocian sus grupos",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b2554a4e9cf4aa4278b4579.html"
     },
     {
      "medio": "El Mundo",
-     "titulo": "El PSOE pide anular la negativa de la Audiencia Nacional a imputar a Cospedal en Kitchen",
-     "url": "https://www.elmundo.es/espana/2026/12/18/6b254991e9cf4a3f108b4585.html"
+     "titulo": "El 'caso Buxadé', sin precedentes en España y con el espejo del enredo de Puigdemont",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b244c6b21efa0fd518b45df.html"
     },
     {
-     "medio": "El Mundo",
-     "titulo": "La número dos de Marlaska declara a la juez que el ministro conocía las decisiones que tomaba sobre la crisis en Ceuta",
-     "url": "https://www.elmundo.es/espana/2026/12/18/6b25216bfdddff522b8b4582.html"
-    },
-    {
-     "medio": "ABC",
-     "titulo": "La número dos de Marlaska revela cómo Interior minusvaloró la invasión en Ceuta al considerarla «gestionable»",
-     "url": "https://www.abc.es/espana/numero-dos-marlaska-dice-informo-sobre-invasion-20261218132857-nt.html"
-    },
-    {
-     "medio": "La Razón",
-     "titulo": "Los vídeos que Tardón ha mostrado a la número dos de Interior para evidenciar la pasividad de Marruecos en el asalto a Ceuta",
-     "url": "https://www.larazon.es/espana/videos-que-tardon-mostrado-numero-dos-interior-evidenciar-pasividad-marruecos-asalto-ceuta_202612186b258b1bca3ee244ee077983.html"
-    },
-    {
-     "medio": "El Español",
-     "titulo": "La 'dos' de Marlaska declara que informó al ministro de la situación en Ceuta los días previos a la invasión",
-     "url": "https://www.elespanol.com/espana/tribunales/20261218/marlaska-declara-informo-ministro-situacion-ceuta-dias-previos-invasion/1003744499883_0.html"
-    },
-    {
-     "medio": "El Español",
-     "titulo": "La juez del 'caso Ceuta' escala en Interior: interroga a la 'nº 2' de Marlaska por las alertas que desoyó poco antes de la invasión",
-     "url": "https://www.elespanol.com/espana/tribunales/20261218/juez-caso-ceuta-escala-interior-interroga-no-marlaska-alertas-desoyo-invasion/1003744498449_0.html"
+     "medio": "The Objective",
+     "titulo": "Podemos no descarta que su diputada electa por Barcelona acabe en el Grupo Mixto",
+     "url": "https://theobjective.com/espana/politica/2026-12-18/podemos-diputada-electa-barcelona/"
     }
    ]
   },
@@ -295,11 +227,11 @@
    ],
    "palabras": [
     "perez",
-    "empresa",
-    "financi",
-    "alvise",
     "detenid",
-    "presunt"
+    "alvise",
+    "financi",
+    "empresa",
+    "ilegal"
    ],
    "titulares": [
     {
@@ -324,7 +256,7 @@
     },
     {
      "medio": "ABC",
-     "titulo": "Una operación de la Guardia Civil contra el robo de cable de cobre en Córdoba deja, por ahora, un detenido",
+     "titulo": "Una operación de la Guardia Civil contra el robo de cable de cobre en Córdoba deja cuatro detenidos",
      "url": "https://www.abc.es/espana/andalucia/cordoba/operacion-guardia-civil-robo-cable-cobre-cordoba-20261218192545-nts.html"
     },
     {
@@ -335,45 +267,110 @@
    ]
   },
   {
-   "grupos": 4,
+   "grupos": 5,
    "lineas": [
     "conservadora",
     "progresista"
    ],
    "medios": [
-    "El Español",
+    "ABC",
+    "El Debate",
     "El Mundo",
-    "El País",
+    "The Objective",
     "elDiario.es"
    ],
    "palabras": [
-    "congres",
-    "mesa",
-    "psoe",
-    "cuatr",
-    "izquier",
-    "frente"
+    "eur",
+    "zapater",
+    "hij",
+    "factur",
+    "000",
+    "juez"
    ],
    "titulares": [
     {
-     "medio": "El País",
-     "titulo": "El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-18/el-psoe-ultima-un-pacto-a-su-izquierda-para-blindar-cuatro-asientos-en-la-mesa-del-congreso.html"
-    },
-    {
      "medio": "elDiario.es",
-     "titulo": "El Frente Amplio pide al PSOE que le ceda uno de los cuatro puestos de la izquierda en la Mesa del Congreso",
-     "url": "https://www.eldiario.es/politica/frente-amplio-pide-psoe-le-ceda-cuatro-puestos-izquierda-mesa-congreso_1_13744604.html"
+     "titulo": "Las hijas de Zapatero entregan al juez 127 facturas y contratos para justificar su actividad de marketing",
+     "url": "https://www.eldiario.es/politica/hijas-zapatero-entregan-juez-127-facturas-contratos-justificar-actividad-marketing_1_13747888.html"
     },
     {
      "medio": "El Mundo",
-     "titulo": "Frente Amplio propone a su diputada Carme Gomila como miembro de la Mesa del Congreso",
-     "url": "https://www.elmundo.es/espana/2026/12/17/6b2418d1fdddffa3168b45a4.html"
+     "titulo": "Las hijas de Zapatero cobraron facturas de 15.000 euros mensuales de una empresa fantasma hasta días antes de la imputación del ex presidente",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
     },
     {
-     "medio": "El Español",
-     "titulo": "Alcaldes y líderes provinciales del PSOE se enfrentan a los barones 'sanchistas' por insistir en celebrar un congreso rápido",
-     "url": "https://www.elespanol.com/espana/politica/20261218/alcaldes-lideres-provinciales-psoe-enfrentan-barones-sanchistas-insistir-celebrar-congreso-rapido/1003744498246_0.html"
+     "medio": "El Mundo",
+     "titulo": "Las hijas de Zapatero envían al juez facturas por un millón de euros en 5 años por los diseños de las empresas del 'Caso Plus Ultra'",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b255a94e4d4d8b2118b4579.html"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "Los gallegos gastan casi 2.000 euros al año en alimentación: estos son los productos en los que más desembolsan",
+     "url": "https://www.abc.es/espana/galicia/gallegos-gastan-2000-euros-ano-alimentacion-productos-20261218192034-nt.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "Aliança Catalana pide 210.000 euros y de 5 a 9 años de cárcel a 13 personas que atacaron una de sus carpas",
+     "url": "https://www.eldebate.com/espana/cataluna/20261218/alianca-catalana-pide-210000-euros-5-9-anos-carcel-13-personas-atacaron-carpas_493377.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "Casi 100.000 viajeros se ahorrarán un 50% con las tarifas del Consorcio de Transportes de Córdoba",
+     "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/provincia/20261218/casi-100000-viajeros-ahorraran-50-tarifas-consorcio-transportes-cordoba_493378.html"
+    },
+    {
+     "medio": "The Objective",
+     "titulo": "Las hijas de Zapatero tratan de justificar con 127 facturas el ingreso de un millón de euros",
+     "url": "https://theobjective.com/espana/tribunales/2026-12-18/hijas-zapatero-justificar-127-facturas/"
+    }
+   ]
+  },
+  {
+   "grupos": 4,
+   "lineas": [
+    "centro",
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "20minutos",
+    "Cadena SER",
+    "El Debate",
+    "El Mundo"
+   ],
+   "palabras": [
+    "vient",
+    "rach",
+    "tempora",
+    "olas",
+    "metr",
+    "alert"
+   ],
+   "titulares": [
+    {
+     "medio": "Cadena SER",
+     "titulo": "Palencia cierra este sábado sus parques ante la previsión de rachas de viento de hasta 70 kilómetros por hora",
+     "url": "https://cadenaser.com/castillayleon/2026/12/18/palencia-cierra-este-sabado-sus-parques-ante-la-prevision-de-rachas-de-viento-de-hasta-70-kilometros-por-hora-radio-palencia/"
+    },
+    {
+     "medio": "El Mundo",
+     "titulo": "Protección Civil alerta por el temporal Diane, que dejará fuertes vientos, lluvia, nieve y olas de hasta 10 metros desde el sábado",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "Baleares afronta un fin de semana de temporal con olas de siete metros y rachas de hasta 120 km/h",
+     "url": "https://www.eldebate.com/espana/baleares/20261218/baleares-afronta-fin-semana-temporal-olas-siete-metros-rachas-hasta-120-kmh_493417.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "Una borrasca obliga a activar la alerta amarilla por viento en toda Castilla y León con rachas de hasta 80 Km/h",
+     "url": "https://www.eldebate.com/espana/castilla-y-leon/20261218/borrasca-obliga-activar-alerta-amarilla-viento-toda-castilla-leon-rachas-hasta-80-kmh_493381.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "La Aemet alerta de un temporal por la borrasca Diane: olas de diez metros, fuertes vientos y nieve desde los 1.000 metros",
+     "url": "https://www.20minutos.es/nacional/aemet-alerta-un-temporal-por-borrasca-diane-olas-diez-metros-fuertes-vientos-nieve-desde-los-1-000-metros_7075019_0.html"
     }
    ]
   },
@@ -394,8 +391,8 @@
     "cocain",
     "detenid",
     "guadala",
-    "vecin",
-    "ocult"
+    "ocult",
+    "vecin"
    ],
    "titulares": [
     {
@@ -423,6 +420,86 @@
   {
    "grupos": 3,
    "lineas": [
+    "agencia",
+    "centro",
+    "conservadora"
+   ],
+   "medios": [
+    "Europa Press",
+    "La Vanguardia",
+    "The Objective"
+   ],
+   "palabras": [
+    "puigdem",
+    "emocion",
+    "giron",
+    "carl",
+    "geron",
+    "casa"
+   ],
+   "titulares": [
+    {
+     "medio": "The Objective",
+     "titulo": "Puigdemont se emociona en Gerona ante el baño de masas: «¡He vuelto a casa!»",
+     "url": "https://theobjective.com/espana/cataluna/2026-12-18/puigdemont-emociona-gerona-vuelto-a-casa/"
+    },
+    {
+     "medio": "La Vanguardia",
+     "titulo": "Carles Puigdemont se emociona en su regreso a Girona",
+     "url": "https://www.lavanguardia.com/politica/20261218/11712387/carles-puigdemont-emociona-regreso-girona.html"
+    },
+    {
+     "medio": "La Vanguardia",
+     "titulo": "Illa recibe a Carles Puigdemont en el Palau de la Generalitat",
+     "url": "https://www.lavanguardia.com/politica/20261218/11712060/illa-recibe-carles-puigdemont-palau-generalitat.html"
+    },
+    {
+     "medio": "Europa Press",
+     "titulo": "Puigdemont vuelve al Ayuntamiento de Girona 9 años después: \"No nos han doblegado\"",
+     "url": "https://www.europapress.es/catalunya/noticia-puigdemont-vuelve-ayuntamiento-girona-anos-despues-no-nos-doblegado-20261218202423.html"
+    }
+   ]
+  },
+  {
+   "grupos": 3,
+   "lineas": [
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "El Mundo",
+    "El País",
+    "elDiario.es"
+   ],
+   "palabras": [
+    "declar",
+    "masiv",
+    "entrad",
+    "ceut",
+    "naciona",
+    "audienc"
+   ],
+   "titulares": [
+    {
+     "medio": "El País",
+     "titulo": "La ‘número dos’ de Interior declara que intentar parar la entrada masiva a Ceuta habría provocado “una masacre”",
+     "url": "https://elpais.com/espana/2026-12-18/la-numero-dos-de-interior-declara-que-la-situacion-de-ceuta-era-gestionable-y-que-informo-en-todo-momento-a-marlaska.html"
+    },
+    {
+     "medio": "elDiario.es",
+     "titulo": "La secretaria de Estado de Seguridad declara ante la Audiencia Nacional que el CNI no le alertó de la entrada masiva en Ceuta",
+     "url": "https://www.eldiario.es/politica/secretaria-seguridad-declara-audiencia-nacional-cni-no-le-alerto-entrada-masiva-ceuta_1_13746658.html"
+    },
+    {
+     "medio": "El Mundo",
+     "titulo": "El PSOE pide anular la negativa de la Audiencia Nacional a imputar a Cospedal en Kitchen",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b254991e9cf4a3f108b4585.html"
+    }
+   ]
+  },
+  {
+   "grupos": 3,
+   "lineas": [
     "conservadora",
     "progresista"
    ],
@@ -433,22 +510,17 @@
    ],
    "palabras": [
     "homofob",
-    "alicant",
     "alcalde",
-    "tint",
-    "portavo",
-    "porr"
+    "alicant",
+    "porr",
+    "churr",
+    "encant"
    ],
    "titulares": [
     {
      "medio": "Cadena SER",
      "titulo": "El \"chascarrillo con tintes homófobos\" del alcalde de Alicante al portavoz de Compromís: \"Si a usted lo del churro le encanta, si lo sabemos. O la porra\"",
      "url": "https://cadenaser.com/comunitat-valenciana/2026/12/18/el-chascarrillo-con-tintes-homofobos-del-alcalde-de-alicante-al-portavoz-de-compromis-si-a-usted-lo-del-churro-le-encanta-si-lo-sabemos-o-la-porra-radio-alicante/"
-    },
-    {
-     "medio": "Cadena SER",
-     "titulo": "El alcalde de Alicante pide perdón por sus \"desafortunadas palabras\" homófobas al portavoz de Compromís",
-     "url": "https://cadenaser.com/comunitat-valenciana/2026/12/18/el-alcalde-de-alicante-pide-perdon-por-sus-desafortunadas-palabras-homofobas-al-portavoz-de-compromis-radio-alicante/"
     },
     {
      "medio": "El Mundo",
@@ -469,53 +541,16 @@
     "conservadora"
    ],
    "medios": [
-    "20minutos",
-    "El Debate",
-    "El Mundo"
-   ],
-   "palabras": [
-    "tempora",
-    "metr",
-    "olas",
-    "vient",
-    "nieve",
-    "alert"
-   ],
-   "titulares": [
-    {
-     "medio": "El Mundo",
-     "titulo": "Protección Civil alerta por el temporal Diane, que dejará fuertes vientos, lluvia, nieve y olas de hasta 10 metros desde el sábado",
-     "url": "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "Baleares afronta un fin de semana de temporal con olas de siete metros y rachas de hasta 120 km/h",
-     "url": "https://www.eldebate.com/espana/baleares/20261218/baleares-afronta-fin-semana-temporal-olas-siete-metros-rachas-hasta-120-kmh_493417.html"
-    },
-    {
-     "medio": "20minutos",
-     "titulo": "La Aemet alerta de un temporal por la borrasca Diane: olas de diez metros, fuertes vientos y nieve desde los 1.000 metros",
-     "url": "https://www.20minutos.es/nacional/aemet-alerta-un-temporal-por-borrasca-diane-olas-diez-metros-fuertes-vientos-nieve-desde-los-1-000-metros_7075019_0.html"
-    }
-   ]
-  },
-  {
-   "grupos": 3,
-   "lineas": [
-    "centro",
-    "conservadora"
-   ],
-   "medios": [
     "ABC",
     "El Debate",
     "La Vanguardia"
    ],
    "palabras": [
-    "octavi",
+    "posesio",
     "barcelo",
     "vila",
-    "posesio",
     "toma",
+    "octavi",
     "arzobis"
    ],
    "titulares": [
@@ -554,8 +589,8 @@
    "palabras": [
     "entreg",
     "pedraz",
-    "psoe",
     "abogad",
+    "psoe",
     "juez",
     "millon"
    ],
@@ -578,47 +613,6 @@
    ]
   },
   {
-   "grupos": 3,
-   "lineas": [
-    "conservadora"
-   ],
-   "medios": [
-    "ABC",
-    "El Debate",
-    "El Mundo"
-   ],
-   "palabras": [
-    "000",
-    "eur",
-    "casi",
-    "declara",
-    "numer",
-    "juez"
-   ],
-   "titulares": [
-    {
-     "medio": "El Mundo",
-     "titulo": "La juez reclama al 'ex número dos' de María Chivite en el PSOE sus declaraciones de renta por una obra de 163.000 euros en su piso",
-     "url": "https://www.elmundo.es/espana/2026/12/18/6b25121a21efa0422e8b4585.html"
-    },
-    {
-     "medio": "ABC",
-     "titulo": "Los gallegos gastan casi 2.000 euros al año en alimentación: estos son los productos en los que más desembolsan",
-     "url": "https://www.abc.es/espana/galicia/gallegos-gastan-2000-euros-ano-alimentacion-productos-20261218192034-nt.html"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "Aliança Catalana pide 210.000 euros y de 5 a 9 años de cárcel a 13 personas que atacaron una de sus carpas",
-     "url": "https://www.eldebate.com/espana/cataluna/20261218/alianca-catalana-pide-210000-euros-5-9-anos-carcel-13-personas-atacaron-carpas_493377.html"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "Casi 100.000 viajeros se ahorrarán un 50% con las tarifas del Consorcio de Transportes de Córdoba",
-     "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/provincia/20261218/casi-100000-viajeros-ahorraran-50-tarifas-consorcio-transportes-cordoba_493378.html"
-    }
-   ]
-  },
-  {
    "grupos": 2,
    "lineas": [
     "conservadora",
@@ -629,11 +623,11 @@
     "El País"
    ],
    "palabras": [
-    "niet",
-    "naciona",
     "ley",
+    "naciona",
+    "niet",
     "mexic",
-    "abre",
+    "aplicac",
     "irregul"
    ],
    "titulares": [
@@ -662,14 +656,86 @@
    ],
    "medios": [
     "El Español",
+    "El País"
+   ],
+   "palabras": [
+    "congres",
+    "psoe",
+    "pact",
+    "cuatr",
+    "blindar",
+    "izquier"
+   ],
+   "titulares": [
+    {
+     "medio": "El País",
+     "titulo": "El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-18/el-psoe-ultima-un-pacto-a-su-izquierda-para-blindar-cuatro-asientos-en-la-mesa-del-congreso.html"
+    },
+    {
+     "medio": "El Español",
+     "titulo": "Alcaldes y líderes provinciales del PSOE se enfrentan a los barones 'sanchistas' por insistir en celebrar un congreso rápido",
+     "url": "https://www.elespanol.com/espana/politica/20261218/alcaldes-lideres-provinciales-psoe-enfrentan-barones-sanchistas-insistir-celebrar-congreso-rapido/1003744498246_0.html"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
+    "centro",
+    "progresista"
+   ],
+   "medios": [
+    "20minutos",
+    "elDiario.es"
+   ],
+   "palabras": [
+    "diciemb",
+    "2026",
+    "comprob",
+    "resulta",
+    "viern",
+    "contad"
+   ],
+   "titulares": [
+    {
+     "medio": "elDiario.es",
+     "titulo": "Así te hemos contado la última hora sobre la actualidad política del 18 de diciembre de 2026",
+     "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13745547.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "Comprobar cuponazo ONCE: resultados de hoy, viernes 18 de diciembre de 2026",
+     "url": "https://www.20minutos.es/nacional/comprobar-cuponazo-once-resultados-hoy-viernes-18-diciembre-2026_7075553_0.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "Comprobar Bonoloto: resultados de hoy, viernes 18 de diciembre de 2026",
+     "url": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-viernes-18-diciembre-2026_7075551_0.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "Comprobar Euromillones: resultados de hoy, viernes 18 de diciembre de 2026",
+     "url": "https://www.20minutos.es/nacional/comprobar-euromillones-resultados-hoy-viernes-18-diciembre-2026_7075552_0.html"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "El Español",
     "elDiario.es"
    ],
    "palabras": [
     "cuatr",
     "monclo",
     "reunion",
-    "voc",
-    "vox",
+    "interve",
+    "poder",
     "traspas"
    ],
    "titulares": [
@@ -688,31 +754,67 @@
   {
    "grupos": 2,
    "lineas": [
-    "centro",
+    "conservadora",
     "progresista"
    ],
    "medios": [
-    "La Vanguardia",
-    "elDiario.es"
+    "ABC",
+    "Cadena SER"
    ],
    "palabras": [
-    "munoz",
-    "ester",
-    "central",
-    "junt",
-    "elector",
-    "29n"
+    "real",
+    "off",
+    "play",
+    "murci",
+    "perder",
+    "sale"
    ],
    "titulares": [
     {
-     "medio": "elDiario.es",
-     "titulo": "La Junta Electoral Central corrige a la de León y descarta denunciar a Ester Muñoz por pedir el voto el 29N",
-     "url": "https://www.eldiario.es/politica/junta-electoral-central-corrige-leon-descarta-denunciar-ester-munoz-pedir-voto-29n_1_13744600.html"
+     "medio": "Cadena SER",
+     "titulo": "1-2. La UD Ibiza sale del play-off tras perder con el Real Murcia",
+     "url": "https://cadenaser.com/baleares/2026/12/18/1-2-la-ud-ibiza-sale-del-play-off-tras-perder-con-el-real-murcia-radio-ibiza/"
     },
     {
-     "medio": "La Vanguardia",
-     "titulo": "La Junta Electoral Central no ve delito en que Ester Muñoz enseñara la papeleta del PP el 29-N",
-     "url": "https://www.lavanguardia.com/politica/20261217/11711235/junta-elecoral-central-ve-delito-ester-munoz-ensenara-papeleta-pp-29-n.html"
+     "medio": "Cadena SER",
+     "titulo": "El Real Murcia se comerá el turrón en playoff",
+     "url": "https://cadenaser.com/murcia/2026/12/18/el-real-murcia-se-comera-el-turron-en-playoff-radio-murcia/"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "El Córdoba CF quiere recuperar el vuelo ante la Real Sociedad B para despedir el año en play off",
+     "url": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/cordoba-quiere-recuperar-vuelo-ante-real-sociedad-20261218220505-nts.html"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "Cadena SER",
+    "El Mundo"
+   ],
+   "palabras": [
+    "cuatr",
+    "detenid",
+    "cobre",
+    "operati",
+    "robo",
+    "camin"
+   ],
+   "titulares": [
+    {
+     "medio": "Cadena SER",
+     "titulo": "Cuatro detenidos en un operativo contra el robo de cobre en el Camino de Carbonell de Córdoba",
+     "url": "https://cadenaser.com/andalucia/2026/12/18/la-guardia-civil-despliega-un-operativo-contra-el-robo-de-cobre-en-el-camino-de-carbonell-de-cordoba-radio-cordoba/"
+    },
+    {
+     "medio": "El Mundo",
+     "titulo": "Detenidas cuatro personas en la A-2 cuando transportaban en su coche casi una tonelada de cable de cobre",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b2558d4fdddff74558b4598.html"
     }
    ]
   },
@@ -730,82 +832,20 @@
     "icon",
     "amor",
     "rosit",
-    "gva",
     "igualda",
-    "reconoc"
+    "reconoc",
+    "diversi"
    ],
    "titulares": [
     {
      "medio": "Cadena SER",
-     "titulo": "Rosita Amores, reconocida por la GVA como icono de la igualdad y la diversidad",
-     "url": "https://cadenaser.com/comunitat-valenciana/2026/12/18/rosita-amores-reconocida-por-la-gva-como-icono-de-la-igualdad-y-la-diversidad-radio-valencia/"
+     "titulo": "Rosita Amores, reconocida como icono de la igualdad y la diversidad",
+     "url": "https://cadenaser.com/comunitat-valenciana/2026/12/18/rosita-amores-reconocida-como-icono-de-la-igualdad-y-la-diversidad-radio-valencia/"
     },
     {
      "medio": "El Debate",
      "titulo": "Una exposición en el CCCC homenajea a Rosita Amores, el icono que «luchó por la libertad» sobre los escenarios",
      "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261218/exposicion-cccc-homenajea-rosita-amores-icono-lucho-libertad-sobre-escenarios_493346.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "conservadora",
-    "progresista"
-   ],
-   "medios": [
-    "Cadena SER",
-    "El Debate"
-   ],
-   "palabras": [
-    "navidad",
-    "fin",
-    "gandi",
-    "correde",
-    "acoge",
-    "plaz"
-   ],
-   "titulares": [
-    {
-     "medio": "Cadena SER",
-     "titulo": "Fin de semana de Navidad en Gandia",
-     "url": "https://cadenaser.com/comunitat-valenciana/2026/12/18/fin-de-semana-de-navidad-en-gandia-radio-gandia/"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "La plaza de la Corredera acoge este fin de semana el vídeomapping 'La luz de la Navidad'",
-     "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/sociedad/20261218/plaza-corredera-acoge-este-fin-semana-videomapping-luz-navidad_493362.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "centro",
-    "conservadora"
-   ],
-   "medios": [
-    "El Confidencial",
-    "El Mundo"
-   ],
-   "palabras": [
-    "pension",
-    "amenaza",
-    "canari",
-    "gran",
-    "mujer",
-    "fueg"
-   ],
-   "titulares": [
-    {
-     "medio": "El Mundo",
-     "titulo": "Detenido por rociar gasolina a una mujer en una pensión de Gran Canaria y amenazar con prenderle fuego",
-     "url": "https://www.elmundo.es/espana/2026/12/18/6b251df8e9cf4a833e8b45b3.html"
-    },
-    {
-     "medio": "El Confidencial",
-     "titulo": "Detenido un hombre por rociar gasolina a una mujer en una pensión de Gran Canaria y amenazar por prenderle fuego",
-     "url": "https://www.elconfidencial.com/espana/2026-12-18/detenido-rociar-gasolina-mujer-las-palmas-1tna-1tps_4487587/"
     }
    ]
   },
@@ -821,9 +861,9 @@
    ],
    "palabras": [
     "gord",
+    "loteri",
     "premi",
     "navidad",
-    "loteri",
     "adminis",
     "cobrar"
    ],
@@ -861,48 +901,12 @@
     "The Objective"
    ],
    "palabras": [
-    "illa",
-    "general",
-    "puigdem",
-    "recibe",
-    "carl",
-    "palau"
-   ],
-   "titulares": [
-    {
-     "medio": "The Objective",
-     "titulo": "Salvador Illa recibe a Carles Puigdemont en la Generalitat en una reunión de dos horas",
-     "url": "https://theobjective.com/espana/politica/2026-12-18/illa-puigdemont-reunen-generalitat/"
-    },
-    {
-     "medio": "La Vanguardia",
-     "titulo": "Illa recibe a Carles Puigdemont en el Palau de la Generalitat",
-     "url": "https://www.lavanguardia.com/politica/20261218/11712060/illa-recibe-carles-puigdemont-palau-generalitat.html"
-    },
-    {
-     "medio": "La Vanguardia",
-     "titulo": "Illa recibe a Puigdemont este viernes en el Palau de la Generalitat",
-     "url": "https://www.lavanguardia.com/politica/20261217/11711165/illa-recibe-viernes-palau-generalitat-president-carles-puigdemont.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "centro",
-    "conservadora"
-   ],
-   "medios": [
-    "La Vanguardia",
-    "The Objective"
-   ],
-   "palabras": [
     "ayus",
     "pau",
     "platafo",
-    "tach",
     "madrid",
-    "tomadur"
+    "tomadur",
+    "pelo"
    ],
    "titulares": [
     {
@@ -928,12 +932,12 @@
     "COPE"
    ],
    "palabras": [
-    "dat",
     "renfe",
-    "ciberat",
     "robo",
-    "telefon",
-    "movil"
+    "ciberat",
+    "dat",
+    "movil",
+    "telefon"
    ],
    "titulares": [
     {
@@ -962,9 +966,9 @@
     "agenci",
     "tributa",
     "ciberat",
-    "nif",
     "partir",
-    "robaron"
+    "apellid",
+    "ciudada"
    ],
    "titulares": [
     {
@@ -982,6 +986,36 @@
   {
    "grupos": 2,
    "lineas": [
+    "progresista"
+   ],
+   "medios": [
+    "El País",
+    "elDiario.es"
+   ],
+   "palabras": [
+    "vox",
+    "sede",
+    "corre",
+    "hor",
+    "europe",
+    "desvi"
+   ],
+   "titulares": [
+    {
+     "medio": "El País",
+     "titulo": "Más de 10 horas para buscar correos en la sede de Vox que acrediten el desvío de fondos europeos para gastos del partido",
+     "url": "https://elpais.com/espana/2026-12-18/mas-de-10-horas-para-buscar-correos-en-la-sede-de-vox-que-acrediten-el-desvio-de-fondos-europeos-para-gastos-del-partido.html"
+    },
+    {
+     "medio": "elDiario.es",
+     "titulo": "Volcado de correos y contratos incautados: las horas de la UDEF dentro de la sede de Vox",
+     "url": "https://www.eldiario.es/politica/volcado-correos-contratos-incautados-horas-udef-sede-vox_1_13745279.html"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
     "conservadora"
    ],
    "medios": [
@@ -989,12 +1023,12 @@
     "El Mundo"
    ],
    "palabras": [
-    "liban",
-    "israel",
+    "robl",
     "militar",
-    "espanol",
+    "israel",
     "condeco",
-    "robl"
+    "liban",
+    "espanol"
    ],
    "titulares": [
     {
@@ -1015,45 +1049,15 @@
     "conservadora"
    ],
    "medios": [
-    "El Mundo",
-    "The Objective"
-   ],
-   "palabras": [
-    "hij",
-    "eur",
-    "zapater",
-    "factur",
-    "millon",
-    "ultr"
-   ],
-   "titulares": [
-    {
-     "medio": "El Mundo",
-     "titulo": "Las hijas de Zapatero envían al juez facturas por un millón de euros en 5 años por los diseños de las empresas del 'Caso Plus Ultra'",
-     "url": "https://www.elmundo.es/espana/2026/12/18/6b255a94e4d4d8b2118b4579.html"
-    },
-    {
-     "medio": "The Objective",
-     "titulo": "Las hijas de Zapatero tratan de justificar con 127 facturas el ingreso de un millón de euros",
-     "url": "https://theobjective.com/espana/tribunales/2026-12-18/hijas-zapatero-justificar-127-facturas/"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "conservadora"
-   ],
-   "medios": [
     "El Debate",
     "El Mundo"
    ],
    "palabras": [
-    "cayuc",
     "hierr",
     "person",
-    "proxim",
+    "cayuc",
     "isla",
+    "localiz",
     "migrant"
    ],
    "titulares": [
@@ -1081,10 +1085,10 @@
    "palabras": [
     "cordob",
     "navidad",
-    "sanchez",
-    "pena",
     "fachad",
-    "proyect"
+    "proyect",
+    "sanchez",
+    "pena"
    ],
    "titulares": [
     {
@@ -1109,11 +1113,11 @@
     "El Debate"
    ],
    "palabras": [
+    "gloriet",
     "genil",
     "plat",
     "puente",
     "canad",
-    "gloriet",
     "inversi"
    ],
    "titulares": [
@@ -1139,10 +1143,10 @@
     "El Debate"
    ],
    "palabras": [
-    "manuec",
-    "civil",
     "martine",
+    "manuec",
     "crimina",
+    "civil",
     "suy",
     "areng"
    ],
@@ -1170,10 +1174,10 @@
    ],
    "palabras": [
     "segurid",
-    "sistem",
     "ave",
-    "final",
+    "sistem",
     "aplazam",
+    "insatis",
     "garanti"
    ],
    "titulares": [
@@ -1199,42 +1203,12 @@
     "The Objective"
    ],
    "palabras": [
-    "fianz",
-    "prision",
-    "gomez",
-    "alejand",
-    "desapar",
-    "provisi"
-   ],
-   "titulares": [
-    {
-     "medio": "El Debate",
-     "titulo": "Prisión provisional sin fianza para el detenido por la desaparición de Alejandro Gómez en Mallorca",
-     "url": "https://www.eldebate.com/espana/baleares/20261218/prision-provisional-fianza-detenido-desaparicion-alejandro-gomez-mallorca_493413.html"
-    },
-    {
-     "medio": "The Objective",
-     "titulo": "Óscar Freire ingresa en prisión sin fianza por la presunta agresión a su exmujer y a otro hombre",
-     "url": "https://theobjective.com/espana/tribunales/2026-12-18/oscar-freire-prision-agresion-exmujer/"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "conservadora"
-   ],
-   "medios": [
-    "El Debate",
-    "The Objective"
-   ],
-   "palabras": [
-    "azud",
-    "carcel",
-    "barber",
     "rita",
+    "azud",
+    "barber",
+    "cunad",
     "caso",
-    "cunad"
+    "carcel"
    ],
    "titulares": [
     {
@@ -1259,12 +1233,12 @@
     "El Confidencial"
    ],
    "palabras": [
-    "toxic",
     "afectad",
     "semill",
-    "sospech",
-    "poll",
-    "aesan"
+    "toxic",
+    "aesan",
+    "lot",
+    "sospech"
    ],
    "titulares": [
     {
@@ -1294,7 +1268,7 @@
    "linea": "progresista",
    "grupo": "prisa",
    "hora": "18/12 20:36",
-   "titulo": "La Fiscalía Europea investiga a un diputado y exjefe de la Oficina Técnica de Vox",
+   "titulo": "La Fiscalía Europea investiga a un diputado electo y exjefe de la Oficina Técnica de Vox",
    "url": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html"
   },
   {
@@ -1302,7 +1276,7 @@
    "linea": "progresista",
    "grupo": "prisa",
    "hora": "18/12 11:14",
-   "titulo": "El diputado de Vox José María Sánchez oculta al Congreso que cobra del Parlamento Europeo",
+   "titulo": "El diputado de Vox José María Sánchez omite informar al Congreso que cobra del Parlamento Europeo",
    "url": "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html"
   },
   {
@@ -1389,6 +1363,38 @@
    "medio": "elDiario.es",
    "linea": "progresista",
    "grupo": "eldiario",
+   "hora": "18/12 21:43",
+   "titulo": "Las hijas de Zapatero entregan al juez 127 facturas y contratos para justificar su actividad de marketing",
+   "url": "https://www.eldiario.es/politica/hijas-zapatero-entregan-juez-127-facturas-contratos-justificar-actividad-marketing_1_13747888.html"
+  },
+  {
+   "medio": "elDiario.es",
+   "linea": "progresista",
+   "grupo": "eldiario",
+   "hora": "18/12 21:42",
+   "titulo": "Paco Martínez, en el purgatorio de Kitchen: el 'número dos' que amagó con hablar y solo rompió el carnet del PP",
+   "url": "https://www.eldiario.es/politica/paco-martinez-purgatorio-kitchen-numero-amago-hablar-rompio-carnet-pp_1_13747407.html"
+  },
+  {
+   "medio": "elDiario.es",
+   "linea": "progresista",
+   "grupo": "eldiario",
+   "hora": "18/12 21:42",
+   "titulo": "Álvaro Lobato, juez: \"Peinado es lo más próximo al lawfare que hemos visto en la Justicia española en los últimos 40 años\"",
+   "url": "https://www.eldiario.es/politica/alvaro-lobato-juez-peinado-proximo-lawfare-hemos-visto-justicia-espanola-ultimos-40-anos_1_13727050.html"
+  },
+  {
+   "medio": "elDiario.es",
+   "linea": "progresista",
+   "grupo": "eldiario",
+   "hora": "18/12 21:42",
+   "titulo": "Fondos de Irán, traspasos a Disenso, cuentas opacas y Buxadé: la sospechosa relación de Vox con el dinero público",
+   "url": "https://www.eldiario.es/politica/fondos-iran-traspasos-disenso-cuentas-opacas-buxade-sospechosa-relacion-vox-dinero-publico_1_13745954.html"
+  },
+  {
+   "medio": "elDiario.es",
+   "linea": "progresista",
+   "grupo": "eldiario",
    "hora": "18/12 15:57",
    "titulo": "El PSOE entrega al juez Pedraz las hojas de encargo con alrededor de 200 despachos de abogados",
    "url": "https://www.eldiario.es/politica/psoe-entrega-juez-pedraz-hojas-encargo-alrededor-200-despachos-abogados_1_13747027.html"
@@ -1446,7 +1452,7 @@
    "linea": "progresista",
    "grupo": "eldiario",
    "hora": "18/12 08:29",
-   "titulo": "Última hora sobre la actualidad política, en directo",
+   "titulo": "Así te hemos contado la última hora sobre la actualidad política del 18 de diciembre de 2026",
    "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13745547.html"
   },
   {
@@ -1512,22 +1518,6 @@
    "hora": "17/12 19:18",
    "titulo": "La familia Zabala y la asociación Berridatzi piden a la Justicia francesa que ponga nombre a la “X” de los GAL",
    "url": "https://www.eldiario.es/politica/familia-zabala-asociacion-berridatzi-piden-justicia-francesa-ponga-nombre-x-gal_1_13743718.html"
-  },
-  {
-   "medio": "elDiario.es",
-   "linea": "progresista",
-   "grupo": "eldiario",
-   "hora": "17/12 16:57",
-   "titulo": "El Frente Amplio pide al PSOE que le ceda uno de los cuatro puestos de la izquierda en la Mesa del Congreso",
-   "url": "https://www.eldiario.es/politica/frente-amplio-pide-psoe-le-ceda-cuatro-puestos-izquierda-mesa-congreso_1_13744604.html"
-  },
-  {
-   "medio": "elDiario.es",
-   "linea": "progresista",
-   "grupo": "eldiario",
-   "hora": "17/12 16:53",
-   "titulo": "La Junta Electoral Central corrige a la de León y descarta denunciar a Ester Muñoz por pedir el voto el 29N",
-   "url": "https://www.eldiario.es/politica/junta-electoral-central-corrige-leon-descarta-denunciar-ester-munoz-pedir-voto-29n_1_13744600.html"
   },
   {
    "medio": "infoLibre",
@@ -1677,6 +1667,246 @@
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
+   "hora": "18/12 23:41",
+   "titulo": "El BM Dólmenes busca cerrar el año sumando lejos de Antequera",
+   "url": "https://cadenaser.com/andalucia/2026/12/18/el-bm-dolmenes-busca-cerrar-el-ano-sumando-lejos-de-antequera-ser-antequera/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 21:28",
+   "titulo": "\"Unas cuantas reproducciones son mías\": Pepa Blanes desvela su debilidad por uno de los artistas más escuchados del año",
+   "url": "https://cadenaser.com/nacional/2026/12/18/unas-cuantas-reproducciones-son-mias-pepa-blanes-desvela-su-debilidad-por-uno-de-los-artistas-mas-escuchados-del-ano-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 23:29",
+   "titulo": "1-2. La UD Ibiza sale del play-off tras perder con el Real Murcia",
+   "url": "https://cadenaser.com/baleares/2026/12/18/1-2-la-ud-ibiza-sale-del-play-off-tras-perder-con-el-real-murcia-radio-ibiza/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 23:30",
+   "titulo": "El Real Murcia se comerá el turrón en playoff",
+   "url": "https://cadenaser.com/murcia/2026/12/18/el-real-murcia-se-comera-el-turron-en-playoff-radio-murcia/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 23:18",
+   "titulo": "Partido redondo y victoria ante el París Basketball (100-83)",
+   "url": "https://cadenaser.com/euskadi/2026/12/18/partido-redondo-y-victoria-ante-el-paris-basketball-100-83-ser-vitoria/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 23:14",
+   "titulo": "\"Hay facciones dentro de esa formación que tienen tendencias autoritarias\": un experto analiza las probabilidades reales de que Alemania ilegalice a AfD",
+   "url": "https://cadenaser.com/nacional/2026/12/18/hay-facciones-dentro-de-esa-formacion-que-tienen-tendencias-autoritarias-un-experto-analiza-las-probabilidades-reales-de-que-alemania-ilegalice-a-afd-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 22:29",
+   "titulo": "Luigi Mangione, sentenciado a 35 años de prisión por cargos federales relacionados con el asesinato del CEO de UnitedHealthcare",
+   "url": "https://cadenaser.com/nacional/2026/12/18/luigi-mangione-sentenciado-a-35-anos-de-prision-por-cargos-federales-relacionados-con-el-asesinato-del-ceo-de-unitedhealthcare-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 23:06",
+   "titulo": "¿Cómo afectan las últimas investigaciones sobre Vox a las negociaciones con el PP para formar gobierno?",
+   "url": "https://cadenaser.com/nacional/2026/12/18/como-afectan-las-ultimas-investigaciones-sobre-vox-a-las-negociaciones-con-el-pp-para-formar-gobierno-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 22:31",
+   "titulo": "Susana Abaitua, en una etapa en la que puede elegir sus papeles, no busca el camino fácil: \"Me apetece empezar a tener miedo\"",
+   "url": "https://cadenaser.com/nacional/2026/12/18/susana-abaitua-en-una-etapa-en-la-que-puede-elegir-sus-papeles-no-busca-el-camino-facil-me-apetece-empezar-a-tener-miedo-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 17:51",
+   "titulo": "Luigi Mangione, sentenciado a 35 años de prisión por cargos federales relacionados con el asesinato del CEO de UnitedHealthcare",
+   "url": "https://cadenaser.com/nacional/2026/12/18/luigi-mangione-se-enfrenta-a-una-posible-cadena-perpetua-por-cargos-federales-relacionados-con-el-asesinato-del-ceo-de-unitedhealthcare-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 21:26",
+   "titulo": "'Torrente', 'Toy Story' o 'La bola negra': Sastre y Pepa Blanes repasan las películas más taquilleras de 2026 en España",
+   "url": "https://cadenaser.com/nacional/2026/12/18/torrente-toy-story-o-la-bola-negra-sastre-y-pepa-blanes-repasan-las-peliculas-mas-taquilleras-de-2026-en-espana-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 21:56",
+   "titulo": "Eisenkot advierte de un despliegue militar israelí en Gaza durante \"mucho tiempo\": \"El objetivo de desmantelar a Hamás no se ha logrado\"",
+   "url": "https://cadenaser.com/nacional/2026/12/18/eisenkot-advierte-de-un-despliegue-militar-israeli-en-gaza-durante-mucho-tiempo-el-objetivo-de-desmantelar-a-hamas-no-se-ha-logrado-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 21:53",
+   "titulo": "Más de 150.000 visitantes durante cinco días acuden a Xixona para disfrutar y celebrar la mayoría de edad de su Feria de Navidad",
+   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/18/mas-de-150000-visitantes-durante-cinco-dias-acuden-a-xixona-para-disfrutar-y-celebrar-la-mayoria-de-edad-de-su-feria-de-navidad-radio-alcoy/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 21:49",
+   "titulo": "Fallece un hombre tras ser atropellado en Grijota después de sufrir una salida de vía",
+   "url": "https://cadenaser.com/castillayleon/2026/12/18/fallece-un-hombre-tras-ser-atropellado-en-grijota-despues-de-sufrir-una-salida-de-via-radio-palencia/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 21:42",
+   "titulo": "El Aguinaldo de Los40 Andalucía Centro vuelve a poner patas arriba el centro de Antequera",
+   "url": "https://cadenaser.com/andalucia/2026/12/18/el-aguinaldo-de-los40-andalucia-centro-vuelve-a-poner-patas-arriba-el-centro-de-antequera-ser-antequera/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 21:40",
+   "titulo": "El Alphatracker BM Torcal afronta el inicio de la segunda vuelta",
+   "url": "https://cadenaser.com/andalucia/2026/12/18/el-alphatracker-bm-torcal-afronta-el-inicio-de-la-segunda-vuelta-ser-antequera/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 15:00",
+   "titulo": "\"El carnaval que nos une\" es el título del nuevo cartel del carnaval de Badajoz",
+   "url": "https://cadenaser.com/extremadura/2026/12/18/el-carnaval-que-nos-une-es-el-titulo-del-nuevo-cartel-del-carnaval-de-badajoz-radio-extremadura/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 18:51",
+   "titulo": "Cuatro detenidos en un operativo contra el robo de cobre en el Camino de Carbonell de Córdoba",
+   "url": "https://cadenaser.com/andalucia/2026/12/18/la-guardia-civil-despliega-un-operativo-contra-el-robo-de-cobre-en-el-camino-de-carbonell-de-cordoba-radio-cordoba/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 21:32",
+   "titulo": "Concentración en la Asamblea de Extremadura para denunciar los recortes en juventud y cooperación internacional",
+   "url": "https://cadenaser.com/extremadura/2026/12/18/concentracion-en-la-asamblea-de-extremadura-para-denunciar-los-recortes-en-juventud-y-cooperacion-internacional-radio-extremadura/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 21:31",
+   "titulo": "El CH Jaca despide el año en Puigcerdá",
+   "url": "https://cadenaser.com/aragon/2026/12/18/el-ch-jaca-despide-el-ano-en-puigcerda-radio-jaca-ser-pirineos/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 21:25",
+   "titulo": "Alberto Castrillo-Ferrer: Esto no es un manual",
+   "url": "https://cadenaser.com/aragon/2026/12/18/alberto-castrillo-ferrer-esto-no-es-un-manual-radio-zaragoza/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 20:05",
+   "titulo": "Rosita Amores, reconocida como icono de la igualdad y la diversidad",
+   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/18/rosita-amores-reconocida-como-icono-de-la-igualdad-y-la-diversidad-radio-valencia/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 21:17",
+   "titulo": "Héctor Ibar, president del CE Europa: “De cap manera contemplem jugar contra el Real Madrid a un lloc que no sigui el Nou Sardenya”",
+   "url": "https://cadenaser.com/cataluna/2026/12/18/hector-ibar-president-del-ce-europa-de-cap-manera-contemplem-jugar-contra-el-real-madrid-a-un-lloc-que-no-sigui-el-nou-sardenya-sercat/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 21:14",
+   "titulo": "¿Por qué los canarios se sienten los menos felices de España? Estas son las claves",
+   "url": "https://cadenaser.com/canarias/2026/12/18/por-que-los-canarios-se-sienten-los-menos-felices-de-espana-estas-son-las-claves-ser-las-palmas/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 20:10",
+   "titulo": "Adiós a la subcontratación de Amazon: el histórico pulso de Nueva York que marca un precedente mundial",
+   "url": "https://cadenaser.com/nacional/2026/12/18/adios-a-la-subcontratacion-de-amazon-el-historico-pulso-de-nueva-york-que-marca-un-precedente-mundial-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 21:08",
+   "titulo": "Raquel de la Cruz: «Solo tenemos una vida y hay que disfrutarla. Viajar educa el alma»",
+   "url": "https://cadenaser.com/aragon/2026/12/18/raquel-de-la-cruz-solo-tenemos-una-vida-y-hay-que-disfrutarla-viajar-educa-el-alma-ser-teruel/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 21:04",
+   "titulo": "Frustran un posible intento de introducir droga sintética en la prisión de Dueñas, impregnada en unos documentos",
+   "url": "https://cadenaser.com/castillayleon/2026/12/18/frustran-un-posible-intento-de-introducir-droga-sintetica-en-la-prision-de-duenas-impregnada-en-unos-documentos-radio-palencia/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 21:00",
+   "titulo": "El Algeciras se va de vacaciones con ganas de más (1-1)",
+   "url": "https://cadenaser.com/andalucia/2026/12/18/el-algeciras-se-va-de-vacaciones-con-ganas-de-mas-1-1-radio-algeciras/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 20:58",
+   "titulo": "Donut, la gata sorda, consigue un nuevo récord Guinness por el maullido más fuerte",
+   "url": "https://cadenaser.com/nacional/2026/12/18/donut-la-gata-sorda-consigue-un-nuevo-record-guinness-por-el-maullido-mas-fuerte-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "18/12 20:52",
+   "titulo": "Palencia cierra este sábado sus parques ante la previsión de rachas de viento de hasta 70 kilómetros por hora",
+   "url": "https://cadenaser.com/castillayleon/2026/12/18/palencia-cierra-este-sabado-sus-parques-ante-la-prevision-de-rachas-de-viento-de-hasta-70-kilometros-por-hora-radio-palencia/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
    "hora": "18/12 20:42",
    "titulo": "Carlos Baute pone a bailar a Ayuso al ritmo de la Navidad con su actuación musical en la Puerta del Sol",
    "url": "https://cadenaser.com/cmadrid/2026/12/18/carlos-baute-pone-a-bailar-a-ayuso-al-ritmo-de-la-navidad-con-su-actuacion-musical-en-la-puerta-del-sol-radio-madrid/"
@@ -1696,14 +1926,6 @@
    "hora": "18/12 20:38",
    "titulo": "Lobe Huesca La Magia, a por todas en la cancha de Sant Antoni",
    "url": "https://cadenaser.com/aragon/2026/12/18/lobe-huesca-la-magia-a-por-todas-en-la-cancha-de-sant-antoni-radio-huesca/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "17/12 16:39",
-   "titulo": "Bada Huesca cierra la primera vuelta ante El Cisne mermado por las lesiones",
-   "url": "https://cadenaser.com/aragon/2026/12/17/bada-huesca-viaja-a-pontevedra-lastrado-por-las-lesiones-y-la-sancion-de-drasko-nenadic-radio-huesca/"
   },
   {
    "medio": "Cadena SER",
@@ -1760,238 +1982,6 @@
    "hora": "18/12 18:49",
    "titulo": "El Gobierno remite a PP y Vox 28 documentos con solicitudes de Feijóo para el traspaso de poderes",
    "url": "https://cadenaser.com/nacional/2026/12/18/el-gobierno-remite-a-pp-y-vox-28-documentos-con-solicitudes-de-feijoo-para-el-traspaso-de-poderes-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 20:17",
-   "titulo": "Óscar de Frutos y su duelo de Copa del Rey ante el Real Madrid: \"Es como que vives en una película, no te lo crees\"",
-   "url": "https://cadenaser.com/castillayleon/2026/12/18/oscar-de-frutos-y-su-duelo-de-copa-del-rey-ante-el-real-madrid-es-como-que-vives-en-una-pelicula-no-te-lo-crees-radio-aranda/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 20:16",
-   "titulo": "Villarquemado crece en población y apuesta por nuevos servicios, vivienda y emprendimiento para atraer y fijar vecinos",
-   "url": "https://cadenaser.com/aragon/2026/12/18/villarquemado-crece-en-poblacion-y-apuesta-por-nuevos-servicios-vivienda-y-emprendimiento-para-atraer-y-fijar-vecinos-ser-teruel/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 20:10",
-   "titulo": "Grandes y pequeños inauguran el Belén de La Malena en Huesca con villancicos y dulces navideños",
-   "url": "https://cadenaser.com/aragon/2026/12/18/grandes-y-pequenos-inauguran-el-belen-de-la-malena-en-huesca-con-villancicos-y-dulces-navidenos-radio-huesca/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 20:10",
-   "titulo": "Adiós a la subcontratación de Amazon: el histórico pulso de Nueva York que marca un precedente mundial",
-   "url": "https://cadenaser.com/nacional/2026/12/18/adios-a-la-subcontratacion-de-amazon-el-historico-pulso-de-nueva-york-que-marca-un-precedente-mundial-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 19:49",
-   "titulo": "Visión Sector Primario analiza en Radio Jerez la batalla de la PAC, la tregua del Cuaderno Digital y el futuro del campo en Cádiz",
-   "url": "https://cadenaser.com/andalucia/2026/12/18/vision-sector-primario-analiza-en-radio-jerez-la-batalla-de-la-pac-la-tregua-del-cuaderno-digital-y-el-futuro-del-campo-en-cadiz-radio-jerez/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 20:05",
-   "titulo": "Rosita Amores, reconocida por la GVA como icono de la igualdad y la diversidad",
-   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/18/rosita-amores-reconocida-por-la-gva-como-icono-de-la-igualdad-y-la-diversidad-radio-valencia/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 14:12",
-   "titulo": "Fin de semana de Navidad en Gandia",
-   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/18/fin-de-semana-de-navidad-en-gandia-radio-gandia/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 19:53",
-   "titulo": "Una decena de propuestas navideñas llenan de contenido el fin de semana en Moguer y Mazagón",
-   "url": "https://cadenaser.com/andalucia/2026/12/18/una-decena-de-propuestas-navidenas-llenan-de-contenido-el-fin-de-semana-en-moguer-y-mazagon-radio-huelva/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 11:49",
-   "titulo": "La Xunta cambia las condiciones laborales de trabajadores de las residencias del Consorcio tras hacerlos fijos",
-   "url": "https://cadenaser.com/galicia/2026/12/18/la-xunta-cambia-las-condiciones-laborales-de-trabajadores-de-las-residencias-del-consorcio-tras-hacerlos-fijos-radio-galicia/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 19:48",
-   "titulo": "De las ensaladas y las croquetas a los postres más originales: \"Los Quesos de Murcia dan para muchísimas elaboraciones\"",
-   "url": "https://cadenaser.com/murcia/2026/12/18/de-las-ensaladas-y-las-croquetas-a-los-postres-mas-originales-los-quesos-de-murcia-dan-para-muchisimas-elaboraciones-radio-murcia/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 19:55",
-   "titulo": "La infrafinanciación de las universidades públicas andaluzas llega a los tribunales",
-   "url": "https://cadenaser.com/andalucia/2026/12/18/la-infrafinanciacion-de-las-universidades-publicas-andaluzas-llega-a-los-tribunales-radio-sevilla/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 19:54",
-   "titulo": "Joao Cancelo, sancionado con dos partidos por su gesto de menosprecio al árbitro del Zaragoza-Barça",
-   "url": "https://cadenaser.com/nacional/2026/12/18/joao-cancelo-sancionado-con-dos-partidos-por-su-gesto-de-menosprecio-al-arbitro-del-zaragoza-barca-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 19:52",
-   "titulo": "Barcelona perd sales de música en directe: La Deskomunal tanca a finals d'any, i La Meteoro a principis de 2027",
-   "url": "https://cadenaser.com/cataluna/2026/12/18/barcelona-perd-sales-de-musica-en-directe-la-deskomunal-tanca-a-finals-dany-i-la-meteoro-a-principis-de-2027-sercat/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 19:52",
-   "titulo": "Detingut un presumpte autor de diversos delictes de pornografia infantil i conductes de provocació sexual",
-   "url": "https://cadenaser.com/andorra/2026/12/18/detingut-un-presumpte-autor-de-diversos-delictes-de-pornografia-infantil-i-conductes-de-provocacio-sexual-radio-ser-principat-d-andorra/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 19:51",
-   "titulo": "Creand creix un 21% el 2026 i ho fa a tots els territoris",
-   "url": "https://cadenaser.com/andorra/2026/12/18/creand-creix-un-21-el-2026-i-ho-fa-a-tots-els-territoris-radio-ser-principat-d-andorra/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "17/12 17:10",
-   "titulo": "Los nuevos billetes vuelan en Álava",
-   "url": "https://cadenaser.com/euskadi/2026/12/17/los-nuevos-billetes-vuelan-en-alava-ser-vitoria/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 19:48",
-   "titulo": "La marca residencial del grup Ramat A:B:C escull Andorra per a la seva expansió internacional",
-   "url": "https://cadenaser.com/andorra/2026/12/18/la-marca-residencial-del-grup-ramat-abc-escull-andorra-per-a-la-seva-expansio-internacional-radio-ser-principat-d-andorra/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 19:45",
-   "titulo": "El riojano que está en todos los carteles, Germán Barrio: \"existe la falsa creencia de que de la música no se puede vivir\"",
-   "url": "https://cadenaser.com/rioja/2026/12/18/el-riojano-que-esta-en-todos-los-carteles-german-barrio-existe-la-falsa-creencia-de-que-de-la-musica-no-se-puede-vivir-radio-rioja/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 19:37",
-   "titulo": "Incautadas miles de obras, incluidas varias de Picasso, tras descubrirse su falsedad",
-   "url": "https://cadenaser.com/nacional/2026/12/18/incautadas-miles-de-obras-incluidas-varias-de-picasso-tras-descubrirse-su-falsedad-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 19:31",
-   "titulo": "El 85% de las empresas reconoce que los procesos de selección tradicionales pueden penalizar al talento neurodivergente",
-   "url": "https://cadenaser.com/castillalamancha/2026/12/18/el-85-de-las-empresas-reconoce-que-los-procesos-de-seleccion-tradicionales-pueden-penalizar-al-talento-neurodivergente-ser-guadalajara/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 19:30",
-   "titulo": "La persiana de Madrid: felaciones y daños neurológicos para cerrar el año",
-   "url": "https://cadenaser.com/cmadrid/2026/12/18/la-persiana-de-madrid-felaciones-y-danos-neurologicos-para-cerrar-el-ano-radio-madrid/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 16:57",
-   "titulo": "La expareja de Óscar Freire relata ante el juez que temió por su vida al intentar el exciclista estrangularla",
-   "url": "https://cadenaser.com/cantabria/2026/12/18/la-expareja-de-oscar-freire-relata-ante-el-juez-que-temio-por-su-vida-al-intentar-el-exciclista-estrangularla-radio-santander/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 19:05",
-   "titulo": "Mallorca suena, balance musical del 2026 y lo que viene",
-   "url": "https://cadenaser.com/baleares/2026/12/18/mallorca-suena-balance-musical-2026-y-lo-que-viene-radio-mallorca/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 11:11",
-   "titulo": "El alcalde de Alicante pide perdón por sus \"desafortunadas palabras\" homófobas al portavoz de Compromís",
-   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/18/el-alcalde-de-alicante-pide-perdon-por-sus-desafortunadas-palabras-homofobas-al-portavoz-de-compromis-radio-alicante/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 19:13",
-   "titulo": "La huelga de maquinistas en Portugal interrumpe las conexiones ferroviarias con España",
-   "url": "https://cadenaser.com/nacional/2026/12/18/la-huelga-de-maquinistas-en-portugal-interrumpe-las-conexiones-ferroviarias-con-espana-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 19:13",
-   "titulo": "J. O. Pater presenta 'Damián', una novela histórica ambientada en la Sierra de Alcaraz con personajes del antiguo Reino de Murcia",
-   "url": "https://cadenaser.com/murcia/2026/12/18/j-o-pater-presenta-damian-una-novela-historica-ambientada-en-la-sierra-de-alcaraz-con-personajes-del-antiguo-reino-de-murcia-radio-murcia/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 19:03",
-   "titulo": "Ronald Araújo: \"Estuve tomando pastillas para dormir durante un año. Mi esposa incluso me las escondía\"",
-   "url": "https://cadenaser.com/nacional/2026/12/18/ronald-araujo-estuve-tomando-pastillas-para-dormir-durante-un-ano-mi-esposa-incluso-me-las-escondia-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 18:15",
-   "titulo": "\"Cara de nube\", el secreto de la infancia y la crueldad de cuatro amigos que se reencuentran",
-   "url": "https://cadenaser.com/galicia/2026/12/18/cara-de-nube-el-secreto-de-la-infancia-y-la-crueldad-de-cuatro-amigos-que-se-reencuentran-radio-ourense/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "18/12 19:00",
-   "titulo": "Cruzar la meta de un maratón para luchar contra la ELA: \"Animarles a seguir viviendo va de la mano de verles sufrir y agotarse\"",
-   "url": "https://cadenaser.com/euskadi/2026/12/18/cruzar-la-meta-de-un-maraton-para-luchar-contra-la-ela-animarles-a-seguir-viviendo-va-de-la-mano-de-verles-sufrir-y-agotarse-radio-bilbao/"
   },
   {
    "medio": "El Mundo",
@@ -2096,6 +2086,30 @@
    "hora": "18/12 14:09",
    "titulo": "Robles condecora a los militares españoles heridos en Líbano antes de su marcha y pide una \"misión de paz multinacional\" en la frontera con Israel",
    "url": "https://www.elmundo.es/espana/2026/12/18/6b252cb9fc6c8316488b459e.html"
+  },
+  {
+   "medio": "El Mundo",
+   "linea": "conservadora",
+   "grupo": "unidad-editorial",
+   "hora": "18/12 22:53",
+   "titulo": "Las hijas de Zapatero cobraron facturas de 15.000 euros mensuales de una empresa fantasma hasta días antes de la imputación del ex presidente",
+   "url": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
+  },
+  {
+   "medio": "El Mundo",
+   "linea": "conservadora",
+   "grupo": "unidad-editorial",
+   "hora": "18/12 22:53",
+   "titulo": "Un cargo de la Oficina Técnica de Vox, en el foco de la investigación de la Fiscalía Europea por el uso de fondos de la UE",
+   "url": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html"
+  },
+  {
+   "medio": "El Mundo",
+   "linea": "conservadora",
+   "grupo": "unidad-editorial",
+   "hora": "18/12 22:53",
+   "titulo": "Marlaska, implicado por su número dos en el caos de Ceuta en pleno traspaso de poderes",
+   "url": "https://www.elmundo.es/espana/2026/12/18/6b2580ffe85ece533e8b459f.html"
   },
   {
    "medio": "El Mundo",
@@ -2290,36 +2304,52 @@
    "url": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html"
   },
   {
-   "medio": "El Mundo",
+   "medio": "ABC",
    "linea": "conservadora",
-   "grupo": "unidad-editorial",
-   "hora": "17/12 20:07",
-   "titulo": "La Policía busca Gabriel Moreno, un adolescente español residente en Bruselas desaparecido desde el sábado",
-   "url": "https://www.elmundo.es/espana/2026/12/17/6b24308b21efa0c7058b459c.html"
-  },
-  {
-   "medio": "El Mundo",
-   "linea": "conservadora",
-   "grupo": "unidad-editorial",
-   "hora": "17/12 19:04",
-   "titulo": "PP y Vox salen de La Moncloa con las manos vacías mientras acuerdan dividir el traspaso de poderes en reuniones técnicas sobre economía y política exterior",
-   "url": "https://www.elmundo.es/espana/2026/12/17/6b24175e21efa0c8088b457d.html"
-  },
-  {
-   "medio": "El Mundo",
-   "linea": "conservadora",
-   "grupo": "unidad-editorial",
-   "hora": "17/12 18:16",
-   "titulo": "Frente Amplio propone a su diputada Carme Gomila como miembro de la Mesa del Congreso",
-   "url": "https://www.elmundo.es/espana/2026/12/17/6b2418d1fdddffa3168b45a4.html"
+   "grupo": "vocento",
+   "hora": "18/12 22:06",
+   "titulo": "El Córdoba CF quiere recuperar el vuelo ante la Real Sociedad B para despedir el año en play off",
+   "url": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/cordoba-quiere-recuperar-vuelo-ante-real-sociedad-20261218220505-nts.html"
   },
   {
    "medio": "ABC",
    "linea": "conservadora",
    "grupo": "vocento",
-   "hora": "18/12 20:27",
+   "hora": "18/12 21:52",
+   "titulo": "Una operación de la Guardia Civil contra el robo de cable de cobre en Córdoba deja cuatro detenidos",
+   "url": "https://www.abc.es/espana/andalucia/cordoba/operacion-guardia-civil-robo-cable-cobre-cordoba-20261218192545-nts.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "18/12 21:19",
+   "titulo": "La Navidad de Córdoba se proyecta en la fachada del Mercado Sánchez Peña",
+   "url": "https://www.abc.es/espana/andalucia/cordoba/navidad-cordoba-proyecta-fachada-mercado-sanchez-pena-20261218200735-nts.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "18/12 20:56",
+   "titulo": "Archivada la causa en España contra Alejandro Betancourt, el intermediario del petróleo venezolano y EE.UU.",
+   "url": "https://www.abc.es/espana/archivada-causa-espana-alejandro-betancourt-intermediario-petroleo-20261218205509-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "18/12 20:51",
    "titulo": "Octavi Vilà toma posesión como arzobispo de Barcelona",
    "url": "https://www.abc.es/espana/cataluna/octavi-vila-toma-posesion-arzobispo-barcelona-20261218202047-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "18/12 20:44",
+   "titulo": "Vox reconoce que un diputado suyo también cobra de los fondos de la Eurocámara",
+   "url": "https://www.abc.es/espana/vox-defiende-legalidad-trabajo-jose-maria-sanchez-20261218130126-nt.html"
   },
   {
    "medio": "ABC",
@@ -2328,14 +2358,6 @@
    "hora": "18/12 20:19",
    "titulo": "Asaja reclama administraciones «con decisión» para responder a jóvenes «con vocación»",
    "url": "https://www.abc.es/espana/castilla-la-mancha/asaja-reclama-administraciones-decision-responder-jovenes-vocacion-20261218185125-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "18/12 20:07",
-   "titulo": "La Navidad de Córdoba se proyecta en la fachada del Mercado Sánchez Peña",
-   "url": "https://www.abc.es/espana/andalucia/cordoba/navidad-cordoba-proyecta-fachada-mercado-sanchez-pena-20261218200735-nts.html"
   },
   {
    "medio": "ABC",
@@ -2413,14 +2435,6 @@
    "medio": "ABC",
    "linea": "conservadora",
    "grupo": "vocento",
-   "hora": "18/12 19:30",
-   "titulo": "Una operación de la Guardia Civil contra el robo de cable de cobre en Córdoba deja, por ahora, un detenido",
-   "url": "https://www.abc.es/espana/andalucia/cordoba/operacion-guardia-civil-robo-cable-cobre-cordoba-20261218192545-nts.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
    "hora": "18/12 19:24",
    "titulo": "Los gallegos gastan casi 2.000 euros al año en alimentación: estos son los productos en los que más desembolsan",
    "url": "https://www.abc.es/espana/galicia/gallegos-gastan-2000-euros-ano-alimentacion-productos-20261218192034-nt.html"
@@ -2432,14 +2446,6 @@
    "hora": "18/12 19:18",
    "titulo": "Más de 1.200 estudiantes se han formado en 2026 en el Hospital Universitario de Cuenca",
    "url": "https://www.abc.es/espana/castilla-la-mancha/1200-estudiantes-formado-2026-hospital-universitario-cuenca-20261218191841-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "18/12 19:13",
-   "titulo": "Vox justifica que un diputado facture trabajos para su delegación en Bruselas",
-   "url": "https://www.abc.es/espana/vox-defiende-legalidad-trabajo-jose-maria-sanchez-20261218130126-nt.html"
   },
   {
    "medio": "ABC",
@@ -2496,22 +2502,6 @@
    "hora": "18/12 19:00",
    "titulo": "La Junta reclama a la CHS tres concesiones de agua para impulsar nuevos regadíos en la Sierra del Segura",
    "url": "https://www.abc.es/espana/castilla-la-mancha/junta-reclama-chs-tres-concesiones-agua-impulsar-20261218183011-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "18/12 19:00",
-   "titulo": "Más nieve y buenas perspectivas en Sierra Nevada de cara a la inminente Navidad",
-   "url": "https://www.abc.es/espana/andalucia/granada/nieve-buenas-perspectivas-sierra-nevada-cara-inminente-20261218190046-nts.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "18/12 20:16",
-   "titulo": "La Diputación de Ciudad Real recurrirá la resolución sobre el pliego de Fenavin, pero mantendrá la fecha para 2028",
-   "url": "https://www.abc.es/espana/castilla-la-mancha/diputacion-ciudad-real-recurrira-resolucion-sobre-pliego-20261218185913-nt.html"
   },
   {
    "medio": "La Razón",
@@ -2632,6 +2622,14 @@
    "hora": "18/12 14:55",
    "titulo": "Juanfran Serrano, mano derecha de Santos Cerdán, abandona la política tras doce años: “Es el momento de empezar una nueva etapa”",
    "url": "https://www.larazon.es/espana/juanfran-serrano-mano-derecha-santos-cerdan-abandona-politica-doce-anos-momento-empezar-nueva-etapa_202612186b253b43187d0d4959bae1ab.html"
+  },
+  {
+   "medio": "El Español",
+   "linea": "conservadora",
+   "grupo": "el-espanol",
+   "hora": "18/12 21:49",
+   "titulo": "Muere el exetarra Xabier Izko de la Iglesia, uno de los seis condenados a muerte en el proceso de Burgos, a los 85 años",
+   "url": "https://www.elespanol.com/espana/20261218/muere-exetarra-xabier-izko-iglesia-condenados-muerte-proceso-burgos-anos/1003744500780_0.html"
   },
   {
    "medio": "El Español",
@@ -2842,12 +2840,12 @@
    "url": "https://www.elespanol.com/espana/politica/20261217/pp-vox-salen-moncloa-sin-informacion-preparar-consejo-europeo-garantias-no-indulto-fiscal/1003744498984_0.html"
   },
   {
-   "medio": "El Español",
+   "medio": "El Debate",
    "linea": "conservadora",
-   "grupo": "el-espanol",
-   "hora": "17/12 15:18",
-   "titulo": "El fiscal pide investigar el cruce a Ceuta de espías marroquíes y cómo se planeó el despliegue de la Guardia Civil tras la invasión",
-   "url": "https://www.elespanol.com/espana/tribunales/20261217/fiscal-pide-investigar-cruce-ceuta-espias-marroquies-decidio-despliegue-guardia-civil-asalto/1003744498581_0.html"
+   "grupo": "el-debate",
+   "hora": "18/12 21:17",
+   "titulo": "Cuatro detenidos en una operación contra el robo de cable de cobre en Córdoba",
+   "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/actualidad/20261218/cuatro-detenidos-operacion-contra-robo-cable-cobre-cordoba_493454.html"
   },
   {
    "medio": "El Debate",
@@ -3162,12 +3160,12 @@
    "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/actualidad/20261218/800-agentes-velaran-seguridad-cordoba-esta-navidad_493343.html"
   },
   {
-   "medio": "El Debate",
+   "medio": "The Objective",
    "linea": "conservadora",
-   "grupo": "el-debate",
-   "hora": "18/12 16:45",
-   "titulo": "Quién es la única y desconocida mujer del Gobierno que participará en el traspaso",
-   "url": "https://www.eldebate.com/espana/20261218/quien-unica-desconocida-mujer-gobierno-participara-traspaso_493265.html"
+   "grupo": "the-objective",
+   "hora": "18/12 20:49",
+   "titulo": "Puigdemont se emociona en Gerona ante el baño de masas: «¡He vuelto a casa!»",
+   "url": "https://theobjective.com/espana/cataluna/2026-12-18/puigdemont-emociona-gerona-vuelto-a-casa/"
   },
   {
    "medio": "The Objective",
@@ -3322,14 +3320,6 @@
    "url": "https://theobjective.com/espana/politica/2026-12-18/lugarteniente-cerdan-psoe-diputado-politica/"
   },
   {
-   "medio": "The Objective",
-   "linea": "conservadora",
-   "grupo": "the-objective",
-   "hora": "18/12 14:05",
-   "titulo": "Óscar Freire ingresa en prisión sin fianza por la presunta agresión a su exmujer y a otro hombre",
-   "url": "https://theobjective.com/espana/tribunales/2026-12-18/oscar-freire-prision-agresion-exmujer/"
-  },
-  {
    "medio": "COPE",
    "linea": "conservadora",
    "grupo": "cope",
@@ -3368,6 +3358,14 @@
    "hora": "17/12 18:25",
    "titulo": "La Agencia Tributaria informa de un ciberataque donde se robaron \"nombres y apellidos a partir del NIF\" de ciudadanos tras \"consultas no autorizadas\"",
    "url": "https://www.cope.es/actualidad/espana/noticias/agencia-tributaria-informa-ciberataque-robaron-nombres-apellidos-partir-nif-ciudadanos-consultas-no-autorizadas-20261217_3496044.html"
+  },
+  {
+   "medio": "El Confidencial",
+   "linea": "centro",
+   "grupo": "el-confidencial",
+   "hora": "18/12 22:01",
+   "titulo": "Las hijas de Zapatero cobraron un millón de euros a dos empresas del caso Plus Ultra",
+   "url": "https://www.elconfidencial.com/espana/2026-12-18/hijas-zapatero-cobraron-millon-euros-empresas-plus-ultra_4488216/"
   },
   {
    "medio": "El Confidencial",
@@ -3450,12 +3448,12 @@
    "url": "https://www.elconfidencial.com/espana/2026-12-18/policia-detiene-financiacion-salf-1tps_4487586/"
   },
   {
-   "medio": "El Confidencial",
+   "medio": "La Vanguardia",
    "linea": "centro",
-   "grupo": "el-confidencial",
-   "hora": "18/12 12:49",
-   "titulo": "Detenido un hombre por rociar gasolina a una mujer en una pensión de Gran Canaria y amenazar por prenderle fuego",
-   "url": "https://www.elconfidencial.com/espana/2026-12-18/detenido-rociar-gasolina-mujer-las-palmas-1tna-1tps_4487587/"
+   "grupo": "godo",
+   "hora": "18/12 21:01",
+   "titulo": "Carles Puigdemont se emociona en su regreso a Girona",
+   "url": "https://www.lavanguardia.com/politica/20261218/11712387/carles-puigdemont-emociona-regreso-girona.html"
   },
   {
    "medio": "La Vanguardia",
@@ -3698,46 +3696,6 @@
    "url": "https://www.lavanguardia.com/politica/20261217/11711286/primera-reunion-traspaso-gobierno-acuerda-cita-agenda-economica-e-internacional.html"
   },
   {
-   "medio": "La Vanguardia",
-   "linea": "centro",
-   "grupo": "godo",
-   "hora": "17/12 17:42",
-   "titulo": "La Junta Electoral Central no ve delito en que Ester Muñoz enseñara la papeleta del PP el 29-N",
-   "url": "https://www.lavanguardia.com/politica/20261217/11711235/junta-elecoral-central-ve-delito-ester-munoz-ensenara-papeleta-pp-29-n.html"
-  },
-  {
-   "medio": "La Vanguardia",
-   "linea": "centro",
-   "grupo": "godo",
-   "hora": "17/12 17:04",
-   "titulo": "Montse Lluís, la discreta hacedora de pactos y mano derecha de Abascal",
-   "url": "https://www.lavanguardia.com/politica/20261217/11710885/montse-lluis-discreta-hacedora-pactos-mano-derecha-abascal.html"
-  },
-  {
-   "medio": "La Vanguardia",
-   "linea": "centro",
-   "grupo": "godo",
-   "hora": "17/12 16:07",
-   "titulo": "Illa recibe a Puigdemont este viernes en el Palau de la Generalitat",
-   "url": "https://www.lavanguardia.com/politica/20261217/11711165/illa-recibe-viernes-palau-generalitat-president-carles-puigdemont.html"
-  },
-  {
-   "medio": "La Vanguardia",
-   "linea": "centro",
-   "grupo": "godo",
-   "hora": "17/12 15:25",
-   "titulo": "Los seis retos en política exterior tras el relevo en la Moncloa, según el último informe de Elcano",
-   "url": "https://www.lavanguardia.com/politica/20261217/11711111/seis-retos-politica-exterior-relevo-moncloa-ultimo-informe-elcano.html"
-  },
-  {
-   "medio": "20minutos",
-   "linea": "centro",
-   "grupo": "20minutos",
-   "hora": "17/12 17:44",
-   "titulo": "La primera reunión para el traspaso acaba entre críticas de PP y Vox por falta de información y silencio de Moncloa sobre García Ortiz",
-   "url": "https://www.20minutos.es/nacional/las-primeras-imagenes-reunion-para-traspaso-poderes-que-se-celebra-moncloa_7074937_0.html"
-  },
-  {
    "medio": "20minutos",
    "linea": "centro",
    "grupo": "20minutos",
@@ -3752,14 +3710,6 @@
    "hora": "17/12 21:59",
    "titulo": "Jorge Buxadé niega que haya habido un registro en la sede de Vox: \"La Policía no ha abierto ningún cajón ni se ha llevado cajas\"",
    "url": "https://www.20minutos.es/nacional/jorge-buxade-niega-que-haya-habido-un-registro-sede-vox-policia-no-ha-abierto-ningun-cajon-no-se-ha-llevado-cajas_7075052_0.html"
-  },
-  {
-   "medio": "20minutos",
-   "linea": "centro",
-   "grupo": "20minutos",
-   "hora": "17/12 16:58",
-   "titulo": "La Fiscalía pide investigar los movimientos de espías y agentes de Marruecos presentes en Ceuta durante la entrada masiva",
-   "url": "https://www.20minutos.es/nacional/fiscalia-pide-investigar-los-movimientos-espias-agentes-marruecos-presentes-ceuta-durante-entrada-masiva_7074905_0.html"
   },
   {
    "medio": "20minutos",
@@ -3805,9 +3755,25 @@
    "medio": "20minutos",
    "linea": "centro",
    "grupo": "20minutos",
-   "hora": "18/12 20:25",
-   "titulo": "El Gobierno mantiene la incertidumbre sobre la prórroga del 'escudo social' que vence a finales de año: \"Ya llegará el lunes\"",
-   "url": "https://www.20minutos.es/nacional/gobierno-mantiene-incertidumbre-sobre-prorroga-escudo-social-que-vence-finales-ano-ya-llegara-lunes_7075560_0.html"
+   "hora": "18/12 22:41",
+   "titulo": "Euromillones deja un nuevo millonario en España y el bote sube a 38 millones de euros",
+   "url": "https://www.20minutos.es/nacional/euromillones-deja-un-nuevo-millonario-espana-bote-sube-38-millones-euros_7075588_0.html"
+  },
+  {
+   "medio": "20minutos",
+   "linea": "centro",
+   "grupo": "20minutos",
+   "hora": "18/12 22:11",
+   "titulo": "Las hijas de Zapatero cobraron un millón de euros a dos empresas del caso Plus Ultra",
+   "url": "https://www.20minutos.es/nacional/hijas-zapatero-cobraron-millon-euros-empresas-caso-plus-ultra_7075581_0.html"
+  },
+  {
+   "medio": "20minutos",
+   "linea": "centro",
+   "grupo": "20minutos",
+   "hora": "18/12 20:00",
+   "titulo": "Comprobar cuponazo ONCE: resultados de hoy, viernes 18 de diciembre de 2026",
+   "url": "https://www.20minutos.es/nacional/comprobar-cuponazo-once-resultados-hoy-viernes-18-diciembre-2026_7075553_0.html"
   },
   {
    "medio": "20minutos",
@@ -3829,9 +3795,17 @@
    "medio": "20minutos",
    "linea": "centro",
    "grupo": "20minutos",
-   "hora": "18/12 20:00",
-   "titulo": "Comprobar cuponazo ONCE: resultados de hoy, viernes 18 de diciembre de 2026",
-   "url": "https://www.20minutos.es/nacional/comprobar-cuponazo-once-resultados-hoy-viernes-18-diciembre-2026_7075553_0.html"
+   "hora": "18/12 21:01",
+   "titulo": "Comienza la operación salida de la Navidad: los accidentes y la afluencia de vehículos complican el tráfico",
+   "url": "https://www.20minutos.es/nacional/comienza-operacion-salida-navidad-los-accidentes-afluencia-vehiculos-complican-trafico_7075571_0.html"
+  },
+  {
+   "medio": "20minutos",
+   "linea": "centro",
+   "grupo": "20minutos",
+   "hora": "18/12 20:25",
+   "titulo": "El Gobierno mantiene la incertidumbre sobre la prórroga del 'escudo social' que vence a finales de año: \"Ya llegará el lunes\"",
+   "url": "https://www.20minutos.es/nacional/gobierno-mantiene-incertidumbre-sobre-prorroga-escudo-social-que-vence-finales-ano-ya-llegara-lunes_7075560_0.html"
   },
   {
    "medio": "20minutos",
@@ -3970,14 +3944,6 @@
    "url": "https://www.20minutos.es/nacional/marimorena-cartera_7075067_3.html"
   },
   {
-   "medio": "20minutos",
-   "linea": "centro",
-   "grupo": "20minutos",
-   "hora": "18/12 05:00",
-   "titulo": "Jon Echeverría y los conservadores",
-   "url": "https://www.20minutos.es/nacional/jon-echeverria-los-conservadores-7074885-3-html-inaki-ezkerra_7074885_3.html"
-  },
-  {
    "medio": "Europa Press",
    "linea": "agencia",
    "grupo": "europa-press",
@@ -4037,9 +4003,9 @@
    "medio": "Europa Press",
    "linea": "agencia",
    "grupo": "europa-press",
-   "hora": "18/12 09:26",
-   "titulo": "Puigdemont renuncia a su escaño en el Parlament: \"Se ha cerrado el ciclo que me llevó al exilio\"",
-   "url": "https://www.europapress.es/catalunya/noticia-puigdemont-renuncia-escano-parlament-cerrado-ciclo-me-llevo-exilio-20261218092614.html"
+   "hora": "18/12 20:24",
+   "titulo": "Puigdemont vuelve al Ayuntamiento de Girona 9 años después: \"No nos han doblegado\"",
+   "url": "https://www.europapress.es/catalunya/noticia-puigdemont-vuelve-ayuntamiento-girona-anos-despues-no-nos-doblegado-20261218202423.html"
   },
   {
    "medio": "Europa Press",
