@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-18",
       "numero": 19,
-      "resumen": "Castilla-La Mancha firma con su universidad pública un acuerdo de financiación de más de 1.482 millones de euros para 2027-2031.",
+      "resumen": "Castilla-La Mancha firma con su universidad un acuerdo de 1.482 millones para 2027-2031. Juanfran Serrano (PSOE) deja la política y la Policía detiene a tres empresarios por la financiación de SALF.",
       "hechos": [
         {
           "id": "2026-12-18-castilla-la-mancha-dinero-universidad",
@@ -39,6 +39,107 @@
           ],
           "territorios": [
             "castilla-la-mancha"
+          ]
+        },
+        {
+          "id": "2026-12-18-juanfran-serrano-deja-la-politica",
+          "tipo": "partidos",
+          "partidos": [
+            "psoe"
+          ],
+          "titulo": "Juanfran Serrano, diputado del PSOE por Jaén, deja la política",
+          "resumen": "Juan Francisco Serrano, diputado del PSOE por Jaén, anunció el viernes 18 de diciembre que deja la política. Lo hizo en una carta publicada en la red social X. Dice que se va «tras doce años de mucha intensidad y dedicación» para trabajar en el sector privado.",
+          "queSignifica": "Serrano fue el número dos de Santos Cerdán en la Secretaría de Organización del PSOE hasta julio de 2025. Había ganado escaño por Jaén en las elecciones generales de noviembre. Si no lo ocupa, entra en su lugar la siguiente persona de la lista del PSOE por Jaén, así que el reparto de diputados no cambia. Para la gente no cambia nada de inmediato.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: El diputado del PSOE Juanfran Serrano, que fue mano derecha de Santos Cerdán, anuncia que deja la política",
+              "url": "https://www.eldiario.es/politica/diputado-psoe-juanfran-serrano-mano-derecha-santos-cerdan-anuncia-deja-politica_1_13746810.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: Juanfran Serrano renuncia al escaño para irse al sector privado",
+              "url": "https://www.elespanol.com/espana/politica/20261218/juanfran-serrano-numero-cerdan-senalado-caso-leire-renuncia-escano-aforamiento-irse-sector-privado/1003744500055_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Europa Press (en Última Hora): Juanfran Serrano, ex mano derecha de Santos Cerdán en el PSOE, deja la política",
+              "url": "https://www.ultimahora.es/noticias/nacional/2026/12/18/2772799/juanfran-serrano-mano-derecha-santos-cerdan-psoe-deja-politica.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: El lugarteniente de Cerdán en el PSOE renuncia al acta de diputado para irse al sector privado",
+              "url": "https://theobjective.com/espana/politica/2026-12-18/lugarteniente-cerdan-psoe-diputado-politica/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "partidos",
+            "cortes"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Juanfran Serrano",
+            "Juan Francisco Serrano",
+            "Jaén",
+            "diputado",
+            "dimisión",
+            "Santos Cerdán",
+            "escaño"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-18-salf-operacion-policial-financiacion",
+          "tipo": "partidos",
+          "partidos": [
+            "salf"
+          ],
+          "titulo": "La Policía detiene a tres empresarios por la financiación de SALF",
+          "resumen": "La Policía Nacional detuvo en Madrid y Alicante a tres empresarios por la presunta financiación ilegal de Se Acabó La Fiesta (SALF), el partido de Alvise Pérez. Quedaron en libertad tras declarar, y un cuarto empresario está investigado sin ser detenido. Alvise Pérez lo niega: «¿Me acusan de tener amigos que donaran cantidades legales y declaradas al Tribunal de Cuentas?», escribió en Telegram.",
+          "queSignifica": "Detener a alguien no es una condena: los cuatro empresarios están investigados y son inocentes mientras un juez no diga lo contrario. La causa la lleva el juez del Tribunal Supremo Julián Sánchez Melgar, porque Alvise Pérez es eurodiputado y solo el Supremo puede investigarle. El juez decidirá ahora si cita a los empresarios y si hay pruebas para un juicio.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: La Policía lanza una operación contra el partido de Alvise Pérez por financiación ilegal con tres detenidos",
+              "url": "https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "ESdiario: El cerco judicial a Alvise se estrecha: tres detenidos por presunta financiación ilegal de SALF",
+              "url": "https://www.esdiario.com/nacional/261218/205999/cerco-judicial-alvise-estrecha-tres-detenidos-presunta-financiacion-ilegal-salf.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: Operación Bembézar: investigan a Alvise Pérez por presunta financiación ilegal",
+              "url": "https://www.democrata.es/tribunales/operacion-bembezar-alvise-perez-salf/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "La Bandera: Tres empresarios detenidos por la presunta financiación ilegal de SALF y Alvise niega irregularidades",
+              "url": "https://labandera.es/tres-empresarios-detenidos-por-la-presunta-financiacion-ilegal-de-salf-y-alvise-niega-irregularidades/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "corrupcion",
+            "partidos"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Alvise Pérez",
+            "SALF",
+            "Se Acabó La Fiesta",
+            "operación Bembézar",
+            "financiación ilegal",
+            "Tribunal Supremo",
+            "Sánchez Melgar"
+          ],
+          "territorios": [
+            "estado"
           ]
         }
       ]
