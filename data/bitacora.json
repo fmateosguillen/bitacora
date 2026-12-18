@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-18",
       "numero": 19,
-      "resumen": "Castilla-La Mancha firma con su universidad un acuerdo de 1.482 millones para 2027-2031. Juanfran Serrano (PSOE) deja la política y la Policía detiene a tres empresarios por la financiación de SALF.",
+      "resumen": "Castilla-La Mancha firma con su universidad un acuerdo de 1.482 millones para 2027-2031. Juanfran Serrano (PSOE) deja la política y la Policía detiene a tres empresarios por la financiación de SALF. Además, la número dos de Interior declaró como investigada por la crisis de Ceuta.",
       "hechos": [
         {
           "id": "2026-12-18-castilla-la-mancha-dinero-universidad",
@@ -140,6 +140,50 @@
           ],
           "territorios": [
             "estado"
+          ]
+        },
+        {
+          "id": "2026-12-18-aina-calvo-declara-ceuta",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "La número dos de Interior declara ante la jueza por la crisis de Ceuta",
+          "resumen": "Aina Calvo, secretaria de Estado de Seguridad en funciones, declaró el viernes 18 de diciembre como investigada ante la jueza de la Audiencia Nacional María Tardón. La jueza estudia la entrada masiva de migrantes en Ceuta del 30 y 31 de julio. Calvo dijo que no recibió ninguna alerta del CNI ni de la policía sobre algo así, que informó al ministro del Interior, Fernando Grande-Marlaska, y que no tomó decisiones por su cuenta.",
+          "queSignifica": "«Investigada» quiere decir que la jueza estudia su papel; no es una acusación ni una condena, y según el auto todavía no se le atribuye ningún delito concreto. La citó a petición de la Fiscalía de la Audiencia Nacional, tras la declaración del exdelegado del Gobierno en Ceuta, Miguel Ángel Pérez Triano, también investigado. Su defensa sostiene que actuó según los informes y propuestas de las fuerzas de seguridad. Para la gente no cambia nada de inmediato.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: La secretaria de Estado de Seguridad declara ante la Audiencia Nacional que el CNI no le alertó de la entrada masiva en Ceuta",
+              "url": "https://www.eldiario.es/politica/secretaria-seguridad-declara-audiencia-nacional-cni-no-le-alerto-entrada-masiva-ceuta_1_13746658.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: La 'dos' de Marlaska declara que informó al ministro de la situación en Ceuta los días previos a la invasión",
+              "url": "https://www.elespanol.com/espana/tribunales/20261218/marlaska-declara-informo-ministro-situacion-ceuta-dias-previos-invasion/1003744499883_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Estrella Digital: Aina Calvo, número dos de Interior, declara como investigada ante la jueza Tardón por la crisis de Ceuta",
+              "url": "https://www.estrelladigital.es/espana/tribunales/aina-calvo-declara-investigada-jueza-tardon-crisis-ceuta-fiscalia-38-agentes-marroquies/20261218090000455328.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "inmigracion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Aina Calvo",
+            "Ceuta",
+            "Audiencia Nacional",
+            "jueza Tardón",
+            "Ministerio del Interior",
+            "Grande-Marlaska",
+            "CNI",
+            "entrada masiva"
+          ],
+          "territorios": [
+            "ceuta"
           ]
         }
       ]
