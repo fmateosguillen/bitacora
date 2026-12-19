@@ -2,6 +2,164 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-19",
+      "numero": 20,
+      "resumen": "El Gobierno en funciones envía al PP y a Vox 2.200 páginas para el traspaso de poderes, y el PSOE entrega al juez Pedraz la lista de sus abogados. Canarias sube su renta para familias sin ingresos y Madrid estrena ley de defensa del contribuyente.",
+      "hechos": [
+        {
+          "id": "2026-12-19-gobierno-envia-documentos-traspaso",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp",
+            "vox"
+          ],
+          "titulo": "El Gobierno envía a PP y Vox 2.200 páginas para el traspaso",
+          "resumen": "El Gobierno en funciones envió el viernes 18 de diciembre al PP y a Vox 28 documentos, con 2.200 páginas en total. Responde a lo que pidieron en la reunión del jueves en la Moncloa para preparar el cambio de Gobierno. Según la Moncloa, solo deja fuera los informes del servicio de inteligencia (CNI), que «no pueden compartirse con personal no acreditado».",
+          "queSignifica": "El traspaso de poderes es el paso de información del Gobierno que se va al que llega, para que el nuevo no empiece a ciegas. Los documentos tratan, entre otras cosas, los presupuestos del Estado, las cuentas públicas, los fondos europeos, Gibraltar y Ceuta. El martes 22 de diciembre hay otra reunión, más técnica, sobre economía y política exterior. Para la gente no cambia nada de inmediato.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Europa Press (en Público): El Gobierno remite 2.200 páginas a PP y Vox con la información solicitada para el traspaso de poderes",
+              "url": "https://www.publico.es/politica/gobierno-remite-2-200-paginas-pp-vox-informacion-solicitada-traspaso-poderes.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: El Gobierno entrega a PP y Vox 28 documentos y dice que cumple «todas las peticiones» de Feijóo salvo informes del CNI",
+              "url": "https://elespanol.com/espana/politica/20261218/gobierno-entrega-pp-vox-documentos-dice-cumple-todas-peticiones-feijoo-salvo-informes-cni/1003744500620_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: Moncloa remite 28 documentos a PP y Vox por el traspaso de poderes, pero deja fuera el CNI",
+              "url": "https://theobjective.com/espana/politica/2026-12-18/gobierno-remite-28-documentos-ppy-vox/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "traspaso de poderes",
+            "Moncloa",
+            "CNI",
+            "Feijóo",
+            "Bolaños",
+            "documentos",
+            "nuevo Gobierno"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-19-psoe-entrega-abogados-pedraz",
+          "tipo": "partidos",
+          "partidos": [
+            "pp",
+            "psoe"
+          ],
+          "titulo": "El PSOE entrega al juez Pedraz la lista de sus abogados",
+          "resumen": "El PSOE entregó el viernes 18 de diciembre al juez Santiago Pedraz, de la Audiencia Nacional, la documentación sobre los abogados que contrató entre 2021 y 2025. El juez se la había pedido varias veces en el caso Leire Díez. Le había dado de plazo hasta el lunes 21 y le advirtió de que no entregarla podría ser un delito de desobediencia.",
+          "queSignifica": "El juez investiga si Leire Díez, exmilitante del PSOE, intentó entorpecer causas judiciales y policiales que afectaban al partido, y quién pagó esas maniobras. Con esta lista quiere comprobar quién autorizaba los encargos a abogados. El PSOE no está investigado como partido: el PP pidió que lo esté, y el juez quiere antes escuchar a Leire Díez, Santos Cerdán y Javier Pérez Dolset, citados en enero. Entregar los papeles no es ninguna condena.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: El PSOE entrega al juez Pedraz las hojas de encargo con alrededor de 200 despachos de abogados",
+              "url": "https://www.eldiario.es/politica/psoe-entrega-juez-pedraz-hojas-encargo-alrededor-200-despachos-abogados_1_13747027.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: El PSOE entrega al juez del «caso Leire» la lista de abogados que contrató entre 2021 y 2025",
+              "url": "https://www.elespanol.com/espana/tribunales/20261218/psoe-entrega-juez-investiga-cerdan-leire-listado-abogados-contrato/1003744500367_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: El PSOE entrega al juez del «caso Leire» sus gastos en abogados",
+              "url": "https://theobjective.com/espana/tribunales/2026-12-18/psoe-juez-lista-abogados/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "caso Leire Díez",
+            "Pedraz",
+            "Audiencia Nacional",
+            "abogados",
+            "Santos Cerdán",
+            "desobediencia"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-19-canarias-renta-ciudadania-sube",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Canarias sube la Renta Canaria de Ciudadanía desde enero",
+          "resumen": "El Gobierno de Canarias anunció el viernes 18 de diciembre que quienes cobran la Renta Canaria de Ciudadanía recibirán un 14 % más desde enero. En 2027, una persona sola cobrará 837 € al mes, frente a 565 € en 2023. La cobran unos 11.000 hogares, más de 23.000 personas.",
+          "queSignifica": "Es una ayuda de cada mes para personas y familias de Canarias sin ingresos suficientes, pensada para ayudarlas a salir adelante y a encontrar trabajo. Una familia con un adulto y un menor pasará a cobrar unos 1.272 € al mes, y una con cuatro o más menores, unos 2.026 €. La nota del Gobierno no dice en qué norma se apoya la subida.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Gobierno de Canarias: Las personas perceptoras de la Renta Canaria de Ciudadanía cobrarán un 14% más a partir de enero",
+              "url": "https://www3.gobiernodecanarias.org/noticias/las-personas-perceptoras-de-la-renta-canaria-de-ciudadania-cobraran-un-14-mas-a-partir-de-enero/",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "empleo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Renta Canaria de Ciudadanía",
+            "renta mínima",
+            "ayudas",
+            "Canarias",
+            "pobreza",
+            "servicios sociales"
+          ],
+          "territorios": [
+            "canarias"
+          ]
+        },
+        {
+          "id": "2026-12-19-madrid-ley-defensa-contribuyente",
+          "tipo": "ley",
+          "partidos": [],
+          "titulo": "Madrid tiene una ley nueva para defender a quien paga impuestos",
+          "resumen": "El BOE publica hoy la Ley 7/2026 de Defensa del Contribuyente de la Comunidad de Madrid, aprobada por la Asamblea de Madrid (el parlamento regional) y firmada el 3 de noviembre. Reúne en una sola ley los derechos y servicios de quien paga impuestos a la Comunidad. Crea la Oficina de Defensa del Contribuyente, que atiende quejas y sugerencias.",
+          "queSignifica": "Afecta a quien paga impuestos que gestiona la Comunidad de Madrid, como el de sucesiones o el de transmisiones al comprar un piso usado. La ley obliga a atender también en persona y gratis, a escribir cartas y formularios en lenguaje claro y a ofrecer una carpeta con tus datos fiscales. La Comunidad se compromete a pedir disculpas cuando una sentencia firme diga que vulneró tus derechos.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: Ley 7/2026, de 3 de noviembre, de Defensa del Contribuyente de la Comunidad de Madrid",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26581",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "impuestos"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "contribuyente",
+            "impuestos",
+            "Comunidad de Madrid",
+            "Hacienda",
+            "quejas",
+            "Asamblea de Madrid"
+          ],
+          "territorios": [
+            "madrid"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-18",
       "numero": 19,
       "resumen": "Castilla-La Mancha firma con su universidad un acuerdo de 1.482 millones para 2027-2031. Juanfran Serrano (PSOE) deja la política y la Policía detiene a tres empresarios por la financiación de SALF. Además, la número dos de Interior declaró como investigada por la crisis de Ceuta.",
