@@ -1,10 +1,10 @@
 {
  "fecha": "2026-12-19",
- "generado": "2026-12-19 18:43 (hora peninsular)",
+ "generado": "2026-12-19 20:46 (hora peninsular)",
  "nota": "Solo pistas. Para publicar, abre las noticias y aplica la regla de oro.",
  "temas": [
   {
-   "grupos": 11,
+   "grupos": 10,
    "lineas": [
     "agencia",
     "centro",
@@ -12,7 +12,6 @@
     "progresista"
    ],
    "medios": [
-    "ABC",
     "COPE",
     "Cadena SER",
     "El Debate",
@@ -30,8 +29,8 @@
     "diputad",
     "congres",
     "europe",
-    "investi",
-    "parlame"
+    "parlame",
+    "investi"
    ],
    "titulares": [
     {
@@ -77,7 +76,7 @@
    ]
   },
   {
-   "grupos": 10,
+   "grupos": 7,
    "lineas": [
     "agencia",
     "centro",
@@ -87,22 +86,19 @@
    "medios": [
     "20minutos",
     "El Debate",
-    "El Español",
     "El Mundo",
     "El País",
     "Europa Press",
     "La Razón",
-    "La Vanguardia",
-    "The Objective",
     "elDiario.es"
    ],
    "palabras": [
-    "ceut",
-    "marlask",
     "naciona",
-    "numer",
-    "declar",
-    "segurid"
+    "segurid",
+    "ceut",
+    "audienc",
+    "ciberse",
+    "futur"
    ],
    "titulares": [
     {
@@ -126,93 +122,24 @@
      "url": "https://www.elmundo.es/espana/2026/12/18/6b254991e9cf4a3f108b4585.html"
     },
     {
-     "medio": "El Mundo",
-     "titulo": "La número dos de Marlaska declara a la juez que el ministro conocía las decisiones que tomaba sobre la crisis en Ceuta",
-     "url": "https://www.elmundo.es/espana/2026/12/18/6b25216bfdddff522b8b4582.html"
-    },
-    {
      "medio": "La Razón",
      "titulo": "Los desafíos del futuro Gobierno en defensa: ciberseguridad y una Directiva de Seguridad Nacional",
      "url": "https://www.larazon.es/espana/desafios-futuro-gobierno-defensa-ciberseguridad-directiva-seguridad-nacional_202612196b266cb2e379b114e4e09aa3.html"
     },
     {
-     "medio": "El Español",
-     "titulo": "El vídeo que la juez mostró a la '2' de Marlaska tras recordarle las alertas de Vivas: \"¿El ministro no tuvo 5 minutos para él?\"",
-     "url": "https://www.elespanol.com/espana/tribunales/20261219/video-juez-mostro-marlaska-recordarle-alertas-vivas-ministro-no-minutos/1003744500685_0.html"
-    },
-    {
-     "medio": "El Español",
-     "titulo": "Vivas, tras comparecer la nº2 de Interior ante la juez: \"El próximo paso será que citen a Marlaska y responda si informó a Sánchez\"",
-     "url": "https://www.elespanol.com/espana/politica/20261219/vivas-comparecer-no2-interior-juez-proximo-paso-citen-marlaska-responda-informo-sanchez/1003744500576_0.html"
-    }
-   ]
-  },
-  {
-   "grupos": 9,
-   "lineas": [
-    "centro",
-    "conservadora",
-    "progresista"
-   ],
-   "medios": [
-    "20minutos",
-    "ABC",
-    "COPE",
-    "El Debate",
-    "El Mundo",
-    "El País",
-    "La Razón",
-    "La Vanguardia",
-    "The Objective"
-   ],
-   "palabras": [
-    "carl",
-    "xiv",
-    "juan",
-    "recibe",
-    "leon",
-    "audienc"
-   ],
-   "titulares": [
-    {
-     "medio": "El País",
-     "titulo": "El papa León XIV recibe en audiencia privada a Juan Carlos I",
-     "url": "https://elpais.com/espana/2026-12-19/el-papa-leon-xiv-recibe-en-audiencia-privada-a-juan-carlos-i.html"
-    },
-    {
-     "medio": "El Mundo",
-     "titulo": "León XIV recibe al Rey Emérito en el Vaticano en una audiencia de carácter privado",
-     "url": "https://www.elmundo.es/espana/2026/12/19/6b26b354e4d4d8657c8b45b4.html"
-    },
-    {
-     "medio": "ABC",
-     "titulo": "El Vaticano no incluye la visita de Juan Carlos I en la agenda de León XIV",
-     "url": "https://www.abc.es/espana/vaticano-incluye-visita-juan-carlos-agenda-leon-20261219135420-nt.html"
-    },
-    {
-     "medio": "La Razón",
-     "titulo": "El Papa León XIV recibe en audiencia privada a Juan Carlos I",
-     "url": "https://www.larazon.es/espana/papa-leon-xiv-recibe-audiencia-privada-juan-carlos_202612196b2690fce379b114e4e0aac7.html"
-    },
-    {
      "medio": "El Debate",
-     "titulo": "El Papa León XIV recibe en audiencia privada a Juan Carlos I",
-     "url": "https://www.eldebate.com/espana/casa-real/20261219/papa-leon-xiv-recibe-audiencia-privada-juan-carlos-i_493582.html"
+     "titulo": "La Audiencia Nacional archiva la causa contra Alejandro Betancourt",
+     "url": "https://www.eldebate.com/espana/20261219/audiencia-nacional-archiva-causa-contra-alejandro-betancourt_493557.html"
     },
     {
-     "medio": "The Objective",
-     "titulo": "Zarzuela excluye a dos exjefes de la Casa en su copa de Navidad tras arropar al rey Juan Carlos",
-     "url": "https://theobjective.com/espana/2026-12-19/zarzuela-navidad-juan-carlos/"
+     "medio": "20minutos",
+     "titulo": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
+     "url": "https://www.20minutos.es/nacional/los-desafios-futuro-gobierno-defensa-mas-alla-5-ciberseguridad-una-directiva-seguridad-nacional_7075669_0.html"
     },
     {
-     "medio": "COPE",
-     "titulo": "El Papa León XIV recibe en audiencia privada a Juan Carlos I",
-     "url": "https://www.cope.es/actualidad/espana/noticias/papa-leon-xiv-recibe-audiencia-privada-juan-carlos-i-20261219_3497246.html"
-    },
-    {
-     "medio": "La Vanguardia",
-     "titulo": "Illa recibe a Carles Puigdemont en el Palau de la Generalitat",
-     "url": "https://www.lavanguardia.com/politica/20261218/11712060/illa-recibe-carles-puigdemont-palau-generalitat.html"
+     "medio": "Europa Press",
+     "titulo": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
+     "url": "https://www.europapress.es/seguridad-y-defensa/noticia-desafios-futuro-gobierno-defensa-mas-alla-ciberseguridad-directiva-seguridad-nacional-20261219122956.html"
     }
    ]
   },
@@ -231,11 +158,11 @@
     "elDiario.es"
    ],
    "palabras": [
-    "zapater",
-    "juez",
-    "factur",
-    "contrat",
     "hij",
+    "contrat",
+    "juez",
+    "zapater",
+    "factur",
     "eur"
    ],
    "titulares": [
@@ -274,6 +201,71 @@
   {
    "grupos": 5,
    "lineas": [
+    "centro",
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "20minutos",
+    "ABC",
+    "Cadena SER",
+    "El Confidencial",
+    "El Debate"
+   ],
+   "palabras": [
+    "alert",
+    "doming",
+    "aemet",
+    "metr",
+    "olas",
+    "avis"
+   ],
+   "titulares": [
+    {
+     "medio": "Cadena SER",
+     "titulo": "La previsión de la AEMET anticipa acumulaciones de nieve en el Pirineo de hasta 20 centímetros este domingo y fija la cota entre 900 y 1.100 metros",
+     "url": "https://cadenaser.com/aragon/2026/12/19/la-prevision-de-la-aemet-anticipa-acumulaciones-de-nieve-en-el-pirineo-de-hasta-20-centimetros-este-domingo-y-fija-la-cota-entre-900-y-1100-metros-radio-huesca/"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "Galicia seguirá en alerta roja hasta la tarde del domingo con olas de hasta 12 metros",
+     "url": "https://www.abc.es/espana/galicia/galicia-seguira-alerta-roja-tarde-domingo-olas-20261219191525-nt.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "Alerta naranja y amarilla en la Comunidad Valenciana este domingo: Aemet avisa de las zonas afectadas",
+     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261219/alerta-naranja-amarilla-comunidad-valenciana-este-domingo-aemet-avisa-zonas-afectadas_493620.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "La borrasca Diane mantiene en aviso amarillo este domingo a siete provincias de la comunidad",
+     "url": "https://www.eldebate.com/espana/castilla-y-leon/20261219/borrasca-diane-mantiene-aviso-amarillo-este-domingo-siete-provincias-comunidad_493623.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "La DGT alerta: estas son las carreteras más conflictivas de la Comunidad Valenciana para esta Navidad",
+     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261219/dgt-alerta-estas-son-carreteras-conflictivas-comunidad-valenciana-esta-navidad_493619.html"
+    },
+    {
+     "medio": "El Confidencial",
+     "titulo": "De Galicia a Cantabria: la Aemet activa la alerta roja en estas comunidades de España por olas de hasta 12 metros y vientos de 110 km/h",
+     "url": "https://www.elconfidencial.com/espana/2026-12-19/galicia-cantabria-alerta-roja-comunidades-espana-1qrt_4488390/"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "La DGT avisa de los días con más tráfico esta Navidad: estas son las fechas y horarios que debes evitar",
+     "url": "https://www.20minutos.es/nacional/dgt-avisa-los-dias-con-mas-trafico-esta-navidad-estas-son-las-fechas-horarios-que-debes-evitar_7075725_0.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "Renfe advierte de posibles alteraciones en el servicio ferroviario este sábado y domingo por la borrasca Diane",
+     "url": "https://www.20minutos.es/nacional/renfe-advierte-posibles-alteraciones-servicio-ferroviario-este-sabado-domingo-por-borrasca-diane_7075712_0.html"
+    }
+   ]
+  },
+  {
+   "grupos": 5,
+   "lineas": [
     "agencia",
     "centro",
     "conservadora"
@@ -286,12 +278,12 @@
     "La Vanguardia"
    ],
    "palabras": [
-    "politic",
     "dimitir",
+    "rego",
+    "situaci",
     "sira",
     "cultur",
-    "rego",
-    "situaci"
+    "politic"
    ],
    "titulares": [
     {
@@ -318,6 +310,55 @@
      "medio": "Europa Press",
      "titulo": "Sira Rego, sobre la situación interna de IU tras el 29N: \"En mi cultura política lo que se hace es dimitir\"",
      "url": "https://www.europapress.es/nacional/noticia-sira-rego-situacion-interna-iu-29n-cultura-politica-hace-dimitir-20261219105959.html"
+    }
+   ]
+  },
+  {
+   "grupos": 5,
+   "lineas": [
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "COPE",
+    "El Debate",
+    "El Mundo",
+    "El País",
+    "La Razón"
+   ],
+   "palabras": [
+    "xiv",
+    "audienc",
+    "leon",
+    "privad",
+    "recibe",
+    "papa"
+   ],
+   "titulares": [
+    {
+     "medio": "El País",
+     "titulo": "El papa León XIV recibe en audiencia privada a Juan Carlos I",
+     "url": "https://elpais.com/espana/2026-12-19/el-papa-leon-xiv-recibe-en-audiencia-privada-a-juan-carlos-i.html"
+    },
+    {
+     "medio": "El Mundo",
+     "titulo": "León XIV recibe al Rey Emérito en el Vaticano en una audiencia de carácter privado",
+     "url": "https://www.elmundo.es/espana/2026/12/19/6b26b354e4d4d8657c8b45b4.html"
+    },
+    {
+     "medio": "La Razón",
+     "titulo": "El Papa León XIV recibe en audiencia privada a Juan Carlos I",
+     "url": "https://www.larazon.es/espana/papa-leon-xiv-recibe-audiencia-privada-juan-carlos_202612196b2690fce379b114e4e0aac7.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "El Papa León XIV recibe en audiencia privada a Juan Carlos I",
+     "url": "https://www.eldebate.com/espana/casa-real/20261219/papa-leon-xiv-recibe-audiencia-privada-juan-carlos-i_493582.html"
+    },
+    {
+     "medio": "COPE",
+     "titulo": "El Papa León XIV recibe en audiencia privada a Juan Carlos I",
+     "url": "https://www.cope.es/actualidad/espana/noticias/papa-leon-xiv-recibe-audiencia-privada-juan-carlos-i-20261219_3497246.html"
     }
    ]
   },
@@ -385,11 +426,11 @@
    ],
    "palabras": [
     "inmigra",
+    "pis",
     "polici",
     "ceut",
-    "localiz",
-    "pis",
-    "pater"
+    "pater",
+    "operaci"
    ],
    "titulares": [
     {
@@ -430,66 +471,61 @@
    ]
   },
   {
-   "grupos": 5,
+   "grupos": 4,
    "lineas": [
     "centro",
-    "conservadora"
+    "conservadora",
+    "progresista"
    ],
    "medios": [
     "20minutos",
-    "El Confidencial",
-    "El Debate",
-    "El Mundo",
-    "The Objective"
+    "ABC",
+    "Cadena SER",
+    "El Confidencial"
    ],
    "palabras": [
-    "tempora",
-    "alert",
-    "diane",
-    "maritim",
-    "cantabr",
-    "borrasc"
+    "madrid",
+    "interru",
+    "andaluc",
+    "caid",
+    "tren",
+    "arbol"
    ],
    "titulares": [
     {
-     "medio": "El Mundo",
-     "titulo": "La borrasca Diane provocará un temporal marítimo en el norte y precipitaciones generalizadas en toda España este sábado",
-     "url": "https://www.elmundo.es/espana/2026/12/19/6b2625b8fdddff30618b4584.html"
+     "medio": "Cadena SER",
+     "titulo": "Restablecida la conexión por tren entre Málaga y Madrid tras una avería en la catenaria por la caída de un árbol",
+     "url": "https://cadenaser.com/andalucia/2026/12/19/restablecida-la-conexion-por-tren-entre-malaga-y-madrid-tras-una-averia-en-la-catenaria-por-la-caida-de-un-arbol-ser-malaga/"
     },
     {
-     "medio": "El Mundo",
-     "titulo": "Protección Civil alerta por el temporal Diane, que dejará fuertes vientos, lluvia, nieve y olas de hasta 10 metros desde el sábado",
-     "url": "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html"
+     "medio": "Cadena SER",
+     "titulo": "La caída de un árbol sobre la estructura ferroviaria provoca la interrupción de la alta velocidad entre Andalucía y Madrid",
+     "url": "https://cadenaser.com/andalucia/2026/12/19/interrumpida-la-circulacion-de-la-alta-velocidad-entre-cordoba-y-madrid-por-las-fuertes-rachas-de-viento-radio-cordoba/"
     },
     {
-     "medio": "El Debate",
-     "titulo": "Galicia suma 167 incidencias por la borrasca Diane antes de las horas más complicadas del temporal",
-     "url": "https://www.eldebate.com/espana/galicia/20261219/galicia-suma-167-incidencias-borrasca-diane-antes-horas-complicadas-temporal_493584.html"
+     "medio": "Cadena SER",
+     "titulo": "Interrumpida la circulación de trenes entre Madrid y Andalucía por la caída de un árbol sobre la catenaria",
+     "url": "https://cadenaser.com/andalucia/2026/12/19/interrumpida-la-circulacion-de-trenes-entre-madrid-y-andalucia-por-falta-de-tension-en-la-catenaria-a-causa-del-viento-ser-malaga/"
     },
     {
-     "medio": "The Objective",
-     "titulo": "Sánchez pide prudencia por el temporal marítimo ante el aviso rojo en el norte de España",
-     "url": "https://theobjective.com/espana/politica/2026-12-19/sanchez-prudencia-temporal-maritimo/"
-    },
-    {
-     "medio": "El Confidencial",
-     "titulo": "De Galicia a Cantabria: la Aemet activa la alerta roja en estas comunidades de España por olas de hasta 12 metros y vientos de 110 km/h",
-     "url": "https://www.elconfidencial.com/espana/2026-12-19/galicia-cantabria-alerta-roja-comunidades-espana-1qrt_4488390/"
+     "medio": "ABC",
+     "titulo": "Interrumpida la circulación ferroviaria entre Madrid y Andalucía casi cuatro horas por una incidencia por el viento",
+     "url": "https://www.abc.es/espana/castilla-la-mancha/interrumpida-circulacion-ferroviaria-madrid-andalucia-incidencia-electrificacion-20261219171011-nt.html"
     },
     {
      "medio": "El Confidencial",
-     "titulo": "Emergencias de Asturias envía un mensaje ES-Alert por el aviso rojo en el litoral asturiano",
-     "url": "https://www.elconfidencial.com/espana/2026-12-19/asturias-alerta-roja-fenomenos-costeros-1tna-1tps_4488261/"
-    },
-    {
-     "medio": "El Confidencial",
-     "titulo": "Alerta por la borrasca Diane en España: la Aemet avisa de nieve desde 1.000 metros en el norte y aviso rojo por oleaje en 5 zonas del litoral cantábrico y gallego",
-     "url": "https://www.elconfidencial.com/espana/2026-12-19/alertas-meteorologicas-viento-oleaje-espana-1tna-1tps_4488237/"
+     "titulo": "Se reanuda el tráfico de la alta velocidad entre Madrid y Andalucía tras estar interrumpido tres horas por una incidencia en Toledo",
+     "url": "https://www.elconfidencial.com/espana/2026-12-19/alta-velocidad-madrid-andalucia-interrumpida-1tna-1tps_4488404/"
     },
     {
      "medio": "20minutos",
-     "titulo": "Renfe advierte de posibles alteraciones en el servicio ferroviario este sábado y domingo por la borrasca Diane",
-     "url": "https://www.20minutos.es/nacional/renfe-advierte-posibles-alteraciones-servicio-ferroviario-este-sabado-domingo-por-borrasca-diane_7075712_0.html"
+     "titulo": "Última hora de la borrasca Diane, en directo | El temporal golpea con fuertes vientos, lluvia y nieve y obliga a interrumpir los trenes de Alta Velocidad entre Madrid y Andalucía",
+     "url": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "La borrasca Diane llega con lluvias, nieve, fuertes vientos y olas de 10 metros",
+     "url": "https://www.20minutos.es/nacional/borrasca-diane-llega-con-lluvias-nieve-fuertes-vientos-olas-10-metros_7075637_0.html"
     }
    ]
   },
@@ -502,58 +538,48 @@
    ],
    "medios": [
     "20minutos",
-    "ABC",
+    "COPE",
     "Cadena SER",
-    "El Debate"
+    "The Objective"
    ],
    "palabras": [
-    "vient",
-    "madrid",
-    "andaluc",
-    "interru",
-    "fuert",
-    "circula"
+    "ciberat",
+    "dat",
+    "renfe",
+    "client",
+    "filtrac",
+    "persona"
    ],
    "titulares": [
     {
      "medio": "Cadena SER",
-     "titulo": "Interrumpida la circulación de la alta velocidad entre Madrid y Andalucía por las fuertes rachas de viento",
-     "url": "https://cadenaser.com/andalucia/2026/12/19/interrumpida-la-circulacion-de-la-alta-velocidad-entre-cordoba-y-madrid-por-las-fuertes-rachas-de-viento-radio-cordoba/"
+     "titulo": "La entidad pública Red.es detecta un acceso no autorizado a sus sistemas, aunque descarta una filtración de datos personales",
+     "url": "https://cadenaser.com/nacional/2026/12/19/la-entidad-publica-redes-detecta-un-acceso-no-autorizado-a-sus-sistemas-aunque-descarta-una-filtracion-de-datos-personales-cadena-ser/"
     },
     {
-     "medio": "Cadena SER",
-     "titulo": "Interrumpida la circulación de trenes entre Madrid y Andalucía por falta de tensión en la catenaria a causa del viento",
-     "url": "https://cadenaser.com/andalucia/2026/12/19/interrumpida-la-circulacion-de-trenes-entre-madrid-y-andalucia-por-falta-de-tension-en-la-catenaria-a-causa-del-viento-ser-malaga/"
+     "medio": "The Objective",
+     "titulo": "Red.es sufre un ciberataque pero afirma que no se ha detectado filtración de datos personales",
+     "url": "https://theobjective.com/tecnologia/2026-12-19/red-es-sufre-ciberataque-no-detectado-filtracion-datos-personales/"
     },
     {
-     "medio": "Cadena SER",
-     "titulo": "Una falta de tensión en la catenaria a causa del viento interrumpe la circulación de trenes entre Madrid y Andalucía",
-     "url": "https://cadenaser.com/nacional/2026/12/19/una-falta-de-tension-en-la-catenaria-a-causa-del-viento-interrumpe-la-circulacion-de-trenes-entre-madrid-y-andalucia-cadena-ser/"
-    },
-    {
-     "medio": "Cadena SER",
-     "titulo": "Toledo, Guadalajara y Albacete cierran parques y jardines por las fuertes rachas de viento",
-     "url": "https://cadenaser.com/castillalamancha/2026/12/19/toledo-guadalajara-y-albacete-cierran-parques-y-jardines-por-las-fuertes-rachas-de-viento-ser-toledo/"
-    },
-    {
-     "medio": "ABC",
-     "titulo": "Interrumpida la circulación ferroviaria entre Madrid y Andalucía por una incidencia en la electrificación por el viento",
-     "url": "https://www.abc.es/espana/castilla-la-mancha/interrumpida-circulacion-ferroviaria-madrid-andalucia-incidencia-electrificacion-20261219171011-nt.html"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "Una marea de papanoeles en moto inunda las calles de Madrid por una buena causa",
-     "url": "https://www.eldebate.com/espana/madrid/20261219/marea-papanoeles-moto-inunda-calles-madrid-buena-causa_493537.html"
+     "medio": "COPE",
+     "titulo": "Renfe denuncia un ciberataque con el robo de datos de sus clientes: comprometidos teléfonos móviles, correos electrónicos y números de tarjetas de fidelización",
+     "url": "https://www.cope.es/actualidad/espana/noticias/renfe-denuncia-ciberataque-robo-datos-clientes-comprometidos-telefonos-moviles-correos-electronicos-numeros-tarjetas-fidelizacion-20261218_3497110.html"
     },
     {
      "medio": "20minutos",
-     "titulo": "Última hora de la borrasca Diane, en directo | El temporal golpea con fuertes vientos, lluvia y nieve y obliga a interrumpir los trenes de Alta Velocidad entre Madrid y Andalucía",
-     "url": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html"
+     "titulo": "Renfe advierte a sus clientes de los riesgos tras el reciente ciberataque e indica qué pasos seguir para protegerse",
+     "url": "https://www.20minutos.es/nacional/renfe-advierte-sus-clientes-los-riesgos-tras-reciente-ciberataque-indica-que-pasos-seguir-para-protegerse_7075639_0.html"
     },
     {
      "medio": "20minutos",
-     "titulo": "La borrasca Diane llega con lluvias, nieve, fuertes vientos y olas de 10 metros",
-     "url": "https://www.20minutos.es/nacional/borrasca-diane-llega-con-lluvias-nieve-fuertes-vientos-olas-10-metros_7075637_0.html"
+     "titulo": "Ciberataque a Renfe: estos son los datos de los clientes que han resultado afectados",
+     "url": "https://www.20minutos.es/nacional/ciberataque-renfe-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075624_0.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "De Redsys a Renfe, Aena o Hacienda: la ola de ciberataques en España en solo una semana pone en alerta a empresas y organismos",
+     "url": "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html"
     }
    ]
   },
@@ -571,12 +597,12 @@
     "The Objective"
    ],
    "palabras": [
-    "ponen",
-    "preside",
-    "deber",
     "list",
-    "dese",
-    "autonom"
+    "preside",
+    "autonom",
+    "ponen",
+    "conform",
+    "feijo"
    ],
    "titulares": [
     {
@@ -602,6 +628,145 @@
    ]
   },
   {
+   "grupos": 4,
+   "lineas": [
+    "centro",
+    "conservadora"
+   ],
+   "medios": [
+    "El Confidencial",
+    "El Debate",
+    "El Mundo",
+    "The Objective"
+   ],
+   "palabras": [
+    "tempora",
+    "diane",
+    "maritim",
+    "borrasc",
+    "sabad",
+    "norte"
+   ],
+   "titulares": [
+    {
+     "medio": "El Mundo",
+     "titulo": "La borrasca Diane provocará un temporal marítimo en el norte y precipitaciones generalizadas en toda España este sábado",
+     "url": "https://www.elmundo.es/espana/2026/12/19/6b2625b8fdddff30618b4584.html"
+    },
+    {
+     "medio": "El Mundo",
+     "titulo": "Protección Civil alerta por el temporal Diane, que dejará fuertes vientos, lluvia, nieve y olas de hasta 10 metros desde el sábado",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b24e08be9cf4a75188b4596.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "Galicia suma 167 incidencias por la borrasca Diane antes de las horas más complicadas del temporal",
+     "url": "https://www.eldebate.com/espana/galicia/20261219/galicia-suma-167-incidencias-borrasca-diane-antes-horas-complicadas-temporal_493584.html"
+    },
+    {
+     "medio": "The Objective",
+     "titulo": "Sánchez pide prudencia por el temporal marítimo ante el aviso rojo en el norte de España",
+     "url": "https://theobjective.com/espana/politica/2026-12-19/sanchez-prudencia-temporal-maritimo/"
+    },
+    {
+     "medio": "El Confidencial",
+     "titulo": "Emergencias de Asturias envía un mensaje ES-Alert por el aviso rojo en el litoral asturiano",
+     "url": "https://www.elconfidencial.com/espana/2026-12-19/asturias-alerta-roja-fenomenos-costeros-1tna-1tps_4488261/"
+    }
+   ]
+  },
+  {
+   "grupos": 3,
+   "lineas": [
+    "centro",
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "20minutos",
+    "Cadena SER",
+    "La Razón"
+   ],
+   "palabras": [
+    "nuev",
+    "000",
+    "ley",
+    "niet",
+    "mexic",
+    "protest"
+   ],
+   "titulares": [
+    {
+     "medio": "Cadena SER",
+     "titulo": "Más de 70.000 personas recorren las calles de Francia en una nueva jornada de protestas",
+     "url": "https://cadenaser.com/nacional/2026/12/19/francia-se-blinda-con-el-despliegue-de-70000-agentes-ante-la-amenaza-de-una-nueva-jornada-de-protestas-cadena-ser/"
+    },
+    {
+     "medio": "La Razón",
+     "titulo": "La \"ley de nietos\" genera 60.000 nuevos españoles en México",
+     "url": "https://www.larazon.es/espana/ley-nietos-genera-60000-nuevos-espanoles-mexico_202612196b264ea6ca3ee244ee07c0d7.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "El consulado de México, investigado por la Ley de Nietos, recibió 117.226 solicitudes de nacionalidad antes de las elecciones del 29-N",
+     "url": "https://www.20minutos.es/nacional/consulado-mexico-investigando-ley-nietos-recibio-solicitudes-nacionalidad-antes-elecciones-29n_7075420_0.html"
+    }
+   ]
+  },
+  {
+   "grupos": 3,
+   "lineas": [
+    "centro",
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "ABC",
+    "Cadena SER",
+    "El Confidencial"
+   ],
+   "palabras": [
+    "herid",
+    "acciden",
+    "malag",
+    "coche",
+    "provoc",
+    "contrar"
+   ],
+   "titulares": [
+    {
+     "medio": "Cadena SER",
+     "titulo": "Un coche en sentido contrario provoca un accidente en la A-356 en Málaga",
+     "url": "https://cadenaser.com/andalucia/2026/12/19/un-coche-en-sentido-contrario-provoca-un-accidente-en-la-a-356-en-malaga-ser-malaga/"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "Un coche que circulaba en sentido contrario provoca dos accidentes con heridos en Málaga",
+     "url": "https://www.abc.es/espana/andalucia/malaga/coche-circulaba-sentido-contrario-provoca-dos-accidentes-20261219193731-nts.html"
+    },
+    {
+     "medio": "El Confidencial",
+     "titulo": "Herido un hombre en un accidente entre dos coches en la A-52 a la altura de Vega de Tera (Zamora)",
+     "url": "https://www.elconfidencial.com/espana/2026-12-19/herido-accidente-trafico-vega-tera-1tna-1tps_4488421/"
+    },
+    {
+     "medio": "El Confidencial",
+     "titulo": "Cuatro personas heridas en una colisión entre coches en una rotonda de Vigo",
+     "url": "https://www.elconfidencial.com/espana/2026-12-19/accidente-multiple-vigo-cinco-coches-1tna-1tps_4488423/"
+    },
+    {
+     "medio": "El Confidencial",
+     "titulo": "Tres personas resultan heridas en San Javier (Murcia) tras volcar el turismo en el que viajaban",
+     "url": "https://www.elconfidencial.com/espana/2026-12-19/accidente-trafico-san-javier-heridas-1tna-1tps_4488325/"
+    },
+    {
+     "medio": "El Confidencial",
+     "titulo": "La colisión entre dos vehículos en Vara de Rey de Logroño se salda con un herido trasladado a Los Manzanos",
+     "url": "https://www.elconfidencial.com/espana/2026-12-19/colision-vehiculos-logrono-herido-urgencias-1tna-1tps_4488250/"
+    }
+   ]
+  },
+  {
    "grupos": 3,
    "lineas": [
     "conservadora",
@@ -613,12 +778,12 @@
     "El País"
    ],
    "palabras": [
-    "200",
+    "documen",
     "vox",
+    "200",
     "inform",
     "envi",
-    "pagin",
-    "documen"
+    "pagin"
    ],
    "titulares": [
     {
@@ -645,61 +810,24 @@
     "progresista"
    ],
    "medios": [
-    "El Español",
-    "El Mundo",
-    "elDiario.es"
-   ],
-   "palabras": [
-    "serran",
-    "cerdan",
-    "juanfra",
-    "politic",
-    "derech",
-    "psoe"
-   ],
-   "titulares": [
-    {
-     "medio": "elDiario.es",
-     "titulo": "El diputado del PSOE Juanfran Serrano, que fue mano derecha de Santos Cerdán, anuncia que deja la política",
-     "url": "https://www.eldiario.es/politica/diputado-psoe-juanfran-serrano-mano-derecha-santos-cerdan-anuncia-deja-politica_1_13746810.html"
-    },
-    {
-     "medio": "El Mundo",
-     "titulo": "El diputado del PSOE Juanfran Serrano, que fue mano derecha de Santos Cerdán, renuncia a su acta para la nueva legislatura y deja la política",
-     "url": "https://www.elmundo.es/espana/2026/12/18/6b25346ce9cf4afc518b4573.html"
-    },
-    {
-     "medio": "El Español",
-     "titulo": "Chivite da cobijo en Navarra a los ahijados políticos de Cerdán salpicados por la corrupción: de Juanfran Serrano a Alzórriz",
-     "url": "https://www.elespanol.com/espana/politica/20261219/chivite-da-cobijo-navarra-ahijados-politicos-cerdan-salpicados-corrupcion-juanfran-serrano-alzorriz/1003744500508_0.html"
-    },
-    {
-     "medio": "El Español",
-     "titulo": "Juanfran Serrano, el 'número dos' de Cerdán señalado en el 'caso Leire', renuncia al escaño para irse \"al sector privado\"",
-     "url": "https://www.elespanol.com/espana/politica/20261218/juanfran-serrano-numero-cerdan-senalado-caso-leire-renuncia-escano-aforamiento-irse-sector-privado/1003744500055_0.html"
-    }
-   ]
-  },
-  {
-   "grupos": 3,
-   "lineas": [
-    "conservadora",
-    "progresista"
-   ],
-   "medios": [
     "ABC",
     "Cadena SER",
     "El Debate"
    ],
    "palabras": [
-    "gol",
     "lalig",
     "resumen",
     "jornad",
-    "resulta",
-    "cordob"
+    "gol",
+    "osasun",
+    "sport"
    ],
    "titulares": [
+    {
+     "medio": "Cadena SER",
+     "titulo": "Osasuna 1-3 Villarreal CF: resumen, resultado y goles del partido de la jornada 17 de LaLiga EA Sports",
+     "url": "https://cadenaser.com/nacional/2026/12/19/osasuna-1-3-villarreal-cf-resumen-resultado-y-goles-del-partido-de-la-jornada-17-de-laliga-ea-sports-cadena-ser/"
+    },
     {
      "medio": "Cadena SER",
      "titulo": "Valencia CF 0-2 RCD Espanyol: resumen, resultado y goles del partido de la jornada 17 de LaLiga EA Sports",
@@ -709,11 +837,6 @@
      "medio": "Cadena SER",
      "titulo": "Osasuna-Villarreal CF, en directo: el partido de la jornada 17 de LaLiga, en vivo",
      "url": "https://cadenaser.com/nacional/2026/12/19/osasuna-villarreal-cf-en-directo-el-partido-de-la-jornada-17-de-laliga-en-vivo-cadena-ser/"
-    },
-    {
-     "medio": "Cadena SER",
-     "titulo": "Sevilla FC 4-0 Racing de Santander: resumen, resultado y goles del partido de la jornada 17 de LaLiga",
-     "url": "https://cadenaser.com/nacional/2026/12/19/sevilla-fc-4-0-racing-de-santander-resumen-resultado-y-goles-del-partido-de-la-jornada-17-de-laliga-cadena-ser/"
     },
     {
      "medio": "ABC",
@@ -741,9 +864,9 @@
    "palabras": [
     "guardi",
     "civil",
+    "rianx",
     "industr",
-    "plantac",
-    "marihua",
+    "desmant",
     "nave"
    ],
    "titulares": [
@@ -767,37 +890,36 @@
   {
    "grupos": 3,
    "lineas": [
-    "centro",
     "conservadora"
    ],
    "medios": [
-    "20minutos",
-    "El Español",
-    "La Razón"
+    "El Debate",
+    "El Mundo",
+    "The Objective"
    ],
    "palabras": [
-    "ley",
-    "mexic",
-    "niet",
-    "investi",
-    "naciona",
-    "consula"
+    "gamarr",
+    "vasc",
+    "pais",
+    "pnv",
+    "agend",
+    "dignida"
    ],
    "titulares": [
     {
-     "medio": "La Razón",
-     "titulo": "La \"ley de nietos\" genera 60.000 nuevos españoles en México",
-     "url": "https://www.larazon.es/espana/ley-nietos-genera-60000-nuevos-espanoles-mexico_202612196b264ea6ca3ee244ee07c0d7.html"
+     "medio": "El Mundo",
+     "titulo": "Gamarra apela a los valores de la \"memoria, dignidad y justicia\" para que quienes salieron del País Vasco y Navarra por culpa de ETA puedan votar en esas CCAA",
+     "url": "https://www.elmundo.es/espana/2026/12/19/6b26c39a21efa01e6d8b4577.html"
     },
     {
-     "medio": "El Español",
-     "titulo": "Pedraz investiga irregularidades en la solicitud de nacionalidad por la 'ley de nietos' en el consulado de México",
-     "url": "https://www.elespanol.com/espana/tribunales/20261218/pedraz-investiga-irregularidades-solicitud-nacionalidad-ley-nietos-consulado-mexico/1003744500089_0.html"
+     "medio": "El Debate",
+     "titulo": "Gamarra reivindica el protagonismo del PP en el País Vasco frente al PNV: «La agenda vasca no le pertenece»",
+     "url": "https://www.eldebate.com/espana/pais-vasco/20261219/gamarra-reivindica-protagonismo-pp-pais-vasco-frente-pnv-agenda-vasca-no-le-pertenece_493617.html"
     },
     {
-     "medio": "20minutos",
-     "titulo": "El consulado de México, investigado por la Ley de Nietos, recibió 117.226 solicitudes de nacionalidad antes de las elecciones del 29-N",
-     "url": "https://www.20minutos.es/nacional/consulado-mexico-investigando-ley-nietos-recibio-solicitudes-nacionalidad-antes-elecciones-29n_7075420_0.html"
+     "medio": "The Objective",
+     "titulo": "Gamarra replica a Pradales que la agenda vasca no es propiedad del PNV",
+     "url": "https://theobjective.com/espana/politica/2026-12-19/gamarra-pradales-agenda-vasca-propiedad-pnv/"
     }
    ]
   },
@@ -812,12 +934,12 @@
     "The Objective"
    ],
    "palabras": [
-    "municip",
     "manuec",
+    "municip",
     "eleccio",
     "general",
     "seman",
-    "proxim"
+    "realida"
    ],
    "titulares": [
     {
@@ -848,12 +970,12 @@
     "El Confidencial"
    ],
    "palabras": [
+    "lechaz",
     "detenid",
-    "superme",
     "vallado",
-    "carrer",
     "llevars",
-    "lechaz"
+    "carrer",
+    "superme"
    ],
    "titulares": [
     {
@@ -871,6 +993,37 @@
   {
    "grupos": 2,
    "lineas": [
+    "centro",
+    "conservadora"
+   ],
+   "medios": [
+    "La Razón",
+    "La Vanguardia"
+   ],
+   "palabras": [
+    "agit",
+    "izquier",
+    "vox",
+    "pasaran",
+    "call",
+    "abertza"
+   ],
+   "titulares": [
+    {
+     "medio": "La Razón",
+     "titulo": "La izquierda abertzale agita las calles contra PP y Vox: \"No pasarán\"",
+     "url": "https://www.larazon.es/espana/izquierda-abertzale-agita-calles-vox-pasaran_202612196b26929dca3ee244ee07e057.html"
+    },
+    {
+     "medio": "La Vanguardia",
+     "titulo": "La Mesa del Congreso agita la izquierda: ERC contempla entrar y Frente Amplio lanza su propuesta",
+     "url": "https://www.lavanguardia.com/politica/20261218/11712219/mesa-congreso-abre-debate-izquierda-erc-contempla-entrar-frente-amplio-lanza-propuesta.html"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
     "agencia",
     "conservadora"
    ],
@@ -879,11 +1032,11 @@
     "La Razón"
    ],
    "palabras": [
-    "cambi",
     "iturgai",
-    "regres",
+    "cambi",
     "ezcurr",
-    "sale",
+    "regres",
+    "ministr",
     "europe"
    ],
    "titulares": [
@@ -906,16 +1059,67 @@
     "conservadora"
    ],
    "medios": [
+    "20minutos",
+    "La Razón"
+   ],
+   "palabras": [
+    "loteri",
+    "navidad",
+    "copa",
+    "2026",
+    "sorte",
+    "diciemb"
+   ],
+   "titulares": [
+    {
+     "medio": "La Razón",
+     "titulo": "Feijóo en la copa de Navidad de los trabajadores del PP: \"Vamos a cumplir\"",
+     "url": "https://www.larazon.es/espana/feijoo-copa-navidad-trabajadores-vamos-cumplir_202612196b26521d187d0d4959bb5f3f.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "El Topo o la Copa del Rey... Cuáles son los números más buscados en Guipúzcoa para el sorteo de la Lotería de Navidad de 2026",
+     "url": "https://www.20minutos.es/loterias/loteria-navidad/topo-copa-rey-cuales-son-los-numeros-mas-buscados-guipuzcoa-para-sorteo-loteria-navidad-2026_7074392_0.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "Comprobar Lotería Nacional: resultados de hoy, sábado 19 de diciembre de 2026",
+     "url": "https://www.20minutos.es/nacional/comprobar-loteria-nacional-resultados-hoy-sabado-19-diciembre-2026_7075658_0.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "Por qué no hay sorteo de Lotería Nacional este sábado 19 de diciembre",
+     "url": "https://www.20minutos.es/nacional/por-que-no-hay-sorteo-loteria-nacional-este-sabado-19-diciembre_7075657_0.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "Casi el 40 % del dinero de la Lotería de Navidad corresponde a premios no cantados",
+     "url": "https://www.20minutos.es/loterias/loteria-navidad/casi-40-dinero-loteria-navidad-corresponde-premios-no-cantados_7073909_0.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "Supersticiones sobre la Lotería de Navidad: no existen trucos para aumentar la probabilidad de ganar El Gordo",
+     "url": "https://www.20minutos.es/nacional/supersticiones-sobre-loteria-navidad-no-existen-trucos-para-aumentar-probabilidad-ganar-gordo_7075433_0.html"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
+    "centro",
+    "conservadora"
+   ],
+   "medios": [
     "El Confidencial",
     "El Debate"
    ],
    "palabras": [
-    "castell",
-    "rescata",
+    "mujer",
     "viviend",
+    "rescata",
     "tech",
     "derrumb",
-    "mujer"
+    "castell"
    ],
    "titulares": [
     {
@@ -941,12 +1145,12 @@
     "El Debate"
    ],
    "palabras": [
-    "loteri",
     "navidad",
-    "super",
+    "loteri",
     "galleg",
-    "eur",
-    "habitan"
+    "100",
+    "super",
+    "diner"
    ],
    "titulares": [
     {
@@ -979,10 +1183,10 @@
    "palabras": [
     "illa",
     "catalun",
-    "nuev",
     "respet",
+    "nuev",
     "colabor",
-    "recibir"
+    "normali"
    ],
    "titulares": [
     {
@@ -1005,47 +1209,6 @@
   {
    "grupos": 2,
    "lineas": [
-    "centro",
-    "conservadora"
-   ],
-   "medios": [
-    "20minutos",
-    "COPE"
-   ],
-   "palabras": [
-    "renfe",
-    "ciberat",
-    "client",
-    "dat",
-    "electro",
-    "telefon"
-   ],
-   "titulares": [
-    {
-     "medio": "COPE",
-     "titulo": "Renfe denuncia un ciberataque con el robo de datos de sus clientes: comprometidos teléfonos móviles, correos electrónicos y números de tarjetas de fidelización",
-     "url": "https://www.cope.es/actualidad/espana/noticias/renfe-denuncia-ciberataque-robo-datos-clientes-comprometidos-telefonos-moviles-correos-electronicos-numeros-tarjetas-fidelizacion-20261218_3497110.html"
-    },
-    {
-     "medio": "20minutos",
-     "titulo": "Renfe advierte a sus clientes de los riesgos tras el reciente ciberataque e indica qué pasos seguir para protegerse",
-     "url": "https://www.20minutos.es/nacional/renfe-advierte-sus-clientes-los-riesgos-tras-reciente-ciberataque-indica-que-pasos-seguir-para-protegerse_7075639_0.html"
-    },
-    {
-     "medio": "20minutos",
-     "titulo": "Ciberataque a Renfe: estos son los datos de los clientes que han resultado afectados",
-     "url": "https://www.20minutos.es/nacional/ciberataque-renfe-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075624_0.html"
-    },
-    {
-     "medio": "20minutos",
-     "titulo": "De Redsys a Renfe, Aena o Hacienda: la ola de ciberataques en España en solo una semana pone en alerta a empresas y organismos",
-     "url": "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
     "progresista"
    ],
    "medios": [
@@ -1053,12 +1216,12 @@
     "infoLibre"
    ],
    "palabras": [
-    "200",
-    "entreg",
-    "abogad",
     "psoe",
+    "200",
     "pedraz",
-    "juez"
+    "abogad",
+    "entreg",
+    "alreded"
    ],
    "titulares": [
     {
@@ -1079,74 +1242,14 @@
     "conservadora"
    ],
    "medios": [
-    "El Debate",
-    "El Mundo"
-   ],
-   "palabras": [
-    "gamarr",
-    "protago",
-    "quiniel",
-    "arranqu",
-    "cort",
-    "legisla"
-   ],
-   "titulares": [
-    {
-     "medio": "El Mundo",
-     "titulo": "¿Quiénes protagonizarán el arranque de la legislatura? Gamarra, Montero, Espadas... en las quinielas de las Cortes",
-     "url": "https://www.elmundo.es/espana/2026/12/19/6b258af921efa0e52e8b457a.html"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "Gamarra reivindica el protagonismo del PP en el País Vasco frente al PNV: «La agenda vasca no le pertenece»",
-     "url": "https://www.eldebate.com/espana/pais-vasco/20261219/gamarra-reivindica-protagonismo-pp-pais-vasco-frente-pnv-agenda-vasca-no-le-pertenece_493617.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "conservadora"
-   ],
-   "medios": [
-    "El Mundo",
-    "La Razón"
-   ],
-   "palabras": [
-    "condeco",
-    "liban",
-    "robl",
-    "militar",
-    "multina",
-    "espanol"
-   ],
-   "titulares": [
-    {
-     "medio": "El Mundo",
-     "titulo": "Robles condecora a los militares españoles heridos en Líbano antes de su marcha y pide una \"misión de paz multinacional\" en la frontera con Israel",
-     "url": "https://www.elmundo.es/espana/2026/12/18/6b252cb9fc6c8316488b459e.html"
-    },
-    {
-     "medio": "La Razón",
-     "titulo": "Margarita Robles condecora a 14 militares por su \"permanente\" compromiso con Líbano",
-     "url": "https://www.larazon.es/espana/margarita-robles-condecora-14-militares-permanente-compromiso-libano_202612196b266742187d0d4959bb6ac0.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "conservadora"
-   ],
-   "medios": [
     "ABC",
     "El Debate"
    ],
    "palabras": [
     "junt",
+    "hidrolo",
     "duer",
     "plan",
-    "hidrolo",
     "nuev",
     "paralic"
    ],
@@ -1173,12 +1276,12 @@
     "El Debate"
    ],
    "palabras": [
-    "motoris",
     "juguet",
+    "motoris",
     "papanoe",
     "ningun",
-    "quede",
-    "millar"
+    "millar",
+    "quede"
    ],
    "titulares": [
     {
@@ -1226,66 +1329,6 @@
   {
    "grupos": 2,
    "lineas": [
-    "conservadora"
-   ],
-   "medios": [
-    "ABC",
-    "El Debate"
-   ],
-   "palabras": [
-    "campana",
-    "incendi",
-    "histori",
-    "regresa",
-    "afectad",
-    "hogar"
-   ],
-   "titulares": [
-    {
-     "medio": "ABC",
-     "titulo": "«Reanudamos nuestra historia»: afectados por el incendio de Campanar regresarán a sus hogares tras la reconstrucción",
-     "url": "https://www.abc.es/espana/comunidad-valenciana/reanudamos-historia-afectados-incendio-campanar-regresaran-hogares-20261219140826-nt.html"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "Los vecinos de Campanar recuperan las llaves de sus casas casi tres años después del incendio: «Reaudamos nuestra historia»",
-     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261219/vecinos-campanar-recuperan-llaves-casas-casi-tres-anos-despues-incendio-reaudamos-nuestra-historia_493551.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "conservadora"
-   ],
-   "medios": [
-    "El Debate",
-    "El Español"
-   ],
-   "palabras": [
-    "andaluc",
-    "mejor",
-    "periodi",
-    "seri",
-    "sea",
-    "tarde"
-   ],
-   "titulares": [
-    {
-     "medio": "El Español",
-     "titulo": "Jaime Peñafiel recibe el Premio Andalucía de Periodismo 2026: \"Me alegro que sea hoy, mañana a lo mejor sería tarde",
-     "url": "https://www.elespanol.com/espana/andalucia/20261218/jaime-penafiel-recibe-premio-andalucia-periodismo-alegro-hoy-manana-mejor-tarde/1003744499916_0.html"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "La construcción toma impulso en Andalucía y convierte el empleo en su mejor termómetro",
-     "url": "https://www.eldebate.com/espana/andalucia/20261219/construccion-toma-impulso-andalucia-convierte-empleo-mejor-termometro_493603.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
     "centro"
    ],
    "medios": [
@@ -1293,12 +1336,12 @@
     "El Confidencial"
    ],
    "palabras": [
-    "red",
     "carne",
-    "comerci",
+    "red",
     "animal",
-    "consum",
-    "destina"
+    "comerci",
+    "destina",
+    "consum"
    ],
    "titulares": [
     {
@@ -1426,30 +1469,6 @@
    "hora": "18/12 15:01",
    "titulo": "La secretaria de Estado de Seguridad declara ante la Audiencia Nacional que el CNI no le alertó de la entrada masiva en Ceuta",
    "url": "https://www.eldiario.es/politica/secretaria-seguridad-declara-audiencia-nacional-cni-no-le-alerto-entrada-masiva-ceuta_1_13746658.html"
-  },
-  {
-   "medio": "elDiario.es",
-   "linea": "progresista",
-   "grupo": "eldiario",
-   "hora": "18/12 14:19",
-   "titulo": "El diputado del PSOE Juanfran Serrano, que fue mano derecha de Santos Cerdán, anuncia que deja la política",
-   "url": "https://www.eldiario.es/politica/diputado-psoe-juanfran-serrano-mano-derecha-santos-cerdan-anuncia-deja-politica_1_13746810.html"
-  },
-  {
-   "medio": "elDiario.es",
-   "linea": "progresista",
-   "grupo": "eldiario",
-   "hora": "18/12 13:56",
-   "titulo": "El PSOE pide a la Audiencia Nacional imputar a Dolores de Cospedal: \"Ordenó a Villarejo destruir pruebas\"",
-   "url": "https://www.eldiario.es/politica/psoe-pide-audiencia-nacional-imputar-dolores-cospedal-ordeno-villarejo-destruir-pruebas_1_13746406.html"
-  },
-  {
-   "medio": "elDiario.es",
-   "linea": "progresista",
-   "grupo": "eldiario",
-   "hora": "18/12 13:15",
-   "titulo": "El Constitucional paraliza la entrega a Bukele de un acusado de violación y obliga a la Justicia a reconsiderar su caso",
-   "url": "https://www.eldiario.es/politica/constitucional-paraliza-entrega-bukele-acusado-violacion-obliga-justicia-reconsiderar-caso_1_13596494.html"
   },
   {
    "medio": "infoLibre",
@@ -1607,9 +1626,249 @@
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
+   "hora": "19/12 17:52",
+   "titulo": "Último examen antes de navidad, Cultural - Avilés, síguelo en directo:",
+   "url": "https://cadenaser.com/castillayleon/2026/12/19/ultimo-examen-antes-de-navidad-cultural-aviles-siguelo-en-directo-radio-leon/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 20:33",
+   "titulo": "Torrija del Balonmano Zamora para cerrar el año",
+   "url": "https://cadenaser.com/castillayleon/2026/12/19/torrija-del-balonmano-zamora-para-cerrar-el-ano-radio-zamora/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 20:27",
+   "titulo": "Osasuna 1-3 Villarreal CF: resumen, resultado y goles del partido de la jornada 17 de LaLiga EA Sports",
+   "url": "https://cadenaser.com/nacional/2026/12/19/osasuna-1-3-villarreal-cf-resumen-resultado-y-goles-del-partido-de-la-jornada-17-de-laliga-ea-sports-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 20:04",
+   "titulo": "Restablecida la conexión por tren entre Málaga y Madrid tras una avería en la catenaria por la caída de un árbol",
+   "url": "https://cadenaser.com/andalucia/2026/12/19/restablecida-la-conexion-por-tren-entre-malaga-y-madrid-tras-una-averia-en-la-catenaria-por-la-caida-de-un-arbol-ser-malaga/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 20:27",
+   "titulo": "El River Zamora vuelve a ganar",
+   "url": "https://cadenaser.com/castillayleon/2026/12/19/el-river-zamora-vuelve-a-ganar-radio-zamora/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 20:00",
+   "titulo": "Estados Unidos sospecha que Rusia está detrás de la explosión en una fábrica de armas serbia que dejó 14 muertos",
+   "url": "https://cadenaser.com/nacional/2026/12/19/estados-unidos-sospecha-que-rusia-esta-detras-de-la-explosion-en-una-fabrica-de-armas-serbia-que-dejo-14-muertos-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 20:23",
+   "titulo": "Bryan Zaragoza la lía al hablar de Roberto Fernández: \"Hay que disfrutar de él en el Espanyol porque puede quedarnos poco\"",
+   "url": "https://cadenaser.com/nacional/2026/12/19/bryan-zaragoza-la-lia-al-hablar-de-roberto-fernandez-hay-que-disfrutar-de-el-en-el-espanyol-porque-puede-quedarnos-poco-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 12:43",
+   "titulo": "El registro oficial de la Eurocámara contradice la versión de Vox sobre el diputado que cobra por hacer informes",
+   "url": "https://cadenaser.com/nacional/2026/12/19/vox-diferenciaba-en-el-parlamento-europeo-a-sus-asistentes-locales-de-sus-proveedores-de-servicios-aunque-ahora-diga-que-estan-bajo-el-mismo-paraguas-legal-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 20:13",
+   "titulo": "El Hércules hace el ridículo ante el Real Zaragoza y cierra 2026 con Beto al borde de la destitución",
+   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/19/el-hercules-hace-el-ridiculo-ante-el-real-zaragoza-y-cierra-2026-con-beto-al-borde-de-la-destitucion-radio-alicante/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 19:46",
+   "titulo": "Bada Huesca cae con honor ante El Cisne luchando contra las adversidades y un arbitraje casero",
+   "url": "https://cadenaser.com/aragon/2026/12/19/bada-huesca-cae-con-honor-ante-el-cisne-luchando-contra-las-adversidades-y-un-arbitraje-casero-radio-huesca/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 17:06",
+   "titulo": "Restablecida la circulación ferroviaria entre Madrid y Andalucía tras más de dos horas de suspensión por una incidencia causada por el viento",
+   "url": "https://cadenaser.com/nacional/2026/12/19/una-falta-de-tension-en-la-catenaria-a-causa-del-viento-interrumpe-la-circulacion-de-trenes-entre-madrid-y-andalucia-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 19:27",
+   "titulo": "Beto Company: \"Yo estoy al frente, no me bajo, siempre voy hacia adelante pase lo que pase\"",
+   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/19/beto-company-yo-estoy-al-frente-no-me-bajo-siempre-voy-hacia-adelante-pase-lo-que-pase-radio-alicante/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 18:13",
+   "titulo": "La caída de un árbol sobre la estructura ferroviaria provoca la interrupción de la alta velocidad entre Andalucía y Madrid",
+   "url": "https://cadenaser.com/andalucia/2026/12/19/interrumpida-la-circulacion-de-la-alta-velocidad-entre-cordoba-y-madrid-por-las-fuertes-rachas-de-viento-radio-cordoba/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 19:59",
+   "titulo": "EN DIRECTE: Barça - Reial Societat al 'Què t'hi Jugues, Barça!'",
+   "url": "https://cadenaser.com/cataluna/2026/12/19/en-directe-barca-reial-societat-al-que-thi-jugues-barca-sercat/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 18:09",
+   "titulo": "Interrumpida la circulación de trenes entre Madrid y Andalucía por la caída de un árbol sobre la catenaria",
+   "url": "https://cadenaser.com/andalucia/2026/12/19/interrumpida-la-circulacion-de-trenes-entre-madrid-y-andalucia-por-falta-de-tension-en-la-catenaria-a-causa-del-viento-ser-malaga/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 09:46",
+   "titulo": "Más de 70.000 personas recorren las calles de Francia en una nueva jornada de protestas",
+   "url": "https://cadenaser.com/nacional/2026/12/19/francia-se-blinda-con-el-despliegue-de-70000-agentes-ante-la-amenaza-de-una-nueva-jornada-de-protestas-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 19:42",
+   "titulo": "La solución infalible de Ana Morgade para acabar con la hora punta: \"Es muy sencillo\"",
+   "url": "https://cadenaser.com/nacional/2026/12/19/la-solucion-infalible-de-ana-morgade-para-acabar-con-la-hora-punta-es-muy-sencillo-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 19:37",
+   "titulo": "La librería Gavina Llibres cerrará sus puertas después de Reyes tras más de 25 años de trayectoria",
+   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/19/la-libreria-gavina-llibres-cerrara-sus-puertas-despues-de-reyes-tras-mas-de-25-anos-de-trayectoria-radio-gandia/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 19:38",
+   "titulo": "Iturralde González señala el \"gran problema\" del fútbol actual: \"Esto lo ha traído el VAR...\"",
+   "url": "https://cadenaser.com/nacional/2026/12/19/iturralde-gonzalez-senala-el-gran-problema-del-futbol-actual-esto-lo-ha-traido-el-var-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 19:32",
+   "titulo": "El último 'Robinson Crusoe' vive en La Rioja",
+   "url": "https://cadenaser.com/nacional/2026/12/19/el-ultimo-robinson-crusoe-vive-en-la-rioja-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 18:10",
+   "titulo": "Valencia CF 0-2 RCD Espanyol: resumen, resultado y goles del partido de la jornada 17 de LaLiga EA Sports",
+   "url": "https://cadenaser.com/nacional/2026/12/19/valencia-cf-0-2-rcd-espanyol-resumen-resultado-y-goles-del-partido-de-la-jornada-17-de-laliga-ea-sports-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 19:11",
+   "titulo": "La previsión de la AEMET anticipa acumulaciones de nieve en el Pirineo de hasta 20 centímetros este domingo y fija la cota entre 900 y 1.100 metros",
+   "url": "https://cadenaser.com/aragon/2026/12/19/la-prevision-de-la-aemet-anticipa-acumulaciones-de-nieve-en-el-pirineo-de-hasta-20-centimetros-este-domingo-y-fija-la-cota-entre-900-y-1100-metros-radio-huesca/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 19:16",
+   "titulo": "El Antequera CF busca regalar otra alegría a su afición para despedir el 2026",
+   "url": "https://cadenaser.com/andalucia/2026/12/19/el-antequera-cf-busca-regalar-otra-alegria-a-su-aficion-para-despedir-el-2026-ser-antequera/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 19:15",
+   "titulo": "Un coche en sentido contrario provoca un accidente en la A-356 en Málaga",
+   "url": "https://cadenaser.com/andalucia/2026/12/19/un-coche-en-sentido-contrario-provoca-un-accidente-en-la-a-356-en-malaga-ser-malaga/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 19:13",
+   "titulo": "La entidad pública Red.es detecta un acceso no autorizado a sus sistemas, aunque descarta una filtración de datos personales",
+   "url": "https://cadenaser.com/nacional/2026/12/19/la-entidad-publica-redes-detecta-un-acceso-no-autorizado-a-sus-sistemas-aunque-descarta-una-filtracion-de-datos-personales-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 19:12",
+   "titulo": "Un incendio destruye la cubierta y la primera planta de una vivienda en Corullón",
+   "url": "https://cadenaser.com/castillayleon/2026/12/19/un-incendio-destruye-la-cubierta-y-la-primera-planta-de-una-vivienda-en-corullon-radio-bierzo/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 19:01",
+   "titulo": "Cara para la SD Huesca Femenino y cruz para la UD Barbastro",
+   "url": "https://cadenaser.com/aragon/2026/12/18/el-barbastro-quiere-seguir-en-racha-y-el-femenino-de-la-sd-huesca-despedir-el-ano-con-una-alegria-radio-huesca/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 18:42",
+   "titulo": "Creuar Àfrica per ser futbolista: \"Va arribar un moment que estava molt cansat, però ja no hi havia marxa enrere\"",
+   "url": "https://cadenaser.com/cataluna/2026/12/19/creuar-africa-per-ser-futbolista-va-arribar-un-moment-que-estava-molt-cansat-pero-ja-no-hi-havia-marxa-enrere-sercat/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
    "hora": "19/12 20:49",
    "titulo": "Nieva en el Pirineo: Cerler sigue abierta, Formigal, Panticosa, Astún y Candanchú abren el martes 22",
    "url": "https://cadenaser.com/aragon/2026/12/16/cambio-de-tiempo-a-la-vista-llega-la-nieve-a-las-estaciones-de-esqui-radio-jaca-ser-pirineos/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 18:47",
+   "titulo": "Fuga de película en Bélgica: dos presos sierran barrotes y usan sábanas para escapar de prisión",
+   "url": "https://cadenaser.com/nacional/2026/12/19/fuga-de-pelicula-en-belgica-dos-presos-sierran-barrotes-y-usan-sabanas-para-escapar-de-prision-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "19/12 18:43",
+   "titulo": "El Hospital de Antequera abre una sala de lactancia",
+   "url": "https://cadenaser.com/andalucia/2026/12/19/el-hospital-de-antequera-abre-una-sala-de-lactancia-ser-antequera/"
   },
   {
    "medio": "Cadena SER",
@@ -1631,14 +1890,6 @@
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "19/12 18:10",
-   "titulo": "Valencia CF 0-2 RCD Espanyol: resumen, resultado y goles del partido de la jornada 17 de LaLiga EA Sports",
-   "url": "https://cadenaser.com/nacional/2026/12/19/valencia-cf-0-2-rcd-espanyol-resumen-resultado-y-goles-del-partido-de-la-jornada-17-de-laliga-ea-sports-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
    "hora": "19/12 18:25",
    "titulo": "¡Otro festival del Real Zaragoza para cerrar 2026!",
    "url": "https://cadenaser.com/aragon/2026/12/19/otro-festival-del-real-zaragoza-para-cerrar-2026-radio-zaragoza/"
@@ -1655,33 +1906,9 @@
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "19/12 18:13",
-   "titulo": "Interrumpida la circulación de la alta velocidad entre Madrid y Andalucía por las fuertes rachas de viento",
-   "url": "https://cadenaser.com/andalucia/2026/12/19/interrumpida-la-circulacion-de-la-alta-velocidad-entre-cordoba-y-madrid-por-las-fuertes-rachas-de-viento-radio-cordoba/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
    "hora": "19/12 17:30",
    "titulo": "Osasuna-Villarreal CF, en directo: el partido de la jornada 17 de LaLiga, en vivo",
    "url": "https://cadenaser.com/nacional/2026/12/19/osasuna-villarreal-cf-en-directo-el-partido-de-la-jornada-17-de-laliga-en-vivo-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 18:09",
-   "titulo": "Interrumpida la circulación de trenes entre Madrid y Andalucía por falta de tensión en la catenaria a causa del viento",
-   "url": "https://cadenaser.com/andalucia/2026/12/19/interrumpida-la-circulacion-de-trenes-entre-madrid-y-andalucia-por-falta-de-tension-en-la-catenaria-a-causa-del-viento-ser-malaga/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 17:06",
-   "titulo": "Una falta de tensión en la catenaria a causa del viento interrumpe la circulación de trenes entre Madrid y Andalucía",
-   "url": "https://cadenaser.com/nacional/2026/12/19/una-falta-de-tension-en-la-catenaria-a-causa-del-viento-interrumpe-la-circulacion-de-trenes-entre-madrid-y-andalucia-cadena-ser/"
   },
   {
    "medio": "Cadena SER",
@@ -1703,14 +1930,6 @@
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "19/12 12:43",
-   "titulo": "El registro oficial de la Eurocámara contradice la versión de Vox sobre el diputado que cobra por hacer informes",
-   "url": "https://cadenaser.com/nacional/2026/12/19/vox-diferenciaba-en-el-parlamento-europeo-a-sus-asistentes-locales-de-sus-proveedores-de-servicios-aunque-ahora-diga-que-estan-bajo-el-mismo-paraguas-legal-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
    "hora": "19/12 14:38",
    "titulo": "SER Viajeros Comunitat Valenciana entrega sus premios al turismo en un programa especial desde Villena",
    "url": "https://cadenaser.com/comunitat-valenciana/2026/12/19/ser-viajeros-comunitat-valenciana-entrega-sus-premios-al-turismo-en-un-programa-especial-desde-villena-radio-valencia/"
@@ -1722,206 +1941,6 @@
    "hora": "19/12 18:02",
    "titulo": "Fotos de los XI Premios SER Viajeros Comunitat Valenciana desde Villena",
    "url": "https://cadenaser.com/comunitat-valenciana/2026/12/19/fotos-de-los-xi-premios-ser-viajeros-comunitat-valenciana-desde-villena-radio-valencia/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 17:54",
-   "titulo": "El BM Dólmenes vuelve a quedarse lejos de su mejor versión como visitante",
-   "url": "https://cadenaser.com/andalucia/2026/12/19/el-bm-dolmenes-vuelve-a-quedarse-lejos-de-su-mejor-version-como-visiatante-ser-antequera/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 18:00",
-   "titulo": "Guadalajara premia a una treintena de conductores por dar 0,0 en los controles de alcoholemia de la Policía Local",
-   "url": "https://cadenaser.com/castillalamancha/2026/12/19/guadalajara-premia-a-una-treintena-de-conductores-por-dar-00-en-los-controles-de-alcoholemia-de-la-policia-local-ser-guadalajara/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 17:58",
-   "titulo": "Anabel Alonso y ser madre a los 55 años: \"Siempre penalizan a las mujeres\"",
-   "url": "https://cadenaser.com/nacional/2026/12/19/anabel-alonso-y-ser-madre-a-los-55-anos-siempre-penalizan-a-las-mujeres-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 17:52",
-   "titulo": "Último examen antes de navidad, Cultural - Avilés, síguelo en directo:",
-   "url": "https://cadenaser.com/castillayleon/2026/12/19/ultimo-examen-antes-de-navidad-cultural-aviles-siguelo-en-directo-radio-leon/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 17:42",
-   "titulo": "Bagnaia reconoce la grandeza de Márquez: \"Sabes de mi admiración por Valentino Rossi, pero tú has sido una gran inspiración para mí\"",
-   "url": "https://cadenaser.com/nacional/2026/12/19/bagnaia-reconoce-la-grandeza-de-marquez-sabes-de-mi-admiracion-por-valentino-rossi-pero-tu-has-sido-una-gran-inspiracion-para-mi-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 17:45",
-   "titulo": "Cancelados los belenes vivientes de Colmenar Viejo y Buitrago del Lozoya de este sábado",
-   "url": "https://cadenaser.com/cmadrid/2026/12/19/cancelados-los-belenes-vivientes-de-colmenar-viejo-y-buitrago-del-lozoya-de-este-sabado-ser-madrid-norte/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 17:38",
-   "titulo": "Se cumplen 25 años del Corralito en Argentina: el país afronta un nuevo periodo de recesión con Milei al frente",
-   "url": "https://cadenaser.com/nacional/2026/12/19/se-cumplen-25-anos-del-corralito-en-argentina-el-pais-afronta-un-nuevo-periodo-de-recesion-con-milei-al-frente-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 17:41",
-   "titulo": "Cómo cuidar la salud mental en Navidad: gestionar la soledad, las ausencias y la presión por ser feliz",
-   "url": "https://cadenaser.com/galicia/2026/12/19/como-cuidar-la-salud-mental-en-navidad-gestionar-la-soledad-las-ausencias-y-la-presion-por-ser-feliz-radio-coruna/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 17:22",
-   "titulo": "Roberto Bautista recibe un emotivo homenaje en La Plana Sport Castellón en una despedida inolvidable",
-   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/19/roberto-bautista-recibe-un-emotivo-homenaje-en-la-plana-sport-castellon-en-una-despedida-inolvidable-radio-castellon/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 17:20",
-   "titulo": "La UD Las Palmas se deja remontar en Sabadell tras una imagen preocupante (2-1)",
-   "url": "https://cadenaser.com/canarias/2026/12/19/la-ud-las-palmas-se-deja-remontar-en-sabadell-tras-una-imagen-preocupante-2-1-ser-las-palmas/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 17:16",
-   "titulo": "El tinerfeño Guille Naranjo, nuevo seleccionador de España: \"Estoy muy emocionado, poder entrenar a España es un sueño hecho realidad\"",
-   "url": "https://cadenaser.com/canarias/2026/12/19/el-tinerfeno-guille-naranjo-nuevo-seleccionador-de-espana-estoy-muy-emocionado-poder-entrenar-a-espana-es-un-sueno-hecho-realidad-radio-club-tenerife/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 13:42",
-   "titulo": "Cientos de Papás Noel recorren la Gran Vía de Madrid en moto para dar la bienvenida a la Navidad",
-   "url": "https://cadenaser.com/nacional/2026/12/19/cientos-de-papas-noel-recorren-la-gran-via-de-madrid-en-moto-para-dar-la-bienvenida-a-la-navidad-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 16:52",
-   "titulo": "Per molts anys, Teatre de Lloret!",
-   "url": "https://cadenaser.com/cataluna/2026/12/19/per-molts-anys-teatre-de-lloret-sercat/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 17:03",
-   "titulo": "'The Athletic': El fichaje de Roberto Martínez como sustituto de Mauricio Pochettino, cuestión de flecos",
-   "url": "https://cadenaser.com/nacional/2026/12/19/the-athletic-roberto-martinez-candidato-numero-uno-de-eeuu-para-suceder-a-mauricio-pochettino-como-seleccionador-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 15:36",
-   "titulo": "Tenerife, uno de los lugares que más se transformó durante el franquismo",
-   "url": "https://cadenaser.com/canarias/2026/12/19/tenerife-uno-de-los-lugares-que-mas-se-transformo-durante-el-franquismo-radio-club-tenerife/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 17:01",
-   "titulo": "El temporal provoca daños en la cubierta de Riazor antes del partido contra el Real Madrid",
-   "url": "https://cadenaser.com/nacional/2026/12/19/el-temporal-provoca-danos-en-la-cubierta-de-riazor-antes-del-partido-contra-el-real-madrid-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 16:56",
-   "titulo": "Los elogios del campeón al CB Canarias: \"Son la mejor defensa de la liga. Tienen un equipo muy amplio, no hablaría de un solo jugador\"",
-   "url": "https://cadenaser.com/canarias/2026/12/19/los-elogios-del-campeon-al-cb-canarias-son-la-mejor-defensa-de-la-liga-tienen-un-equipo-muy-amplio-no-hablaria-de-un-solo-jugador-radio-club-tenerife/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 12:37",
-   "titulo": "Entrevista a Rayco García, máximo accionista del CD Tenerife: \"Nuestra afición es inmensamente grande\"",
-   "url": "https://cadenaser.com/canarias/2026/12/19/entrevista-a-rayco-garcia-maximo-accionista-del-cd-tenerife-nuestra-aficion-es-inmensamente-grande-radio-club-tenerife/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 16:41",
-   "titulo": "Desastre total del Racing en Sevilla (4-0)",
-   "url": "https://cadenaser.com/cantabria/2026/12/19/desastre-total-del-racing-en-sevilla-radio-santander/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 16:38",
-   "titulo": "Lily Collins abandona un evento de 'Emily en París' tras confirmarse la asistencia de JD Vance",
-   "url": "https://cadenaser.com/nacional/2026/12/19/lily-collins-abandona-un-evento-de-emily-en-paris-tras-confirmarse-la-asistencia-de-jd-vance-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 16:04",
-   "titulo": "Sevilla FC 4-0 Racing de Santander: resumen, resultado y goles del partido de la jornada 17 de LaLiga",
-   "url": "https://cadenaser.com/nacional/2026/12/19/sevilla-fc-4-0-racing-de-santander-resumen-resultado-y-goles-del-partido-de-la-jornada-17-de-laliga-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 13:05",
-   "titulo": "Panticosa contará con 36 viviendas para trabajadores del sector turístico",
-   "url": "https://cadenaser.com/aragon/2026/12/19/panticosa-contara-con-36-viviendas-para-trabajadores-del-sector-turistico-radio-huesca/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 15:32",
-   "titulo": "Primer fin de semana con el AVE reabierto: cautela entre los viajeros y alivio en los comercios de la estación",
-   "url": "https://cadenaser.com/andalucia/2026/12/19/primer-fin-de-semana-con-el-ave-reabierto-cautela-entre-los-viajeros-y-alivio-en-los-comercios-de-la-estacion-ser-malaga/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 12:10",
-   "titulo": "El 'feminismo' de Vox: proteger a las mujeres para criminalizar a los migrantes",
-   "url": "https://cadenaser.com/nacional/2026/12/19/el-feminismo-de-vox-proteger-a-las-mujeres-para-criminalizar-a-los-migrantes-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "19/12 14:45",
-   "titulo": "Los socios compromisarios de Osasuna tumban el presupuesto",
-   "url": "https://cadenaser.com/navarra/2026/12/19/los-socios-compromisarios-de-osasuna-tumban-el-presupuesto-radio-pamplona/"
   },
   {
    "medio": "El Mundo",
@@ -1938,14 +1957,6 @@
    "hora": "19/12 11:48",
    "titulo": "La Policía despliega una operación para localizar a inmigrantes en 'pisos patera' en Ceuta",
    "url": "https://www.elmundo.es/espana/2026/12/19/6b266078e9cf4a307b8b4581.html"
-  },
-  {
-   "medio": "El Mundo",
-   "linea": "conservadora",
-   "grupo": "unidad-editorial",
-   "hora": "18/12 14:06",
-   "titulo": "El alcalde de Alicante pide disculpas tras su comentario \"homófobo\" a un concejal: \"Lo del churro le encanta, o la porra\"",
-   "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/18/6b250bbae4d4d856788b457b.html"
   },
   {
    "medio": "El Mundo",
@@ -1970,6 +1981,14 @@
    "hora": "18/12 19:15",
    "titulo": "EH Bildu intenta atraer a las izquierdas a Otegi: pide \"abonar el terreno\" mientras Podemos, Compromís y los regionalistas negocian sus grupos",
    "url": "https://www.elmundo.es/espana/2026/12/18/6b2554a4e9cf4aa4278b4579.html"
+  },
+  {
+   "medio": "El Mundo",
+   "linea": "conservadora",
+   "grupo": "unidad-editorial",
+   "hora": "19/12 18:50",
+   "titulo": "Gamarra apela a los valores de la \"memoria, dignidad y justicia\" para que quienes salieron del País Vasco y Navarra por culpa de ETA puedan votar en esas CCAA",
+   "url": "https://www.elmundo.es/espana/2026/12/19/6b26c39a21efa01e6d8b4577.html"
   },
   {
    "medio": "El Mundo",
@@ -2100,44 +2119,108 @@
    "url": "https://www.elmundo.es/espana/2026/12/18/6b254991e9cf4a3f108b4585.html"
   },
   {
-   "medio": "El Mundo",
+   "medio": "ABC",
    "linea": "conservadora",
-   "grupo": "unidad-editorial",
-   "hora": "18/12 14:42",
-   "titulo": "El diputado del PSOE Juanfran Serrano, que fue mano derecha de Santos Cerdán, renuncia a su acta para la nueva legislatura y deja la política",
-   "url": "https://www.elmundo.es/espana/2026/12/18/6b25346ce9cf4afc518b4573.html"
+   "grupo": "vocento",
+   "hora": "19/12 20:38",
+   "titulo": "Un coche que circulaba en sentido contrario provoca dos accidentes con heridos en Málaga",
+   "url": "https://www.abc.es/espana/andalucia/malaga/coche-circulaba-sentido-contrario-provoca-dos-accidentes-20261219193731-nts.html"
   },
   {
-   "medio": "El Mundo",
+   "medio": "ABC",
    "linea": "conservadora",
-   "grupo": "unidad-editorial",
-   "hora": "18/12 14:09",
-   "titulo": "Robles condecora a los militares españoles heridos en Líbano antes de su marcha y pide una \"misión de paz multinacional\" en la frontera con Israel",
-   "url": "https://www.elmundo.es/espana/2026/12/18/6b252cb9fc6c8316488b459e.html"
+   "grupo": "vocento",
+   "hora": "19/12 20:31",
+   "titulo": "Real Sociedad B - Córdoba CF en directo: resumen, goles y minuto a minuto del partido de Segunda División 2026-2027",
+   "url": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/real-sociedad-cordoba-directo-resumen-goles-minuto-20261219165342-dis.html"
   },
   {
-   "medio": "El Mundo",
+   "medio": "ABC",
    "linea": "conservadora",
-   "grupo": "unidad-editorial",
-   "hora": "18/12 13:22",
-   "titulo": "La número dos de Marlaska declara a la juez que el ministro conocía las decisiones que tomaba sobre la crisis en Ceuta",
-   "url": "https://www.elmundo.es/espana/2026/12/18/6b25216bfdddff522b8b4582.html"
+   "grupo": "vocento",
+   "hora": "19/12 20:21",
+   "titulo": "Interrumpida la circulación ferroviaria entre Madrid y Andalucía casi cuatro horas por una incidencia por el viento",
+   "url": "https://www.abc.es/espana/castilla-la-mancha/interrumpida-circulacion-ferroviaria-madrid-andalucia-incidencia-electrificacion-20261219171011-nt.html"
   },
   {
-   "medio": "El Mundo",
+   "medio": "ABC",
    "linea": "conservadora",
-   "grupo": "unidad-editorial",
-   "hora": "18/12 12:55",
-   "titulo": "La juez reclama al 'ex número dos' de María Chivite en el PSOE sus declaraciones de renta por una obra de 163.000 euros en su piso",
-   "url": "https://www.elmundo.es/espana/2026/12/18/6b25121a21efa0422e8b4585.html"
+   "grupo": "vocento",
+   "hora": "19/12 20:09",
+   "titulo": "La banda sonora que afina el espíritu de la Navidad",
+   "url": "https://www.abc.es/espana/castilla-leon/banda-sonora-afina-espiritu-navidad-20261211200957-nt.html"
   },
   {
-   "medio": "El Mundo",
+   "medio": "ABC",
    "linea": "conservadora",
-   "grupo": "unidad-editorial",
-   "hora": "18/12 12:51",
-   "titulo": "Detenido por rociar gasolina a una mujer en una pensión de Gran Canaria y amenazar con prenderle fuego",
-   "url": "https://www.elmundo.es/espana/2026/12/18/6b251df8e9cf4a833e8b45b3.html"
+   "grupo": "vocento",
+   "hora": "19/12 19:51",
+   "titulo": "Ola de ciberataques en España: «Con la IA los hackers están explotando todas las vulnerabilidades»",
+   "url": "https://www.abc.es/espana/ola-ciberataques-espana-ia-hackers-explotando-vulnerabilidades-20261219011936-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "19/12 19:43",
+   "titulo": "Miguel Poveda, catedrático y disfrutón",
+   "url": "https://www.abc.es/espana/madrid/miguel-poveda-catedratico-disfruton-20261219153741-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "19/12 19:36",
+   "titulo": "La gente",
+   "url": "https://www.abc.es/espana/castilla-leon/gente-20261218193621-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "19/12 19:35",
+   "titulo": "NAVIDAD DE COPIA Y PEGA",
+   "url": "https://www.abc.es/espana/castilla-leon/ana-pedrero-navidad-copia-pega-20261219193520-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "19/12 19:17",
+   "titulo": "IU afrontará el enésimo proceso de reformulación tras el descalabro del 29N",
+   "url": "https://www.abc.es/espana/andalucia/iu-afrontara-enesimo-proceso-reformulacion-tras-descalabro-20261219163631-nts.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "19/12 19:15",
+   "titulo": "Galicia seguirá en alerta roja hasta la tarde del domingo con olas de hasta 12 metros",
+   "url": "https://www.abc.es/espana/galicia/galicia-seguira-alerta-roja-tarde-domingo-olas-20261219191525-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "19/12 18:59",
+   "titulo": "1-3: Gran golpe de mano del Toledo en Tarancón",
+   "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/deportes/gran-golpe-mano-toledo-tarancon-20261219185941-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "19/12 18:54",
+   "titulo": "El Córdoba Patrimonio paga muy caros sus errores ante Noia en un duelo directo por la permanencia (4-2)",
+   "url": "https://www.abc.es/espana/andalucia/cordoba/cordoba-patrimonio-paga-caros-errores-ante-noia-20261219185327-nts.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "19/12 18:40",
+   "titulo": "El coraje del Cajasol Ángel Ximénez no basta para frenar al Caserío Ciudad Real (26-28)",
+   "url": "https://www.abc.es/espana/andalucia/cordoba/coraje-cajasol-angel-ximenez-basta-frenar-caserio-20261219183918-nts.html"
   },
   {
    "medio": "ABC",
@@ -2160,14 +2243,6 @@
    "linea": "conservadora",
    "grupo": "vocento",
    "hora": "19/12 18:29",
-   "titulo": "Real Sociedad B - Córdoba CF en directo: resumen, goles y minuto a minuto del partido de Segunda División 2026-2027",
-   "url": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/real-sociedad-cordoba-directo-resumen-goles-minuto-20261219165342-dis.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "19/12 18:29",
    "titulo": "La Junta solicita al Ministerio que paralice la tramitación del nuevo Plan Hidrológico del Duero",
    "url": "https://www.abc.es/espana/castilla-leon/junta-solicita-ministerio-paralizar-tramitacion-plan-hidrologico-20261219133308-nt.html"
   },
@@ -2178,14 +2253,6 @@
    "hora": "19/12 18:25",
    "titulo": "La fábrica de chocolate de Willy Wonka abre en Málaga por Navidad",
    "url": "https://www.abc.es/espana/andalucia/malaga/fabrica-chocolate-willy-wonka-abre-malaga-navidad-20261220181412-nts.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "19/12 18:22",
-   "titulo": "Interrumpida la circulación ferroviaria entre Madrid y Andalucía por una incidencia en la electrificación por el viento",
-   "url": "https://www.abc.es/espana/castilla-la-mancha/interrumpida-circulacion-ferroviaria-madrid-andalucia-incidencia-electrificacion-20261219171011-nt.html"
   },
   {
    "medio": "ABC",
@@ -2250,94 +2317,6 @@
    "hora": "19/12 17:50",
    "titulo": "La Guardia Civil desmantela una plantación industrial de marihuana en una nave de Rianxo",
    "url": "https://www.abc.es/espana/galicia/guardia-civil-desmantela-plantacion-industrial-marihuana-nave-20261219165137-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "19/12 17:46",
-   "titulo": "Adjudicada por 3,3 millones la rehabilitación de la sala hipóstila diseñada por Rafael Moneo para la estación de Atocha",
-   "url": "https://www.abc.es/espana/madrid/adjudicada-millones-rehabilitacion-sala-hipostila-disenada-rafael-20261219174554-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "19/12 17:43",
-   "titulo": "Mueren dos jóvenes en Mallorca tras empotrarse su Porsche contra un árbol",
-   "url": "https://www.abc.es/espana/baleares/mueren-dos-jovenes-mallorca-tras-empotrarse-porsche-20261219093656-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "19/12 17:34",
-   "titulo": "De Azorín y Unamuno a Dalí: Madrid declarará la Edad de Plata Bien de Interés Cultural",
-   "url": "https://www.abc.es/espana/madrid/dali-azorin-unamuno-madrid-declarara-edad-plata-20261219153619-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "19/12 16:50",
-   "titulo": "El Vaticano no incluye la visita de Juan Carlos I en la agenda de León XIV",
-   "url": "https://www.abc.es/espana/vaticano-incluye-visita-juan-carlos-agenda-leon-20261219135420-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "19/12 16:46",
-   "titulo": "Alberto Asarta, diputado de Vox, presidirá la Mesa de Edad del Congreso",
-   "url": "https://www.abc.es/espana/alberto-asarta-diputado-vox-presidira-mesa-edad-20261219161532-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "19/12 16:37",
-   "titulo": "IU afrontará el enésimo un proceso de reformulación tras el descalabro del 29N",
-   "url": "https://www.abc.es/espana/andalucia/iu-afrontara-enesimo-proceso-reformulacion-tras-descalabro-20261219163631-nts.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "19/12 16:08",
-   "titulo": "Miguel Poveda, catedrático y disfrutón",
-   "url": "https://www.abc.es/espana/madrid/miguel-poveda-catedratico-disfruton-20261219153741-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "19/12 16:36",
-   "titulo": "La única empresa aspirante a gestionar la Ciudad del Cine de Toledo no acredita inicialmente su solvencia",
-   "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/unica-empresa-aspirante-gestionar-ciudad-cine-toledo-20261219154614-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "19/12 15:58",
-   "titulo": "«Reanudamos nuestra historia»: afectados por el incendio de Campanar regresarán a sus hogares tras la reconstrucción",
-   "url": "https://www.abc.es/espana/comunidad-valenciana/reanudamos-historia-afectados-incendio-campanar-regresaran-hogares-20261219140826-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "19/12 15:46",
-   "titulo": "La única empresa aspirante a gestionar la Ciudad del Cine de Toledo no acredita inicialmente su solvencia",
-   "url": "https://www.abc.es/espana/comunidad-valenciana/unica-empresa-aspirante-gestionar-ciudad-cine-toledo-20261219154614-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "19/12 15:30",
-   "titulo": "Quince sanitarios de Ciudad Real logran reconocimiento nacional a sus estudios sobre quemaduras",
-   "url": "https://www.abc.es/espana/castilla-la-mancha/quince-sanitarios-ciudad-real-logran-reconocimiento-nacional-20261219152845-nt.html"
   },
   {
    "medio": "La Razón",
@@ -2594,46 +2573,6 @@
    "hora": "18/12 15:06",
    "titulo": "Frente Amplio reclama al PSOE un puesto en la Mesa del Congreso para la separatista balear Carme Gomila",
    "url": "https://www.elespanol.com/espana/20261218/frente-amplio-reclama-psoe-puesto-mesa-congreso-separatista-balear-carme-gomila/1003744499801_0.html"
-  },
-  {
-   "medio": "El Español",
-   "linea": "conservadora",
-   "grupo": "el-espanol",
-   "hora": "18/12 14:30",
-   "titulo": "Pedraz investiga irregularidades en la solicitud de nacionalidad por la 'ley de nietos' en el consulado de México",
-   "url": "https://www.elespanol.com/espana/tribunales/20261218/pedraz-investiga-irregularidades-solicitud-nacionalidad-ley-nietos-consulado-mexico/1003744500089_0.html"
-  },
-  {
-   "medio": "El Español",
-   "linea": "conservadora",
-   "grupo": "el-espanol",
-   "hora": "18/12 14:16",
-   "titulo": "Juanfran Serrano, el 'número dos' de Cerdán señalado en el 'caso Leire', renuncia al escaño para irse \"al sector privado\"",
-   "url": "https://www.elespanol.com/espana/politica/20261218/juanfran-serrano-numero-cerdan-senalado-caso-leire-renuncia-escano-aforamiento-irse-sector-privado/1003744500055_0.html"
-  },
-  {
-   "medio": "El Español",
-   "linea": "conservadora",
-   "grupo": "el-espanol",
-   "hora": "18/12 13:38",
-   "titulo": "Jaime Peñafiel recibe el Premio Andalucía de Periodismo 2026: \"Me alegro que sea hoy, mañana a lo mejor sería tarde",
-   "url": "https://www.elespanol.com/espana/andalucia/20261218/jaime-penafiel-recibe-premio-andalucia-periodismo-alegro-hoy-manana-mejor-tarde/1003744499916_0.html"
-  },
-  {
-   "medio": "El Español",
-   "linea": "conservadora",
-   "grupo": "el-espanol",
-   "hora": "18/12 13:26",
-   "titulo": "La Junta, \"muy insatisfecha\" con la falta de garantías del AVE y el aplazamiento del nuevo sistema de seguridad para final de 2027",
-   "url": "https://www.elespanol.com/espana/andalucia/20261218/junta-insatisfecha-falta-garantias-ave-aplazamiento-nuevo-sistema-seguridad-final/1003744499936_0.html"
-  },
-  {
-   "medio": "El Español",
-   "linea": "conservadora",
-   "grupo": "el-espanol",
-   "hora": "18/12 12:58",
-   "titulo": "La 'dos' de Marlaska declara que informó al ministro de la situación en Ceuta los días previos a la invasión",
-   "url": "https://www.elespanol.com/espana/tribunales/20261218/marlaska-declara-informo-ministro-situacion-ceuta-dias-previos-invasion/1003744499883_0.html"
   },
   {
    "medio": "El Debate",
@@ -2959,6 +2898,30 @@
    "medio": "The Objective",
    "linea": "conservadora",
    "grupo": "the-objective",
+   "hora": "19/12 19:47",
+   "titulo": "Red.es sufre un ciberataque pero afirma que no se ha detectado filtración de datos personales",
+   "url": "https://theobjective.com/tecnologia/2026-12-19/red-es-sufre-ciberataque-no-detectado-filtracion-datos-personales/"
+  },
+  {
+   "medio": "The Objective",
+   "linea": "conservadora",
+   "grupo": "the-objective",
+   "hora": "19/12 19:34",
+   "titulo": "Gamarra replica a Pradales que la agenda vasca no es propiedad del PNV",
+   "url": "https://theobjective.com/espana/politica/2026-12-19/gamarra-pradales-agenda-vasca-propiedad-pnv/"
+  },
+  {
+   "medio": "The Objective",
+   "linea": "conservadora",
+   "grupo": "the-objective",
+   "hora": "19/12 19:13",
+   "titulo": "El PSC reivindica el legado de Pasqual Maragall en su Consell Nacional",
+   "url": "https://theobjective.com/espana/politica/2026-12-19/psc-reivindica-legado-pasqual-maragall/"
+  },
+  {
+   "medio": "The Objective",
+   "linea": "conservadora",
+   "grupo": "the-objective",
    "hora": "19/12 18:39",
    "titulo": "Illa celebra la «normalización plena» de Cataluña tras recibir a Puigdemont: «Ya estamos todos»",
    "url": "https://theobjective.com/espana/politica/2026-12-19/illa-normalizacion-cataluna-puigdemont/"
@@ -3092,30 +3055,6 @@
    "url": "https://theobjective.com/espana/2026-12-19/psoe-millones-creditos-campanas-electorales/"
   },
   {
-   "medio": "The Objective",
-   "linea": "conservadora",
-   "grupo": "the-objective",
-   "hora": "19/12 05:25",
-   "titulo": "Zarzuela excluye a dos exjefes de la Casa en su copa de Navidad tras arropar al rey Juan Carlos",
-   "url": "https://theobjective.com/espana/2026-12-19/zarzuela-navidad-juan-carlos/"
-  },
-  {
-   "medio": "The Objective",
-   "linea": "conservadora",
-   "grupo": "the-objective",
-   "hora": "19/12 05:25",
-   "titulo": "El socio de Bono en el tabaco abandonó sus empresas tras abrirse la inspección fiscal",
-   "url": "https://theobjective.com/espana/2026-12-19/socio-bono-tabaco-empresas-inspeccion-fiscal/"
-  },
-  {
-   "medio": "The Objective",
-   "linea": "conservadora",
-   "grupo": "the-objective",
-   "hora": "19/12 05:25",
-   "titulo": "Marlaska, al borde de la imputación: su ‘número dos’ le implica en la gestión del asalto a Ceuta",
-   "url": "https://theobjective.com/espana/tribunales/2026-12-19/marlaska-imputacion-numero-dos-gestion-asalto-ceuta/"
-  },
-  {
    "medio": "COPE",
    "linea": "conservadora",
    "grupo": "cope",
@@ -3138,6 +3077,38 @@
    "hora": "18/12 18:54",
    "titulo": "El Gobierno envía 2.200 páginas a PP y Vox con las solicitudes planteadas menos los informes del CNI",
    "url": "https://www.cope.es/actualidad/espana/noticias/gobierno-envia-2-200-paginas-pp-vox-solicitudes-planteadas-informes-cni-20261218_3497111.html"
+  },
+  {
+   "medio": "El Confidencial",
+   "linea": "centro",
+   "grupo": "el-confidencial",
+   "hora": "19/12 18:42",
+   "titulo": "Herido un hombre en un accidente entre dos coches en la A-52 a la altura de Vega de Tera (Zamora)",
+   "url": "https://www.elconfidencial.com/espana/2026-12-19/herido-accidente-trafico-vega-tera-1tna-1tps_4488421/"
+  },
+  {
+   "medio": "El Confidencial",
+   "linea": "centro",
+   "grupo": "el-confidencial",
+   "hora": "19/12 18:42",
+   "titulo": "Detenido un hombre de 57 años en San Sebastián por intentar estrangular a una mujer en un club nocturno",
+   "url": "https://www.elconfidencial.com/espana/2026-12-19/detenido-estrangular-mujer-san-sebastian-1tna-1tps_4488422/"
+  },
+  {
+   "medio": "El Confidencial",
+   "linea": "centro",
+   "grupo": "el-confidencial",
+   "hora": "19/12 18:42",
+   "titulo": "Cuatro personas heridas en una colisión entre coches en una rotonda de Vigo",
+   "url": "https://www.elconfidencial.com/espana/2026-12-19/accidente-multiple-vigo-cinco-coches-1tna-1tps_4488423/"
+  },
+  {
+   "medio": "El Confidencial",
+   "linea": "centro",
+   "grupo": "el-confidencial",
+   "hora": "19/12 17:19",
+   "titulo": "Se reanuda el tráfico de la alta velocidad entre Madrid y Andalucía tras estar interrumpido tres horas por una incidencia en Toledo",
+   "url": "https://www.elconfidencial.com/espana/2026-12-19/alta-velocidad-madrid-andalucia-interrumpida-1tna-1tps_4488404/"
   },
   {
    "medio": "El Confidencial",
@@ -3220,14 +3191,6 @@
    "url": "https://www.elconfidencial.com/espana/2026-12-19/plato-la-rioja-guiso-cordero-nombre-curioso-1qrt_4487435/"
   },
   {
-   "medio": "El Confidencial",
-   "linea": "centro",
-   "grupo": "el-confidencial",
-   "hora": "19/12 08:25",
-   "titulo": "Alerta por la borrasca Diane en España: la Aemet avisa de nieve desde 1.000 metros en el norte y aviso rojo por oleaje en 5 zonas del litoral cantábrico y gallego",
-   "url": "https://www.elconfidencial.com/espana/2026-12-19/alertas-meteorologicas-viento-oleaje-espana-1tna-1tps_4488237/"
-  },
-  {
    "medio": "La Vanguardia",
    "linea": "centro",
    "grupo": "godo",
@@ -3308,36 +3271,20 @@
    "url": "https://www.lavanguardia.com/politica/20261218/11712219/mesa-congreso-abre-debate-izquierda-erc-contempla-entrar-frente-amplio-lanza-propuesta.html"
   },
   {
-   "medio": "La Vanguardia",
-   "linea": "centro",
-   "grupo": "godo",
-   "hora": "18/12 14:36",
-   "titulo": "Illa recibe a Carles Puigdemont en el Palau de la Generalitat",
-   "url": "https://www.lavanguardia.com/politica/20261218/11712060/illa-recibe-carles-puigdemont-palau-generalitat.html"
-  },
-  {
-   "medio": "La Vanguardia",
-   "linea": "centro",
-   "grupo": "godo",
-   "hora": "18/12 14:35",
-   "titulo": "Vox bajo la sombra de la corrupción, ¿qué investiga la Fiscalía Europea?",
-   "url": "https://www.lavanguardia.com/politica/20261218/11712130/vox-sombra-corrupcion-que-investiga-fiscalia-europea.html"
-  },
-  {
-   "medio": "La Vanguardia",
-   "linea": "centro",
-   "grupo": "godo",
-   "hora": "18/12 13:03",
-   "titulo": "Aina Calvo, número dos de Marlaska, niega que el CNI le alertara de un asalto a Ceuta",
-   "url": "https://www.lavanguardia.com/politica/20261218/11712022/aina-calvo-numero-dos-marlaska-niega-cni-le-alertara-asalto-ceuta.html"
-  },
-  {
    "medio": "20minutos",
    "linea": "centro",
    "grupo": "20minutos",
    "hora": "19/12 16:30",
    "titulo": "Última hora de la borrasca Diane, en directo | El temporal golpea con fuertes vientos, lluvia y nieve y obliga a interrumpir los trenes de Alta Velocidad entre Madrid y Andalucía",
    "url": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html"
+  },
+  {
+   "medio": "20minutos",
+   "linea": "centro",
+   "grupo": "20minutos",
+   "hora": "19/12 18:27",
+   "titulo": "La DGT avisa de los días con más tráfico esta Navidad: estas son las fechas y horarios que debes evitar",
+   "url": "https://www.20minutos.es/nacional/dgt-avisa-los-dias-con-mas-trafico-esta-navidad-estas-son-las-fechas-horarios-que-debes-evitar_7075725_0.html"
   },
   {
    "medio": "20minutos",
