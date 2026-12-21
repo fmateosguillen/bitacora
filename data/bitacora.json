@@ -2,6 +2,64 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-21",
+      "numero": 21,
+      "resumen": "El Gobierno en funciones indulta en parte al ex fiscal general Álvaro García Ortiz: su castigo de dos años sin poder ejercer el cargo queda en un mes.",
+      "hechos": [
+        {
+          "id": "2026-12-21-indulto-parcial-garcia-ortiz",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp"
+          ],
+          "titulo": "El Gobierno indulta en parte al ex fiscal general García Ortiz",
+          "resumen": "El Consejo de Ministros aprobó el lunes 21 de diciembre un indulto parcial para Álvaro García Ortiz, ex fiscal general del Estado. El Tribunal Supremo lo condenó a dos años sin poder ser fiscal general por difundir datos de la pareja de Isabel Díaz Ayuso. El indulto deja ese castigo en un mes, contado desde que se publique en el BOE.",
+          "queSignifica": "Un indulto es un perdón del Gobierno, total o parcial, de la pena que pone un tribunal. No borra la condena ni la sentencia, y no perdona la indemnización a Alberto González Amador, que ha dicho que lo recurrirá ante el Supremo. El Gobierno en funciones (sigue en el cargo solo para el día a día hasta que haya uno nuevo) lo justifica por «razones de justicia y equidad». García Ortiz lo agradece como «una reparación simbólica a un fallo profundamente injusto»; Borja Sémper, del PP, lo llama «desprecio» a la Justicia y dice que «un Gobierno de Feijóo no indultará corruptos».",
+          "sello": "contrastado",
+          "documentoEsperado": "el real decreto de indulto en el BOE",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: El Gobierno indulta al ex fiscal general y afirma que actuó para «preservar el prestigio» de la Fiscalía",
+              "url": "https://www.eldiario.es/politica/gobierno-indulta-ex-fiscal-general-afirma-actuo-preservar-prestigio-fiscalia_1_13749941.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: El Gobierno indulta a García Ortiz por «justicia y equidad» para reparar «su daño reputacional»",
+              "url": "https://theobjective.com/espana/politica/2026-12-21/gobierno-indulto-garcia-ortiz-justicia-equidad/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Agencias (en El Progreso): El Gobierno indulta parcialmente al exfiscal general García Ortiz «por razones de justicia y equidad»",
+              "url": "https://www.elprogreso.es/espana/gobierno-indulta-parcialmente-ex-fiscal-general-garcia-ortiz-razones-justicia-equidad/202612210912402022195.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: El PP dice que el indulto al ex fiscal general es un «desprecio» a la Justicia",
+              "url": "https://www.eldiario.es/politica/pp-dice-indulto-ex-fiscal-general-desprecio-justicia-gobierno-feijoo-no-indultara-corruptos_1_13750990.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "gobierno"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "indulto",
+            "García Ortiz",
+            "fiscal general",
+            "Fiscalía",
+            "Tribunal Supremo",
+            "González Amador",
+            "Consejo de Ministros"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-19",
       "numero": 20,
       "resumen": "El Gobierno en funciones envía al PP y a Vox 2.200 páginas para el traspaso de poderes, y el PSOE entrega al juez Pedraz la lista de sus abogados. Canarias sube su renta para familias sin ingresos y Madrid estrena ley de defensa del contribuyente.",
