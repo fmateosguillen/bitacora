@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-21",
       "numero": 21,
-      "resumen": "El Gobierno en funciones indulta en parte al ex fiscal general Álvaro García Ortiz: su castigo de dos años sin poder ejercer el cargo queda en un mes.",
+      "resumen": "El Gobierno en funciones indulta en parte al ex fiscal general Álvaro García Ortiz y alarga hasta el 31 de enero las ayudas del escudo social.",
       "hechos": [
         {
           "id": "2026-12-21-indulto-parcial-garcia-ortiz",
@@ -55,6 +55,189 @@
           ],
           "territorios": [
             "estado"
+          ]
+        },
+        {
+          "id": "2026-12-21-escudo-social-31-enero",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "El Gobierno alarga el escudo social hasta el 31 de enero",
+          "resumen": "El Consejo de Ministros aprobó el lunes 21 de diciembre una norma urgente del Gobierno (real decreto-ley). Alarga un mes varias ayudas que terminaban el 31 de diciembre. Sigue prohibido cortar el agua, la luz y el gas a los consumidores vulnerables, y se mantienen los descuentos en la luz.",
+          "queSignifica": "Si tienes el bono social (el descuento en la luz para hogares con menos ingresos), seguirás pagando menos en enero. El descuento es del 42,5 % para los consumidores vulnerables y del 57,5 % para los vulnerables severos. El nuevo Congreso, que empieza el miércoles 23 de diciembre, tiene que votar si la norma sigue adelante.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Ministerio para la Transición Ecológica: El Gobierno prolonga las medidas del escudo social para los consumidores vulnerables",
+              "url": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias/2026/diciembre/el-gobierno-prolonga-las-medidas-del-escudo-social-para-los-cons.html",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "infoLibre: El Gobierno prorroga el escudo social y deja su convalidación en manos de PP y Vox",
+              "url": "https://www.infolibre.es/politica/gobierno-extiende-enero-escudo-social-sera-ejecutivo-pp-vox-decida-si-mantiene_1_2243064.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno",
+            "consumo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "escudo social",
+            "bono social",
+            "luz",
+            "agua",
+            "gas",
+            "cortes de suministro",
+            "Consejo de Ministros"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-21-ceuta-fin-situacion-especial",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "El Gobierno no alargará la situación especial de Ceuta",
+          "resumen": "El ministro Ángel Víctor Torres, en funciones, anunció el lunes 21 de diciembre que la situación especial de Ceuta acaba el 31 de diciembre, como estaba previsto. El Gobierno la declaró en agosto por la llegada de miles de migrantes. El presidente de Ceuta, Juan Jesús Vivas, rechaza ese balance.",
+          "queSignifica": "Desde el 1 de enero no habrá un mando único: cada administración se ocupará de su parte. Torres dice que «la situación se ha reconducido», cuenta 20.000 retornos y devoluciones y 3.572 personas en los centros del Estado. Vivas responde que «no se puede hablar de normalidad, estamos muy lejos de ella». Calcula que siguen en la ciudad unas 11.000 personas, una estimación basada en el consumo de agua.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "La Moncloa: La Situación de Interés para la Seguridad Nacional en Ceuta llegará hasta el 31 de diciembre",
+              "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/politica-territorial-memoria-democratica/Paginas/2026/211226-interes-seguridad-nacional-ceuta.aspx?qfr=2",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "The Objective: Ceuta contradice al Gobierno: Vivas cifra en 11.000 los inmigrantes que siguen en la ciudad",
+              "url": "https://theobjective.com/espana/politica/2026-12-21/vivas-inmigrantes-rechaza-balance-gobierno/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "inmigracion",
+            "seguridad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Ceuta",
+            "migrantes",
+            "Ángel Víctor Torres",
+            "Juan Jesús Vivas",
+            "Marruecos",
+            "frontera",
+            "menores"
+          ],
+          "territorios": [
+            "ceuta"
+          ]
+        },
+        {
+          "id": "2026-12-21-canarias-presupuestos-2027",
+          "tipo": "votacion",
+          "partidos": [],
+          "titulo": "El Parlamento de Canarias aprueba el presupuesto de 2027",
+          "resumen": "El Parlamento de Canarias aprobó el lunes 21 de diciembre, en votación final, el presupuesto de la comunidad para 2027. Suma 13.209 millones de euros, unos 718 millones más que el de este año.",
+          "queSignifica": "El presupuesto dice en qué gastará el dinero el Gobierno de Canarias durante el año: hospitales, colegios, ayudas sociales o vivienda. Según el Gobierno canario, más de 8 de cada 10 euros de la subida van a sanidad, educación, acción social, justicia, seguridad y vivienda. Son las cuartas y últimas cuentas de esta legislatura (los cuatro años entre elecciones).",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Parlamento de Canarias: aprobación de los Presupuestos de 2027",
+              "url": "https://www.parcan.es/noticias/3452/",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Gobierno de Canarias: Matilde Asián agradece el apoyo mayoritario de la Cámara a los cuartos Presupuestos de la legislatura",
+              "url": "https://www3.gobiernodecanarias.org/noticias/matilde-asian-agradece-el-apoyo-mayoritario-de-la-camara-a-los-cuartos-presupuestos-generales-de-la-legislatura/",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "impuestos"
+          ],
+          "subtemas": [
+      "presupuestos"
+     ],
+          "etiquetas": [
+            "Canarias",
+            "presupuesto 2027",
+            "Parlamento de Canarias",
+            "Matilde Asián",
+            "sanidad",
+            "educación"
+          ],
+          "territorios": [
+            "canarias"
+          ]
+        },
+        {
+          "id": "2026-12-21-andalucia-multas-agresiones-sanitarios",
+          "tipo": "votacion",
+          "partidos": [],
+          "titulo": "Andalucía mantiene las multas por agredir a sanitarios",
+          "resumen": "El Parlamento de Andalucía dio el visto bueno el lunes 21 de diciembre a la norma urgente de la Junta (el Gobierno andaluz) contra las agresiones a sanitarios. Votaron a favor todos los grupos.",
+          "queSignifica": "La norma ya se aplicaba desde el 15 de diciembre y con este voto sigue en vigor. Las multas van de 300 a 60.000 €, según la gravedad. Protege a quienes trabajan en la sanidad pública y en la privada.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Parlamento de Andalucía: El Pleno convalida por unanimidad el decreto ley frente a las agresiones a profesionales sanitarios",
+              "url": "https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/actualidad/comunicadosdeprensa.do?id=208894&desc=noticias&utm_campaign=comunicado&utm_medium=rss&utm_source=sindicacion&utm_content=com_208894",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Boletín Oficial de la Junta de Andalucía (BOJA): Decreto-ley 10/2026, de 9 de diciembre",
+              "url": "https://juntadeandalucia.es/boja/2026/240/1",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "sanidad",
+            "seguridad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Andalucía",
+            "agresiones",
+            "médicos",
+            "enfermeras",
+            "multas",
+            "centros de salud",
+            "decreto-ley"
+          ],
+          "territorios": [
+            "andalucia"
+          ]
+        },
+        {
+          "id": "2026-12-21-galicia-fondo-vivienda-protegida",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Galicia crea un fondo para construir vivienda protegida",
+          "resumen": "La Xunta (el Gobierno gallego) aprobó el lunes 21 de diciembre crear el Fondo Galicia de vivienda protegida. Calcula que moverá más de 5.000 millones de euros, entre dinero público y privado. El objetivo es facilitar las primeras 15.000 viviendas.",
+          "queSignifica": "La vivienda protegida tiene un precio máximo que fija la administración. El fondo combinará préstamos de bancos y ayudas de la Xunta a los promotores, de hasta 51.000 € por vivienda. Por ahora se ha creado el fondo: los préstamos se firmarían entre 2027 y 2032. La Xunta no detalla en su nota qué parte de los 5.000 millones es dinero público.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Xunta de Galicia: Rueda anuncia el nuevo Fondo Galicia para impulsar la construcción de vivienda protegida",
+              "url": "https://www.xunta.gal/notas-de-prensa/-/nova/031490/rueda-anuncia-novo-fondo-galicia-que-mobilizara-5-000-para-impulsar-construcion",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "vivienda"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Galicia",
+            "Xunta",
+            "vivienda protegida",
+            "Alfonso Rueda",
+            "préstamos",
+            "promotores"
+          ],
+          "territorios": [
+            "galicia"
           ]
         }
       ]
