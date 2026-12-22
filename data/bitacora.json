@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-22",
       "numero": 22,
-      "resumen": "El PP propone a Cayetana Álvarez de Toledo para presidir el Congreso y Andalucía aprueba su presupuesto de 2027. Además, el BOE publica la rebaja de los carburantes para enero, con menos descuento en la gasolina.",
+      "resumen": "El Congreso da el visto bueno a la subida de las pensiones y a los permisos de 20 semanas. Además, el PP propone a Cayetana Álvarez de Toledo para presidir el Congreso y el Constitucional suspende la «prioridad nacional» en la Comunitat Valenciana.",
       "hechos": [
         {
           "id": "2026-12-22-carburantes-enero",
@@ -427,6 +427,201 @@
             "Ministerio de Educación",
             "profesores",
             "abandono escolar"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-22-congreso-cinco-decretos",
+          "tipo": "votacion",
+          "partidos": [
+            "pp",
+            "vox",
+            "junts",
+            "pnv"
+          ],
+          "titulo": "El Congreso aprueba la subida de las pensiones y los permisos de 20 semanas",
+          "resumen": "El Congreso dio el visto bueno el martes 22 de diciembre a cinco normas urgentes del Gobierno en funciones. Votó la Diputación Permanente, el grupo reducido de diputados que trabaja cuando la cámara está disuelta. La subida de las pensiones salió con 63 votos a favor, incluidos los del PP, y 6 en contra, los de Vox.",
+          "queSignifica": "Las cinco normas siguen en vigor. Las pensiones contributivas suben un 3,5 % desde el 1 de enero. El permiso por nacimiento es de 20 semanas para cada progenitor. Si muere un familiar de primer grado, como un padre o un hijo, son 10 días laborables. También siguen en 2027 las ayudas al transporte público y el impuesto a la banca. Además, hay un tope al coste de los créditos al consumo. Salvo en las pensiones, el PP no participó en la votación y Vox votó en contra. PNV y Junts se abstuvieron en la de los permisos, que salió con 34 votos a favor y 6 en contra.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Demócrata: el Congreso aprueba cinco decretos, incluido el de pensiones",
+              "url": "https://www.democrata.es/politica/congreso-y-senado/el-congreso-convalida-los-decretos-sobre-permisos-banca-credito-y-transporte-y-el-de-pensiones/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: el Congreso aprueba la prórroga del impuesto a la banca y la subida de las pensiones",
+              "url": "https://theobjective.com/espana/politica/2026-12-22/congreso-aprueba-impuesto-banca-pensiones/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "La Región: luz verde a la subida de las pensiones en 2027 y a la ampliación de los permisos",
+              "url": "https://www.laregion.es/espana/aprobadas-subida-pensiones-2027-ampliacion-permisos-congresos-nacimiento-fallecimiento_1_20261222-4540955.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Estrella Digital: qué cambia con los cinco decretos aprobados",
+              "url": "https://www.estrelladigital.es/espana/decretos-diputacion-permanente-pensiones-permisos-abono-transporte-que-cambia/20261222175000455492.html",
+              "tipo": "prensa"
+            }
+          ],
+          "documentoEsperado": "el acuerdo del Congreso que confirma estas cinco normas en el BOE",
+          "temas": [
+            "cortes",
+            "pensiones",
+            "empleo"
+          ],
+          "subtemas": [
+            "congreso"
+          ],
+          "etiquetas": [
+            "Diputación Permanente",
+            "pensiones",
+            "permiso por nacimiento",
+            "permiso por fallecimiento",
+            "abono transporte",
+            "impuesto a la banca",
+            "créditos al consumo",
+            "decretos"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-22-constitucional-ley-valenciana",
+          "tipo": "ley",
+          "partidos": [
+            "pp",
+            "vox"
+          ],
+          "titulo": "El Constitucional suspende la «prioridad nacional» en la Comunitat Valenciana",
+          "resumen": "El Tribunal Constitucional aceptó estudiar el recurso del Gobierno de España contra 20 artículos de una ley valenciana. Lo comunicó el martes 22 de diciembre. Mientras decide, deja sin aplicar casi todos esos artículos. PP y Vox aprobaron la ley en julio.",
+          "queSignifica": "Entre lo suspendido está la «prioridad nacional» para acceder a vivienda y ayudas sociales. También la obligación de llevar la cara descubierta en espacios públicos y cambios sobre igualdad LGTBI en los colegios. El tribunal aún no ha dicho si la ley respeta o no la Constitución. La suspensión es automática cuando la pide el Gobierno. En cinco meses como máximo, el tribunal debe mantenerla o levantarla. El Gobierno de España sostiene que esos artículos pueden ir contra la igualdad que protege la Constitución. El Gobierno valenciano lamenta el recurso y dice que defenderá la ley. Lo ve «un nuevo ataque a nuestro autogobierno».",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: el Constitucional paraliza la prioridad nacional en la Comunitat Valenciana",
+              "url": "https://www.eldiario.es/comunitat-valenciana/tribunal-consitucional-paraliza-prioridad-nacional-aprobada-pp-vox-comunitat-valenciana_1_13753655.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: el Constitucional suspende los artículos sobre la prioridad nacional",
+              "url": "https://theobjective.com/espana/tribunales/2026-12-22/constitucional-suspende-prioridad-nacional-valenciana/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Público: el Constitucional suspende los artículos relativos a la prioridad nacional",
+              "url": "https://www.publico.es/politica/tribunales/constitucional-suspende-articulos-relativos-prioridad-nacional-pp-vox-pais-valencia.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: la respuesta del Gobierno valenciano a la suspensión",
+              "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261222/gobierno-valenciano-senala-pedro-sanchez-despues-tc-suspenda-veto-burka-prioridad-nacional-defensa-nonatos_494477.html",
+              "tipo": "prensa"
+            }
+          ],
+          "documentoEsperado": "la decisión del Tribunal Constitucional en el BOE",
+          "temas": [
+            "justicia",
+            "vivienda",
+            "territorial"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Tribunal Constitucional",
+            "prioridad nacional",
+            "ley valenciana",
+            "burka",
+            "ayudas sociales",
+            "LGTBI",
+            "Generalitat Valenciana"
+          ],
+          "territorios": [
+            "comunidad-valenciana"
+          ]
+        },
+        {
+          "id": "2026-12-22-grupos-congreso-pnv-bng",
+          "tipo": "partidos",
+          "partidos": [
+            "adelante",
+            "compromis",
+            "bng",
+            "pnv",
+            "cc"
+          ],
+          "titulo": "PNV y Coalición Canaria compartirán grupo en el Congreso",
+          "resumen": "PNV y Coalición Canaria anunciaron el martes 22 de diciembre que formarán un grupo parlamentario juntos, con cinco diputados. Se llamará Vasco-Canario y su portavoz será Maribel Vaquero, del PNV. Adelante Andalucía y BNG harán lo mismo, con seis diputados y un portavoz que irá cambiando.",
+          "queSignifica": "Un grupo parlamentario reúne a los diputados que trabajan juntos en el Congreso. Tener uno propio da más tiempo para hablar y más medios. Los partidos pequeños que no lo consiguen comparten el Grupo Mixto. Ahí estará Compromís. En los dos acuerdos, cada partido seguirá votando lo que quiera. Falta el permiso de la Mesa, el equipo que dirige el Congreso. Los grupos tienen cinco días para formarse desde que arranque el nuevo Congreso, el miércoles 23 de diciembre.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: PNV y Coalición Canaria pactan un grupo conjunto en el Congreso",
+              "url": "https://www.eldiario.es/politica/pnv-coalicion-canaria-pactan-grupo-conjunto-congreso-no-caer-mixto_1_13753453.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: PNV y CC acuerdan formar grupo propio con Maribel Vaquero como portavoz",
+              "url": "https://theobjective.com/espana/politica/2026-12-22/pnv-cc-grupo-propio-congreso/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: diez grupos parlamentarios y un Mixto con dos formaciones",
+              "url": "https://democrata.es/politica/congreso-y-senado/resuelto-el-puzle-del-congreso-diez-grupos-parlamentarios-y-un-mixto-reducido-a-dos-formaciones",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: Adelante Andalucía y BNG cierran su alianza para formar grupo en el Congreso",
+              "url": "https://www.elespanol.com/espana/andalucia/20261222/adelante-andalucia-bng-cierran-alianza-formar-grupo-propio-conjunto-congreso/1003744503328_0.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "cortes"
+          ],
+          "subtemas": [
+            "congreso"
+          ],
+          "etiquetas": [
+            "grupo parlamentario",
+            "Grupo Mixto",
+            "Maribel Vaquero",
+            "Grupo Vasco-Canario",
+            "diputados"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-22-fondos-europeos-ultimo-pago",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "España recibe el último pago de los fondos europeos de recuperación",
+          "resumen": "La Comisión Europea ha pagado a España unos 21.300 millones de euros. Lo anunció el Gobierno el martes 22 de diciembre. Es el séptimo y último pago del Plan de Recuperación, el dinero de la Unión Europea para salir de la crisis de la pandemia.",
+          "queSignifica": "De ese dinero, unos 17.200 millones son ayudas que no se devuelven y unos 4.100 millones son préstamos. En total, España ha recibido casi 99.000 millones con este plan. Según el Gobierno, se ha usado en vivienda, energía, transporte y formación digital, entre otras cosas. Bruselas ve cumplidos 141 objetivos de este último pago y otros solo en parte. España tiene dos meses para demostrar que cumplió los que faltan.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "La Moncloa: España recibe el último desembolso del Plan de Recuperación",
+              "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/economia-comercio-empresa/Paginas/2026/221226-ultimo-desembolso-plan-recuperacion.aspx?qfr=2",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "europa",
+            "impuestos"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "fondos europeos",
+            "Plan de Recuperación",
+            "Next Generation",
+            "Comisión Europea",
+            "préstamos"
           ],
           "territorios": [
             "estado"
