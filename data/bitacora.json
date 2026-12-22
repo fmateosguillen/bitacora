@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-22",
       "numero": 22,
-      "resumen": "El BOE publica la rebaja de los carburantes para enero, con menos descuento en la gasolina, y una norma sobre los impuestos de RTVE. Además, Galicia tramitará permisos de trabajo a extranjeros desde marzo.",
+      "resumen": "El PP propone a Cayetana Álvarez de Toledo para presidir el Congreso y Andalucía aprueba su presupuesto de 2027. Además, el BOE publica la rebaja de los carburantes para enero, con menos descuento en la gasolina.",
       "hechos": [
         {
           "id": "2026-12-22-carburantes-enero",
@@ -169,6 +169,268 @@
           "territorios": [
             "galicia"
           ]
+        },
+        {
+          "id": "2026-12-22-alvarez-de-toledo-congreso",
+          "tipo": "partidos",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox"
+          ],
+          "titulo": "El PP propone a Cayetana Álvarez de Toledo para presidir el Congreso",
+          "resumen": "El PP anunció el martes 22 de diciembre su propuesta para presidir las dos cámaras. Alberto Núñez Feijóo, líder del partido, propone a Cayetana Álvarez de Toledo para el Congreso. Para el Senado propone que siga Pedro Rollán, que ya lo preside.",
+          "queSignifica": "Aún no están elegidos: lo votan los diputados y los senadores al estrenar las nuevas Cortes, el miércoles 23 de diciembre. PP y Vox tienen mayoría y han pactado que el PP presida las dos cámaras y que Vox tenga puestos en ambas Mesas. La Mesa es el grupo que organiza el trabajo de cada cámara. El ministro de Hacienda en funciones, Arcadi España, del PSOE, dice que la elección de Álvarez de Toledo no es «un mensaje de moderación ni de concordia».",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: Feijóo elige a Cayetana Álvarez de Toledo como presidenta del Congreso",
+              "url": "https://www.eldiario.es/politica/feijoo-elige-cayetana-alvarez-toledo-presidenta-congreso_1_13753468.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: Cayetana Álvarez de Toledo será la presidenta del Congreso y Pedro Rollán repetirá en el Senado",
+              "url": "https://www.elespanol.com/espana/politica/20261222/cayetana-alvarez-toledo-presidenta-congreso-diputados-pedro-rollan-repetira-senado/1003744503901_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: Feijóo coloca a Álvarez de Toledo al frente del Congreso y Rollán seguirá en el Senado",
+              "url": "https://theobjective.com/espana/politica/2026-12-22/pedor-rollan-alvarez-toledo/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "infoLibre: Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán el Senado",
+              "url": "https://www.infolibre.es/politica/pedro-rollan-sera-presidente-senado-cayetana-alvarez-toledo-presidira-congreso_1_2243120.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: Moncloa critica la apuesta de Feijóo por Álvarez de Toledo",
+              "url": "https://theobjective.com/espana/politica/2026-12-22/moncloa-feijoo-alvarez-toledo/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "cortes"
+          ],
+          "subtemas": [
+            "congreso",
+            "senado"
+          ],
+          "etiquetas": [
+            "Cayetana Álvarez de Toledo",
+            "Pedro Rollán",
+            "Feijóo",
+            "presidencia del Congreso",
+            "presidencia del Senado",
+            "Mesa del Congreso"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-22-psoe-portavoces",
+          "tipo": "partidos",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "erc",
+            "fa"
+          ],
+          "titulo": "Patxi López y Juan Espadas siguen como portavoces del PSOE",
+          "resumen": "El PSOE mantiene a Patxi López como portavoz en el Congreso y a Juan Espadas en el Senado. Lo propuso el lunes 21 de diciembre Francina Armengol. Ella preside la gestora, el equipo que dirige el partido hasta que elija nuevo líder.",
+          "queSignifica": "El portavoz habla en nombre de los diputados o senadores de su partido y dirige su trabajo diario. López seguirá al menos hasta que el PSOE elija a su nuevo líder, y aún no hay fecha para eso. Dice que hará una oposición «radical» pero educada a PP y Vox. Armengol responderá a Alberto Núñez Feijóo en el debate de investidura, en el que el Congreso vota si le hace presidente. Además, el PSOE ha pactado con otros partidos de izquierda que ERC tenga un puesto en la Mesa del Congreso y Frente Amplio otro en la del Senado.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: Armengol decide mantener a Patxi López y Juan Espadas como portavoces del PSOE en el Congreso y el Senado",
+              "url": "https://www.eldiario.es/politica/armengol-decide-mantener-patxi-lopez-juan-espadas-portavoces-psoe-congreso-senado_1_13751680.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "La Región: El PSOE mantiene a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
+              "url": "https://www.laregion.es/espana/psoe-patxi-lopez-juan-espadas-portavoces-congreso-senado_1_20261222-4540637.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: Patxi López dice que el PSOE defenderá el legado de Sánchez y vigilará recortes",
+              "url": "https://theobjective.com/espana/politica/2026-12-22/patxi-lopez-psoe-defendera-legado-sanchez/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "cortes"
+          ],
+          "subtemas": [
+            "congreso",
+            "senado"
+          ],
+          "etiquetas": [
+            "Patxi López",
+            "Juan Espadas",
+            "Francina Armengol",
+            "portavoz",
+            "gestora",
+            "Mesa del Congreso"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-22-ceuta-testigos-tardon",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "La jueza de la crisis de Ceuta llama como testigos a altos cargos",
+          "resumen": "La jueza de la Audiencia Nacional María Tardón ha citado como testigos a varios altos cargos. Estudia la entrada masiva de migrantes en Ceuta del 30 y 31 de julio. Entre ellos están Mercedes González, directora de la Guardia Civil, el 26 de enero, y Diego Rubio, jefe de gabinete de Pedro Sánchez, el 27.",
+          "queSignifica": "Un testigo no está investigado: tiene que contar lo que sabe y decir la verdad. La jueza quiere saber qué avisos llegaron al Gobierno y si se valoraron bien las medidas que se pedían desde Ceuta. También llama a los jefes de gabinete de los ministerios de Defensa y de Política Territorial y al comandante general de Ceuta. En el caso hay dos investigados: la secretaria de Estado de Seguridad, Aina Calvo, y el exdelegado del Gobierno en Ceuta, Miguel Ángel Pérez Triano. Estar investigado no es estar condenado.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: La jueza que investiga la entrada en Ceuta cita como testigos a la directora de la Guardia Civil y al jefe de Gabinete de Sánchez",
+              "url": "https://www.eldiario.es/politica/jueza-investiga-entrada-ceuta-cita-testigos-directora-general-guardia-civil-jefe-gabinete-sanchez_1_13753668.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: La juez Tardón llama a declarar al comandante general de Ceuta y a los jefes de gabinete de Sánchez, Torres y Robles",
+              "url": "https://www.elespanol.com/espana/tribunales/20261222/juez-tardon-llama-declarar-comandante-general-ceuta-jefes-gabinete-sanchez-torres-robles/1003744504001_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: La Audiencia Nacional cita como testigo a la directora de la Guardia Civil",
+              "url": "https://www.eldebate.com/espana/20261222/audiencia-nacional-imputa-directora-guardia-civil-invasion-ceuta_494455.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "inmigracion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Ceuta",
+            "Audiencia Nacional",
+            "jueza Tardón",
+            "Mercedes González",
+            "Diego Rubio",
+            "Guardia Civil",
+            "testigos",
+            "entrada masiva"
+          ],
+          "territorios": [
+            "ceuta"
+          ]
+        },
+        {
+          "id": "2026-12-22-andalucia-presupuestos-2027",
+          "tipo": "votacion",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "adelante"
+          ],
+          "titulo": "El Parlamento de Andalucía aprueba el presupuesto de 2027",
+          "resumen": "El Parlamento de Andalucía aprobó el martes 22 de diciembre, en votación final, el presupuesto de la comunidad para 2027. Suma 54.716 millones de euros. Votaron a favor PP y Vox, y en contra PSOE, Adelante Andalucía y Por Andalucía.",
+          "queSignifica": "El presupuesto decide en qué gasta su dinero la Junta de Andalucía (el Gobierno andaluz) durante el año. Unos 17.000 millones son para sanidad, un 6,4 % más que este año. Para vivienda hay unos 955 millones, un 22 % más. Son las primeras cuentas del Gobierno de coalición de PP y Vox. Manuel Gavira, de Vox, las resume así: «Más sanidad, más vivienda, más campo».",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Parlamento de Andalucía: El Parlamento aprueba definitivamente el Presupuesto de la Comunidad Autónoma de Andalucía para 2027",
+              "url": "https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/actualidad/comunicadosdeprensa.do?id=208914",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "El Debate: Moreno saca adelante sus primeros presupuestos con Vox, 54.716 millones para Andalucía",
+              "url": "https://www.eldebate.com/espana/andalucia/20261222/moreno-canta-gordo-primeros-presupuestos-vox-repartir-54716-millones-andalucia_494404.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "impuestos"
+          ],
+          "subtemas": [
+            "presupuestos"
+          ],
+          "etiquetas": [
+            "Andalucía",
+            "presupuestos",
+            "Parlamento de Andalucía",
+            "Junta de Andalucía",
+            "2027",
+            "sanidad",
+            "vivienda",
+            "Carolina España"
+          ],
+          "territorios": [
+            "andalucia"
+          ]
+        },
+        {
+          "id": "2026-12-22-canarias-combustibles-la-palma",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Canarias alarga la rebaja de impuestos a los combustibles hasta marzo",
+          "resumen": "El Gobierno de Canarias aprobó el martes 22 de diciembre una norma urgente (decreto ley) con rebajas de impuestos. Los combustibles seguirán sin pagar IGIC, el impuesto canario a las compras, hasta el 31 de marzo de 2027. También alarga hasta el 30 de junio las ayudas fiscales a los afectados por el volcán de La Palma.",
+          "queSignifica": "Si echas gasolina o compras gas en Canarias, seguirás sin pagar IGIC por ello desde el 1 de enero. La rebaja puede acabar antes si los carburantes no son al menos un 15 % más caros que un año antes. Agricultores y transportistas recuperarán además parte de otro impuesto sobre el combustible. En La Palma, quien compre una casa o un coche para sustituir los que destruyó el volcán en 2021 no pagará el impuesto de esa compra.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Gobierno de Canarias: prórroga de las medidas fiscales de apoyo a La Palma y de la bonificación a los combustibles en 2027",
+              "url": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-prorroga-medidas-fiscales-apoyo-reconstruccion-de-la-palma-y-extiende-en-2027-bonificacion-combustibles/",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "impuestos",
+            "consumo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Canarias",
+            "La Palma",
+            "IGIC",
+            "gasolina",
+            "combustibles",
+            "volcán",
+            "transportistas",
+            "agricultores"
+          ],
+          "territorios": [
+            "canarias"
+          ]
+        },
+        {
+          "id": "2026-12-22-gasto-educacion-becas",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "El gasto público en educación sube un 4,9 % en un curso",
+          "resumen": "El Ministerio de Educación publicó el martes 22 de diciembre los datos del curso 2024-2025. El gasto público en educación fue de 71.396 millones de euros, unos 3.330 millones más que el curso anterior. El dinero para becas y ayudas subió un 6,4 %, hasta casi 3.992 millones.",
+          "queSignifica": "Son datos de un curso ya terminado: no cambian las becas de ahora. Unos 3,1 millones de alumnos recibieron una beca o ayuda, casi 94.000 más que el curso anterior. En los centros no universitarios hay 10,9 alumnos por cada profesor, frente a 11,1. El abandono escolar temprano, los jóvenes que dejan pronto los estudios, bajó del 13 % al 12,8 %.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "La Moncloa: El gasto público en educación aumenta en más de 3.300 millones y la inversión en becas y ayudas al estudio crece un 6,4 %",
+              "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/educacion-fp-deportes/Paginas/2026/221226-gasto-publico-educacion.aspx",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "educacion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "educación",
+            "becas",
+            "gasto público",
+            "Ministerio de Educación",
+            "profesores",
+            "abandono escolar"
+          ],
+          "territorios": [
+            "estado"
+          ]
         }
       ]
     },
@@ -328,8 +590,8 @@
             "impuestos"
           ],
           "subtemas": [
-      "presupuestos"
-     ],
+            "presupuestos"
+          ],
           "etiquetas": [
             "Canarias",
             "presupuesto 2027",
