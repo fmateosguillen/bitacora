@@ -2,6 +2,177 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-22",
+      "numero": 22,
+      "resumen": "El BOE publica la rebaja de los carburantes para enero, con menos descuento en la gasolina, y una norma sobre los impuestos de RTVE. Además, Galicia tramitará permisos de trabajo a extranjeros desde marzo.",
+      "hechos": [
+        {
+          "id": "2026-12-22-carburantes-enero",
+          "tipo": "boe",
+          "partidos": [],
+          "titulo": "El descuento de la gasolina baja a 15 céntimos en enero",
+          "resumen": "El BOE publica el martes 22 de diciembre una norma urgente del Gobierno en funciones (real decreto-ley). Alarga hasta el 31 de enero la rebaja de impuestos a los carburantes. El gasóleo mantiene 20 céntimos menos por litro y la gasolina pasa de 20 a 15.",
+          "queSignifica": "Si llenas un depósito de 50 litros, el descuento en gasolina será de unos 7,50 €, en vez de 10 €. En gasóleo seguirá en 10 €. El Ministerio de Hacienda dice que la ayuda a la gasolina baja porque su precio «se ha moderado». También siguen en enero las ayudas al combustible para agricultores, pescadores y transportistas. El nuevo Congreso tiene que votar si la norma sigue adelante.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: Real Decreto-ley 49/2026, medidas por la crisis en Oriente Medio",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26787",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Ministerio de Agricultura: el Gobierno en funciones prorroga las ayudas al gasóleo agrario y pesquero hasta el 31 de enero",
+              "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-en-funciones-prorroga-las-ayudas-extraordinarias-al-gas-leo-agrario-y-pesquero-hasta-el-31-de-enero/f844813c-dee8-4d5b-bef6-8d55fb64bdd8",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Europa Press (en Diario de Pontevedra): El Gobierno prorroga en enero los descuentos a carburantes y al bono social",
+              "url": "https://www.diariodepontevedra.es/economia/gobierno-prorroga-enero-descuentos-carburantes-bono-social-subida-precios/202612212326441482473.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "La Región: El Gobierno amplía en enero los descuentos al combustible, 20 céntimos para el diésel y 15 para la gasolina",
+              "url": "https://www.laregion.es/economia/gobierno-amplia-enero-descuentos-combustible-diesel-gasolina_1_20261221-4539956.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Roams: La gasolina pierde 5 céntimos de descuento en enero; el gasóleo mantiene los 20",
+              "url": "https://roams.es/actualidad/energia/gasolina-pierde-5-centimos-descuento-enero-gasoleo-20/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "impuestos",
+            "consumo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "gasolina",
+            "gasóleo",
+            "diésel",
+            "carburantes",
+            "descuento",
+            "combustible",
+            "transportistas",
+            "agricultores"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-22-rtve-iva",
+          "tipo": "boe",
+          "partidos": [
+            "pp",
+            "vox"
+          ],
+          "titulo": "El Estado podrá compensar a RTVE los impuestos que no recupere",
+          "resumen": "El BOE publica el martes 22 de diciembre una norma urgente del Gobierno en funciones (real decreto-ley) sobre RTVE, la radio y televisión públicas. Los impuestos que RTVE no pueda recuperar contarán como coste del servicio público. Así, el Estado podrá compensarlos con dinero público.",
+          "queSignifica": "No cambia nada en lo que ves o escuchas. RTVE y Hacienda discuten desde 2015 cuánto IVA (el impuesto de las compras) puede descontarse la cadena, y hay unos 941 millones de euros en juego. El Gobierno asegura que la norma no perdona ninguna deuda y que RTVE pagará cuando le toque. El nuevo Congreso tiene 30 días para votar si sigue adelante, y PP y Vox tienen allí la mayoría. Los dos votaron en julio contra una norma anterior sobre este asunto, que fue rechazada.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: Real Decreto-ley 48/2026, para garantizar el servicio público de RTVE",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26786",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "elDiario.es (Vertele): El Gobierno aprueba un decreto sobre las finanzas de RTVE, que necesita la luz verde de PP y Vox",
+              "url": "https://www.eldiario.es/vertele/noticias/gobierno-aprueba-decreto-blindar-finanzas-rtve-necesita-luz-verde-pp-vox_1_13735396.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: El decreto sobre RTVE, que PP y Vox deberán votar en el Congreso",
+              "url": "https://theobjective.com/espana/politica/2026-12-21/gobierno-mil-millones-rtve-pp-vox/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "impuestos",
+            "gobierno"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "RTVE",
+            "televisión pública",
+            "Televisión Española",
+            "IVA",
+            "Hacienda",
+            "deuda"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-22-empleo-turismo-noviembre",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "El turismo da trabajo a casi 2,9 millones de personas",
+          "resumen": "El Ministerio de Industria y Turismo publicó el lunes 21 de diciembre los datos de empleo de noviembre. Había 2.891.860 personas dadas de alta en la Seguridad Social en trabajos de turismo. Son unas 103.000 más que un año antes, un 3,7 % más.",
+          "queSignifica": "Cerca de 1 de cada 8 personas que trabajan en España lo hacen en el turismo. Casi la mitad del aumento viene de bares y restaurantes. El dato cuenta personas dadas de alta, no dice cuánto cobran ni cuántas horas trabajan. No cambia ninguna ayuda ni ningún trámite.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "La Moncloa: El empleo turístico alcanza los 2,8 millones de afiliados en noviembre, un 3,7 % más que hace un año",
+              "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/industria-turismo/Paginas/211226-empleo-turistico-noviembre.aspx",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "empleo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "turismo",
+            "empleo",
+            "trabajo",
+            "hostelería",
+            "bares",
+            "hoteles",
+            "Seguridad Social"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-22-galicia-permisos-trabajo",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Galicia tramitará permisos de trabajo a extranjeros desde el 1 de marzo",
+          "resumen": "La Xunta (el Gobierno gallego) aprobó el lunes 21 de diciembre un decreto que crea la Oficina de Atracción de Talento. Desde el 1 de marzo tramitará los primeros permisos de trabajo para personas de fuera de la Unión Europea. Hasta ahora lo hacía el Estado.",
+          "queSignifica": "Si tu empresa gallega contrata a alguien de fuera de la Unión Europea, la Xunta llevará su permiso de trabajo. El permiso para vivir en España lo seguirá decidiendo el Estado. La oficina tendrá 50 profesionales y puestos en siete ciudades. La Xunta calcula unos 4.000 permisos al año.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Xunta de Galicia: la Xunta crea la Oficina de Atracción de Talento para tramitar las autorizaciones iniciales de trabajo (en gallego)",
+              "url": "https://www.xunta.gal/notas-de-prensa/-/nova/031487/xunta-crea-oficina-atraccion-talento-para-axilizar-tramitacion-das-autorizacions",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "inmigracion",
+            "empleo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "permiso de trabajo",
+            "extranjeros",
+            "Xunta",
+            "Galicia",
+            "contratar",
+            "inmigrantes",
+            "Oficina de Atracción de Talento"
+          ],
+          "territorios": [
+            "galicia"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-21",
       "numero": 21,
       "resumen": "El Gobierno en funciones indulta en parte al ex fiscal general Álvaro García Ortiz y alarga hasta el 31 de enero las ayudas del escudo social.",
