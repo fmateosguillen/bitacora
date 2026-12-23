@@ -2,6 +2,258 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-23",
+      "numero": 23,
+      "resumen": "El Gobierno en funciones promete a PP y Vox más datos para el cambio de Gobierno. Además, Euskadi y Aragón ya tienen presupuesto para 2027.",
+      "hechos": [
+        {
+          "id": "2026-12-23-traspaso-moncloa-cuentas",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp",
+            "vox"
+          ],
+          "titulo": "El Gobierno dará a PP y Vox más datos del traspaso",
+          "resumen": "El Gobierno en funciones, el PP y Vox se reunieron el martes 22 de diciembre en la Moncloa. Hubo dos reuniones, una sobre política exterior y otra sobre economía. El Gobierno enviará «en los próximos días» más información sobre los asuntos más urgentes.",
+          "queSignifica": "«En funciones» quiere decir que el Gobierno sigue solo para el día a día hasta que haya otro nuevo. Hablaron de Gibraltar, del Sáhara Occidental, de las cuentas de España y del próximo presupuesto de la Unión Europea. El PP pide al Gobierno que actúe «sin hermetismo», y Alberto Núñez Feijóo, su líder, lo acusa de «obstrucción». El Gobierno dice que dará el resto de los datos cuando Feijóo sea elegido presidente. De momento, esto no cambia nada en tu día a día.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "infoLibre: el Gobierno promete más documentación al PP, pero reserva una parte para después de la investidura",
+              "url": "https://www.infolibre.es/politica/gobierno-promete-documentacion-pp-reserva-parte-feijoo-sea-investido_1_2243175.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: la Moncloa promete enviar más datos sobre los presupuestos",
+              "url": "https://theobjective.com/espana/politica/2026-12-22/moncloa-datos-presupuestos-pp-vox/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: el Gobierno promete más datos a PP y Vox tras las reuniones",
+              "url": "https://www.democrata.es/politica/el-gobierno-promete-mas-datos-a-pp-y-vox-tras-las-reuniones-sobre-gibraltar-y-presupuestos/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "traspaso de poderes",
+            "Moncloa",
+            "Feijóo",
+            "Bolaños",
+            "Alma Ezcurra",
+            "Gibraltar",
+            "Sáhara",
+            "presupuestos"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-23-feijoo-burnham-gibraltar",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp",
+            "vox"
+          ],
+          "titulo": "El Reino Unido pide a Feijóo respetar el acuerdo de Gibraltar",
+          "resumen": "Andy Burnham, primer ministro del Reino Unido, y Alberto Núñez Feijóo, líder del PP, hablaron por teléfono el lunes 21 de diciembre. Burnham le recordó «la importancia» de respetar el acuerdo sobre Gibraltar. Es un acuerdo entre el Reino Unido y la Unión Europea.",
+          "queSignifica": "El acuerdo se aplica de forma provisional desde el 15 de julio. Desde entonces no hay control de pasaportes en la frontera con Gibraltar. Eso lo notan quienes cruzan cada día para trabajar. Para ser definitivo, faltan el voto del Parlamento Europeo, aplazado sin fecha, y el sí de todos los países de la Unión. El PP y Vox apoyaron ese aplazamiento. Feijóo critica que el acuerdo «nunca pasó» por el Congreso y que se ha llevado con «opacidad». La llamada no cambia nada por ahora.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: el primer ministro británico pide a Feijóo que respete el acuerdo sobre Gibraltar",
+              "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-indulto-ex-fiscal-general-directo_6_13750012_1127388.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: Burnham recuerda a Feijóo la «importancia de respetar el acuerdo» sobre Gibraltar",
+              "url": "https://theobjective.com/internacional/2026-12-21/burnham-feijoo-respeto-acuerdo-gibraltar/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: Feijóo acuerda una reunión con Burnham tras la llamada",
+              "url": "https://www.elespanol.com/espana/politica/20261222/feijoo-acuerda-reunion-burnham-comunicarle-llamada-tratado-gibraltar-asunto/1003744503442_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Estrella Digital: el Parlamento Europeo aplaza sin fecha el tratado de Gibraltar",
+              "url": "https://www.estrelladigital.es/espana/eurocamara-aplaza-tratado-gibraltar-veto-espana-consejo-feijoo/20261210070000454897.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "europa"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Gibraltar",
+            "Burnham",
+            "Feijóo",
+            "Reino Unido",
+            "la Verja",
+            "Campo de Gibraltar",
+            "frontera"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-23-euskadi-presupuestos-2027",
+          "tipo": "votacion",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "bildu",
+            "pnv"
+          ],
+          "titulo": "El Parlamento Vasco aprueba el presupuesto de 2027",
+          "resumen": "El Parlamento Vasco aprobó el lunes 21 de diciembre el presupuesto de Euskadi para 2027. Son 17.629 millones de euros. Votaron a favor PNV y PSE-EE (el PSOE vasco), EH Bildu se abstuvo, y PP, Sumar y Vox votaron en contra.",
+          "queSignifica": "El presupuesto decide en qué gasta su dinero el Gobierno Vasco durante el año. Empieza a aplicarse el 1 de enero. La sanidad es lo que más se lleva, unos 5.724 millones, cerca de 1 de cada 3 euros. Ekain Rico, del PSE-EE, destaca que tres de cada cuatro euros van «al bienestar de las personas». Pello Otxandiano, de EH Bildu, explica su abstención como «un gesto» para cambiar la forma de trabajar del Parlamento. Álvaro Gotxi, del PP, cree que estas cuentas «no van a mejorar la vida de los vascos».",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: Euskadi aprueba los presupuestos para 2027 y cuatro reformas de leyes de vivienda",
+              "url": "https://www.eldiario.es/euskadi/euskadi-aprueba-tacada-presupuestos-2027-cuatro-reformas-legislativas-materia-vivienda_1_13750139.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Crónica Vasca (El Español): el Parlamento Vasco aprueba los presupuestos con el apoyo de PNV y PSE y la abstención de Bildu",
+              "url": "https://cronicavasca.elespanol.com/politica/20261221/parlamento-aprueba-presupuestos-pnv-pse-abstencion-bildu/1003742822265_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Europa Press (en Última Hora): aprobados los presupuestos de Euskadi para 2027",
+              "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/21/2774411/aprobados-presupuestos-euskadi-para-2027-mayoria-pnv-pse-que-bildu-abstenido.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Orain (EITB): el Parlamento aprueba los presupuestos vascos para 2027",
+              "url": "https://orain.eus/es/politica/2026/12/21/el-parlamento-aprueba-los-presupuestos-vascos-2027-sin-aportaciones-la-oposicion/",
+              "tipo": "prensa"
+            }
+          ],
+          "documentoEsperado": "la ley de presupuestos en el Boletín Oficial del País Vasco (BOPV)",
+          "temas": [
+            "impuestos"
+          ],
+          "subtemas": [
+            "presupuestos"
+          ],
+          "etiquetas": [
+            "presupuestos",
+            "Euskadi",
+            "País Vasco",
+            "Parlamento Vasco",
+            "Gobierno Vasco",
+            "2027",
+            "Pradales",
+            "sanidad"
+          ],
+          "territorios": [
+            "pais-vasco"
+          ]
+        },
+        {
+          "id": "2026-12-23-aragon-presupuestos-2027",
+          "tipo": "votacion",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "teruel"
+          ],
+          "titulo": "PP y Vox aprueban el presupuesto de Aragón para 2027",
+          "resumen": "Las Cortes de Aragón (el parlamento de la comunidad) aprobaron el martes 22 de diciembre el presupuesto para 2027. Son unos 9.594 millones de euros. Votaron a favor PP y Vox. En contra votaron PSOE, Chunta Aragonesista (CHA), Aragón-Teruel Existe e Izquierda Unida.",
+          "queSignifica": "Es el primer presupuesto nuevo desde el de 2024, que se había alargado (prorrogado) dos años. La sanidad se lleva más de 3.100 millones. También está prevista una subida de sueldo para el profesorado. Las cuentas incluyen la «prioridad nacional» en ayudas públicas, un criterio que pedía Vox. Lorena Tabanera, del PP, dice que el presupuesto «refuerza los servicios públicos y genera empleo». Óscar Galeano, del PSOE, critica «el rodillo» de la mayoría. De unas 2.100 propuestas de cambio (enmiendas) de la oposición, salieron adelante cinco.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: Aragón aprueba sus cuentas de 2027 con los votos de PP y Vox",
+              "url": "https://www.eldiario.es/aragon/politica/aragon-aprueba-cuentas-marcadas-agenda-ultra-prioridad-nacional-rebaja-fiscal-banderas_1_13754679.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: PP y Vox celebran los nuevos presupuestos de Aragón",
+              "url": "https://www.elespanol.com/aragon/actualidad/20261222/pp-vox-celebran-nuevos-presupuestos-aragon-marcados-servicios-prioridad-nacional/1003744503281_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: las Cortes de Aragón aprueban los presupuestos de 2027",
+              "url": "https://www.democrata.es/aragon/las-cortes-de-aragon-dan-luz-verde-a-los-presupuestos-de-2027-por-9-594-7-millones/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Aragón Noticias (televisión autonómica): Aragón aprueba unos presupuestos de 9.594 millones para 2027",
+              "url": "https://www.aragonplay.es/aragonnoticias/aragon/aragon-aprueba-presupuestos-9-594-millones-euros-2027-apoyo-pp-vox.html",
+              "tipo": "prensa"
+            }
+          ],
+          "documentoEsperado": "la ley de presupuestos en el Boletín Oficial de Aragón (BOA)",
+          "temas": [
+            "impuestos"
+          ],
+          "subtemas": [
+            "presupuestos"
+          ],
+          "etiquetas": [
+            "presupuestos",
+            "Aragón",
+            "Cortes de Aragón",
+            "2027",
+            "Azcón",
+            "sanidad",
+            "prioridad nacional",
+            "profesorado"
+          ],
+          "territorios": [
+            "aragon"
+          ]
+        },
+        {
+          "id": "2026-12-23-castilla-la-mancha-tramites",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Castilla-La Mancha dará por aceptados 160 trámites si no contesta",
+          "resumen": "El Gobierno de Castilla-La Mancha aprobó el martes 22 de diciembre un decreto para simplificar 175 trámites. En 160 de ellos, si la Junta (el Gobierno regional) no contesta a tiempo, la petición se dará por aceptada. En los otros 15 bastará con una declaración o un aviso del interesado.",
+          "queSignifica": "Si pides algo a la Junta y no te responde en plazo, en esos trámites se entenderá que sí. Entre ellos están acreditar que eres víctima de violencia de género y pedir permiso para obras menores en una vivienda pública. Hasta ahora, en esos dos casos el silencio significaba que no. La Junta no ha dicho en su nota qué día empieza a aplicarse.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Gobierno de Castilla-La Mancha: el Consejo de Gobierno aprueba el decreto de simplificación que modifica 175 procedimientos",
+              "url": "https://www.castillalamancha.es/node/1014201",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "territorial",
+            "vivienda",
+            "igualdad"
+          ],
+          "subtemas": [
+            "violencia_genero"
+          ],
+          "etiquetas": [
+            "trámites",
+            "papeleo",
+            "silencio administrativo",
+            "Castilla-La Mancha",
+            "Junta",
+            "vivienda pública",
+            "Martínez Guijarro"
+          ],
+          "territorios": [
+            "castilla-la-mancha"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-22",
       "numero": 22,
       "resumen": "El Congreso da el visto bueno a la subida de las pensiones y a los permisos de 20 semanas. Además, el PP propone a Cayetana Álvarez de Toledo para presidir el Congreso y el Constitucional suspende la «prioridad nacional» en la Comunitat Valenciana.",
@@ -1926,8 +2178,13 @@
           "titulo": "El Constitucional suspende la ley madrileña del concebido no nacido",
           "resumen": "El Tribunal Constitucional (TC) admitió el martes 15 de diciembre el recurso del Gobierno contra la ley del concebido no nacido de la Comunidad de Madrid. Al admitirlo, la ley queda suspendida y no se puede aplicar. El TC también suspende dos convocatorias de ayudas al cine de la Junta de Castilla y León, que el Gobierno recurrió el 9 de diciembre.",
           "queSignifica": "La ley madrileña, aprobada en julio, trataba al bebé que aún no ha nacido como un hijo más para pedir ayudas y becas desde que se acredita el embarazo. Mientras dure la suspensión, esas familias no pueden usarla. El Gobierno sostiene que decidir quién es un hijo a efectos legales es «competencia exclusiva del Estado». Isabel Díaz Ayuso, presidenta de Madrid (PP), criticó en X al Gobierno con estas palabras: «dando vergüenza hasta el último día». La suspensión dura en principio cinco meses, y luego el TC decide si la mantiene y, más adelante, si la ley es válida.",
-          "sello": "contrastado",
+          "sello": "oficial",
           "fuentes": [
+            {
+              "nombre": "BOE: el Constitucional admite el recurso contra la Ley 5/2026 de la Comunidad de Madrid, que queda suspendida",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26913",
+              "tipo": "oficial"
+            },
             {
               "nombre": "infoLibre: El Constitucional suspende la ley del concebido no nacido de Ayuso",
               "url": "https://www.infolibre.es/politica/constitucional-suspende-ley-concebido-no-nacido-ayuso_1_2242794.html",
@@ -1949,7 +2206,6 @@
               "tipo": "prensa"
             }
           ],
-          "documentoEsperado": "la suspensión de la ley en el BOE",
           "temas": [
             "justicia",
             "territorial",
