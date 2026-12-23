@@ -4,8 +4,80 @@
     {
       "fecha": "2026-12-23",
       "numero": 23,
-      "resumen": "El Gobierno en funciones promete a PP y Vox más datos para el cambio de Gobierno. Además, Euskadi y Aragón ya tienen presupuesto para 2027.",
+      "resumen": "El Congreso y el Senado se estrenan, presididos por Cayetana Álvarez de Toledo y Pedro Rollán, los dos del PP. Además, Euskadi, Aragón, Extremadura y La Rioja ya tienen presupuesto para 2027.",
       "hechos": [
+        {
+          "id": "2026-12-23-presidencias-congreso-senado",
+          "tipo": "votacion",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "erc",
+            "upn"
+          ],
+          "titulo": "Álvarez de Toledo presidirá el Congreso y Rollán, el Senado",
+          "resumen": "Las nuevas Cortes (el Congreso y el Senado) se estrenaron el miércoles 23 de diciembre. Cayetana Álvarez de Toledo, del PP, será la presidenta del Congreso con 186 votos, de PP, Vox y UPN. Pedro Rollán, también del PP, repite como presidente del Senado con 156 votos.",
+          "queSignifica": "Las dos cámaras ya pueden trabajar y votar leyes. Francina Armengol, del PSOE, que presidía el Congreso, tuvo 157 votos, y hubo 7 en blanco. En el Senado nadie más se presentó y hubo 108 votos en blanco. La Mesa es el grupo que organiza el trabajo de cada cámara. En la del Congreso, PP y Vox tienen cinco de los nueve puestos, el PSOE tres y ERC uno. Pepa Millán, de Vox, es la vicepresidenta primera. Patxi López, del PSOE, llama a esta elección el «primer pago» del PP a Vox. Feijóo, líder del PP, la ve como una oportunidad para devolver al Congreso «un nivel dialéctico y de autoridad». Ahora el Rey hablará con los partidos y propondrá un candidato a presidente del Gobierno.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Demócrata: Álvarez de Toledo presidirá el Congreso tras sumar 186 votos de PP, Vox y UPN",
+              "url": "https://www.democrata.es/politica/congreso-y-senado/cayetana-alvarez-de-toledo-presidira-el-congreso-tras-sumar-186-votos-de-pp-vox-y-upn/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: Álvarez de Toledo, elegida presidenta del Congreso con 186 votos a favor",
+              "url": "https://www.eldebate.com/espana/20261223/cayetana-alvarez-toledo-elegida-nueva-presidenta-congreso-186-votos-favor_494754.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: el Congreso elige a Álvarez de Toledo como presidenta con los votos de PP y Vox",
+              "url": "https://www.eldiario.es/politica/congreso-elige-cayetana-alvarez-toledo-presidenta_1_13755332.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "La Región: así queda la Mesa del Congreso",
+              "url": "https://www.laregion.es/espana/asi-quedan-cortes-xvi-legislatura_1_20261223-4541917.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "EFE (en Última Hora): Pedro Rollán, reelegido presidente del Senado",
+              "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/12/23/2775957/pedro-rollan-del-reelegido-presidente-del-senado-para-nueva-legislatura.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: Rollán revalida la presidencia del Senado",
+              "url": "https://www.democrata.es/politica/congreso-y-senado/rollan-revalida-la-presidencia-del-senado-y-el-pp-cede-a-vox-la-vicepresidencia-primera/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: la constitución de las Cortes, en directo",
+              "url": "https://www.eldebate.com/espana/20261223/constitucion-congreso-senado-da-inicio-xvi-legislatura-directo_494665.html",
+              "tipo": "prensa"
+            }
+          ],
+          "documentoEsperado": "el acta de la sesión en la web del Congreso",
+          "temas": [
+            "cortes"
+          ],
+          "subtemas": [
+            "congreso",
+            "senado"
+          ],
+          "etiquetas": [
+            "Cayetana Álvarez de Toledo",
+            "Pedro Rollán",
+            "Francina Armengol",
+            "Pepa Millán",
+            "Mesa del Congreso",
+            "presidencia del Senado",
+            "legislatura"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
         {
           "id": "2026-12-23-traspaso-moncloa-cuentas",
           "tipo": "gobierno",
@@ -249,6 +321,257 @@
           ],
           "territorios": [
             "castilla-la-mancha"
+          ]
+        },
+        {
+          "id": "2026-12-23-ignacio-gonzalez-absuelto",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "La Audiencia Nacional absuelve al expresidente madrileño Ignacio González",
+          "resumen": "La Audiencia Nacional, un tribunal con sede en Madrid, absolvió el miércoles 23 de diciembre a Ignacio González, expresidente de la Comunidad de Madrid. Se le juzgaba por los contratos de un campo de golf en terrenos del Canal de Isabel II, la empresa pública del agua. También quedan absueltos los otros cuatro acusados, entre ellos su hermano y su cuñado.",
+          "queSignifica": "La Fiscalía pedía cinco años de cárcel por dos delitos de cohecho (aceptar sobornos). La Comunidad de Madrid pedía 16 años e incluía también el mal uso de dinero público. El tribunal no ve probado que recibiera regalos o dinero. Dice que las pruebas crean «dudas y no certezas», y con dudas no se puede condenar. Esta sentencia es sobre una parte del llamado caso Lezo. No cambia nada en tu día a día.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: la Audiencia Nacional absuelve a Ignacio González en el caso del campo de golf del Canal",
+              "url": "https://www.eldiario.es/politica/audiencia-nacional-absuelve-ignacio-gonzalez-mordidas-caso-canal-isabel-ii_1_13755561.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "infoLibre: la Audiencia Nacional absuelve a Ignacio González por el campo de golf del Canal",
+              "url": "https://www.infolibre.es/justicia/audiencia-nacional-absuelve-ignacio-gonzalez-adjudicaciones-obras-campo-golf-canal_1_2243201.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: absuelto Ignacio González en una parte del caso Lezo",
+              "url": "https://www.elespanol.com/espana/tribunales/20261223/absuelto-ignacio-gonzalez-pieza-lezo-adjudicaciones-campo-golf-canal-isabel-ii/1003744505242_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective (con Europa Press): la Audiencia Nacional absuelve a Ignacio González",
+              "url": "https://theobjective.com/espana/tribunales/2026-12-23/audiencia-nacional-ignacio-gonzalez-campo-golf-caso-lezo/",
+              "tipo": "prensa"
+            }
+          ],
+          "documentoEsperado": "la sentencia en la web del Poder Judicial",
+          "temas": [
+            "justicia",
+            "corrupcion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Ignacio González",
+            "Canal de Isabel II",
+            "caso Lezo",
+            "Audiencia Nacional",
+            "campo de golf",
+            "sentencia",
+            "absolución"
+          ],
+          "territorios": [
+            "madrid"
+          ]
+        },
+        {
+          "id": "2026-12-23-fiscalia-europea-supremo-carreto",
+          "tipo": "gobierno",
+          "partidos": [
+            "vox"
+          ],
+          "titulo": "La Fiscalía Europea lleva al Supremo el caso de un diputado de Vox",
+          "resumen": "La Fiscalía Europea, que investiga fraudes con dinero de la Unión Europea, ha pedido al Tribunal Supremo que nombre un juez. Quiere que supervise la parte de su investigación que afecta a Alfonso Carreto, diputado de Vox por Cádiz. Se supo el miércoles 23 de diciembre.",
+          "queSignifica": "No es una acusación de un juez ni una condena. Carreto fue asistente de la delegación de Vox en el Parlamento Europeo. La Fiscalía investiga si hubo fraude, malversación (mal uso de dinero público) y papeles falsos en esos contratos. A un diputado solo lo puede investigar el Supremo, y antes el Congreso tiene que dar permiso. Vox dice que todos sus contratos en Europa son «perfectamente legales» y que tiene «absoluta tranquilidad». Ahora el Supremo tiene que responder a la petición.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: la Fiscalía Europea pide que un juez del Supremo supervise la investigación contra un diputado de Vox",
+              "url": "https://www.eldiario.es/politica/fiscalia-europea-pide-supremo-designe-juez-garantias-investigar-diputado-vox-caso-buxade_1_13755365.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate (con Europa Press): la Fiscalía Europea pide al Supremo un juez para la investigación sobre Vox",
+              "url": "https://www.eldebate.com/espana/20261223/fiscalia-europea-pide-supremo-juez-supervise-investigacion-sobre-vox-presunto-fraude_494751.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "La Región: la Fiscalía Europea lleva al Supremo al diputado de Vox Alfonso Carreto",
+              "url": "https://www.laregion.es/espana/fiscalia-europea-lleva-supremo-diputado_1_20261223-4541574.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "infoLibre (con EFE): la Fiscalía Europea eleva al Supremo la investigación al diputado de Vox",
+              "url": "https://www.infolibre.es/justicia/fiscalia-europea-eleva-tribunal-supremo-investigacion-diputado-vox_1_2243188.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "corrupcion",
+            "europa"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Alfonso Carreto",
+            "Fiscalía Europea",
+            "Tribunal Supremo",
+            "Parlamento Europeo",
+            "asistentes",
+            "Cádiz",
+            "aforado"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-23-anticorrupcion-calama-plus-ultra",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "La Fiscalía pide que el caso de Zapatero cambie de juez",
+          "resumen": "La Fiscalía Anticorrupción pide que el juez José Luis Calama deje el caso Plus Ultra, en el que se investiga al expresidente del Gobierno José Luis Rodríguez Zapatero. Quiere que vuelva a Ismael Moreno, el juez que lo llevó al principio. Se supo el miércoles 23 de diciembre.",
+          "queSignifica": "El caso investiga la ayuda pública de 53 millones de euros a la aerolínea Plus Ultra. Zapatero está investigado por posible tráfico de influencias (usar sus contactos para conseguir un favor). No está condenado. Moreno dejó el caso porque conocía a un abogado investigado. La Fiscalía dice que ese motivo ya no existe, porque la causa contra el abogado se ha archivado. Calama ve «llamativo» el cambio de criterio de la Fiscalía y decidirá más adelante si sigue. Los medios consultados no recogen respuesta de Zapatero a esta petición.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: Anticorrupción pide al juez Calama que devuelva el caso a Ismael Moreno",
+              "url": "https://www.eldiario.es/politica/anticorrupcion-pide-calama-deje-caso-zapatero-devuelva-ismael-moreno-cuestion-competencia_1_13754707.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: la Fiscalía pide que la causa de Zapatero cambie de juez",
+              "url": "https://www.elespanol.com/espana/tribunales/20261223/fiscalia-pide-causa-zapatero-caso-plus-ultra-audiencia-cambie-juez-recaiga-ismael-moreno/1003744505557_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: la Fiscalía pide que el caso vuelva al juez que se apartó",
+              "url": "https://theobjective.com/espana/tribunales/2026-12-23/fiscalia-caso-zapatero-juez-imputado/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "EFE (en Público): la Fiscalía pide que la causa de Zapatero cambie de juez",
+              "url": "https://www.publico.es/politica/tribunales/fiscalia-pide-causa-zapatero-caso-plus-ultra-cambie-juez-audiencia-nacional.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "corrupcion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Zapatero",
+            "Plus Ultra",
+            "Anticorrupción",
+            "José Luis Calama",
+            "Ismael Moreno",
+            "Audiencia Nacional"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-23-extremadura-presupuestos-2027",
+          "tipo": "votacion",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox"
+          ],
+          "titulo": "PP y Vox aprueban el presupuesto de Extremadura para 2027",
+          "resumen": "La Asamblea de Extremadura (el parlamento de la comunidad) aprobó el miércoles 23 de diciembre el presupuesto para 2027. Son unos 9.254 millones de euros, 425 millones más que en 2026. Votaron a favor PP y Vox, y en contra PSOE y Unidas por Extremadura.",
+          "queSignifica": "Empieza a aplicarse el 1 de enero. La sanidad se lleva unos 3.540 millones y la educación, unos 1.730. Baja un poco el impuesto sobre la renta (IRPF): como mucho, unos 37 € al año para una persona sin hijos. Si vives de alquiler, podrás descontarte el 40 % en vez del 30 %, con un límite de 1.500 € (2.000 € en zonas rurales). También baja un impuesto a las empresas dueñas de la central nuclear de Almaraz, unos 28 millones. Elena Manzano, consejera de Hacienda, dice que es «el presupuesto más social». El PSOE llama «trampantojo» (algo que engaña a la vista) a la rebaja del IRPF. El pleno rechazó las más de 1.100 propuestas de cambio (enmiendas) de la oposición que quedaban.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: PP y Vox aprueban los presupuestos de Extremadura para 2027",
+              "url": "https://www.eldiario.es/extremadura/politica/tres-euros-ahorro-mes-extremeno-28-millones-electricas-pp-vox-aprueban-presupuestos-2027_1_13755151.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Canal Extremadura: aprobados los presupuestos de 2027",
+              "url": "https://www.canalextremadura.es/noticias/extremadura/aprobados-los-presupuestos-2027-sin-ninguna-de-las-enmiendas-que-habian",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: PP y Vox aprueban los presupuestos de Extremadura para 2027",
+              "url": "https://www.democrata.es/extremadura/pp-y-vox-aprueban-los-presupuestos-de-extremadura-para-2027-sin-enmiendas-de-la-oposicion/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: Elena Manzano celebra la aprobación de las cuentas extremeñas",
+              "url": "https://www.democrata.es/extremadura/elena-manzano-celebra-la-aprobacion-de-las-cuentas-extremenas-para-el-1-de-enero-de-2027/",
+              "tipo": "prensa"
+            }
+          ],
+          "documentoEsperado": "la ley de presupuestos en el Diario Oficial de Extremadura (DOE)",
+          "temas": [
+            "impuestos"
+          ],
+          "subtemas": [
+            "presupuestos"
+          ],
+          "etiquetas": [
+            "presupuestos",
+            "Extremadura",
+            "Asamblea de Extremadura",
+            "2027",
+            "IRPF",
+            "alquiler",
+            "Almaraz",
+            "Elena Manzano"
+          ],
+          "territorios": [
+            "extremadura"
+          ]
+        },
+        {
+          "id": "2026-12-23-la-rioja-presupuestos-2027",
+          "tipo": "votacion",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "podemos"
+          ],
+          "titulo": "El Parlamento de La Rioja aprueba el presupuesto de 2027",
+          "resumen": "El Parlamento de La Rioja ha aprobado el presupuesto de la comunidad para 2027, en su último pleno del año. Son unos 2.322 millones de euros, casi un 10 % más que en 2026. También ha aprobado una ley con cambios en los impuestos.",
+          "queSignifica": "Si tienes o adoptas un hijo, podrás descontarte de la renta 1.200 € por el primero, 1.500 € por el segundo y 1.800 € por el tercero y los siguientes. Las familias numerosas o con un solo padre o madre tendrán un descuento de 200 € o 400 €. El PP pactó 18 cambios con PSOE y Vox, y se rechazaron los de Podemos-IU. Cristina Maiso, del PP, defiende un presupuesto que «cuadra, cumple y va a entrar en vigor en tiempo y forma». Miguel González de Legarra, del PSOE, cree que «no ofrece las garantías con la claridad necesaria».",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Parlamento de La Rioja: el Pleno aprueba la Ley de Presupuestos para 2027",
+              "url": "https://www.parlamento-larioja.org/comunicacion/noticias/el-pleno-aprueba-la-ley-de-presupuestos-generales-de-la-comunidad-autonoma-para-2027",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "elDiario.es: La Rioja aprueba los presupuestos de 2027 con 18 enmiendas de PSOE y Vox",
+              "url": "https://www.eldiario.es/la-rioja/rioja-aprueba-presupuestos-2027-incorporando-18-enmiendas-psoe-vox-iu_1_13754504.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: La Rioja aprueba los presupuestos de 2027",
+              "url": "https://www.democrata.es/la-rioja/la-rioja-aprueba-los-presupuestos-de-2027-con-enmiendas-del-pp-y-acuerdos-con-psoe-y-vox/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "impuestos"
+          ],
+          "subtemas": [
+            "presupuestos"
+          ],
+          "etiquetas": [
+            "presupuestos",
+            "La Rioja",
+            "Parlamento de La Rioja",
+            "2027",
+            "deducciones",
+            "nacimiento",
+            "familias numerosas"
+          ],
+          "territorios": [
+            "la-rioja"
           ]
         }
       ]
