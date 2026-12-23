@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-23",
       "numero": 23,
-      "resumen": "El Congreso y el Senado se estrenan, presididos por Cayetana Álvarez de Toledo y Pedro Rollán, los dos del PP. Además, Euskadi, Aragón, Extremadura y La Rioja ya tienen presupuesto para 2027.",
+      "resumen": "El Congreso y el Senado se estrenan, presididos por Cayetana Álvarez de Toledo y Pedro Rollán, los dos del PP. El Rey hablará con los partidos el lunes y el martes. Además, Euskadi, Aragón, Extremadura y La Rioja ya tienen presupuesto para 2027.",
       "hechos": [
         {
           "id": "2026-12-23-presidencias-congreso-senado",
@@ -73,6 +73,123 @@
             "Mesa del Congreso",
             "presidencia del Senado",
             "legislatura"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-23-rey-consultas-investidura",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "erc",
+            "fa",
+            "bildu",
+            "junts",
+            "adelante",
+            "compromis",
+            "bng",
+            "pnv",
+            "cc",
+            "upn"
+          ],
+          "titulo": "El Rey hablará con los partidos el lunes y el martes",
+          "resumen": "El rey Felipe VI recibirá a nueve partidos el lunes 28 de diciembre y el martes siguiente, en el Palacio de la Zarzuela. Lo anunció la Casa Real el miércoles 23 de diciembre. Es el paso previo a proponer un candidato a presidente del Gobierno.",
+          "queSignifica": "El lunes irán UPN, Coalición Canaria, Municipalistas Primero Canarias, PNV, Compromís y Frente Amplio. El martes, Vox, PSOE y PP. No acudirán ERC, Junts, EH Bildu, BNG ni Adelante Andalucía. El Rey no elige al presidente: escucha a los partidos y propone un nombre. Se espera que sea Alberto Núñez Feijóo, del PP. Después, el Congreso vota si le da su confianza. Esa votación se llama investidura y aún no tiene fecha oficial.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "EFE (en Público): el Rey convoca el lunes y el martes la ronda de consultas",
+              "url": "https://www.publico.es/politica/rey-fija-proximo-lunes-martes-ronda-consultas-proponer-candidato-presidente-gobierno.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: Felipe VI convoca la ronda de consultas para la investidura",
+              "url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: el Rey recibirá a seis partidos el lunes y a Vox, PSOE y PP el martes",
+              "url": "https://www.eldebate.com/espana/casa-real/20261223/rey-recibira-seis-partidos-lunes-vox-psoe-pp-martes_495013.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno"
+          ],
+          "subtemas": [
+            "investidura"
+          ],
+          "etiquetas": [
+            "Felipe VI",
+            "Rey",
+            "Casa Real",
+            "ronda de consultas",
+            "investidura",
+            "Feijóo",
+            "Zarzuela"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-23-mesa-congreso-letrado-grupos",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "erc",
+            "compromis"
+          ],
+          "titulo": "El Congreso cesa a su letrado mayor y estudia recortes",
+          "resumen": "La nueva Mesa del Congreso, el grupo que organiza la cámara, se reunió por primera vez el miércoles 23 de diciembre. PP y Vox, que tienen la mayoría, cesaron al letrado mayor, Fernando Galindo. Es el jefe de los juristas del Congreso. Lo sustituye Sara Sieira, que tenía ese puesto en el Senado.",
+          "queSignifica": "No cambia nada en tu día a día. PP y Vox también proponen bajar a la mitad el dinero fijo de cada grupo de diputados. Hasta ahora eran unos 30.300 € al mes, más unos 1.750 € por diputado. La parte por diputado subiría. Aún no está aprobado: a petición del PSOE, apoyada por ERC, se verá el 7 de enero. El PP habla de un reparto «más equitativo» y dice que los grupos pequeños recibían más por diputado. El PSOE cree que se quiere «asfixiar económicamente» a las minorías. Alberto Ibáñez, de Compromís, dice que es «ahogar el funcionamiento de los grupos pequeños».",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Público: PP y Vox quieren recortar la asignación de los grupos más pequeños del Congreso",
+              "url": "https://www.publico.es/politica/congreso/pp-vox-quieren-recortar-asignacion-economica-reciben-grupos-pequenos-congreso.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: PP y Vox proponen reducir a la mitad la asignación fija de los grupos",
+              "url": "https://www.democrata.es/politica/congreso-y-senado/ampliacion-pp-y-vox-proponen-reducir-a-la-mitad-la-asignacion-fija-de-los-grupos-del-congreso/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: la Mesa cesa al letrado mayor del Congreso y nombra a Sara Sieira",
+              "url": "https://www.elespanol.com/espana/politica/20261223/alvarez-toledo-cesa-letrado-mayor-congreso-avalo-tramitacion-amnistia-pone-lugar-sara-sieira/1003744505958_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: Álvarez de Toledo cesa al letrado mayor del Congreso",
+              "url": "https://www.eldiario.es/politica/alvarez-toledo-cesa-letrado-mayor-congreso-releva-candidata-pp-ayuso-constitucional_1_13756922.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: PP y Vox pactan reducir las asignaciones de los grupos",
+              "url": "https://theobjective.com/espana/politica/2026-12-23/pp-vox-reducir-asignaciones-mensuales/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "cortes"
+          ],
+          "subtemas": [
+            "congreso"
+          ],
+          "etiquetas": [
+            "Mesa del Congreso",
+            "letrado mayor",
+            "Fernando Galindo",
+            "Sara Sieira",
+            "grupos parlamentarios",
+            "subvenciones"
           ],
           "territorios": [
             "estado"
@@ -572,6 +689,76 @@
           ],
           "territorios": [
             "la-rioja"
+          ]
+        },
+        {
+          "id": "2026-12-23-jaen-tranvia",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp",
+            "psoe"
+          ],
+          "titulo": "El tranvía de Jaén empieza a funcionar tras años parado",
+          "resumen": "La Junta de Andalucía (el Gobierno andaluz) puso en servicio el tranvía de Jaén el miércoles 23 de diciembre. Las obras acabaron en 2011, pero solo llegó a hacer pruebas. La Junta dice que ha invertido más de 40 millones de euros en reactivarlo y gestionarlo.",
+          "queSignifica": "Si vives en Jaén, tienes una nueva forma de moverte por la ciudad. La línea tiene diez paradas. Une el centro con las estaciones de tren y autobús, la zona de hospitales, la Universidad y Vaciacostales. Juanma Moreno, presidente andaluz, del PP, lo llama «un gran hito en la movilidad sostenible». Julio Millán, alcalde de Jaén, del PSOE, habla de «una victoria de la ciudad sobre el conformismo y la resignación».",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Junta de Andalucía: entra en servicio el tranvía de Jaén",
+              "url": "https://www.juntadeandalucia.es/presidencia/portavoz/221649/juanmamoreno/inauguracion/tranviajaen/andalucia/gobiernoandaluz/transporte/movilidad/sostenible/juntadeandalucia",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "El Español: Jaén ya tiene su tranvía",
+              "url": "https://www.elespanol.com/espana/andalucia/20261223/jaen-tranvia-dia-historico-fiesta-anos-meses-dias-abandono-broncas-politicas/1003744505732_0.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "medio_ambiente"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "tranvía",
+            "Jaén",
+            "transporte",
+            "Juanma Moreno",
+            "Julio Millán",
+            "Junta de Andalucía"
+          ],
+          "territorios": [
+            "jaen"
+          ]
+        },
+        {
+          "id": "2026-12-23-euskadi-prueba-talon",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Euskadi buscará más enfermedades en la prueba del talón",
+          "resumen": "El Gobierno Vasco ampliará en 2027 la prueba del talón, el análisis de sangre que se hace a los recién nacidos. Ahora busca 28 enfermedades, cuatro de ellas añadidas en marzo. Serán 37 en los primeros tres meses de 2027 y 43 a finales de año.",
+          "queSignifica": "Si vas a tener un bebé en Euskadi, la prueba detectará más enfermedades poco frecuentes desde los primeros días. Encontrarlas pronto ayuda a tratarlas antes y a evitar daños. En 2025 se hizo la prueba a 13.463 recién nacidos, y 24 necesitaron tratamiento.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Gobierno Vasco: Salud amplía el cribado neonatal",
+              "url": "https://www.irekia.euskadi.eus/es/news/115233-departamento-salud-amplia-cribado-neonatal-con-cuatro-nuevas-enfermedades-alcanzando-total-patologias",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "sanidad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "prueba del talón",
+            "recién nacidos",
+            "bebés",
+            "cribado neonatal",
+            "Euskadi",
+            "Gobierno Vasco"
+          ],
+          "territorios": [
+            "pais-vasco"
           ]
         }
       ]
