@@ -3,6 +3,15 @@
  "desde": "2026-12-23",
  "items": [
   {
+   "fuente": "La Moncloa: Noticias de los Ministerios",
+   "territorio": "estado",
+   "tipoFuente": "gobierno",
+   "fecha": "2026-12-23",
+   "titulo": "El déficit de las Administraciones Públicas, excluidas las Entidades Locales, se sitúa en el 0,77% del PIB hasta octubre",
+   "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/hacienda/Paginas/2026/231226-deficit-aapp-octubre.aspx?qfr=2",
+   "resumen": "Miércoles 23 de diciembre de 2026 El déficit del conjunto de las Administraciones Públicas se sitúa en el 1,36% del Producto Interior Bruto (PIB) al cierre del tercer trimestre del año. Principales indicadores de la actividad económica y financiera del Estado | Informe mensual (datos consolidados en contabilidad nacional) | Informe trimestral (datos consolidados en contabilidad nacional)"
+  },
+  {
    "fuente": "Ministerio para la Transición Ecológica: sala de prensa",
    "territorio": "estado",
    "tipoFuente": "gobierno",
@@ -723,10 +732,5 @@
    "resumen": "Decreto Consellería de Presidencia, Xustiza e Deportes"
   }
  ],
- "errores": [
-  {
-   "fuente": "La Moncloa: Noticias de los Ministerios",
-   "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
-  }
- ]
+ "errores": []
 }
