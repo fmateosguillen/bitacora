@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T17:00:00+01:00",
+  "actualizado": "2026-12-23T15:00:00+01:00",
   "estado": "en_funciones",
   "titulo": "Gobierno en funciones",
   "presidente": "Pedro Sánchez (PSOE)",
@@ -15,21 +15,21 @@
     {
       "id": "escrutinio",
       "nombre": "Recuento oficial",
-      "estado": "actual",
+      "estado": "hecho",
       "fecha": "2026-12-04",
-      "explicacion": "El escrutinio general (recuento oficial, con el voto desde el extranjero) empieza el 4 de diciembre. Hasta entonces los resultados son provisionales."
+      "explicacion": "El escrutinio general (recuento oficial, con el voto desde el extranjero) empezó el 4 de diciembre."
     },
     {
       "id": "cortes",
       "nombre": "Se forman las Cortes",
-      "estado": "pendiente",
+      "estado": "hecho",
       "fecha": "2026-12-23",
-      "explicacion": "Los diputados y senadores elegidos toman posesión. Será el miércoles 23 de diciembre, como fija el decreto que convocó las elecciones."
+      "explicacion": "Los diputados y senadores elegidos tomaron posesión el miércoles 23 de diciembre."
     },
     {
       "id": "consultas",
       "nombre": "El Rey consulta a los partidos",
-      "estado": "pendiente",
+      "estado": "actual",
       "fecha": null,
       "explicacion": "El Rey habla con cada partido y propone un candidato a presidente."
     },
