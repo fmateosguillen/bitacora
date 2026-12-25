@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-11-30T07:42:00+01:00",
+  "actualizado": "2026-12-25T21:00:00+01:00",
   "provisional": true,
-  "nota": "Resultados provisionales del Ministerio del Interior con el 99,99 % escrutado. Falta el voto desde el extranjero y el recuento oficial, que pueden mover algún escaño. Se muestran todas las candidaturas: las que lograron escaño y las que no.",
+  "nota": "Resultados provisionales del Ministerio del Interior con el 99,99 % escrutado. Los escaños ya cuentan el voto desde el extranjero, que dio al PSOE un diputado de A Coruña que era del BNG. Los votos y porcentajes siguen siendo los de la noche electoral, hasta que se publiquen los resultados oficiales. Se muestran todas las candidaturas: las que lograron escaño y las que no.",
   "total": 350,
   "mayoria": 176,
   "participacion": 79.52,
@@ -20,7 +20,7 @@
       "id": "psoe",
       "nombre": "PSOE",
       "nombreLargo": "Partido Socialista Obrero Español",
-      "escanos": 116,
+      "escanos": 117,
       "voto": 28.87,
       "escanos2023": 121,
       "color": "#E1001A"
@@ -93,7 +93,7 @@
       "id": "bng",
       "nombre": "BNG",
       "nombreLargo": "Bloque Nacionalista Galego",
-      "escanos": 3,
+      "escanos": 2,
       "voto": 1.01,
       "escanos2023": 1,
       "color": "#76B5E0"
@@ -786,6 +786,16 @@
     {
       "nombre": "El Folio: el 29N deja 2,38 millones de votos sin escaño",
       "url": "https://elfolio.es/votos-sin-escano-elecciones-generales-2026/",
+      "tipo": "prensa"
+    },
+    {
+      "nombre": "El Independiente (EFE): el PSOE gana un escaño a costa del BNG por el voto exterior",
+      "url": "https://www.elindependiente.com/espana/2026/12/04/el-psoe-gana-un-escano-a-costa-del-bng-por-el-recuento-del-voto-cera/",
+      "tipo": "prensa"
+    },
+    {
+      "nombre": "El Español: el voto exterior deja al PSOE con 117 escaños",
+      "url": "https://www.elespanol.com/espana/politica/20261208/psoe-gana-voto-cera-circunscripciones-vencido-solo-pp-baja/1003744486652_0.html",
       "tipo": "prensa"
     }
   ],
