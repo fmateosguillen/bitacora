@@ -18,7 +18,7 @@
           ],
           "titulo": "El Rey pide «respeto y concordia» en su mensaje de Navidad",
           "resumen": "Felipe VI dio su mensaje de Navidad el jueves 24 de diciembre, desde el Palacio Real de Madrid. Tras las elecciones generales, pidió que en esta etapa prevalezcan «el respeto y la concordia». A los jóvenes les dijo que no merecen «heredar un país enfadado y dividido».",
-          "queSignifica": "El mensaje no cambia ninguna norma. El Rey es el jefe del Estado, pero las decisiones políticas las toman el Gobierno y las Cortes. Habló también de la crisis de la vivienda y de Ceuta. Pidió debatir sobre la inmigración «con profundidad y sosiego». Alberto Núñez Feijóo, del PP, llamó al discurso «lúcido y reconfortante». Ada Colau, de Frente Amplio, respondió: «Diga lo que diga el rey, somos un país diverso». Néstor Rego, del BNG, dijo que el Rey «abraza la ola reaccionaria». Juan Espadas, del PSOE, valoró «positivamente» el mensaje y dijo: «Solo es posible avanzar con diálogo, con consenso». Al mediodía del viernes 25, Vox no lo había valorado.",
+          "queSignifica": "El mensaje no cambia ninguna norma. El Rey es el jefe del Estado, pero las decisiones políticas las toman el Gobierno y las Cortes. Habló también de la crisis de la vivienda y de Ceuta. Pidió debatir sobre la inmigración «con profundidad y sosiego». Alberto Núñez Feijóo, del PP, llamó al discurso «lúcido y reconfortante». Ada Colau, de Frente Amplio, respondió: «Diga lo que diga el rey, somos un país diverso». Néstor Rego, del BNG, dijo que el Rey «abraza la ola reaccionaria». Juan Espadas, del PSOE, valoró «positivamente» el mensaje y dijo: «Solo es posible avanzar con diálogo, con consenso». Vox compartió en la red X la parte sobre las víctimas de los accidentes de tren de Adamuz y Urda. Escribió: «No nos olvidamos en estas fechas de los que faltan».",
           "sello": "oficial",
           "fuentes": [
             {
@@ -49,6 +49,11 @@
             {
               "nombre": "elDiario.es: las reacciones de los partidos al mensaje del Rey",
               "url": "https://www.eldiario.es/politica/pp-celebra-mensaje-rey-obvia-referente-inmigracion-psoe-lamenta-no-hable-violencia-machista_1_13758841.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: Vox comparte las palabras del Rey sobre Urda y Adamuz",
+              "url": "https://www.eldiario.es/politica/vox-reacciona-primera-vez-discurso-felipe-vi-victimas-urda-adamuz_1_13759408.html",
               "tipo": "prensa"
             }
           ],
@@ -163,6 +168,44 @@
           ],
           "territorios": [
             "madrid"
+          ]
+        },
+        {
+          "id": "2026-12-25-galicia-transporte-gratuito",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Galicia mantiene en 2027 el transporte gratis para jóvenes y mayores",
+          "resumen": "La Xunta (el Gobierno gallego) mantiene en 2027 el transporte público gratuito para menores de 21 años y mayores de 65. El Diario Oficial de Galicia lo publicó el jueves 24 de diciembre. La Xunta calcula que costará unos 19 millones de euros.",
+          "queSignifica": "Con la Tarxeta Xente Nova, para jóvenes, o la tarifa +65, puedes hacer hasta 60 viajes gratis al mes. Sirven en los autobuses interurbanos, los barcos de la ría de Vigo y los trenes de cercanías de la zona de Ferrol. Las dos ayudas ya existían y siguen con el año nuevo.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Xunta de Galicia: a Xunta mantén en 2027 o transporte gratuíto aos menores de 21 anos e aos maiores de 65 (en gallego)",
+              "url": "https://www.xunta.gal/notas-de-prensa/-/nova/031550/xunta-manten-2027-transporte-gratuito-aos-menores-21-anos-coa-tarxeta-xente-nova",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "La Región: Galicia prorroga el transporte gratuito en 2027",
+              "url": "https://www.laregion.es/galicia/galicia-prorroga-transporte-gratuito-2027_1_20261225-4543310.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "consumo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Galicia",
+            "Xunta",
+            "transporte gratis",
+            "autobús",
+            "Tarxeta Xente Nova",
+            "tarifa +65",
+            "jóvenes",
+            "mayores"
+          ],
+          "territorios": [
+            "galicia"
           ]
         }
       ]
