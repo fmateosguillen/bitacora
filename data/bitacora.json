@@ -2,6 +2,162 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-25",
+      "numero": 25,
+      "resumen": "El Rey pide «respeto y concordia» en su mensaje de Navidad. Además, Junts, PNV y Coalición Canaria acuerdan compartir grupo en el Senado.",
+      "hechos": [
+        {
+          "id": "2026-12-25-rey-mensaje-navidad",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "fa",
+            "bng"
+          ],
+          "titulo": "El Rey pide «respeto y concordia» en su mensaje de Navidad",
+          "resumen": "Felipe VI dio su mensaje de Navidad el jueves 24 de diciembre, desde el Palacio Real de Madrid. Tras las elecciones generales, pidió que en esta etapa prevalezcan «el respeto y la concordia». A los jóvenes les dijo que no merecen «heredar un país enfadado y dividido».",
+          "queSignifica": "El mensaje no cambia ninguna norma. El Rey es el jefe del Estado, pero las decisiones políticas las toman el Gobierno y las Cortes. Habló también de la crisis de la vivienda y de Ceuta. Pidió debatir sobre la inmigración «con profundidad y sosiego». Alberto Núñez Feijóo, del PP, llamó al discurso «lúcido y reconfortante». Ada Colau, de Frente Amplio, respondió: «Diga lo que diga el rey, somos un país diverso». Néstor Rego, del BNG, dijo que el Rey «abraza la ola reaccionaria». En las primeras horas, las direcciones de PSOE y Vox no lo habían valorado.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Casa Real: mensaje de Navidad del Rey, texto íntegro",
+              "url": "https://www.casareal.es/sitios/listasaux/Documents/Mensajenavidad20261224/20261224_mensaje_navidad_esp_rey_felipe.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Público: el PP aplaude el discurso navideño y las izquierdas lo critican",
+              "url": "https://www.publico.es/politica/pp-aplaude-discurso-navideno-felipe-vi-izquierdas-le-reprochan-equidistancia-ultraderecha.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: las reacciones al discurso del Rey",
+              "url": "https://www.democrata.es/politica/reacciones-discurso-rey-navidad-2026/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: el PP valora el mensaje de Navidad de Felipe VI",
+              "url": "https://www.eldebate.com/espana/20261225/partido-popular-califica-lucido-reconfortante-mensaje-navidad-felipe-vi_495228.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno",
+            "vivienda",
+            "inmigracion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Felipe VI",
+            "Rey",
+            "Casa Real",
+            "mensaje de Navidad",
+            "discurso",
+            "Nochebuena",
+            "convivencia",
+            "Ceuta"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-25-junts-grupo-senado",
+          "tipo": "partidos",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "junts",
+            "pnv",
+            "cc"
+          ],
+          "titulo": "Junts, PNV y Coalición Canaria acuerdan compartir grupo en el Senado",
+          "resumen": "Junts anunció el miércoles 23 de diciembre un acuerdo para formar un grupo parlamentario en el Senado. Lo compartirá con PNV, Coalición Canaria y Agrupación Socialista Gomera, un partido de La Gomera. Entre los cuatro suman seis senadores.",
+          "queSignifica": "Un grupo propio da más tiempo para hablar y más medios para trabajar. Las normas del Senado piden al menos diez senadores para crearlo. Por eso necesitan que el PSOE les preste algunos al principio. Después, el grupo puede seguir con seis. Falta el permiso de la Mesa, el equipo que dirige el Senado, donde PP y Vox tienen mayoría. Junts dice que el pacto no cambia su «autonomía política». No afecta a tu día a día.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Europa Press (en elDiario.es): Junts, PNV, CC y ASG anuncian un acuerdo para formar grupo en el Senado",
+              "url": "https://www.eldiario.es/canariasahora/politica/junts-pnv-cc-asg-anuncian-acuerdo-formar-grupo-parlamentario-senado_1_13757314.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "ElNacional.cat: Junts se alía con PNV, Coalición Canaria y ASG para tener grupo en el Senado",
+              "url": "https://www.elnacional.cat/es/politica/junts-se-alia-con-pnv-coalicion-canaria-ags-tener-grupo-parlamentario-propio-en-senado_1744560_102.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: directo del 23 de diciembre, con el acuerdo de Junts en el Senado",
+              "url": "https://www.elespanol.com/espana/politica/20261223/ultima-hora-politica-directo-constitucion-congreso-senado-da-inicio-xvi-legislatura-materializa-primer-acuerdo-pp-vox/1003744504855_10.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: Junts, PNV y Coalición Canaria acuerdan formar grupo en el Senado",
+              "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13755059_1127441.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "cortes"
+          ],
+          "subtemas": [
+            "senado"
+          ],
+          "etiquetas": [
+            "Senado",
+            "grupo parlamentario",
+            "Eduard Pujol",
+            "Agrupación Socialista Gomera",
+            "ASG",
+            "senadores"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-25-constitucional-madrid-accion-popular",
+          "tipo": "boe",
+          "partidos": [],
+          "titulo": "Sigue parada la ley madrileña para acusar en juicios",
+          "resumen": "El Tribunal Constitucional mantiene suspendida una ley de la Comunidad de Madrid de abril. Esa ley le permitía acusar en algunos juicios aunque no fuera la víctima, lo que se llama acción popular. El BOE publicó la decisión el jueves 24 de diciembre.",
+          "queSignifica": "La ley era para delitos muy graves de tres tipos. Son los incendios y daños a la naturaleza, los desórdenes que impiden espectáculos y los daños al patrimonio histórico. El presidente del Gobierno la recurrió ante el tribunal, que decide si las leyes respetan la Constitución. Mientras no haya sentencia, la Comunidad de Madrid no puede usarla. La suspensión no dice si la ley es válida o no. No cambia nada en tu día a día.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: el Tribunal Constitucional mantiene la suspensión de la Ley 1/2026 de la Comunidad de Madrid",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27042",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Boletín Oficial de la Comunidad de Madrid (BOCM): texto de la Ley 1/2026",
+              "url": "https://www.boe.es/ccaa/bocm/2026/090/m00009-00011.pdf",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "territorial"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Tribunal Constitucional",
+            "acción popular",
+            "Comunidad de Madrid",
+            "ley suspendida",
+            "incendios",
+            "patrimonio",
+            "juicios"
+          ],
+          "territorios": [
+            "madrid"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-24",
       "numero": 24,
       "resumen": "España crea la Tarjeta Europea de Discapacidad, que valdrá desde junio de 2028. La presidenta del Congreso anuncia una reforma de las normas de la cámara. Además, Andalucía recurrirá la norma estatal que frena desahucios.",
@@ -1124,8 +1280,13 @@
           "titulo": "La Audiencia Nacional absuelve al expresidente madrileño Ignacio González",
           "resumen": "La Audiencia Nacional, un tribunal con sede en Madrid, absolvió el miércoles 23 de diciembre a Ignacio González, expresidente de la Comunidad de Madrid. Se le juzgaba por los contratos de un campo de golf en terrenos del Canal de Isabel II, la empresa pública del agua. También quedan absueltos los otros cuatro acusados, entre ellos su hermano y su cuñado.",
           "queSignifica": "La Fiscalía pedía cinco años de cárcel por dos delitos de cohecho (aceptar sobornos). La Comunidad de Madrid pedía 16 años e incluía también el mal uso de dinero público. El tribunal no ve probado que recibiera regalos o dinero. Dice que las pruebas crean «dudas y no certezas», y con dudas no se puede condenar. Esta sentencia es sobre una parte del llamado caso Lezo. No cambia nada en tu día a día.",
-          "sello": "contrastado",
+          "sello": "oficial",
           "fuentes": [
+            {
+              "nombre": "Poder Judicial: la Audiencia Nacional absuelve a los acusados por las obras del campo de golf del Canal",
+              "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-los-acusados-por-las-adjudicaciones-de-las-obras-de-un-campo-de-golf-en-terrenos-del-Canal-de-Isabel-II-en-Madrid",
+              "tipo": "oficial"
+            },
             {
               "nombre": "elDiario.es: la Audiencia Nacional absuelve a Ignacio González en el caso del campo de golf del Canal",
               "url": "https://www.eldiario.es/politica/audiencia-nacional-absuelve-ignacio-gonzalez-mordidas-caso-canal-isabel-ii_1_13755561.html",
@@ -1147,7 +1308,6 @@
               "tipo": "prensa"
             }
           ],
-          "documentoEsperado": "la sentencia en la web del Poder Judicial",
           "temas": [
             "justicia",
             "corrupcion"
@@ -3327,8 +3487,13 @@
           "titulo": "Condenado a 12 años de cárcel el exministro Fernández Díaz por Kitchen",
           "resumen": "La Audiencia Nacional condenó el martes 15 de diciembre a 12 años y 3 meses de cárcel a Jorge Fernández Díaz, ministro del Interior con Mariano Rajoy, y a su número dos, Francisco Martínez. Los comisarios Eugenio Pino, José Manuel Villarejo y Andrés Gómez Gordo reciben 11 años y 11 meses, y el exchófer de Luis Bárcenas, Sergio Ríos, 9 años y 3 meses. Los delitos son revelación de secretos, encubrimiento y malversación (usar dinero público para otro fin).",
           "queSignifica": "La operación Kitchen fue un plan de la policía para quitarle a Luis Bárcenas, entonces tesorero del PP, papeles que podían perjudicar al partido en el caso Gürtel. El tribunal da por probado que existió. Absuelve a todos de organización criminal, cohecho y otros delitos, y a cuatro mandos policiales de todo. Los condenados deben pagar 50.000 € a Bárcenas, 25.000 € a su mujer y unos 58.000 € al Estado. Es una sentencia de primera instancia: se puede recurrir ante un tribunal superior.",
-          "sello": "contrastado",
+          "sello": "oficial",
           "fuentes": [
+            {
+              "nombre": "Poder Judicial: la Audiencia Nacional condena al exministro de Interior y al exsecretario de Seguridad por la operación Kitchen",
+              "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-12-anos-de-carcel-al-exministro-de-Interior-y-al-exsecretario-de-Seguridad-acusados-en-la--operacion-Kitchen--",
+              "tipo": "oficial"
+            },
             {
               "nombre": "elDiario.es: La Audiencia Nacional condena a 12 años de cárcel al exministro Fernández Díaz por la operación Kitchen",
               "url": "https://www.eldiario.es/politica/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-operacion-kitchen_1_13738232.html",
@@ -3345,7 +3510,6 @@
               "tipo": "prensa"
             }
           ],
-          "documentoEsperado": "la sentencia de la Audiencia Nacional en la web del Poder Judicial",
           "temas": [
             "justicia",
             "corrupcion"
