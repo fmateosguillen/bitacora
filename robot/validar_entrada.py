@@ -38,7 +38,7 @@ DIAS_SEGUIMIENTO = 30  # días que se busca el documento oficial esperado
 OFICIALES = {
     "boe.es", "congreso.es", "senado.es", "lamoncloa.gob.es", "casareal.es",
     "tribunalconstitucional.es", "juntaelectoralcentral.es", "poderjudicial.es",
-    "fiscal.es",
+    "fiscal.es", "tcu.es",
     "infoelectoral.interior.gob.es", "interior.gob.es", "ine.es",
     "resultados.elecciones.gob.es", "elecciones.gob.es",
     # Gobiernos, boletines y parlamentos autonómicos.
