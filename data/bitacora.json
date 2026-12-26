@@ -316,6 +316,94 @@
           "territorios": [
             "estado"
           ]
+        },
+        {
+          "id": "2026-12-26-madrid-pagos-hospitales",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Madrid aprueba 425 millones para hospitales de Quirón y Ribera Salud",
+          "resumen": "El Gobierno de la Comunidad de Madrid aprobó el miércoles 23 de diciembre pagos por unos 425 millones de euros a cinco hospitales. Son las cuentas finales de la atención a pacientes de la sanidad pública en 2025. También reservó unos 587 millones para la Fundación Jiménez Díaz en 2027.",
+          "queSignifica": "Las empresas Quirón y Ribera Salud gestionan estos hospitales, que atienden a pacientes de la sanidad pública. La Comunidad les paga con dinero público. Unos 195 millones son para la Fundación Jiménez Díaz. El resto es para los hospitales de Móstoles, Villalba, Valdemoro y Torrejón. El acuerdo no cambia nada para los pacientes: solo fija lo que se paga.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Comunidad de Madrid: acuerdos del Consejo de Gobierno del 23 de diciembre de 2026",
+              "url": "https://www.comunidad.madrid/docs/2026-12/261223_cg.pdf?VersionId=GkIybDg5OW6eYqZg3BEVPpq3RahDWqb0",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "elDiario.es: el Gobierno madrileño aprueba 426 millones para Quirón y Ribera Salud",
+              "url": "https://www.eldiario.es/madrid/gobierno-ayuso-aprueba-426-millones-euros-quiron-ribera-salud_1_13757614.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "sanidad",
+            "impuestos"
+          ],
+          "subtemas": [
+            "presupuestos"
+          ],
+          "etiquetas": [
+            "hospitales",
+            "Quirón",
+            "Ribera Salud",
+            "Fundación Jiménez Díaz",
+            "sanidad privada",
+            "gasto público",
+            "Comunidad de Madrid"
+          ],
+          "territorios": [
+            "madrid"
+          ]
+        },
+        {
+          "id": "2026-12-26-andalucia-registro-objetores-aborto",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Andalucía prepara un registro de sanitarios que no quieran practicar abortos",
+          "resumen": "La Junta de Andalucía (el Gobierno andaluz) ha publicado el borrador de un registro de objetores al aborto. Son los sanitarios que se niegan a practicarlo por sus convicciones. Cualquiera puede enviar su opinión sobre el texto hasta el 15 de enero de 2027.",
+          "queSignifica": "Todavía no está en vigor: la Junta tiene que aprobarlo. Podrán apuntarse médicos y enfermeras que participan directamente en abortos, en todos los casos que permite la ley o solo en algunos. Podrán cambiar de idea cuando quieran. La lista no será pública. La ley estatal de 2023 pide este registro y obliga a que haya personal suficiente para atender a las mujeres.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Boletín Oficial de la Junta de Andalucía (BOJA): el proyecto se abre a la opinión pública",
+              "url": "https://www.juntadeandalucia.es/boja/2026/245/31.html",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Junta de Andalucía: texto del proyecto de decreto",
+              "url": "https://www.juntadeandalucia.es/sites/default/files/2026-12/Proyecto%20D%20Objetores.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "lavozdelsur.es: la Junta permitirá objetar al aborto de forma total o parcial",
+              "url": "https://www.lavozdelsur.es/actualidad/sociedad/la-junta-permitira-a-los-sanitarios-andaluces-objetar-al-aborto-de-forma-total-o-parcial.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: una aplicación protegerá la identidad de los sanitarios objetores",
+              "url": "https://www.eldebate.com/espana/andalucia/20261226/aplicacion-informatica-protegera-identidad-sanitarios-objetores-aborto-andalucia_495438.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "sanidad",
+            "igualdad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "aborto",
+            "objeción de conciencia",
+            "objetores",
+            "médicos",
+            "enfermeras",
+            "embarazo",
+            "Junta de Andalucía"
+          ],
+          "territorios": [
+            "andalucia"
+          ]
         }
       ]
     },
