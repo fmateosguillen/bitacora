@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T17:00:00+01:00",
+  "actualizado": "2026-12-25T21:00:00+01:00",
   "estado": "en_funciones",
   "titulo": "Gobierno en funciones",
   "presidente": "Pedro Sánchez (PSOE)",
@@ -15,23 +15,23 @@
     {
       "id": "escrutinio",
       "nombre": "Recuento oficial",
-      "estado": "actual",
+      "estado": "hecho",
       "fecha": "2026-12-04",
-      "explicacion": "El escrutinio general (recuento oficial, con el voto desde el extranjero) empieza el 4 de diciembre. Hasta entonces los resultados son provisionales."
+      "explicacion": "El recuento oficial, con el voto desde el extranjero, empezó el 4 de diciembre. El 12 de diciembre, la Junta Electoral Central rechazó los últimos recursos sobre ese voto y ordenó proclamar a los diputados."
     },
     {
       "id": "cortes",
       "nombre": "Se forman las Cortes",
-      "estado": "pendiente",
+      "estado": "hecho",
       "fecha": "2026-12-23",
-      "explicacion": "Los diputados y senadores elegidos toman posesión. Será el miércoles 23 de diciembre, como fija el decreto que convocó las elecciones."
+      "explicacion": "Los diputados y senadores elegidos tomaron posesión el miércoles 23 de diciembre. Cayetana Álvarez de Toledo (PP) preside el Congreso y Pedro Rollán (PP), el Senado."
     },
     {
       "id": "consultas",
       "nombre": "El Rey consulta a los partidos",
-      "estado": "pendiente",
-      "fecha": null,
-      "explicacion": "El Rey habla con cada partido y propone un candidato a presidente."
+      "estado": "actual",
+      "fecha": "2026-12-28",
+      "explicacion": "El Rey recibe a nueve partidos el lunes 28 y el martes 29 de diciembre. Después propone un candidato a presidente."
     },
     {
       "id": "investidura",
@@ -62,6 +62,36 @@
     {
       "nombre": "elEconomista: el decreto de convocatoria fija la constitución de Congreso y Senado el 23 de diciembre",
       "url": "https://www.eleconomista.es/actualidad/noticias/14018953/10/26/confirmado-por-el-boe-convocadas-las-elecciones-generales-el-29-de-noviembre-la-constitucion-de-congreso-y-senado-para-el-23-de-diciembre.html",
+      "tipo": "prensa"
+    },
+    {
+      "nombre": "EFE (en Público): el Rey convoca el lunes y el martes la ronda de consultas",
+      "url": "https://www.publico.es/politica/rey-fija-proximo-lunes-martes-ronda-consultas-proponer-candidato-presidente-gobierno.html",
+      "tipo": "prensa"
+    },
+    {
+      "nombre": "elDiario.es: Felipe VI convoca la ronda de consultas para la investidura",
+      "url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html",
+      "tipo": "prensa"
+    },
+    {
+      "nombre": "Demócrata: Álvarez de Toledo presidirá el Congreso tras sumar 186 votos de PP, Vox y UPN",
+      "url": "https://www.democrata.es/politica/congreso-y-senado/cayetana-alvarez-de-toledo-presidira-el-congreso-tras-sumar-186-votos-de-pp-vox-y-upn/",
+      "tipo": "prensa"
+    },
+    {
+      "nombre": "El Debate: Álvarez de Toledo, elegida presidenta del Congreso con 186 votos a favor",
+      "url": "https://www.eldebate.com/espana/20261223/cayetana-alvarez-toledo-elegida-nueva-presidenta-congreso-186-votos-favor_494754.html",
+      "tipo": "prensa"
+    },
+    {
+      "nombre": "elDiario.es: La Junta Electoral Central rechaza todos los recursos de Vox sobre el voto CERA",
+      "url": "https://www.eldiario.es/politica/junta-electoral-central-rechaza-recursos-vox-voto-cera_1_13732187.html",
+      "tipo": "prensa"
+    },
+    {
+      "nombre": "Libertad Digital: La Junta Electoral Central rechaza los recursos de Vox contra el escrutinio del voto exterior en 35 provincias",
+      "url": "https://www.libertaddigital.com/espana/politica/2026-12-12/la-junta-electoral-central-rechaza-los-recursos-de-vox-contra-el-escrutinio-del-voto-exterior-en-35-provincias-7504850/",
       "tipo": "prensa"
     }
   ]
