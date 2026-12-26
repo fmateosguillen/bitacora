@@ -322,7 +322,7 @@
     {
       "fecha": "2026-12-25",
       "numero": 25,
-      "resumen": "El Rey pide «respeto y concordia» en su mensaje de Navidad. Además, Junts, PNV y Coalición Canaria acuerdan compartir grupo en el Senado.",
+      "resumen": "El Rey pide «respeto y concordia» en su mensaje de Navidad. Además, Junts, PNV y Coalición Canaria acuerdan compartir grupo en el Senado. Un juez archiva la causa contra el empresario Juan Carlos Barrabés.",
       "hechos": [
         {
           "id": "2026-12-25-rey-mensaje-navidad",
@@ -524,6 +524,51 @@
           ],
           "territorios": [
             "galicia"
+          ]
+        },
+        {
+          "id": "2026-12-25-barrabes-archivo",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Un juez archiva la causa contra el empresario Juan Carlos Barrabés",
+          "resumen": "Un juez ha cerrado la investigación al empresario Juan Carlos Barrabés, según se conoció el viernes 25 de diciembre. Era una parte separada del caso de Begoña Gómez, esposa de Pedro Sánchez. La decisión es del 5 de noviembre.",
+          "queSignifica": "El juez Carlos Valle Muñoz no encuentra «indicios de proceder delictivo», es decir, señales de que hubiera delito. Se basa en un informe de la Guardia Civil. El archivo no cierra lo demás. La Fiscalía Europea mantiene su propia investigación sobre contratos con dinero de la Unión Europea. El caso contra Begoña Gómez también sigue, por separado, y no hay ninguna condena.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: el juez archiva la causa contra Barrabés (EFE)",
+              "url": "https://www.eldiario.es/politica/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez_1_13759415.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: el juez archiva la causa contra Barrabés",
+              "url": "https://www.elespanol.com/espana/tribunales/20261225/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-anos-investigado/1003744507553_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: el juez archiva la causa contra Barrabés",
+              "url": "https://www.eldebate.com/espana/20261225/juez-archiva-causa-contra-empresario-juan-carlos-barrabes-caso-begona-gomez_495324.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: el juez archiva la causa contra Barrabés",
+              "url": "https://theobjective.com/espana/tribunales/2026-12-25/juez-archiva-causa-barrabes-caso-begona/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Juan Carlos Barrabés",
+            "Begoña Gómez",
+            "archivo",
+            "Fiscalía Europea",
+            "Carlos Valle Muñoz"
+          ],
+          "territorios": [
+            "estado"
           ]
         }
       ]
@@ -1968,13 +2013,96 @@
           "territorios": [
             "pais-vasco"
           ]
+        },
+        {
+          "id": "2026-12-23-medallas-trabajo-dictadura",
+          "tipo": "boe",
+          "partidos": [],
+          "titulo": "El Gobierno retira seis medallas del Trabajo dadas en la dictadura",
+          "resumen": "El Gobierno en funciones retira seis medallas al Mérito en el Trabajo concedidas durante la dictadura de Franco. El BOE lo publicó el miércoles 23 de diciembre. Entre ellas están las de Pilar Primo de Rivera y el empresario Pedro Barrié de la Maza.",
+          "queSignifica": "Es un premio del Estado a personas y organizaciones por su trabajo. La Ley de Memoria Democrática, de 2022, permite quitarlo a quien formó parte de la represión o apoyó la dictadura. Las otras medallas son las de Esteban de Bilbao, Bastarreche, Fariña Ferreño y el Sindicato Vertical, el único permitido entonces. Es una medida simbólica que no cambia la vida diaria.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: retirada de la medalla a Pedro Barrié de la Maza",
+              "url": "https://boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-27025.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "elDiario.es: el Gobierno retira medallas franquistas",
+              "url": "https://www.eldiario.es/economia/gobierno-retira-medallas-franquistas-pilar-primo-rivera-lider-seccion-femenina-sindicato-vertical_1_13750889.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Medalla al Mérito en el Trabajo",
+            "memoria democrática",
+            "dictadura",
+            "Pilar Primo de Rivera",
+            "Pedro Barrié de la Maza"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-23-caso-montoro-tarragona",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp"
+          ],
+          "titulo": "El caso Montoro se queda en un juzgado de Tarragona",
+          "resumen": "La Audiencia de Tarragona rechazó enviar a Madrid la investigación a Cristóbal Montoro, exministro de Hacienda del PP. La decisión se conoció el miércoles 23 de diciembre. Seguirá el juzgado que empezó el caso.",
+          "queSignifica": "El juzgado estudia si se cambiaron leyes para favorecer a empresas de gas a cambio de pagos al despacho Equipo Económico, que fundó Montoro. Hay 28 personas investigadas, contando al exministro. «Investigado» no quiere decir culpable: nadie ha sido juzgado todavía. La decisión solo aclara qué juzgado lleva el caso, no si hubo delito. Las noticias consultadas no recogen respuesta de Montoro.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "El Nacional: el caso Montoro se mantiene en Tarragona",
+              "url": "https://www.elnacional.cat/es/politica/audiencia-acuerda-caso-montoro-se-mantenga-tarragona_1744425_102.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: la Audiencia confirma que el caso Montoro sigue en Tarragona",
+              "url": "https://www.eldiario.es/catalunya/audiencia-confirma-caso-montoro-queda-tarragona-rechaza-investigue-madrid_1_13735473.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Público: la Audiencia de Tarragona rechaza el traslado",
+              "url": "https://www.publico.es/politica/partidos/audiencia-tarragona-rechaza-pretension-caso-montoro-traslade-juzgados-madrid.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "infoLibre: la Audiencia de Tarragona rechaza enviar el caso a Madrid",
+              "url": "https://www.infolibre.es/justicia/audiencia-tarragona-rechaza-enviar-juzgado-madrid-caso-montoro_1_2243209.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "corrupcion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Cristóbal Montoro",
+            "caso Montoro",
+            "Equipo Económico",
+            "Audiencia de Tarragona",
+            "empresas de gas"
+          ],
+          "territorios": [
+            "tarragona"
+          ]
         }
       ]
     },
     {
       "fecha": "2026-12-22",
       "numero": 22,
-      "resumen": "El Congreso da el visto bueno a la subida de las pensiones y a los permisos de 20 semanas. Además, el PP propone a Cayetana Álvarez de Toledo para presidir el Congreso y el Constitucional suspende la «prioridad nacional» en la Comunitat Valenciana.",
+      "resumen": "El Congreso da el visto bueno a la subida de las pensiones y a los permisos de 20 semanas. Además, el PP propone a Cayetana Álvarez de Toledo para presidir el Congreso y el Constitucional suspende la «prioridad nacional» en la Comunitat Valenciana. Cantabria rechaza su presupuesto de 2027 y Cataluña seguirá con el de 2026.",
       "hechos": [
         {
           "id": "2026-12-22-carburantes-enero",
@@ -2604,13 +2732,103 @@
           "territorios": [
             "estado"
           ]
+        },
+        {
+          "id": "2026-12-22-cantabria-rechaza-presupuesto",
+          "tipo": "votacion",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox"
+          ],
+          "titulo": "Cantabria rechaza el presupuesto de 2027",
+          "resumen": "El Parlamento de Cantabria rechazó el martes 22 de diciembre el presupuesto de 2027 que proponía el Gobierno del PP. Era de 4.136 millones de euros. Votaron en contra PRC (los regionalistas cántabros), PSOE y Vox.",
+          "queSignifica": "Cantabria empezará 2027 con las cuentas de 2026. Los servicios públicos siguen funcionando, pero es más difícil empezar gastos nuevos. Solo votaron a favor el PP y un diputado sin grupo, Cristóbal Palacio. El presupuesto rechazado crecía un 6 %. El Gobierno cántabro puede presentar otro más adelante.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Parlamento de Cantabria: el pleno rechaza el proyecto de presupuestos para 2027",
+              "url": "https://parlamento-cantabria.es/publicaciones/noticias/el-pleno-del-parlamento-rechaza-el-proyecto-de-presupuestos-para-2027",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "impuestos",
+            "territorial"
+          ],
+          "subtemas": [
+            "presupuestos"
+          ],
+          "etiquetas": [
+            "presupuestos",
+            "Parlamento de Cantabria",
+            "PRC",
+            "Cantabria",
+            "prórroga"
+          ],
+          "territorios": [
+            "cantabria"
+          ]
+        },
+        {
+          "id": "2026-12-22-cataluna-prorroga-presupuesto",
+          "tipo": "gobierno",
+          "partidos": [
+            "erc"
+          ],
+          "titulo": "Cataluña empezará 2027 con el presupuesto de 2026",
+          "resumen": "El Gobierno catalán aprobó el martes 22 de diciembre seguir en 2027 con las cuentas de 2026, porque no hay unas nuevas. También aprobó un decreto ley con medidas para ese tiempo. El sueldo de los empleados públicos podrá subir hasta un 4,5 %.",
+          "queSignifica": "Los servicios públicos siguen funcionando con normalidad. Sube un 3,5 % el IRSC, el dato que se usa para saber quién puede pedir muchas ayudas en Cataluña. Queda en 829,92 € al mes. El Parlament aún tiene que votar el decreto ley. Alícia Romero, consejera de Economía, dice que ya se ha gastado el 83 % del dinero de 2026. Oriol Junqueras, de ERC, no quiere negociar ahora unas cuentas nuevas. Dice que un presupuesto «que no aporta nuevos recursos no es una opción que entusiasme a casi nadie».",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Demócrata: decreto del Govern para la prórroga presupuestaria de 2027",
+              "url": "https://www.democrata.es/ca/lleis/consell-govern/el-govern-aprova-el-decret-per-autoritzar-deute-i-avals-durant-la-prorroga-pressupostaria-del-2027/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Nacional: Junqueras rechaza negociar los presupuestos de 2027",
+              "url": "https://www.elnacional.cat/es/politica/junqueras-rechaza-negociar-presupuestos-2027-no-aumentar-recursos-culpa-ello-junts_1743960_102.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Crónica Global (El Español): el Govern ejecuta el 83 % de los presupuestos",
+              "url": "https://cronicaglobal.elespanol.com/politica/20261222/govern-ejecuta-presupuestos/1003742822604_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Nació: el Govern prorroga los presupuestos",
+              "url": "https://naciodigital.cat/politica/el-govern-prorroga-els-pressupostos-pero-no-descarta-intentar-aprovar-ne-de-nous-el-2027.html",
+              "tipo": "prensa"
+            }
+          ],
+          "documentoEsperado": "el decreto ley en el Diari Oficial de la Generalitat de Catalunya (DOGC)",
+          "temas": [
+            "impuestos",
+            "territorial"
+          ],
+          "subtemas": [
+            "presupuestos"
+          ],
+          "etiquetas": [
+            "presupuestos",
+            "Generalitat",
+            "prórroga",
+            "Alícia Romero",
+            "Oriol Junqueras",
+            "IRSC",
+            "empleados públicos"
+          ],
+          "territorios": [
+            "cataluna"
+          ]
         }
       ]
     },
     {
       "fecha": "2026-12-21",
       "numero": 21,
-      "resumen": "El Gobierno en funciones indulta en parte al ex fiscal general Álvaro García Ortiz y alarga hasta el 31 de enero las ayudas del escudo social.",
+      "resumen": "El Gobierno en funciones indulta en parte al ex fiscal general Álvaro García Ortiz y alarga hasta el 31 de enero las ayudas del escudo social. También reduce la pena al maquinista del Alvia.",
       "hechos": [
         {
           "id": "2026-12-21-indulto-parcial-garcia-ortiz",
@@ -2845,6 +3063,85 @@
           "territorios": [
             "galicia"
           ]
+        },
+        {
+          "id": "2026-12-21-indulto-maquinista-alvia",
+          "tipo": "boe",
+          "partidos": [],
+          "titulo": "El Gobierno indulta en parte al maquinista del Alvia",
+          "resumen": "El Gobierno en funciones concedió el lunes 21 de diciembre un indulto parcial al maquinista del tren Alvia que se accidentó en Angrois (Santiago) en 2013. Murieron 80 personas. La pena de cárcel baja de dos años y medio a dos años.",
+          "queSignifica": "Con dos años de pena es posible no entrar en prisión, pero eso lo decide un tribunal. El indulto tiene una condición: no cometer ningún delito a propósito en tres años. Según la prensa, sigue la prohibición de trabajar como maquinista. El tribunal que le condenó y la Fiscalía estaban a favor de reducir la pena. El indulto divide a las víctimas. Jesús Domínguez, de la Plataforma Víctimas Alvia 04155, ve al maquinista como el «último eslabón de la cadena».",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: Real Decreto 1145/2026, de indulto",
+              "url": "https://boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26886.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "elDiario.es: indulto parcial al maquinista del Alvia",
+              "url": "https://www.eldiario.es/galicia/gobierno-concede-indulto-parcial-maquinista-alvia-evita-ingreso-prision_1_13749880.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: indulto parcial al maquinista de Angrois",
+              "url": "https://www.eldebate.com/economia/20261221/gobierno-concede-indulto-parcial-maquinista-angrois-accidente-murieron-80-personas_493866.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: el indulto al maquinista divide a las víctimas",
+              "url": "https://theobjective.com/sociedad/2026-12-21/indulto-maquinista-alvia-divide-victimas/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "indulto",
+            "Alvia",
+            "Angrois",
+            "accidente de tren",
+            "Santiago de Compostela",
+            "víctimas"
+          ],
+          "territorios": [
+            "galicia"
+          ]
+        },
+        {
+          "id": "2026-12-21-constitucional-madrid-network",
+          "tipo": "gobierno",
+          "partidos": [
+            "psoe"
+          ],
+          "titulo": "El Constitucional da la razón al PSOE en la Asamblea de Madrid",
+          "resumen": "El Tribunal Constitucional dio la razón por unanimidad a 27 diputados del PSOE en la Asamblea de Madrid, según informó el lunes 21 de diciembre. La Mesa de la Asamblea, que organiza su trabajo, rechazó en 2025 su petición de investigar el caso Madrid Network. El tribunal anula ese rechazo.",
+          "queSignifica": "Una comisión de investigación es un grupo de diputados que pide datos y pregunta a testigos. El tribunal dice que la Mesa vulneró el derecho de estos diputados a hacer su trabajo. Pero no obliga a crear la comisión, y tampoco dice que hubiera irregularidades en Madrid Network. La Mesa tendrá que volver a decidir sobre la petición.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Tribunal Constitucional: nota informativa 119/2026",
+              "url": "https://www.tribunalconstitucional.es/NotasDePrensaDocumentos/NP_2026_119/NOTA%20INFORMATIVA%20N%C2%BA%20119-2026.pdf",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "territorial"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Tribunal Constitucional",
+            "Asamblea de Madrid",
+            "Madrid Network",
+            "comisión de investigación",
+            "amparo"
+          ],
+          "territorios": [
+            "madrid"
+          ]
         }
       ]
     },
@@ -3043,7 +3340,7 @@
     {
       "fecha": "2026-12-18",
       "numero": 19,
-      "resumen": "Castilla-La Mancha firma con su universidad un acuerdo de 1.482 millones para 2027-2031. Juanfran Serrano (PSOE) deja la política y la Policía detiene a tres empresarios por la financiación de SALF. Además, la número dos de Interior declaró como investigada por la crisis de Ceuta.",
+      "resumen": "Castilla-La Mancha firma con su universidad un acuerdo de 1.482 millones para 2027-2031. Juanfran Serrano (PSOE) deja la política y la Policía detiene a tres empresarios por la financiación de SALF. Además, la número dos de Interior declaró como investigada por la crisis de Ceuta. Carles Puigdemont deja su escaño en el Parlament, Madrid aprueba su presupuesto y Baleares seguirá con el de 2025.",
       "hechos": [
         {
           "id": "2026-12-18-castilla-la-mancha-dinero-universidad",
@@ -3224,13 +3521,221 @@
           "territorios": [
             "ceuta"
           ]
+        },
+        {
+          "id": "2026-12-18-madrid-presupuesto-2027",
+          "tipo": "votacion",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox"
+          ],
+          "titulo": "Madrid aprueba su presupuesto de 2027 con los votos del PP",
+          "resumen": "La Asamblea de Madrid aprobó el viernes 18 de diciembre el presupuesto de la Comunidad para 2027. Votó a favor el PP, que tiene mayoría absoluta. Más Madrid, PSOE y Vox votaron en contra.",
+          "queSignifica": "El presupuesto decide en qué gasta la Comunidad de Madrid el dinero de hospitales, colegios y transporte. Sanidad es la partida más grande, con unos 12.000 millones de euros. El Gobierno regional anuncia seis rebajas de impuestos. Una de ellas es para menores de 40 años que compren una vivienda de segunda mano para vivir en ella. Más Madrid y PSOE critican la falta de acuerdo y ven fallos en vivienda, educación y sanidad. Vox critica que no se incluya la «prioridad nacional», un criterio que pide para las ayudas públicas.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Telemadrid: la Comunidad de Madrid aprueba sus presupuestos para 2027",
+              "url": "https://www.telemadrid.es/noticias/madrid/comunidad-madrid-aprueba-presupuestos-2027-cuentas-mas-altas-historia_1_2883851.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: la Asamblea aprueba los presupuestos de Ayuso",
+              "url": "https://www.eldebate.com/espana/madrid/20261218/asamblea-aprueba-ultimos-presupuestos-ayuso-legislatura-22-enmiendas-oposicion_493162.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Vozpópuli: el PP aprueba las cuentas de 2027 en la Asamblea",
+              "url": "https://www.vozpopuli.com/espana/madrid/el-pp-impone-su-mayoria-absoluta-en-la-asamblea-para-aprobar-las-cuentas-de-2027-sin-casi-enmiendas-de-la-oposicion.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: la Asamblea publica el texto aprobado de los presupuestos",
+              "url": "https://www.democrata.es/leyes/resultado/la-asamblea-publica-el-texto-aprobado-de-los-presupuestos-de-madrid-para-2027/",
+              "tipo": "prensa"
+            }
+          ],
+          "documentoEsperado": "la ley de presupuestos de 2027 en el boletín de la Comunidad de Madrid (BOCM)",
+          "temas": [
+            "impuestos",
+            "territorial"
+          ],
+          "subtemas": [
+            "presupuestos"
+          ],
+          "etiquetas": [
+            "presupuestos",
+            "Asamblea de Madrid",
+            "Comunidad de Madrid",
+            "Isabel Díaz Ayuso",
+            "sanidad",
+            "Más Madrid"
+          ],
+          "territorios": [
+            "madrid"
+          ]
+        },
+        {
+          "id": "2026-12-18-puigdemont-deja-escano",
+          "tipo": "partidos",
+          "partidos": [
+            "psoe",
+            "junts"
+          ],
+          "titulo": "Puigdemont deja su escaño en el Parlament y se reúne con Illa",
+          "resumen": "Carles Puigdemont, líder de Junts, anunció el viernes 18 de diciembre que deja de ser diputado en el Parlament de Catalunya. «Necesito más calle que escaño», explicó. Ese mismo día le recibió Salvador Illa, presidente de la Generalitat.",
+          "queSignifica": "Puigdemont fue presidente de la Generalitat y pasó años fuera de España tras el proceso independentista. Seguirá al frente de Junts, pero ya no votará en el Parlament. Albert Batet, también de Junts, deja además su escaño. Otras personas de la lista del partido ocuparán los dos puestos, así que Junts mantiene los mismos diputados. La reunión con Illa, del PSC (los socialistas catalanes), fue la primera entre los dos en Cataluña con ese carácter oficial.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: Puigdemont deja su escaño en el Parlament",
+              "url": "https://www.eldiario.es/catalunya/puigdemont-deja-escano-parlament-hoy-damos-cerrado-ciclo-represion_1_13745573.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Nacional: Puigdemont anuncia que renuncia al escaño",
+              "url": "https://www.elnacional.cat/es/politica/puigdemont-anuncia-tribuna-parlament-renuncia-escano-me-hace-falta-mas-calle-escano_1742205_102.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Público: Puigdemont deja el Parlament",
+              "url": "https://www.publico.es/politica/partidos/carles-puigdemont-deja-parlament-necesito-calle-escano.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Público: Illa recibe a Puigdemont en la Generalitat (EFE)",
+              "url": "https://www.publico.es/politica/illa-recibe-puigdemont-generalitat-primera-reunion-catalunya.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "partidos",
+            "territorial"
+          ],
+          "subtemas": [
+            "liderazgo"
+          ],
+          "etiquetas": [
+            "Carles Puigdemont",
+            "Salvador Illa",
+            "Albert Batet",
+            "Parlament de Catalunya",
+            "Generalitat"
+          ],
+          "territorios": [
+            "cataluna"
+          ]
+        },
+        {
+          "id": "2026-12-18-baleares-prorroga-presupuesto",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox"
+          ],
+          "titulo": "Baleares empezará 2027 con el presupuesto de 2025",
+          "resumen": "El Gobierno de Baleares anunció el viernes 18 de diciembre que no habrá presupuesto nuevo para 2027. PP y Vox no han llegado a un acuerdo. Seguirán en vigor las cuentas de 2025, por segundo año.",
+          "queSignifica": "Cuando no hay presupuesto nuevo, se sigue con el anterior y los servicios públicos continúan. Lo que cuesta más es empezar gastos nuevos. Antoni Costa, vicepresidente balear, del PP, dice que Vox pide cosas «que nosotros no podemos aceptar». Iago Negueruela, de los socialistas baleares, responde que «lo que ha fracasado es Marga Prohens y su pacto». Lluís Apesteguia, de Més, cree que «prima la táctica electoral». Vox no quiso opinar. Las elecciones autonómicas son el 23 de mayo.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "El Debate: Baleares prorrogará los presupuestos",
+              "url": "https://www.eldebate.com/espana/baleares/20261218/balearesprorrogara-presupuestos-2027-no-alcanzar-acuerdo-vox_493210.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Última Hora: el Govern prorrogará los presupuestos para 2027",
+              "url": "https://www.ultimahora.es/noticias/local/2026/12/18/2772697/govern-prorrogara-presupuestos-para-2027-tras-alcanzar-acuerdo-vox.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Última Hora: la izquierda critica al Govern por no tener presupuestos",
+              "url": "https://www.ultimahora.es/noticias/local/2026/12/18/2772837/izquierda-afea-govern-falta-presupuestos-fracasado-pacto.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: el Govern balear prorrogará de nuevo sus presupuestos",
+              "url": "https://www.democrata.es/illes-balears/el-govern-balear-prorrogara-de-nuevo-sus-presupuestos-tras-el-desacuerdo-entre-pp-y-vox/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "impuestos",
+            "territorial"
+          ],
+          "subtemas": [
+            "presupuestos"
+          ],
+          "etiquetas": [
+            "presupuestos",
+            "Baleares",
+            "Antoni Costa",
+            "Marga Prohens",
+            "Iago Negueruela",
+            "prórroga"
+          ],
+          "territorios": [
+            "baleares"
+          ]
+        },
+        {
+          "id": "2026-12-18-ley-nietos-mexico-pedraz",
+          "tipo": "gobierno",
+          "partidos": [
+            "vox",
+            "iustitia"
+          ],
+          "titulo": "Un juez investiga nacionalidades dadas en México por la «ley de nietos»",
+          "resumen": "El juez de la Audiencia Nacional Santiago Pedraz investiga posibles irregularidades en el consulado de España en México. Se conoció el viernes 18 de diciembre. Se trata de solicitudes de nacionalidad de descendientes de españoles, por la llamada «ley de nietos».",
+          "queSignifica": "Esa vía está en la Ley de Memoria Democrática y permite pedir la nacionalidad a hijos y nietos de españoles. El juez actúa tras las quejas de Vox, Iustitia Europa y la Asociación Eleuteria, y la Fiscalía lo apoyó. Quiere saber si se falsificaron documentos o si se dieron nacionalidades de forma injusta a sabiendas. Que haya una investigación no significa que haya delito, y no hay nadie condenado. No cambia nada para quien ya tiene la nacionalidad. Las noticias consultadas no recogen respuesta del Ministerio de Asuntos Exteriores.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "El Debate: la Audiencia Nacional investiga irregularidades en México (Europa Press)",
+              "url": "https://www.eldebate.com/espana/20261218/audiencia-nacional-investiga-irregularidades-mexico-ley-nietos_493095.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: la Audiencia Nacional y la ley de nietos",
+              "url": "https://theobjective.com/espana/2026-12-18/audiencia-nacional-penal-ley-de-nietos/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: Pedraz investiga solicitudes de nacionalidad en México",
+              "url": "https://www.elespanol.com/espana/tribunales/20261218/pedraz-investiga-irregularidades-solicitud-nacionalidad-ley-nietos-consulado-mexico/1003744500089_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: la actualidad política del 18 de diciembre, en directo",
+              "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13745547_1127339.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "inmigracion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "ley de nietos",
+            "nacionalidad",
+            "México",
+            "Santiago Pedraz",
+            "Audiencia Nacional",
+            "consulado"
+          ],
+          "territorios": [
+            "estado"
+          ]
         }
       ]
     },
     {
       "fecha": "2026-12-17",
       "numero": 18,
-      "resumen": "Castilla-La Mancha y Castilla y León aprueban en sus parlamentos los presupuestos para 2027. Además, la Seguridad Social supera los 3,7 millones de afiliados extranjeros.",
+      "resumen": "Castilla-La Mancha y Castilla y León aprueban en sus parlamentos los presupuestos para 2027. Además, la Seguridad Social supera los 3,7 millones de afiliados extranjeros. Navarra también aprueba sus cuentas y el Constitucional avala limitar la custodia compartida en casos de violencia de género.",
       "hechos": [
         {
           "id": "2026-12-17-castilla-la-mancha-presupuestos-2027",
@@ -3496,13 +4001,141 @@
           "territorios": [
             "estado"
           ]
+        },
+        {
+          "id": "2026-12-17-constitucional-custodia-violencia",
+          "tipo": "gobierno",
+          "partidos": [
+            "vox"
+          ],
+          "titulo": "El Constitucional avala limitar la custodia compartida por violencia de género",
+          "resumen": "El Tribunal Constitucional rechazó un recurso de Vox sobre la custodia compartida, según informó el jueves 17 de diciembre. La ley la impide cuando un progenitor está siendo juzgado por violencia de género o doméstica. El tribunal la ve válida, siempre que no se aplique de forma automática.",
+          "queSignifica": "La custodia compartida es cuando los hijos viven por turnos con cada progenitor tras una separación. La regla general no cambia: con un proceso por violencia, no habrá custodia compartida. Pero el juez debe mirar cada caso. De forma excepcional podrá darla si es lo mejor para los hijos y lo explica muy bien. Tres magistrados del tribunal no están de acuerdo con parte de la decisión. Vox pedía anular esa norma.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Tribunal Constitucional: nota informativa 116/2026",
+              "url": "https://www.tribunalconstitucional.es/NotasDePrensaDocumentos/NP_2026_116/NOTA%20INFORMATIVA%20N%C2%BA%20116-2026.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "elDiario.es: el Constitucional y la custodia compartida",
+              "url": "https://www.eldiario.es/sociedad/constitucional-avala-padres-acusados-violencia-machista-pierdan-custodia-compartida_1_13741293.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: el Constitucional y la exclusión de la custodia compartida",
+              "url": "https://theobjective.com/espana/tribunales/2026-12-17/constitucional-exclusion-custodia-compartida-violencia/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "igualdad"
+          ],
+          "subtemas": [
+            "violencia_genero"
+          ],
+          "etiquetas": [
+            "custodia compartida",
+            "Tribunal Constitucional",
+            "violencia de género",
+            "Código Civil",
+            "hijos",
+            "divorcio"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-17-navarra-presupuesto-2027",
+          "tipo": "votacion",
+          "partidos": [
+            "pp",
+            "psoe",
+            "bildu",
+            "upn",
+            "geroabai"
+          ],
+          "titulo": "Navarra aprueba su presupuesto de 2027",
+          "resumen": "El Parlamento de Navarra aprobó el jueves 17 de diciembre el presupuesto de 2027, de 7.284,8 millones de euros. Votaron a favor PSN (los socialistas navarros), Geroa Bai y Contigo-Zurekin. EH Bildu se abstuvo.",
+          "queSignifica": "El presupuesto decide cuánto dinero va a sanidad, educación, ayudas y carreteras el año que viene. Al estar aprobado a tiempo, Navarra no tendrá que seguir con las cuentas de este año. En contra votaron UPN, el PP, el Grupo Mixto y una parlamentaria sin grupo. La abstención de EH Bildu permitió que saliera adelante. El límite de gasto sube un 8,4 %.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Parlamento de Navarra: aprobada la ley foral de presupuestos para 2027",
+              "url": "https://parlamentodenavarra.es/es/noticias/aprobada-la-ley-foral-de-presupuestos-generales-de-navarra-para-el-ejercicio-2027",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "impuestos",
+            "territorial"
+          ],
+          "subtemas": [
+            "presupuestos"
+          ],
+          "etiquetas": [
+            "presupuestos",
+            "Parlamento de Navarra",
+            "PSN",
+            "Contigo-Zurekin",
+            "Navarra"
+          ],
+          "territorios": [
+            "navarra"
+          ]
+        },
+        {
+          "id": "2026-12-17-fiscalia-ceuta-38-personas",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "La Fiscalía pide investigar a 38 personas por la crisis de Ceuta",
+          "resumen": "La Fiscalía de la Audiencia Nacional pidió el jueves 17 de diciembre a la jueza María Tardón investigar los viajes a Ceuta de 38 personas. Un informe de la Policía las relaciona con los servicios de seguridad de Marruecos. Pide además aclarar cómo actuó la Guardia Civil.",
+          "queSignifica": "La jueza estudia la entrada masiva de migrantes en Ceuta del 30 y 31 de julio. La Fiscalía quiere saber por qué esas personas cruzaron más la frontera en los días anteriores. Ese vínculo con Marruecos es, por ahora, una sospecha y no está probado. La Fiscalía pide también trece gestiones para saber qué información tenían los mandos y quién decidió los refuerzos. Es una petición: decide la jueza, y no se acusa a nadie. Las noticias consultadas no recogen respuesta de Marruecos ni del Gobierno.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "infoLibre: la Fiscalía pide investigar los movimientos de 38 personas",
+              "url": "https://www.infolibre.es/justicia/fiscalia-pide-investigar-movimientos-38-personas-seguridad-marroqui-ceuta_1_2242913.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: la Fiscalía pide investigar los movimientos de 38 personas",
+              "url": "https://theobjective.com/espana/tribunales/2026-12-17/fiscalia-pide-investigar-movimientos-38-miembros-seguridad-marruecos/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: la Fiscalía pide investigar a 38 personas",
+              "url": "https://www.eldebate.com/espana/20261217/fiscalia-pide-investigar-38-personas-vinculadas-seguridad-marroqui-invasion-ceuta_492857.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "inmigracion",
+            "seguridad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Ceuta",
+            "María Tardón",
+            "Fiscalía",
+            "Marruecos",
+            "Guardia Civil",
+            "Audiencia Nacional"
+          ],
+          "territorios": [
+            "ceuta"
+          ]
         }
       ]
     },
     {
       "fecha": "2026-12-16",
       "numero": 17,
-      "resumen": "El Gobierno Vasco compra 510 pisos protegidos de alquiler en San Sebastián para que sigan siéndolo siempre, y sube un 0,5 % más el sueldo de sus empleados públicos. Además, la Fiscalía Europea pide quitar la inmunidad a Jorge Buxadé (Vox) y Frente Amplio elige a Ada Colau como portavoz en el Congreso.",
+      "resumen": "El Gobierno Vasco compra 510 pisos protegidos de alquiler en San Sebastián para que sigan siéndolo siempre, y sube un 0,5 % más el sueldo de sus empleados públicos. Además, la Fiscalía Europea pide quitar la inmunidad a Jorge Buxadé (Vox) y Frente Amplio elige a Ada Colau como portavoz en el Congreso. Los autónomos seguirán en 2027 con las mismas tablas de cuotas.",
       "hechos": [
         {
           "id": "2026-12-16-gobierno-vasco-compra-viviendas-benta-berri",
@@ -3665,13 +4298,102 @@
           "territorios": [
             "estado"
           ]
+        },
+        {
+          "id": "2026-12-16-constitucional-amnistia-puigdemont",
+          "tipo": "gobierno",
+          "partidos": [
+            "junts"
+          ],
+          "titulo": "El Constitucional cierra los recursos de Puigdemont por la amnistía",
+          "resumen": "El Tribunal Constitucional cerró por unanimidad los recursos de Carles Puigdemont, Toni Comín y Lluís Puig, según informó el miércoles 16 de diciembre. Se quejaban de que el Tribunal Supremo no les aplicara la ley de amnistía. El Supremo ya les había archivado la causa en noviembre.",
+          "queSignifica": "La amnistía borra los delitos ligados al proceso independentista catalán. Como el Supremo ya cerró la causa, no queda nada que decidir. El Constitucional no ha estudiado si antes se vulneraron sus derechos. En la práctica, esta vía judicial termina. Puigdemont, de Junts, había vuelto a Cataluña el 12 de diciembre.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Tribunal Constitucional: nota informativa 115/2026",
+              "url": "https://www.tribunalconstitucional.es/NotasDePrensaDocumentos/NP_2026_115/NOTA%20INFORMATIVA%20N%C2%BA%20115-2026.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "The Objective: el Constitucional pone punto final a la amnistía de Puigdemont",
+              "url": "https://theobjective.com/espana/tribunales/2026-12-15/constitucional-punto-final-amnistia-puigdemont/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "territorial"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "amnistía",
+            "Carles Puigdemont",
+            "Toni Comín",
+            "Lluís Puig",
+            "Tribunal Constitucional",
+            "Tribunal Supremo"
+          ],
+          "territorios": [
+            "cataluna"
+          ]
+        },
+        {
+          "id": "2026-12-16-autonomos-cuotas-2027",
+          "tipo": "boe",
+          "partidos": [],
+          "titulo": "Los autónomos pagarán en 2027 casi lo mismo que en 2026",
+          "resumen": "El BOE publicó el miércoles 16 de diciembre que en 2027 siguen las mismas tablas de cuotas para los autónomos. La cuota mínima irá de unos 206 a unos 609 € al mes, según lo que ganes. La tarifa plana para nuevos autónomos sigue en 80 €.",
+          "queSignifica": "La cuota es lo que paga cada mes un autónomo a la Seguridad Social. Las mínimas suben solo entre 0,65 y 1,93 € al mes. Se debe a que se aporta un poco más para las pensiones. Los autónomos con una sociedad y los familiares que trabajan con ellos sí notarán más cambio. Su cuota mínima pasa de unos 449 a unos 474 € al mes. Las asociaciones no se ponen de acuerdo. Eduardo Abad, de UPTA, la llama «nefasta decisión» porque las pensiones de los autónomos seguirán siendo más bajas. Lorenzo Amor, de ATA, celebra que no suban las cuotas. El Congreso lo confirmó el 22 de diciembre.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "The Objective: el BOE mantiene las cuotas de autónomos y la tarifa plana",
+              "url": "https://theobjective.com/espana/politica/2026-12-16/cuotas-autonomos-tarifa-plana-80-euros-mantendran/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: así quedan las cuotas de los autónomos en 2027",
+              "url": "https://www.eldiario.es/economia/quedan-cuotas-autonomos-seguridad-social-2027_1_13740169.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: las cuotas de los autónomos y de los societarios",
+              "url": "https://www.eldebate.com/economia/20261215/gobierno-congela-cuotas-autonomos-encarece-hasta-305-euros-ano-societarios_491980.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: el BOE prorroga las cuotas de autónomos para 2027",
+              "url": "https://www.democrata.es/economia/el-boe-prorroga-las-cuotas-de-autonomos-para-2027-y-mantiene-la-tarifa-plana-de-80-euros/",
+              "tipo": "prensa"
+            }
+          ],
+          "documentoEsperado": "el Real Decreto-ley 46/2026 en el BOE del 16 de diciembre",
+          "temas": [
+            "empleo",
+            "pensiones"
+          ],
+          "subtemas": [
+            "autonomos"
+          ],
+          "etiquetas": [
+            "autónomos",
+            "cuota de autónomos",
+            "tarifa plana",
+            "Seguridad Social",
+            "ATA",
+            "UPTA"
+          ],
+          "territorios": [
+            "estado"
+          ]
         }
       ]
     },
     {
       "fecha": "2026-12-15",
       "numero": 16,
-      "resumen": "Galicia publica su ley contra el acoso por internet. La Guardia Civil detiene a un concejal del PSOE en Zaragoza y a un excargo aragonés por el caso Forestalia. La Unión Europea paga 82,7 millones para atender a los migrantes de Ceuta, y Tráfico hace controles de alcohol y drogas toda la semana. Por la tarde, la Audiencia Nacional condena al exministro Fernández Díaz por Kitchen y el Constitucional suspende la ley madrileña del concebido no nacido. Además, el Gobierno aprueba subir las pensiones un 3,5 % en 2027.",
+      "resumen": "Galicia publica su ley contra el acoso por internet. La Guardia Civil detiene a un concejal del PSOE en Zaragoza y a un excargo aragonés por el caso Forestalia. La Unión Europea paga 82,7 millones para atender a los migrantes de Ceuta, y Tráfico hace controles de alcohol y drogas toda la semana. Por la tarde, la Audiencia Nacional condena al exministro Fernández Díaz por Kitchen y el Constitucional suspende la ley madrileña del concebido no nacido. Además, el Gobierno aprueba subir las pensiones un 3,5 % en 2027. Vox pide al Supremo anular las elecciones en Melilla.",
       "hechos": [
         {
           "id": "2026-12-15-pensiones-2027-subida",
@@ -3955,13 +4677,71 @@
             "madrid",
             "castilla-y-leon"
           ]
+        },
+        {
+          "id": "2026-12-15-vox-supremo-melilla",
+          "tipo": "elecciones",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox"
+          ],
+          "titulo": "Vox pide al Supremo anular las elecciones en Melilla",
+          "resumen": "Vox recurrió el martes 15 de diciembre al Tribunal Supremo el resultado de las elecciones generales del 29-N en Melilla. Pide anularlo y repetir la votación en tres meses. Si no, pide repetirla al menos en cinco mesas.",
+          "queSignifica": "Vox habla de «la gravedad de las incidencias apreciadas» y dice que votaron personas «al parecer no residentes en Melilla». También ve «desproporcionado» el aumento de votos del PSOE. Es su acusación y no está probada. La Junta Electoral Central ya rechazó las quejas de PP y Vox el 11 de diciembre, porque no aportaron pruebas. El PSOE ganó en Melilla con 20.149 votos y tiene su diputado y sus dos senadores, que siguen en el cargo. Las noticias consultadas no recogen respuesta del PSOE a este recurso. El Supremo debe decidir como tarde el 5 de enero.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: Vox recurre ante el Supremo los resultados de Melilla",
+              "url": "https://www.eldiario.es/politica/vox-recurre-supremo-resultados-elecciones-melilla_1_13738448.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: Vox pide la nulidad de los resultados de Melilla",
+              "url": "https://theobjective.com/espana/politica/2026-12-15/vox-recurre-supremo-resultados-29n-melilla-pide-nulidad/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Público: Vox solicita al Supremo que anule las elecciones en Melilla (EFE)",
+              "url": "https://www.publico.es/politica/vox-solicita-supremo-anule-elecciones-29n-melilla-repita-tres-meses.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Faro de Melilla: Vox impugna las elecciones en Melilla",
+              "url": "https://elfarodemelilla.es/vox-impugna-ante-el-supremo-las-elecciones-en-melilla-y-pide-repetirlas-en-tres-meses/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: el Supremo deberá resolver antes de Reyes",
+              "url": "https://www.eldebate.com/espana/20261221/supremo-da-cuatro-dias-fiscalia-debera-resolver-antes-reyes-anula-elecciones-melilla_493983.html",
+              "tipo": "prensa"
+            }
+          ],
+          "documentoEsperado": "la sentencia del Tribunal Supremo sobre las elecciones en Melilla",
+          "temas": [
+            "elecciones",
+            "justicia"
+          ],
+          "subtemas": [
+            "resultados"
+          ],
+          "etiquetas": [
+            "Melilla",
+            "Tribunal Supremo",
+            "recurso electoral",
+            "Junta Electoral Central",
+            "repetir elecciones"
+          ],
+          "territorios": [
+            "melilla"
+          ]
         }
       ]
     },
     {
       "fecha": "2026-12-14",
       "numero": 15,
-      "resumen": "Muere a los 85 años Pasqual Maragall, que fue alcalde de Barcelona en los Juegos Olímpicos y presidente de la Generalitat. La Generalitat le despide en su sede entre el martes 15 y el jueves 17. Sánchez y Feijóo se reúnen en La Moncloa y nombran a quién llevará el traspaso de poderes. La Fiscalía Anticorrupción pide que se investigue también a Zapatero por malversación en el caso de las joyas.",
+      "resumen": "Muere a los 85 años Pasqual Maragall, que fue alcalde de Barcelona en los Juegos Olímpicos y presidente de la Generalitat. La Generalitat le despide en su sede entre el martes 15 y el jueves 17. Sánchez y Feijóo se reúnen en La Moncloa y nombran a quién llevará el traspaso de poderes. La Fiscalía Anticorrupción pide que se investigue también a Zapatero por malversación en el caso de las joyas. Galicia aprueba su presupuesto de 2027.",
       "hechos": [
         {
           "id": "2026-12-14-muere-pasqual-maragall",
@@ -4111,6 +4891,101 @@
           "territorios": [
             "estado"
           ]
+        },
+        {
+          "id": "2026-12-14-galicia-presupuesto-2027",
+          "tipo": "votacion",
+          "partidos": [
+            "pp",
+            "psoe",
+            "bng"
+          ],
+          "titulo": "Galicia aprueba su presupuesto de 2027 con los votos del PP",
+          "resumen": "El Parlamento de Galicia aprobó el lunes 14 de diciembre el presupuesto de 2027, de 15.158 millones de euros. Votó a favor el PP, que tiene mayoría absoluta. BNG y PSdeG (los socialistas gallegos) votaron en contra.",
+          "queSignifica": "El presupuesto dice en qué gastará la Xunta el dinero de sanidad, educación y otros servicios. Los peajes de las autopistas AG-55 y AG-57 no subirán. El Parlamento rechazó las 981 enmiendas, es decir, los cambios que pedía la oposición. Miguel Corgos, responsable de Hacienda de la Xunta, destaca el «alivio fiscal». Olalla Rodil, del BNG, critica que «no cambió ni un solo número». El PSdeG también rechazó las cuentas.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "La Región: Galicia aprueba los presupuestos de 2027",
+              "url": "https://www.laregion.es/galicia/galicia-aprueba-presupuestos-2027-15_1_20261214-4530886.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: aprobados los presupuestos de la Xunta",
+              "url": "https://www.elespanol.com/quincemil/economia/20261214/aprobados-presupuestos-xunta-pp-rechaza-enmiendas-bng-psdeg/1003744494003_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Nós Diario: el PP aprueba en solitario los presupuestos de 2027",
+              "url": "https://www.nosdiario.gal/politica/pp-aproba-solitario-orzamentos-2027-aceptar-ningunha-das-981-emendas-da-oposicion/20261214144348275040.html",
+              "tipo": "prensa"
+            }
+          ],
+          "documentoEsperado": "la ley de presupuestos de 2027 en el Diario Oficial de Galicia (DOG)",
+          "temas": [
+            "impuestos",
+            "territorial"
+          ],
+          "subtemas": [
+            "presupuestos"
+          ],
+          "etiquetas": [
+            "presupuestos",
+            "Xunta de Galicia",
+            "Parlamento de Galicia",
+            "peajes",
+            "AG-55",
+            "AG-57"
+          ],
+          "territorios": [
+            "galicia"
+          ]
+        },
+        {
+          "id": "2026-12-14-supremo-sefardies-nacionalidad",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "El Supremo aclara cómo prueban los sefardíes su vínculo con España",
+          "resumen": "El Tribunal Supremo dio a conocer el lunes 14 de diciembre varias sentencias sobre la nacionalidad de los sefardíes. Son los descendientes de los judíos expulsados de España en 1492. Deben probar un vínculo con España anterior a la ley de 2015 que les abrió esa vía.",
+          "queSignifica": "No basta con un certificado de una comunidad judía ni con tener un apellido parecido. Hace falta una relación real con España, y que venga de antes de esa ley. El tribunal confirma así que se negara la nacionalidad a varias personas. Afecta sobre todo a quien tiene un caso parecido en los tribunales. Entre 2015 y 2019 hubo más de 132.000 solicitudes por esta vía.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Público: el Supremo exige a los sefardíes un vínculo previo a 2015 (EFE)",
+              "url": "https://www.publico.es/politica/tribunales/supremo-exige-sefardies-vinculacion-espana-previa-2015-nacionalidad.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: el vínculo de los sefardíes debe ser anterior a la ley (Europa Press)",
+              "url": "https://www.democrata.es/tribunales/el-supremo-exige-que-el-vinculo-de-los-sefardies-con-espana-sea-anterior-a-la-ley-de-2015/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "infoLibre: el Supremo confirma irregularidades en el proceso de los sefardíes",
+              "url": "https://www.infolibre.es/politica/supremo-confirma-irregularidades-proceso-sefardies-gran-nacionalizacion-pp_1_2242465.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: el Supremo endurece los requisitos para los descendientes de sefardíes",
+              "url": "https://www.eldiario.es/politica/supremo-endurece-requisitos-descendientes-sefardies-obtengan-nacionalidad-espanola_1_13734802.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "inmigracion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "sefardíes",
+            "nacionalidad",
+            "Tribunal Supremo",
+            "ley de 2015",
+            "sentencia"
+          ],
+          "territorios": [
+            "estado"
+          ]
         }
       ]
     },
@@ -4177,7 +5052,7 @@
     {
       "fecha": "2026-12-12",
       "numero": 13,
-      "resumen": "Castilla-La Mancha sube un 20 % las ayudas a las personas en situación de dependencia y lo que paga a las residencias concertadas, según una ley que el BOE publica hoy. Además, Carles Puigdemont vuelve a Cataluña nueve años después.",
+      "resumen": "Castilla-La Mancha sube un 20 % las ayudas a las personas en situación de dependencia y lo que paga a las residencias concertadas, según una ley que el BOE publica hoy. Además, Carles Puigdemont vuelve a Cataluña nueve años después. Baleares publica dos leyes para limitar los coches que entran en Mallorca y Menorca.",
       "hechos": [
         {
           "id": "2026-12-12-castilla-la-mancha-ley-dependencia",
@@ -4261,6 +5136,44 @@
           ],
           "territorios": [
             "cataluna"
+          ]
+        },
+        {
+          "id": "2026-12-12-baleares-limite-coches-mallorca-menorca",
+          "tipo": "ley",
+          "partidos": [],
+          "titulo": "Mallorca y Menorca podrán limitar los coches que entran",
+          "resumen": "El Boletín Oficial de las Illes Balears publicó el sábado 12 de diciembre dos leyes para limitar los coches en Mallorca y en Menorca. El Consell de cada isla, que es su gobierno, decidirá cuántos vehículos caben. Quien venga de fuera necesitará una autorización.",
+          "queSignifica": "Las leyes no fijan todavía el número de coches ni las fechas. En Mallorca, el Consell tendrá que anunciarlo al menos tres meses antes. Si vives en la isla y tu coche paga allí sus impuestos, no te afecta. En Mallorca, quien tenga casa allí pero viva fuera podrá entrar con un vehículo. Hay más excepciones, como los vehículos de personas con movilidad reducida. También se podrán limitar los coches de alquiler. Entrar sin permiso puede costar multas de 300 a 30.000 € en Mallorca, y de hasta 100.000 € en Menorca en los casos más graves.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Boletín de las Illes Balears: Ley 7/2026, sobre los vehículos en Mallorca",
+              "url": "https://www.boe.es/ccaa/boib/2026/159/i72212-72242.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Boletín de las Illes Balears: Ley 8/2026, sobre los vehículos en Menorca",
+              "url": "https://www.boe.es/ccaa/boib/2026/159/i72243-72257.pdf",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "territorial",
+            "medio_ambiente"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "coches",
+            "Mallorca",
+            "Menorca",
+            "turismo",
+            "coches de alquiler",
+            "Consell",
+            "multas"
+          ],
+          "territorios": [
+            "baleares"
           ]
         }
       ]
@@ -4479,7 +5392,7 @@
     {
       "fecha": "2026-12-10",
       "numero": 11,
-      "resumen": "Sánchez y Feijóo se reunirán el lunes 14 para empezar el traspaso de poderes, la UE retrasa a enero la negociación de su presupuesto y el juez del caso Leire Díez cita a tres investigados.",
+      "resumen": "Sánchez y Feijóo se reunirán el lunes 14 para empezar el traspaso de poderes, la UE retrasa a enero la negociación de su presupuesto y el juez del caso Leire Díez cita a tres investigados. La Comunitat Valenciana aprueba su Ley del Suelo y Madrid regula la inteligencia artificial en sus trámites.",
       "hechos": [
         {
           "id": "2026-12-10-reunion-sanchez-feijoo-traspaso",
@@ -4702,13 +5615,98 @@
           "territorios": [
             "estado"
           ]
+        },
+        {
+          "id": "2026-12-10-valencia-ley-suelo",
+          "tipo": "ley",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "compromis"
+          ],
+          "titulo": "La Comunitat Valenciana aprueba su nueva Ley del Suelo",
+          "resumen": "Les Corts, el parlamento valenciano, aprobaron el jueves 10 de diciembre una nueva Ley del Suelo. Votaron a favor PP y Vox, y en contra PSPV (los socialistas valencianos) y Compromís. Se aplicará desde el 15 de enero de 2027.",
+          "queSignifica": "La ley dice dónde y cómo se puede construir, y sustituye a la de 2021. Obliga a reservar una parte de las casas nuevas para vivienda protegida, con precio limitado, y a no juntarla toda en el mismo sitio. Los pueblos de menos de 1.000 habitantes tendrán trámites más sencillos. Nando Pastor, del PP, la ve «una muy buena ley para todos los valencianos», y Vox también la defiende. José Muñoz, del PSPV, dice que servirá para «hacer vivienda para los de siempre». Joan Baldoví, de Compromís, cree que ayuda a «los que quieren hacer negocio con nuestro territorio».",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: PP y Vox aprueban la ley valenciana del suelo",
+              "url": "https://www.eldiario.es/comunitat-valenciana/pp-vox-aprueban-ley-valenciana-suelo-vpo-ley-estatal-desproteccion-territorio-dudas-legales_1_13728386.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: Les Corts aprueban la Ley del Suelo",
+              "url": "https://www.democrata.es/comunitat-valenciana/ampliacion-les-corts-aprueban-la-ley-del-suelo-con-el-apoyo-de-pp-y-vox-y-el-rechazo-de-pspv-y-compromis/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: la nueva norma prohíbe concentrar la vivienda protegida",
+              "url": "https://www.elespanol.com/alicante/20261220/oficial-nueva-normativa-prohibe-concentrar-vivienda-protegida-mismo-punto-evitar-desigualdad-trt/1003744500308_0.html",
+              "tipo": "prensa"
+            }
+          ],
+          "documentoEsperado": "la Ley 6/2026 del suelo en el Diari Oficial de la Generalitat Valenciana (DOGV)",
+          "temas": [
+            "vivienda",
+            "territorial"
+          ],
+          "subtemas": [
+            "compra"
+          ],
+          "etiquetas": [
+            "Ley del Suelo",
+            "urbanismo",
+            "vivienda protegida",
+            "Les Corts",
+            "Comunitat Valenciana",
+            "pueblos pequeños"
+          ],
+          "territorios": [
+            "comunidad-valenciana"
+          ]
+        },
+        {
+          "id": "2026-12-10-madrid-ley-inteligencia-artificial",
+          "tipo": "ley",
+          "partidos": [],
+          "titulo": "Madrid regula la inteligencia artificial en sus trámites",
+          "resumen": "La Asamblea de Madrid aprobó el jueves 10 de diciembre una ley sobre administración digital e inteligencia artificial. Fija cómo puede usar la Comunidad de Madrid estas tecnologías en sus servicios públicos.",
+          "queSignifica": "Podrás saber si se ha usado inteligencia artificial en un trámite tuyo y de qué manera. Siempre tendrá que haber una persona que supervise. También podrás quejarte si crees que te ha perjudicado. La ley crea un consejo y un comité de ética para vigilar su uso. Además, busca que los trámites sean más sencillos.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Comunidad de Madrid: la ley de administración digital e inteligencia artificial",
+              "url": "https://www.comunidad.madrid/noticias/2026/12/10/ley-administracion-digital-e-inteligencia-artificial-regulara-uso-nuevas-tecnologias-servicios-publicos-simplificar-tramites",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Demócrata: Madrid publica su ley de administración digital e IA",
+              "url": "https://www.democrata.es/leyes/publicacion-oficial/madrid-publica-su-ley-de-administracion-digital-e-ia-con-una-adaptacion-de-sistemas-limitada-a-24-meses/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "territorial"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "inteligencia artificial",
+            "trámites",
+            "administración digital",
+            "Asamblea de Madrid",
+            "Comunidad de Madrid"
+          ],
+          "territorios": [
+            "madrid"
+          ]
         }
       ]
     },
     {
       "fecha": "2026-12-09",
       "numero": 10,
-      "resumen": "Vox recurre el voto desde el extranjero en todas las provincias y el Congreso retrasa la entrega de credenciales a los diputados. El ministro en funciones Ernest Urtasun renuncia a su escaño.",
+      "resumen": "Vox recurre el voto desde el extranjero en todas las provincias y el Congreso retrasa la entrega de credenciales a los diputados. El ministro en funciones Ernest Urtasun renuncia a su escaño. El Parlamento Europeo aplaza la votación del acuerdo sobre Gibraltar.",
       "hechos": [
         {
           "id": "2026-12-09-vox-recursos-voto-exterior",
@@ -4810,6 +5808,55 @@
           ],
           "territorios": [
             "estado"
+          ]
+        },
+        {
+          "id": "2026-12-09-eurocamara-aplaza-gibraltar",
+          "tipo": "votacion",
+          "partidos": [
+            "pp",
+            "vox"
+          ],
+          "titulo": "El Parlamento Europeo aplaza el voto sobre Gibraltar",
+          "resumen": "El Parlamento Europeo aplazó el miércoles 9 de diciembre, sin nueva fecha, la votación final del acuerdo sobre Gibraltar. Lo pidieron el PP y Vox, con el apoyo de sus grupos europeos. Estaba prevista para la semana siguiente y no se espera antes de febrero.",
+          "queSignifica": "El acuerdo es entre la Unión Europea y el Reino Unido, y elimina los controles en la Verja, la frontera con Gibraltar. Se aplica de forma provisional desde el 15 de julio y eso no cambia. Quien cruza cada día para trabajar puede seguir haciéndolo igual. PP y Vox quieren esperar a que haya nuevo Gobierno en España. Francisco Millán Mon, del PP, dice que el acuerdo «crea competencia desleal y perjudica al territorio vecino». Lo negoció el Gobierno de Pedro Sánchez, y una comisión del Parlamento Europeo lo había apoyado el 1 de diciembre por 59 votos a 16. Las noticias consultadas no recogen respuesta del Gobierno al aplazamiento.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "El Español: la Eurocámara aplaza la ratificación del Tratado sobre Gibraltar",
+              "url": "https://www.elespanol.com/mundo/europa/20261209/eurocamara-aplaza-ratificacion-tratado-gibraltar-peticion-pp-vox/1003744488405_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: la Eurocámara retrasa la aprobación del acuerdo de Gibraltar",
+              "url": "https://www.eldebate.com/espana/20261209/eurocamara-retrasa-aprobacion-acuerdo-gibraltar-ante-dudas-genera_490011.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: aplazada la ratificación del Tratado de Gibraltar",
+              "url": "https://theobjective.com/internacional/2026-12-09/derecha-europea-aplazar-ratificacion-tratado-gibraltar/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: aplazamiento indefinido del acuerdo sobre Gibraltar",
+              "url": "https://www.democrata.es/politica/el-ppe-y-la-ultraderecha-fuerzan-en-la-eurocamara-un-aplazamiento-indefinido-del-acuerdo-sobre-gibraltar/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "europa"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Gibraltar",
+            "Parlamento Europeo",
+            "Verja",
+            "Reino Unido",
+            "Campo de Gibraltar",
+            "frontera"
+          ],
+          "territorios": [
+            "cadiz"
           ]
         }
       ]
@@ -5520,7 +6567,7 @@
     {
       "fecha": "2026-12-02",
       "numero": 4,
-      "resumen": "El Gobierno en funciones lleva al Tribunal Constitucional parte de la ley de universidades de Andalucía. Galicia publica su ley de educación digital, que mete en una ley la prohibición del móvil en clase. El Ministerio de Memoria Democrática lanza «Kill Democracy», un juego gratis para móviles sobre cómo una democracia se convierte en dictadura.",
+      "resumen": "El Gobierno en funciones lleva al Tribunal Constitucional parte de la ley de universidades de Andalucía. Galicia publica su ley de educación digital, que mete en una ley la prohibición del móvil en clase. El Ministerio de Memoria Democrática lanza «Kill Democracy», un juego gratis para móviles sobre cómo una democracia se convierte en dictadura. José Félix Tezanos anuncia que deja la presidencia del CIS.",
       "hechos": [
         {
           "id": "2026-12-02-recurso-ley-universitaria-andalucia",
@@ -5693,6 +6740,54 @@
           "territorios": [
             "estado"
           ]
+        },
+        {
+          "id": "2026-12-02-tezanos-dimite-cis",
+          "tipo": "gobierno",
+          "partidos": [
+            "psoe"
+          ],
+          "titulo": "Tezanos dimite como presidente del CIS",
+          "resumen": "José Félix Tezanos anunció el miércoles 2 de diciembre que deja la presidencia del CIS, el Centro de Investigaciones Sociológicas. Seguirá en el puesto hasta que el nuevo Gobierno nombre a otra persona.",
+          "queSignifica": "El CIS es el organismo público que pregunta a la gente qué opina y qué piensa votar. Tezanos lo dirigía desde junio de 2018, cuando lo nombró el Gobierno de Pedro Sánchez. Dice que quiere una «transición ordenada» y actuar con «educación y respeto institucional». Sus estudios habían recibido críticas. Emiliano García-Page, del PSOE, dijo que Tezanos «ha dilapidado su prestigio personal». El próximo Gobierno elegirá a quien le sustituya.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: Tezanos dimite como presidente del CIS",
+              "url": "https://www.eldiario.es/politica/jose-felix-tezanos-dimite-presidente-cis_1_13710708.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: Tezanos dimite",
+              "url": "https://theobjective.com/espana/2026-12-02/tezanos-dimite/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "infoLibre: Tezanos presenta su dimisión como presidente del CIS",
+              "url": "https://www.infolibre.es/politica/tezanos-presenta-dimision-presidente-cis-derrota-sanchez_1_2241909.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: Tezanos continuará en funciones hasta que haya nuevo Gobierno",
+              "url": "https://www.democrata.es/politica/ampliacion-tezanos-dimite-como-presidente-del-cis-pero-continuara-en-funciones-hasta-la-formacion-del-nuevo-gobierno/",
+              "tipo": "prensa"
+            }
+          ],
+          "documentoEsperado": "el cese de Tezanos en el Boletín Oficial del Estado (BOE)",
+          "temas": [
+            "gobierno"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "José Félix Tezanos",
+            "CIS",
+            "dimisión",
+            "sondeos",
+            "García-Page"
+          ],
+          "territorios": [
+            "estado"
+          ]
         }
       ]
     },
@@ -5785,7 +6880,7 @@
     {
       "fecha": "2026-11-30",
       "numero": 2,
-      "resumen": "Pedro Sánchez deja el liderazgo del PSOE, pero sigue de presidente en funciones. PP y Vox aún no han anunciado ningún acuerdo.",
+      "resumen": "Pedro Sánchez deja el liderazgo del PSOE, pero sigue de presidente en funciones. PP y Vox aún no han anunciado ningún acuerdo. Además, la Audiencia Nacional condena a dos hijos de Jordi Pujol por delitos fiscales.",
       "hechos": [
         {
           "id": "2026-11-30-sanchez",
@@ -5959,6 +7054,49 @@
           ],
           "territorios": [
             "estado"
+          ]
+        },
+        {
+          "id": "2026-11-30-pujol-sentencia",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Condenan a dos hijos de Jordi Pujol por delitos fiscales",
+          "resumen": "La Audiencia Nacional condenó el lunes 30 de noviembre a dos hijos de Jordi Pujol, expresidente de la Generalitat. El mayor, Jordi Pujol Ferrusola, recibe 16 años de cárcel por delitos contra Hacienda y otros. Su hermano Josep recibe 2 años por un delito fiscal. El resto de hermanos queda absuelto.",
+          "queSignifica": "El hijo mayor debe pagar además 7,1 millones de euros a Hacienda y una multa de la misma cantidad. El tribunal no ve probado que el dinero que la familia tenía en Andorra viniera de la corrupción. Dice que hay «importantes sospechas», pero que faltan pruebas sólidas. El padre no fue juzgado: el tribunal lo apartó porque su salud no le permitía defenderse. La sentencia no es firme, es decir, todavía puede cambiar. La defensa del hijo mayor recurrió después ante el Tribunal Supremo, y la de Josep anunció que también lo haría.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Poder Judicial: la Audiencia Nacional condena a dos hijos del expresident Jordi Pujol",
+              "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Notas-de-prensa/La-Audiencia-Nacional-condena-por-delitos-contra-la-Hacienda-Publica-y-otros-a-dos-hijos-del-expresident-de-la-Generalitat-Jordi-Pujol",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Público: 16 años de cárcel para el primogénito de Pujol",
+              "url": "https://www.publico.es/politica/tribunales/audiencia-nacional-condena-16-anos-carcel-primogenito-pujol.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: los Pujol recurren la sentencia ante el Supremo",
+              "url": "https://theobjective.com/espana/tribunales/2026-12-11/jordi-pujol-ferrusola-recurso-supremo/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "corrupcion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Jordi Pujol",
+            "Jordi Pujol Ferrusola",
+            "Josep Pujol",
+            "Audiencia Nacional",
+            "Andorra",
+            "fraude fiscal",
+            "sentencia"
+          ],
+          "territorios": [
+            "cataluna"
           ]
         }
       ]
