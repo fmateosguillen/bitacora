@@ -2,6 +2,91 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-27",
+      "numero": 27,
+      "resumen": "Andalucía abre el plazo para pedir la Beca 6000, para estudiantes de familias con pocos ingresos. Además, Madrid alquilará 25 coches médicos para atender emergencias.",
+      "hechos": [
+        {
+          "id": "2026-12-27-andalucia-beca-6000",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Andalucía abre el plazo para pedir la Beca 6000",
+          "resumen": "La Junta de Andalucía (el Gobierno andaluz) publicó el jueves 24 de diciembre la convocatoria de la Beca 6000 para este curso. Da hasta 6.000 € a estudiantes de Bachillerato y de Formación Profesional de Grado Medio. Hay 24 millones de euros. El plazo dura un mes desde la publicación.",
+          "queSignifica": "Es para familias con pocos ingresos: una de cuatro personas no puede pasar de 7.306,50 € de renta en 2025. Hay que estudiar el curso completo en clase, en Andalucía, y no trabajar. También hay que pedir la beca general del Estado, y lo que se cobre de ella se descuenta. El dinero llega en un solo pago al final del curso, si se aprueba todo en la evaluación final ordinaria. La solicitud se hace por internet, en la Secretaría Virtual de los centros educativos. El mismo día se abrió la Beca Adriano, de 1.700 €, para quien no cumple las notas que pide la beca del Estado.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Boletín Oficial de la Junta de Andalucía (BOJA) del 24 de diciembre: convocatoria de la Beca 6000",
+              "url": "https://www.juntadeandalucia.es/boja/2026/247/BOJA26-247-00013-16918-01_00348142.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "BOJA del 24 de diciembre: resumen de la convocatoria de la Beca 6000",
+              "url": "https://www.juntadeandalucia.es/boja/2026/247/BOJA26-247-00002-16920-01_00348144.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "BOJA del 24 de diciembre: resumen de la convocatoria de la Beca Adriano",
+              "url": "https://www.juntadeandalucia.es/boja/2026/247/BOJA26-247-00002-16913-01_00348137.pdf",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "educacion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "becas",
+            "Beca 6000",
+            "Beca Adriano",
+            "Bachillerato",
+            "FP",
+            "estudiantes",
+            "Junta de Andalucía"
+          ],
+          "territorios": [
+            "andalucia"
+          ]
+        },
+        {
+          "id": "2026-12-27-madrid-summa-vehiculos",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Madrid alquilará 25 coches médicos para atender emergencias",
+          "resumen": "El Gobierno de la Comunidad de Madrid anunció el jueves 24 de diciembre que alquilará 25 vehículos de intervención rápida. Son para el SUMMA 112, el servicio público de emergencias sanitarias. Costarán 8,5 millones de euros en cinco años.",
+          "queSignifica": "Estos coches llevan un médico, un profesional de enfermería y un técnico de emergencias. Atienden a pacientes graves en la calle o en casa, pero no los trasladan: de eso se encargan las ambulancias. Funcionarán todos los días de la semana, solo en horario diurno. La nota oficial no dice qué día empezarán. La Comunidad prevé renovar en 2027 el resto de vehículos sanitarios del servicio.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Comunidad de Madrid: nota de prensa sobre los 25 vehículos del SUMMA 112",
+              "url": "https://www.comunidad.madrid/press-releases/download/123830",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "El Debate: Madrid amplía la flota de emergencias sanitarias",
+              "url": "https://www.eldebate.com/espana/madrid/20261224/madrid-amplia-flota-emergencias-sanitarias-25-nuevos-vehiculos_495096.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "sanidad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "SUMMA 112",
+            "emergencias",
+            "ambulancias",
+            "urgencias",
+            "Comunidad de Madrid",
+            "médicos"
+          ],
+          "territorios": [
+            "madrid"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-26",
       "numero": 26,
       "resumen": "La Comunitat Valenciana empezará 2027 con el presupuesto de 2026 y estrena ley de montes. Además, Andalucía abrirá en enero ayudas al alquiler para personas vulnerables.",
