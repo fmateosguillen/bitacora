@@ -4,8 +4,61 @@
     {
       "fecha": "2026-12-27",
       "numero": 27,
-      "resumen": "Andalucía abre el plazo para pedir la Beca 6000, para estudiantes de familias con pocos ingresos. Además, Madrid alquilará 25 coches médicos para atender emergencias.",
+      "resumen": "EH Bildu, ERC y BNG formarán un grupo conjunto en el Senado. Además, Andalucía abre el plazo para pedir la Beca 6000, para estudiantes de familias con pocos ingresos.",
       "hechos": [
+        {
+          "id": "2026-12-27-bildu-erc-bng-grupo-senado",
+          "tipo": "partidos",
+          "partidos": [
+            "pp",
+            "vox",
+            "erc",
+            "bildu",
+            "bng"
+          ],
+          "titulo": "EH Bildu, ERC y BNG formarán un grupo conjunto en el Senado",
+          "resumen": "EH Bildu, ERC y BNG anunciaron este domingo 27 de diciembre que formarán un grupo parlamentario juntos en el Senado. Se llamará Naciones por la Soberanía. Suma 12 senadores y será el tercero más grande de la cámara.",
+          "queSignifica": "Un grupo parlamentario reúne a los senadores que trabajan juntos. Tener uno propio da más tiempo para hablar y más medios. Los tres partidos dicen que harán una oposición «firme, contundente y coordinada» al futuro Gobierno de PP y Vox. También dicen que cada uno mantiene su autonomía. El plazo para formar grupos en el Senado acaba el miércoles 30 de diciembre. No afecta a tu día a día.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: EH Bildu, ERC y BNG forman un grupo conjunto en el Senado",
+              "url": "https://www.eldiario.es/politica/eh-bildu-erc-bng-forman-grupo-conjunto-senado-nombre-naciones-soberania_1_13760292.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: Bildu, ERC y BNG constituyen un grupo conjunto en el Senado",
+              "url": "https://www.eldebate.com/espana/20261227/bildu-erc-bng-constituyen-grupo-conjunto-senado-denominado-naciones-soberania_495588.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "EFE (en Público): EH Bildu, ERC y BNG constituyen un grupo conjunto en el Senado",
+              "url": "https://www.publico.es/politica/partidos/eh-bildu-erc-bng-constituyen-grupo-conjunto-senado-naciones-soberania.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Europa Press (en The Objective): Bildu, ERC y BNG crean un grupo conjunto en el Senado",
+              "url": "https://theobjective.com/espana/politica/2026-12-27/bildu-erc-bng-naciones-soberania-senado/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "cortes"
+          ],
+          "subtemas": [
+            "senado"
+          ],
+          "etiquetas": [
+            "Senado",
+            "grupo parlamentario",
+            "Naciones por la Soberanía",
+            "senadores",
+            "oposición"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
         {
           "id": "2026-12-27-andalucia-beca-6000",
           "tipo": "gobierno",
@@ -82,6 +135,38 @@
           ],
           "territorios": [
             "madrid"
+          ]
+        },
+        {
+          "id": "2026-12-27-galicia-graduado-eso-adultos",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Galicia convoca los exámenes para sacarse la ESO siendo adulto",
+          "resumen": "La Xunta (el Gobierno gallego) anunció este domingo 27 de diciembre las pruebas de 2027 para conseguir el título de la ESO. Son para mayores de 18 años. Habrá dos exámenes: el 12 de marzo y el 4 de junio.",
+          "queSignifica": "Puedes presentarte si tienes 18 años o los cumples en 2027 y no tienes ya ese título. Tampoco puedes estar matriculado este curso en estudios que lleven a él. Para el examen de marzo hay que apuntarse del 11 al 22 de enero. Para el de junio, del 30 de marzo al 12 de abril. La Xunta recomienda hacerlo por internet, en su sede electrónica. Los exámenes serán en A Coruña, Ferrol, Santiago, Lugo, Ourense, Pontevedra y Vigo.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Xunta de Galicia: convocatoria de las pruebas para el graduado en Secundaria de mayores de 18 años (en gallego)",
+              "url": "https://www.xunta.gal/notas-de-prensa/-/nova/031532/educacion-convoca-probas-para-obtencion-graduado-secundaria-dirixidas-maiores",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "educacion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "ESO",
+            "graduado escolar",
+            "Secundaria",
+            "título",
+            "exámenes",
+            "adultos",
+            "Xunta"
+          ],
+          "territorios": [
+            "galicia"
           ]
         }
       ]
