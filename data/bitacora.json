@@ -156,6 +156,103 @@
           "territorios": [
             "madrid"
           ]
+        },
+        {
+          "id": "2026-12-28-asturias-presupuestos-2027",
+          "tipo": "votacion",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox"
+          ],
+          "titulo": "Asturias aprueba su presupuesto para 2027",
+          "resumen": "La Junta General (el parlamento de Asturias) aprobó este lunes 28 de diciembre el presupuesto del Principado para 2027. Son unos 7.254 millones de euros, un 3,7 % más que este año. Votaron a favor PSOE, Convocatoria por Asturies-IU y la diputada Covadonga Tomé. Votaron en contra PP, Vox y Foro.",
+          "queSignifica": "El presupuesto decide en qué gasta su dinero el Gobierno asturiano durante el año. La sanidad y la educación se llevan cerca de la mitad. El parlamento rechazó las propuestas de cambio (enmiendas) de PP y Foro. Beatriz Polledo, del PP, ve en estas cuentas «el retrato de un régimen político que se acaba». Gonzalo Centeno, de Vox, habla de «un gobierno agotado, sin proyecto económico». Ramón Fernández Huerga, del PSOE, defiende que Asturias tiene una estabilidad que «difícilmente se encuentra en el resto de España».",
+          "sello": "contrastado",
+          "documentoEsperado": "la ley de presupuestos en el Boletín Oficial del Principado de Asturias (BOPA)",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es (con EFE): Asturias aprueba el octavo presupuesto consecutivo con Adrián Barbón al frente de su gobierno",
+              "url": "https://www.eldiario.es/asturias/asturias-aprueba-octavo-presupuesto-consecutivo-adrian-barbon-frente-gobierno_1_13761770.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "RTPA (radiotelevisión pública asturiana): El Gobierno de Barbón saca adelante sus octavos presupuestos consecutivos",
+              "url": "https://www.rtpa.es/noticias-asturias/2026-12-28/El-Gobierno-de-Barbon-saca-adelante-sus-octavos-presupuestos-consecutivos_111798458472.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: Asturias aprueba definitivamente el presupuesto de 2027 con los votos de PSOE, IU y Tomé",
+              "url": "https://www.democrata.es/principado-de-asturias/asturias-aprueba-definitivamente-el-presupuesto-de-2027-con-los-votos-de-psoe-iu-y-tome/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "impuestos",
+            "territorial"
+          ],
+          "subtemas": [
+            "presupuestos"
+          ],
+          "etiquetas": [
+            "presupuesto",
+            "Asturias",
+            "Junta General",
+            "Adrián Barbón",
+            "Covadonga Tomé",
+            "IU",
+            "Foro"
+          ],
+          "territorios": [
+            "asturias"
+          ]
+        },
+        {
+          "id": "2026-12-28-constitucional-concordia-extremadura",
+          "tipo": "ley",
+          "partidos": [
+            "pp",
+            "vox"
+          ],
+          "titulo": "El Constitucional mantiene parada parte de la Ley de Concordia extremeña",
+          "resumen": "El Tribunal Constitucional mantiene suspendida una parte de la Ley de Concordia de Extremadura, que aprobaron PP y Vox. Se ha conocido este lunes 28 de diciembre. El presidente del Gobierno en funciones, Pedro Sánchez, había recurrido la ley. El tribunal permite aplicar otros artículos que también estaban parados.",
+          "queSignifica": "La ley de memoria de Extremadura de 2019, sobre las víctimas de la Guerra Civil y la dictadura, sigue en vigor por ahora. La nueva ley quería eliminarla y cerrar los organismos que creó. El tribunal cree que eso podría causar a las víctimas daños «de difícil o imposible reparación». Sí se pueden aplicar los artículos sobre colaboración con otras administraciones y entidades. Cinco magistrados han anunciado que explicarán por escrito su desacuerdo. El Gobierno de España sostiene que la ley protege menos a las víctimas e invade competencias del Estado. El vicepresidente de la Junta, Óscar Fernández, de Vox, critica la decisión y destaca que lo no suspendido sigue vigente. Aún falta la sentencia que dirá si la ley respeta la Constitución.",
+          "sello": "contrastado",
+          "documentoEsperado": "la resolución del Tribunal Constitucional en su web",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: El Constitucional frena la derogación de la Ley de Memoria de Extremadura y mantiene la suspensión parcial de la Concordia de PP y Vox",
+              "url": "https://www.eldiario.es/extremadura/politica/constitucional-frena-derogacion-ley-memoria-extremadura-mantiene-suspension-parcial-concordia-pp-vox_1_13761956.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: El Constitucional mantiene parcialmente la suspensión de la Ley de Concordia de Extremadura",
+              "url": "https://www.eldebate.com/espana/20261228/constitucional-mantiene-parcialmente-suspension-ley-concordia-extremadura_495910.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: El Constitucional mantiene la suspensión parcial de la Ley de Concordia de Extremadura",
+              "url": "https://theobjective.com/espana/tribunales/2026-12-28/constitucional-suspension-parcial-ley-concordia/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "territorial"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Tribunal Constitucional",
+            "Ley de Concordia",
+            "memoria histórica",
+            "memoria democrática",
+            "Extremadura",
+            "Guerra Civil",
+            "víctimas"
+          ],
+          "territorios": [
+            "extremadura"
+          ]
         }
       ]
     },
