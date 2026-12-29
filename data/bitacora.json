@@ -2,6 +2,263 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-29",
+      "numero": 29,
+      "resumen": "PP, PSOE y Vox toman posturas distintas ante el ataque de Estados Unidos a Cuba. Además, Andalucía destina casi 90 millones de euros a contratar a jóvenes en paro y Galicia abre a todos la vacuna de la gripe y la covid.",
+      "hechos": [
+        {
+          "id": "2026-12-29-partidos-ataque-cuba",
+          "tipo": "partidos",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox"
+          ],
+          "titulo": "PP, PSOE y Vox responden de forma distinta al ataque a Cuba",
+          "resumen": "Estados Unidos atacó el lunes 28 de diciembre el puerto de La Habana, en Cuba. Alberto Núñez Feijóo (PP) pidió «contención y respeto al Derecho Internacional». Santiago Abascal (Vox) dijo que «debemos apoyar cualquier acción que limite la capacidad ofensiva del régimen». El PSOE rechazó el ataque en un comunicado.",
+          "queSignifica": "De momento son posturas de los partidos, no una decisión de España. El Gobierno está en funciones: sigue solo para el día a día hasta que haya uno nuevo. Hasta la noche del lunes, ni el presidente, Pedro Sánchez, ni el Ministerio de Exteriores habían dado una respuesta oficial. Feijóo pide además una «transición pacífica» en Cuba. El PSOE le reclama que condene el ataque y critica el apoyo de Vox. La política exterior la fija el Gobierno, así que la postura de España dependerá del que se forme.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: El ataque de EEUU a Cuba y las posturas de Feijóo y Abascal en política exterior",
+              "url": "https://www.eldiario.es/politica/ataque-eeuu-cuba-evidencia-contradicciones-feijoo-abascal-politica-exterior_1_13762487.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: Feijóo pide «contención y respeto al Derecho Internacional» en Cuba y aboga por una «transición pacífica»",
+              "url": "https://www.eldebate.com/espana/20261228/feijoo-pide-contencion-respeto-derecho-internacional-cuba-aboga-transicion-pacifica_495975.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: Sánchez opta por el silencio para que sea Feijóo quien marque la posición española sobre la crisis de Cuba",
+              "url": "https://www.elespanol.com/espana/politica/20261229/sanchez-opta-silencio-feijoo-marque-posicion-espanola-crisis-cuba/1003744509475_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Público: la respuesta de Feijóo y del resto de partidos al ataque a Cuba",
+              "url": "https://www.publico.es/politica/partidos/feijoo-evita-condenar-agresion-trump-cuba-pero-pide-contencion-reclamo-venezuela.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: El PSOE urge a Feijóo a condenar el ataque de Trump a Cuba tras el respaldo de Abascal",
+              "url": "https://democrata.es/politica/psoe-feijoo-condena-ataque-trump-cuba-vox",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "europa"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Cuba",
+            "La Habana",
+            "Estados Unidos",
+            "Trump",
+            "Feijóo",
+            "Abascal",
+            "política exterior",
+            "derecho internacional"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-29-andalucia-activa-t-joven",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Andalucía da 90 millones para que los ayuntamientos contraten a jóvenes",
+          "resumen": "La Junta de Andalucía (el Gobierno andaluz) abre las ayudas de 2027 del programa Activa-T Joven. Son casi 90 millones de euros para que los ayuntamientos contraten a jóvenes en paro. Se publica este martes en su boletín oficial (BOJA).",
+          "queSignifica": "Es para personas de 18 años o más y menores de 30. Tienen que estar apuntadas en el paro, en el Servicio Andaluz de Empleo. También en Garantía Juvenil, el sistema de ayuda a jóvenes sin trabajo. Los contratos son de seis meses a jornada completa. La ayuda la pide el ayuntamiento, no el joven, hasta el 15 de febrero de 2027. Después, cada ayuntamiento presenta su oferta al Servicio Andaluz de Empleo. La Junta tiene seis meses para responder a cada solicitud, así que los contratos pueden tardar.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Boletín Oficial de la Junta de Andalucía (BOJA) del 29 de diciembre: resumen de la convocatoria de Activa-T Joven",
+              "url": "https://www.juntadeandalucia.es/boja/2026/249/BOJA26-249-00005-17090-01_00348315.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "BOJA del 29 de diciembre: convocatoria completa de Activa-T Joven",
+              "url": "https://www.juntadeandalucia.es/boja/2026/249/BOJA26-249-00054-17089-01_00348314.pdf",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "empleo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Activa-T Joven",
+            "empleo joven",
+            "paro",
+            "ayuntamientos",
+            "Garantía Juvenil",
+            "contratos",
+            "Junta de Andalucía"
+          ],
+          "territorios": [
+            "andalucia"
+          ]
+        },
+        {
+          "id": "2026-12-29-galicia-vacuna-gripe-covid",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Galicia amplía hasta el 24 de enero la vacuna de gripe y covid",
+          "resumen": "La Xunta de Galicia (el Gobierno gallego) anunció el lunes 28 de diciembre que alarga la campaña de vacunación contra la gripe y la covid. Dura hasta el 24 de enero y se abre a toda la población. Ya se han puesto más de 833.000 dosis contra la gripe.",
+          "queSignifica": "Si vives en Galicia, puedes vacunarte aunque no seas de un grupo de riesgo. Hay que pedir cita con enfermería en tu centro de salud. Los grupos de riesgo siguen teniendo prioridad. Se han vacunado de la gripe unas 7 de cada 10 personas de 65 años o más. Entre los niños de 6 meses a 11 años, la mitad.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Xunta de Galicia: A Xunta amplía ata o 24 de xaneiro a campaña de vacinación fronte á gripe e á covid",
+              "url": "https://www.xunta.gal/notas-de-prensa/-/nova/031604/xunta-amplia-ata-24-xaneiro-campana-vacinacion-fronte-gripe-covid-aberta-toda",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "La Región: Galicia amplía hasta el 24 de enero la vacunación contra la gripe y el covid para toda la población",
+              "url": "https://www.laregion.es/galicia/galicia-amplia-24-enero-vacunacion-gripe-covid_1_20261228-4545430.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "sanidad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "vacuna",
+            "gripe",
+            "covid",
+            "Xunta",
+            "Sergas",
+            "centro de salud",
+            "Galicia"
+          ],
+          "territorios": [
+            "galicia"
+          ]
+        },
+        {
+          "id": "2026-12-29-galicia-peajes-ag55-ag57",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Dos autopistas gallegas no subirán el peaje en 2027",
+          "resumen": "La Xunta de Galicia (el Gobierno gallego) mantiene en 2027 los peajes de 2026 en dos autopistas. Son la AG-55, entre A Coruña y Carballo, y la AG-57, entre Puxeiros y Val Miñor. El decreto se publicó el lunes 28 de diciembre en el Diario Oficial de Galicia.",
+          "queSignifica": "Si usas estas autopistas, pagarás lo mismo que este año. Siguen los descuentos por ida y vuelta, por viajar de madrugada y para familias numerosas. La Xunta paga la diferencia a la empresa que las gestiona: calcula unos 6 millones de euros en 2027, y hasta 2 millones más por los descuentos. Desde el 1 de enero de 2028 se aplicará la subida que toque.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Diario Oficial de Galicia (DOG) del 28 de diciembre: Decreto 150/2026, sobre los peajes de la AG-55 y la AG-57",
+              "url": "https://www.xunta.gal/dog/Publicados/2026/20261228/AnuncioG0765-161226-0002_gl.html",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "El Debate: Los conductores de estas dos autopistas gallegas se libran de la subida del peaje en 2027",
+              "url": "https://www.eldebate.com/espana/galicia/20261228/conductores-estas-dos-autopistas-gallegas-libran-subida-peaje-2027_495977.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "impuestos"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "peaje",
+            "autopista",
+            "AG-55",
+            "AG-57",
+            "Carballo",
+            "Val Miñor",
+            "transporte",
+            "Xunta"
+          ],
+          "territorios": [
+            "a-coruna",
+            "pontevedra"
+          ]
+        },
+        {
+          "id": "2026-12-29-tsjc-sant-pol-consell-republica",
+          "tipo": "gobierno",
+          "partidos": [
+            "erc",
+            "junts"
+          ],
+          "titulo": "Un tribunal anula el acuerdo de Sant Pol con el Consell de la República",
+          "resumen": "El Tribunal Superior de Justicia de Cataluña ha anulado dos acuerdos de 2022 del Ayuntamiento de Sant Pol de Mar (Barcelona). Uno era un convenio con el Consell de la República, la entidad que impulsó Carles Puigdemont. El otro promovía entre los vecinos su «identidad digital republicana», un carné de esa entidad.",
+          "queSignifica": "El DNI de los vecinos no cambia: ese carné no es un documento oficial. El tribunal dice que no se ha demostrado que el Consell tenga capacidad legal para firmar. Añade que el asunto no es competencia de un ayuntamiento y que el carné es símbolo «de una determinada ideología». Los acuerdos salieron con votos de ERC, CUP y Junts. Los recurrió Enrique Abad, entonces concejal socialista. En 2025, un juzgado había dado la razón al Ayuntamiento. Las noticias consultadas no recogen la respuesta del Ayuntamiento ni del Consell, ni dicen si cabe recurso.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "ElNacional.cat: El TSJC anula un convenio entre el Ayuntamiento de Sant Pol de Mar y el Consell de la República",
+              "url": "https://www.elnacional.cat/es/politica/tsjc-anula-convenio-ajuntament-sant-pol-mar-consell-republica_1745805_102.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Crónica Global: El TSJC anula el pacto de Sant Pol de Mar con el Consell de la República",
+              "url": "https://cronicaglobal.elespanol.com/vida/20261228/tsjc-anula-sant-pol-mar-consell-republica/1003742823694_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: El TSJC anula los acuerdos del Ayuntamiento de Sant Pol de Mar con el Consell de la República de Puigdemont",
+              "url": "https://www.eldebate.com/espana/cataluna/20261228/tsjc-anula-acuerdos-ayuntamiento-sant-pol-mar-consell-republica-puigdemont_496004.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "territorial"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "TSJC",
+            "Sant Pol de Mar",
+            "Consell de la República",
+            "Puigdemont",
+            "DNI catalán",
+            "identidad digital republicana",
+            "Enrique Abad"
+          ],
+          "territorios": [
+            "barcelona"
+          ]
+        },
+        {
+          "id": "2026-12-29-euskadi-gaztelagun-2026",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Euskadi paga el alquiler a 8.268 jóvenes con la ayuda Gaztelagun",
+          "resumen": "El Gobierno Vasco publicó el lunes 28 de diciembre los datos de 2026 de Gaztelagun, su ayuda para que los jóvenes paguen el alquiler. En diciembre la cobran 8.268 personas. Este año ha repartido más de 26 millones de euros.",
+          "queSignifica": "Gaztelagun paga hasta el 60 % del alquiler, con un máximo de 300 € al mes. Es para jóvenes de 18 a 35 años que cumplan unos requisitos de ingresos y lleven al menos seis meses viviendo en Euskadi. Vale para un piso entero o para una habitación. El alquiler no puede pasar de 900 € al mes en Bilbao, San Sebastián y Vitoria. En otros municipios el límite es más bajo, salvo en algunas zonas con precios muy altos. La nota no anuncia cambios para 2027.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Gobierno Vasco (Irekia): Gaztelagun cierra 2026 con 8.268 personas beneficiarias activas y más de 26 millones de euros",
+              "url": "https://www.irekia.euskadi.eus/es/news/115254-gaztelagun-cierra-2026-con-268-personas-beneficiarias-activas-mas-millones-euros-destinados-ayudas-para-pagar-alquiler",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "vivienda"
+          ],
+          "subtemas": [
+            "alquiler"
+          ],
+          "etiquetas": [
+            "Gaztelagun",
+            "alquiler",
+            "jóvenes",
+            "Euskadi",
+            "Gobierno Vasco",
+            "ayudas",
+            "emancipación"
+          ],
+          "territorios": [
+            "pais-vasco"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-28",
       "numero": 28,
       "resumen": "Desde hoy, las grandes empresas y las de luz, agua, gas o transporte tienen que cumplir la ley de atención a la clientela. Además, Andalucía convoca ayudas para hacer más accesibles los edificios de viviendas.",
