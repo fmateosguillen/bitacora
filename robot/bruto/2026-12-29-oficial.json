@@ -885,5 +885,10 @@
    "resumen": "Decreto Consellería do Medio Rural"
   }
  ],
- "errores": []
+ "errores": [
+  {
+   "fuente": "La Moncloa: Referencias del Consejo de Ministros",
+   "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+  }
+ ]
 }
