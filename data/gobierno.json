@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T15:00:00+01:00",
+  "actualizado": "2026-12-29T21:00:00+01:00",
   "estado": "en_funciones",
   "titulo": "Gobierno en funciones",
   "presidente": "Pedro Sánchez (PSOE)",
@@ -37,8 +37,8 @@
       "id": "investidura",
       "nombre": "Investidura",
       "estado": "actual",
-      "fecha": null,
-      "explicacion": "El Congreso vota a Alberto Núñez Feijóo (PP), el candidato que ha propuesto el Rey. Aún no hay fecha. Necesita mayoría absoluta (176 votos) en la primera votación o más síes que noes en la segunda."
+      "fecha": "2027-01-12",
+      "explicacion": "El Congreso debate y vota el 12 y 13 de enero si elige presidente a Alberto Núñez Feijóo (PP), el candidato que ha propuesto el Rey. Necesita mayoría absoluta (176 votos) en la primera votación o más síes que noes en la segunda."
     },
     {
       "id": "gobierno",
@@ -97,6 +97,11 @@
     {
       "nombre": "Público: la presidenta del Congreso anuncia a Feijóo como candidato, sin fecha para la investidura",
       "url": "https://www.publico.es/politica/presidenta-congreso-fija-fecha-investidura-feijoo-pero-anuncia-debe.html",
+      "tipo": "prensa"
+    },
+    {
+      "nombre": "Público: el debate de investidura de Feijóo será los días 12 y 13 de enero",
+      "url": "https://www.publico.es/politica/debate-investidura-feijoo-sera-dias-12-13-enero.html",
       "tipo": "prensa"
     }
   ]
