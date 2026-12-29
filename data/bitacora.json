@@ -4,8 +4,63 @@
     {
       "fecha": "2026-12-29",
       "numero": 29,
-      "resumen": "El Rey propone a Alberto Núñez Feijóo (PP) como candidato a presidente del Gobierno, aún sin fecha para la votación. Además, PP, PSOE y Vox toman posturas distintas ante el ataque de Estados Unidos a Cuba.",
+      "resumen": "El Rey propone a Alberto Núñez Feijóo (PP) como candidato a presidente del Gobierno y el Congreso fija el debate para el 12 y 13 de enero. Además, el Tribunal Supremo rechaza repetir las elecciones generales en Melilla, como pedía Vox.",
       "hechos": [
+        {
+          "id": "2026-12-29-fecha-investidura-feijoo",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "upn"
+          ],
+          "titulo": "El Congreso debatirá la investidura de Feijóo el 12 y 13 de enero",
+          "resumen": "La presidenta del Congreso, Cayetana Álvarez de Toledo, ha fijado para el 12 y 13 de enero el debate de investidura de Alberto Núñez Feijóo (PP). El Congreso lo anunció este martes por la tarde en una nota. Horas antes, el Rey lo había propuesto como candidato a presidente del Gobierno.",
+          "queSignifica": "La investidura es el debate y la votación en los que el Congreso decide si da su confianza al candidato. Feijóo explicará su programa y después hablarán los demás partidos. Cada diputado votará en voz alta. Necesita 176 votos en la primera votación. Si no llega, se repite 48 horas después y basta con más síes que noes. PP, Vox y UPN suman 186 diputados y han anunciado su apoyo. El PSOE votará en contra. PP y Vox tienen hasta entonces para decidir si gobiernan juntos: Feijóo dice que su «preferencia es tener una coalición de gobierno». Hasta que haya nuevo presidente, Pedro Sánchez sigue en funciones, solo para el día a día.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Público: el debate de investidura de Feijóo será los días 12 y 13 de enero",
+              "url": "https://www.publico.es/politica/debate-investidura-feijoo-sera-dias-12-13-enero.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "infoLibre (con EFE): el debate de investidura de Feijóo será los días 12 y 13 de enero",
+              "url": "https://www.infolibre.es/politica/debate-investidura-feijoo-sera-dias-12-13-enero_1_2243670.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: Álvarez de Toledo fija para el 12 y 13 de enero la investidura de Feijóo en el Congreso",
+              "url": "https://www.democrata.es/politica/ampliacion-alvarez-de-toledo-fija-para-el-12-y-13-de-enero-la-investidura-de-feijoo-en-el-congreso/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: cómo funciona el debate de investidura y qué escenarios hay para PP y Vox",
+              "url": "https://www.eldiario.es/politica/funciona-debate-investidura-escenarios-hay-pp-vox_1_13764736.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno",
+            "cortes"
+          ],
+          "subtemas": [
+            "investidura"
+          ],
+          "etiquetas": [
+            "investidura",
+            "Feijóo",
+            "Álvarez de Toledo",
+            "fecha",
+            "enero",
+            "votación",
+            "presidente del Gobierno"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
         {
           "id": "2026-12-29-rey-propone-feijoo",
           "tipo": "gobierno",
@@ -16,7 +71,7 @@
             "upn"
           ],
           "titulo": "El Rey propone a Feijóo como candidato a presidente del Gobierno",
-          "resumen": "El rey Felipe VI ha propuesto a Alberto Núñez Feijóo, líder del PP, como candidato a presidente del Gobierno. Lo anunció este martes Cayetana Álvarez de Toledo, presidenta del Congreso, después de reunirse con él. Aún no hay fecha para la votación. Ella dice que debe ser «cuanto antes».",
+          "resumen": "El rey Felipe VI ha propuesto a Alberto Núñez Feijóo, líder del PP, como candidato a presidente del Gobierno. Lo anunció este martes Cayetana Álvarez de Toledo, presidenta del Congreso, después de reunirse con él. Ella dijo que la votación debía ser «cuanto antes». Por la tarde, el Congreso fijó el debate para el 12 y 13 de enero.",
           "queSignifica": "Feijóo todavía no es presidente. Ahora el Congreso tiene que votar si le da su confianza: es la investidura. Necesita 176 votos en la primera votación, o más síes que noes en la segunda. PP, Vox y UPN suman 186 diputados y han anunciado que votarán a favor. Santiago Abascal (Vox) dijo: «Voy a votar a favor de la investidura de Feijóo aunque me lance adoquines a la cabeza». Francina Armengol, que dirige el PSOE de forma provisional, confirmó que votará en contra: «No vamos a respaldar a un Gobierno con unas políticas retrógradas». PP y Vox siguen negociando y no se sabe si Vox entrará en el Gobierno. Hasta la votación, Pedro Sánchez sigue en funciones, solo para el día a día.",
           "sello": "contrastado",
           "fuentes": [
@@ -71,6 +126,70 @@
           "territorios": [
             "estado"
           ]
+        },
+        {
+          "id": "2026-12-29-supremo-elecciones-melilla",
+          "tipo": "elecciones",
+          "partidos": [
+            "psoe",
+            "vox"
+          ],
+          "titulo": "El Supremo rechaza repetir las elecciones generales en Melilla",
+          "resumen": "El Tribunal Supremo ha rechazado este martes el recurso de Vox contra el resultado de las elecciones generales del 29-N en Melilla. Vox pedía anularlas y repetir la votación en tres meses. La sentencia dice que ninguna de las irregularidades que denuncia «viene avalada por datos».",
+          "queSignifica": "El resultado de Melilla queda como estaba: el PSOE conserva su diputado y sus dos senadores. Vox hablaba, entre otras cosas, de una supuesta compra de votos y de electores que no vivían en la ciudad. Antes, la Junta Electoral Central, que vigila las elecciones, ya había rechazado sus quejas. Contra la sentencia solo queda pedir amparo al Tribunal Constitucional, que protege los derechos fundamentales. Santiago Abascal, líder de Vox, dijo que si hay alguna posibilidad de recurso «recurriremos y si no, simplemente acataremos». El PSOE lo llamó «victoria de la democracia».",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "El Español: el Tribunal Supremo rechaza el recurso electoral de Vox por el resultado del 29-N en Melilla",
+              "url": "https://www.elespanol.com/espana/tribunales/20261229/tribunal-supremo-rechaza-recurso-electoral-vox-resultado-melilla/1003744509867_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: el Supremo rechaza las acusaciones de Vox sobre el voto en Melilla",
+              "url": "https://www.eldiario.es/politica/supremo-entierra-acusaciones-pucherazo-vox-melilla_1_13763748.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Público: el Supremo rechaza el recurso de Vox contra los resultados del 29-N en Melilla",
+              "url": "https://www.publico.es/politica/tribunales/supremo-rechaza-recurso-vox-resultados-29n-melilla.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata (con Europa Press): el Supremo valida los resultados en Melilla y explica por qué",
+              "url": "https://www.democrata.es/tribunales/ampliacion-el-supremo-valida-los-resultados-del-29n-en-melilla-y-desestima-el-recurso-de-vox/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: Abascal deja abierta la opción de acudir al Tribunal Constitucional",
+              "url": "https://www.democrata.es/politica/abascal-deja-abierta-la-opcion-de-acudir-al-tc-tras-el-rechazo-del-supremo-al-recurso-de-vox-en-melilla/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective (con Europa Press): el PSOE celebra la decisión del Supremo",
+              "url": "https://theobjective.com/espana/politica/2026-12-29/psoe-celebra-decision-supremo-vox-melilla/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "elecciones",
+            "justicia"
+          ],
+          "subtemas": [
+            "resultados"
+          ],
+          "etiquetas": [
+            "Tribunal Supremo",
+            "Melilla",
+            "recurso",
+            "repetir elecciones",
+            "29-N",
+            "Abascal",
+            "sentencia"
+          ],
+          "territorios": [
+            "melilla"
+          ],
+          "documentoEsperado": "la sentencia del Tribunal Supremo en la web del Poder Judicial"
         },
         {
           "id": "2026-12-29-partidos-ataque-cuba",
