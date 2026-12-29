@@ -4,8 +4,74 @@
     {
       "fecha": "2026-12-29",
       "numero": 29,
-      "resumen": "PP, PSOE y Vox toman posturas distintas ante el ataque de Estados Unidos a Cuba. Además, Andalucía destina casi 90 millones de euros a contratar a jóvenes en paro y Galicia abre a todos la vacuna de la gripe y la covid.",
+      "resumen": "El Rey propone a Alberto Núñez Feijóo (PP) como candidato a presidente del Gobierno, aún sin fecha para la votación. Además, PP, PSOE y Vox toman posturas distintas ante el ataque de Estados Unidos a Cuba.",
       "hechos": [
+        {
+          "id": "2026-12-29-rey-propone-feijoo",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "upn"
+          ],
+          "titulo": "El Rey propone a Feijóo como candidato a presidente del Gobierno",
+          "resumen": "El rey Felipe VI ha propuesto a Alberto Núñez Feijóo, líder del PP, como candidato a presidente del Gobierno. Lo anunció este martes Cayetana Álvarez de Toledo, presidenta del Congreso, después de reunirse con él. Aún no hay fecha para la votación. Ella dice que debe ser «cuanto antes».",
+          "queSignifica": "Feijóo todavía no es presidente. Ahora el Congreso tiene que votar si le da su confianza: es la investidura. Necesita 176 votos en la primera votación, o más síes que noes en la segunda. PP, Vox y UPN suman 186 diputados y han anunciado que votarán a favor. Santiago Abascal (Vox) dijo: «Voy a votar a favor de la investidura de Feijóo aunque me lance adoquines a la cabeza». Francina Armengol, que dirige el PSOE de forma provisional, confirmó que votará en contra: «No vamos a respaldar a un Gobierno con unas políticas retrógradas». PP y Vox siguen negociando y no se sabe si Vox entrará en el Gobierno. Hasta la votación, Pedro Sánchez sigue en funciones, solo para el día a día.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Público: la presidenta del Congreso no fija fecha para la investidura de Feijóo, pero dice que debe ser «cuanto antes»",
+              "url": "https://www.publico.es/politica/presidenta-congreso-fija-fecha-investidura-feijoo-pero-anuncia-debe.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: Álvarez de Toledo anuncia a Feijóo como candidato a la investidura sin dar fecha de la votación",
+              "url": "https://www.eldebate.com/espana/20261229/rey-reune-abascal-armengol-feijoo-ronda-consultas-investidura-directo_496190.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "ElNacional.cat: el rey Felipe VI confirma a Feijóo como candidato a la investidura",
+              "url": "https://elnacional.cat/es/politica/rey-felipe-vi-confirma-feijoo-como-candidato-investidura_1746195_102.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: el Rey propone a Feijóo y deja en manos de Álvarez de Toledo la fecha de la investidura",
+              "url": "https://www.democrata.es/politica/rey-propone-feijoo-candidato-presidencia-alvarez-toledo/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Público: Armengol confirma que el PSOE votará en contra de la investidura",
+              "url": "https://www.publico.es/politica/partidos/armengol-traslada-rey-gran-preocupacion-psoe-gobierno-pp-vox-habra-recortes-democracia.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: Abascal confirma que los 52 diputados de Vox votarán a favor de Feijóo",
+              "url": "https://www.eldiario.es/politica/abascal-confirma-reapaldo-feijoo-verse-rey-pide-comprension-secretismo-negociaciones-pp_1_13763951.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno",
+            "cortes"
+          ],
+          "subtemas": [
+            "investidura"
+          ],
+          "etiquetas": [
+            "Felipe VI",
+            "Rey",
+            "Feijóo",
+            "candidato",
+            "investidura",
+            "Álvarez de Toledo",
+            "Abascal",
+            "Armengol"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
         {
           "id": "2026-12-29-partidos-ataque-cuba",
           "tipo": "partidos",
@@ -251,6 +317,37 @@
             "Gobierno Vasco",
             "ayudas",
             "emancipación"
+          ],
+          "territorios": [
+            "pais-vasco"
+          ]
+        },
+        {
+          "id": "2026-12-29-euskadi-viviendas-irun-barakaldo",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Euskadi impulsa 659 viviendas de alquiler asequible en Irun y Barakaldo",
+          "resumen": "El Gobierno Vasco ha firmado acuerdos con los ayuntamientos de Irun y Barakaldo para sacar adelante unas 659 viviendas y alojamientos. Lo hizo este martes en su Consejo de Gobierno, la reunión semanal de sus consejeros. En Irun serán 633 y en Barakaldo, 26.",
+          "queSignifica": "Interesa a quien busca alquiler en estas dos ciudades. En Irun habrá 611 viviendas protegidas de alquiler y 22 alojamientos dotacionales, que son pisos públicos para estancias temporales. El Ayuntamiento cede gratis suelos y edificios, y el Gobierno Vasco contrata y hace las obras. En Barakaldo, las 26 viviendas tendrán que seguir en alquiler asequible durante 50 años, con una ayuda pública de 1,17 millones de euros. La nota oficial no dice cuándo estarán listas ni cómo se podrán pedir.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Gobierno Vasco (Irekia): convenios con Irun y Barakaldo para 659 viviendas y apartamentos dotacionales",
+              "url": "https://www.irekia.euskadi.eus/es/news/115279-vivienda-suscribe-convenios-con-irun-barakaldo-para-impulsar-659-viviendas-apartamentos-dotacionales-consejo-gobierno-2026",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "vivienda"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Irun",
+            "Barakaldo",
+            "alquiler",
+            "vivienda protegida",
+            "Gobierno Vasco",
+            "pisos públicos"
           ],
           "territorios": [
             "pais-vasco"
