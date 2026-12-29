@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-29",
- "generado": "2026-12-29 00:26 (hora peninsular)",
+ "generado": "2026-12-29 03:31 (hora peninsular)",
  "nota": "Solo pistas. Para publicar, abre las noticias y aplica la regla de oro.",
  "temas": [
   {
@@ -166,11 +166,11 @@
    ],
    "palabras": [
     "audienc",
-    "naciona",
-    "leire",
-    "diez",
     "zarri",
-    "investi"
+    "naciona",
+    "investi",
+    "leire",
+    "psoe"
    ],
    "titulares": [
     {
@@ -185,8 +185,8 @@
     },
     {
      "medio": "La Razón",
-     "titulo": "La Audiencia Nacional sospecha que el PSOE usó \"intermediarios\" para pagar a Leire Díez",
-     "url": "https://www.larazon.es/espana/audiencia-nacional-sospecha-que-psoe-uso-intermediarios-pagar-leire-diez_202612286b325a39e379b114e4e6c64a.html"
+     "titulo": "Anticorrupción analiza los pagos bajo sospecha del PSOE a sus abogados",
+     "url": "https://www.larazon.es/espana/anticorrupcion-analiza-pagos-sospecha-psoe-sus-abogados_202612296b33142f182d56027dbbad51.html"
     },
     {
      "medio": "El Español",
@@ -214,65 +214,15 @@
    ],
    "medios": [
     "20minutos",
-    "El Mundo",
-    "La Razón",
-    "The Objective",
-    "elDiario.es"
-   ],
-   "palabras": [
-    "suprem",
-    "anule",
-    "fiscal",
-    "reempla",
-    "lastr",
-    "peramat"
-   ],
-   "titulares": [
-    {
-     "medio": "elDiario.es",
-     "titulo": "La fiscal Lastra pide al Supremo que anule su reemplazo y asegura que no fue renovada por testificar contra el ex fiscal general",
-     "url": "https://www.eldiario.es/politica/fiscal-lastra-pide-supremo-anule-reemplazo-asegura-no-renovada-testificar-ex-fiscal-general_1_13762564.html"
-    },
-    {
-     "medio": "El Mundo",
-     "titulo": "La fiscal Lastra denuncia ante el Supremo la 'vendetta' de Peramato: \"No se me perdona el papel que jugué en el juicio del fiscal general\"",
-     "url": "https://www.elmundo.es/espana/2026/12/28/6b313e93fc6c83fd638b4572.html"
-    },
-    {
-     "medio": "La Razón",
-     "titulo": "Almudena Lastra pide al Supremo que anule su reemplazo al apreciar \"desviación de poder\" de Peramato",
-     "url": "https://www.larazon.es/espana/almudena-lastra-pide-supremo-que-anule-reemplazo-apreciar-desviacion-poder-peramato_202612286b324d64e379b114e4e6b8fa.html"
-    },
-    {
-     "medio": "The Objective",
-     "titulo": "La ex fiscal superior de Madrid pide al TC que anule la decisión de Peramato de no renovarla",
-     "url": "https://theobjective.com/espana/tribunales/2026-12-28/almudena-lastra-supremo-tc-peramato-renovarla/"
-    },
-    {
-     "medio": "20minutos",
-     "titulo": "La ex fiscal superior de Madrid pide al Supremo que anule su reemplazo: \"No se me perdona mi papel en el juicio a García Ortiz\"",
-     "url": "https://www.20minutos.es/nacional/ex-fiscal-superior-madrid-pide-supremo-que-anule-su-reemplazo-no-se-me-perdona-mi-papel-juicio-garcia-ortiz_7078332_0.html"
-    }
-   ]
-  },
-  {
-   "grupos": 5,
-   "lineas": [
-    "centro",
-    "conservadora",
-    "progresista"
-   ],
-   "medios": [
-    "20minutos",
     "El Debate",
     "El Mundo",
     "The Objective",
     "elDiario.es"
    ],
    "palabras": [
+    "revisar",
     "suprem",
     "garzon",
-    "revisar",
     "conden",
     "rechaz",
     "baltasa"
@@ -308,6 +258,50 @@
   {
    "grupos": 4,
    "lineas": [
+    "centro",
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "20minutos",
+    "El Mundo",
+    "The Objective",
+    "elDiario.es"
+   ],
+   "palabras": [
+    "fiscal",
+    "anule",
+    "suprem",
+    "lastr",
+    "general",
+    "reempla"
+   ],
+   "titulares": [
+    {
+     "medio": "elDiario.es",
+     "titulo": "La fiscal Lastra pide al Supremo que anule su reemplazo y asegura que no fue renovada por testificar contra el ex fiscal general",
+     "url": "https://www.eldiario.es/politica/fiscal-lastra-pide-supremo-anule-reemplazo-asegura-no-renovada-testificar-ex-fiscal-general_1_13762564.html"
+    },
+    {
+     "medio": "El Mundo",
+     "titulo": "La fiscal Lastra denuncia ante el Supremo la 'vendetta' de Peramato: \"No se me perdona el papel que jugué en el juicio del fiscal general\"",
+     "url": "https://www.elmundo.es/espana/2026/12/28/6b313e93fc6c83fd638b4572.html"
+    },
+    {
+     "medio": "The Objective",
+     "titulo": "La ex fiscal superior de Madrid pide al TC que anule la decisión de Peramato de no renovarla",
+     "url": "https://theobjective.com/espana/tribunales/2026-12-28/almudena-lastra-supremo-tc-peramato-renovarla/"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "La ex fiscal superior de Madrid pide al Supremo que anule su reemplazo: \"No se me perdona mi papel en el juicio a García Ortiz\"",
+     "url": "https://www.20minutos.es/nacional/ex-fiscal-superior-madrid-pide-supremo-que-anule-su-reemplazo-no-se-me-perdona-mi-papel-juicio-garcia-ortiz_7078332_0.html"
+    }
+   ]
+  },
+  {
+   "grupos": 4,
+   "lineas": [
     "conservadora"
    ],
    "medios": [
@@ -317,12 +311,12 @@
     "The Objective"
    ],
    "palabras": [
-    "ley",
     "concord",
+    "ley",
     "suspens",
     "extrema",
-    "vox",
-    "parcial"
+    "parcial",
+    "vox"
    ],
    "titulares": [
     {
@@ -361,11 +355,11 @@
    ],
    "palabras": [
     "detenid",
-    "jauj",
     "arm",
+    "jauj",
     "agent",
-    "fueg",
-    "catan"
+    "vari",
+    "amenaza"
    ],
    "titulares": [
     {
@@ -398,12 +392,12 @@
     "El Mundo"
    ],
    "palabras": [
-    "hombre",
     "polici",
+    "hombre",
     "local",
     "detiene",
-    "000",
-    "fuer"
+    "ancian",
+    "servici"
    ],
    "titulares": [
     {
@@ -435,12 +429,12 @@
     "elDiario.es"
    ],
    "palabras": [
-    "vox",
     "grup",
+    "vox",
     "subvenc",
-    "propi",
+    "448",
     "senad",
-    "000"
+    "recibir"
    ],
    "titulares": [
     {
@@ -474,9 +468,9 @@
     "2026",
     "diciemb",
     "lun",
-    "comprob",
     "resulta",
-    "consult"
+    "comprob",
+    "rond"
    ],
    "titulares": [
     {
@@ -524,10 +518,10 @@
    "palabras": [
     "civil",
     "guardi",
-    "salvar",
-    "mueran",
+    "queden",
     "ceut",
-    "tampoc"
+    "salvar",
+    "migrant"
    ],
    "titulares": [
     {
@@ -545,6 +539,47 @@
   {
    "grupos": 2,
    "lineas": [
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "Cadena SER",
+    "El Debate"
+   ],
+   "palabras": [
+    "madrid",
+    "real",
+    "mejor",
+    "viniciu",
+    "caid",
+    "alkort"
+   ],
+   "titulares": [
+    {
+     "medio": "Cadena SER",
+     "titulo": "Alkorta retrata la caída de Vinícius en el Real Madrid: \"Hace ya dos años que no está entre los mejores del mundo\"",
+     "url": "https://cadenaser.com/nacional/2026/12/29/alkorta-retrata-la-caida-de-vinicius-en-el-real-madrid-hace-ya-dos-anos-que-no-esta-entre-los-mejores-del-mundo-cadena-ser/"
+    },
+    {
+     "medio": "Cadena SER",
+     "titulo": "Vinicius no saldrá del Real Madrid en enero, pero medita seriamente hacerlo en verano, desgastado por los pitos de su propia afición",
+     "url": "https://cadenaser.com/nacional/2026/12/28/vinicius-no-saldra-en-enero-pero-medita-seriamente-hacerlo-en-verano-desgastado-por-los-pitos-de-su-propia-aficion-cadena-ser/"
+    },
+    {
+     "medio": "Cadena SER",
+     "titulo": "El Racing cierra la cesión de Thiago Pitarch, centrocampista del Real Madrid, hasta final de temporada",
+     "url": "https://cadenaser.com/cantabria/2026/12/28/el-racing-cierra-la-cesion-de-thiago-pitarch-centrocampista-del-real-madrid-hasta-final-de-temporada-radio-santander/"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "Cinco hospitales de Madrid, entre los diez mejores de toda España",
+     "url": "https://www.eldebate.com/espana/madrid/20261228/cinco-hospitales-madrid-entre-diez-mejores-toda-espana_496051.html"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
     "centro",
     "progresista"
    ],
@@ -555,10 +590,10 @@
    "palabras": [
     "curios",
     "inocent",
-    "perdid",
-    "tradici",
+    "tiznad",
     "lorc",
-    "tiznad"
+    "tradici",
+    "perdid"
    ],
    "titulares": [
     {
@@ -587,9 +622,9 @@
     "primari",
     "alcalde",
     "quart",
+    "pspv",
     "persona",
-    "respond",
-    "pspv"
+    "venganz"
    ],
    "titulares": [
     {
@@ -607,37 +642,6 @@
   {
    "grupos": 2,
    "lineas": [
-    "conservadora",
-    "progresista"
-   ],
-   "medios": [
-    "ABC",
-    "Cadena SER"
-   ],
-   "palabras": [
-    "ruta",
-    "valliso",
-    "muere",
-    "aller",
-    "montan",
-    "mientr"
-   ],
-   "titulares": [
-    {
-     "medio": "Cadena SER",
-     "titulo": "Muere un vallisoletano mientras hacía una ruta de montaña en Aller (Asturias)",
-     "url": "https://cadenaser.com/castillayleon/2026/12/28/muere-un-vallisoletano-mientras-hacia-una-ruta-de-montana-en-aller-asturias-radio-valladolid/"
-    },
-    {
-     "medio": "ABC",
-     "titulo": "Muere un senderista vallisoletano mientras realizaba una ruta de montaña en Aller (Asturias)",
-     "url": "https://www.abc.es/espana/castilla-leon/muere-senderista-vallisoletano-realizaba-ruta-montana-aller-20261228202303-nt.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
     "centro",
     "conservadora"
    ],
@@ -648,10 +652,10 @@
    "palabras": [
     "investi",
     "positiv",
-    "hachi",
+    "ceut",
     "dio",
     "bebe",
-    "ceut"
+    "hachi"
    ],
    "titulares": [
     {
@@ -677,12 +681,12 @@
     "The Objective"
    ],
    "palabras": [
-    "ave",
     "madrid",
-    "nuev",
+    "ave",
     "rulet",
     "retras",
-    "vox"
+    "vox",
+    "nuev"
    ],
    "titulares": [
     {
@@ -709,10 +713,10 @@
    "palabras": [
     "justici",
     "catalan",
-    "fallid",
-    "dni",
+    "estruct",
     "proc",
-    "tumb"
+    "tumb",
+    "dni"
    ],
    "titulares": [
     {
@@ -733,36 +737,6 @@
     "conservadora"
    ],
    "medios": [
-    "ABC",
-    "El Mundo"
-   ],
-   "palabras": [
-    "ultim",
-    "juez",
-    "grav",
-    "ocurrir",
-    "biedm",
-    "avis"
-   ],
-   "titulares": [
-    {
-     "medio": "El Mundo",
-     "titulo": "Nuevas amenazas contra la juez Biedma: \"Van a ocurrir hechos muy graves, es el último aviso\"",
-     "url": "https://www.elmundo.es/espana/extremadura/2026/12/28/6b322e92e85eceb02a8b457f.html"
-    },
-    {
-     "medio": "ABC",
-     "titulo": "La juez Biedma acude a la Policía tras recibir un «último aviso»: «Van a ocurrir hechos muy graves»",
-     "url": "https://www.abc.es/espana/extremadura/juez-biedma-acude-policia-tras-recibir-ultimo-20261228121201-nt.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "conservadora"
-   ],
-   "medios": [
     "El Debate",
     "El Mundo"
    ],
@@ -770,9 +744,9 @@
     "homenaj",
     "victim",
     "hijo",
+    "duele",
     "ver",
-    "madre",
-    "duele"
+    "madre"
    ],
    "titulares": [
     {
@@ -794,45 +768,15 @@
    ],
    "medios": [
     "ABC",
-    "El Mundo"
-   ],
-   "palabras": [
-    "encalla",
-    "lanzaro",
-    "barc",
-    "agua",
-    "localiz",
-    "via"
-   ],
-   "titulares": [
-    {
-     "medio": "El Mundo",
-     "titulo": "Localizan una vía de agua en el barco encallado en Lanzarote y aplazan el reflotamiento",
-     "url": "https://www.elmundo.es/espana/2026/12/27/6b3164c021efa056018b4591.html"
-    },
-    {
-     "medio": "ABC",
-     "titulo": "Una embarcación encallada con 1.500 litros de combustible en Lanzarote activa la emergencia de vertido",
-     "url": "https://www.abc.es/espana/canarias/embarcacion-encallada-1500-litros-combustible-lanzarote-activa-20261228093209-nt.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "conservadora"
-   ],
-   "medios": [
-    "ABC",
     "El Debate"
    ],
    "palabras": [
-    "cinc",
     "renunci",
+    "cinc",
     "acta",
-    "numer",
     "conceja",
-    "garrid"
+    "toled",
+    "numer"
    ],
    "titulares": [
     {
@@ -859,10 +803,10 @@
    "palabras": [
     "sanchez",
     "psoe",
-    "militan",
-    "mand",
+    "recogen",
+    "firm",
     "pedr",
-    "regresi"
+    "militan"
    ],
    "titulares": [
     {
@@ -890,9 +834,9 @@
     "millon",
     "senad",
     "eur",
-    "parlame",
-    "vox",
-    "obtendr"
+    "medi",
+    "casi",
+    "vox"
    ],
    "titulares": [
     {
@@ -924,10 +868,10 @@
    "palabras": [
     "pedir",
     "feijo",
-    "sanchez",
-    "retrase",
     "preve",
-    "consej"
+    "mala",
+    "consej",
+    "europe"
    ],
    "titulares": [
     {
@@ -1108,57 +1052,9 @@
    "medio": "infoLibre",
    "linea": "progresista",
    "grupo": "infolibre",
-   "hora": "27/12 19:20",
-   "titulo": "El futuro de Vox en Europa se juega en el año electoral de Le Pen, Meloni y Kaczyński",
-   "url": "https://www.infolibre.es/internacional/futuro-vox-europa-juega-ano-electoral-le-pen-meloni-kaczynski_1_2243133.html"
-  },
-  {
-   "medio": "infoLibre",
-   "linea": "progresista",
-   "grupo": "infolibre",
-   "hora": "27/12 19:20",
-   "titulo": "La red de narcoestibadores salpica a grandes navieras y empresas de trabajo temporal",
-   "url": "https://www.infolibre.es/justicia/red-narcoestibadores-salpica-grandes-navieras-empresas-trabajo-temporal_1_2243312.html"
-  },
-  {
-   "medio": "infoLibre",
-   "linea": "progresista",
-   "grupo": "infolibre",
-   "hora": "27/12 19:20",
-   "titulo": "Un año marcado por la amnistía de Marchena, el confidente de Luzón y los informes de Balas",
-   "url": "https://www.infolibre.es/justicia/ano-marcado-amnistia-marchena-confidente-luzon-informes-balas_1_2243306.html"
-  },
-  {
-   "medio": "infoLibre",
-   "linea": "progresista",
-   "grupo": "infolibre",
-   "hora": "27/12 19:20",
-   "titulo": "Dolly Parton, Michael Caine o Clint Eastwood se han ido en 2026, pero sus obras los hacen eternos para siempre",
-   "url": "https://www.infolibre.es/cultura/dolly-parton-michael-caine-clint-eastwood-han-ido-2026-obras-eternos_1_2243132.html"
-  },
-  {
-   "medio": "infoLibre",
-   "linea": "progresista",
-   "grupo": "infolibre",
    "hora": "28/12 06:00",
    "titulo": "La élite de la policía de Londres sigue teniendo violadores entre sus filas pese a las purgas",
    "url": "https://www.infolibre.es/internacional/elite-policia-londres-sigue-teniendo-violadores-filas-pese-purgas_1_2243290.html"
-  },
-  {
-   "medio": "infoLibre",
-   "linea": "progresista",
-   "grupo": "infolibre",
-   "hora": "27/12 19:20",
-   "titulo": "Quien tiene el poder maneja el diccionario (II): prioridad nacional es discriminación",
-   "url": "https://www.infolibre.es/opinion/columnas/en-transicion/maneja-diccionario-ii-prioridad-nacional-discriminacion_129_2243270.html"
-  },
-  {
-   "medio": "infoLibre",
-   "linea": "progresista",
-   "grupo": "infolibre",
-   "hora": "27/12 19:20",
-   "titulo": "Cosas que sabíamos",
-   "url": "https://www.infolibre.es/opinion/columnas/oficio-de-impostores/cosas-sabiamos_129_2243271.html"
   },
   {
    "medio": "infoLibre",
@@ -1204,9 +1100,17 @@
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "28/12 23:10",
-   "titulo": "Un experto explica con qué apoyos cuenta Cuba en América Latina: \"Tener respaldo diplomático no es tener aliados dispuestos a asumir costes\"",
-   "url": "https://cadenaser.com/nacional/2026/12/28/un-experto-explica-con-que-apoyos-cuenta-cuba-en-america-latina-tener-respaldo-diplomatico-no-es-tener-aliados-dispuestos-a-asumir-costes-cadena-ser/"
+   "hora": "29/12 01:27",
+   "titulo": "Alkorta retrata la caída de Vinícius en el Real Madrid: \"Hace ya dos años que no está entre los mejores del mundo\"",
+   "url": "https://cadenaser.com/nacional/2026/12/29/alkorta-retrata-la-caida-de-vinicius-en-el-real-madrid-hace-ya-dos-anos-que-no-esta-entre-los-mejores-del-mundo-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "29/12 00:58",
+   "titulo": "Malestar entre los últimos finalistas de Copa por el aumento del precio de las entradas: \"El fútbol negocio lo contamina todo\"",
+   "url": "https://cadenaser.com/nacional/2026/12/28/malestar-entre-los-ultimos-finalistas-de-copa-por-el-aumento-del-precio-de-las-entradas-el-futbol-negocio-lo-contamina-todo-cadena-ser/"
   },
   {
    "medio": "Cadena SER",
@@ -1223,6 +1127,14 @@
    "hora": "28/12 23:39",
    "titulo": "El PSG se aleja de la opción Nico Williams para reforzar su delantera y sustituir las graves lesiones de Kvaratashkelia y Doué",
    "url": "https://cadenaser.com/nacional/2026/12/28/el-psg-se-aleja-de-la-opcion-nico-williams-para-reforzar-su-delantera-para-sustituir-las-graves-lesiones-de-kvaratashkelia-y-doue-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "28/12 23:10",
+   "titulo": "Un experto explica con qué apoyos cuenta Cuba en América Latina: \"Tener respaldo diplomático no es tener aliados dispuestos a asumir costes\"",
+   "url": "https://cadenaser.com/nacional/2026/12/28/un-experto-explica-con-que-apoyos-cuenta-cuba-en-america-latina-tener-respaldo-diplomatico-no-es-tener-aliados-dispuestos-a-asumir-costes-cadena-ser/"
   },
   {
    "medio": "Cadena SER",
@@ -1497,22 +1409,6 @@
    "url": "https://cadenaser.com/murcia/2026/12/28/un-policia-local-fuera-de-servicio-detiene-en-cartagena-a-un-hombre-que-habia-robado-3000-euros-a-un-anciano-de-88-anos-radio-murcia/"
   },
   {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "28/12 19:49",
-   "titulo": "María Jesús Vicent quiere llevar al Centro Príncipe Felipe a la élite científica: \"Ahora nos toca dar el salto hacia la excelencia\"",
-   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/28/maria-jesus-vicent-quiere-llevar-al-centro-principe-felipe-a-la-elite-cientifica-ahora-nos-toca-dar-el-salto-hacia-la-excelencia-radio-valencia/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "28/12 19:52",
-   "titulo": "Muere un vallisoletano mientras hacía una ruta de montaña en Aller (Asturias)",
-   "url": "https://cadenaser.com/castillayleon/2026/12/28/muere-un-vallisoletano-mientras-hacia-una-ruta-de-montana-en-aller-asturias-radio-valladolid/"
-  },
-  {
    "medio": "El Mundo",
    "linea": "conservadora",
    "grupo": "unidad-editorial",
@@ -1572,14 +1468,6 @@
    "medio": "El Mundo",
    "linea": "conservadora",
    "grupo": "unidad-editorial",
-   "hora": "27/12 19:09",
-   "titulo": "Abierta una investigación para esclarecer el disparo de hasta 28 balas contra un concesionario en Gran Canaria",
-   "url": "https://www.elmundo.es/espana/2026/12/27/6b315458fc6c83c8158b4572.html"
-  },
-  {
-   "medio": "El Mundo",
-   "linea": "conservadora",
-   "grupo": "unidad-editorial",
    "hora": "28/12 15:17",
    "titulo": "Investigan a la madre de un bebé que dio positivo en hachís en Ceuta",
    "url": "https://www.elmundo.es/espana/2026/12/28/6b326965fc6c83ba668b456d.html"
@@ -1607,6 +1495,22 @@
    "hora": "28/12 17:17",
    "titulo": "El Supremo rechaza revisar la condena a Baltasar Garzón tras decir la ONU que se vulneraron sus derechos",
    "url": "https://www.elmundo.es/espana/2026/12/28/6b328b0cfc6c83126d8b4586.html"
+  },
+  {
+   "medio": "El Mundo",
+   "linea": "conservadora",
+   "grupo": "unidad-editorial",
+   "hora": "29/12 01:20",
+   "titulo": "Las diferencias de PP y Vox en política exterior quedan al descubierto mientras negocian un pacto de gobierno",
+   "url": "https://www.elmundo.es/espana/2026/12/29/6b32bc3afdddff63118b457b.html"
+  },
+  {
+   "medio": "El Mundo",
+   "linea": "conservadora",
+   "grupo": "unidad-editorial",
+   "hora": "29/12 01:20",
+   "titulo": "Rechazo trasversal en el Congreso al tijeretazo a las minorías: \"No tendremos voz\"",
+   "url": "https://www.elmundo.es/espana/2026/12/29/6b32b1b5fdddff7c1d8b457d.html"
   },
   {
    "medio": "El Mundo",
@@ -1721,12 +1625,44 @@
    "url": "https://www.elmundo.es/espana/2026/12/27/6b315261fc6c8381698b459d.html"
   },
   {
-   "medio": "El Mundo",
+   "medio": "ABC",
    "linea": "conservadora",
-   "grupo": "unidad-editorial",
-   "hora": "27/12 20:19",
-   "titulo": "Localizan una vía de agua en el barco encallado en Lanzarote y aplazan el reflotamiento",
-   "url": "https://www.elmundo.es/espana/2026/12/27/6b3164c021efa056018b4591.html"
+   "grupo": "vocento",
+   "hora": "29/12 01:38",
+   "titulo": "Libertad para el padre que mató al logopeda de su hijo en Valencia seis meses después del crimen",
+   "url": "https://www.abc.es/espana/comunidad-valenciana/libertad-padre-mato-logopeda-hijo-valencia-seis-20261229040000-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "29/12 01:35",
+   "titulo": "Las víctimas de Bejís plantan cara a Renfe: piden sentarla como responsable civil y no como perjudicada",
+   "url": "https://www.abc.es/espana/comunidad-valenciana/victimas-bejis-plantan-cara-renfe-piden-sentarla-20261229013405-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "29/12 01:22",
+   "titulo": "Vox busca un candidato para Cibeles que pise los barrios y haga «buena dupla» con Moñino",
+   "url": "https://www.abc.es/espana/madrid/vox-busca-candidato-cibeles-pise-barrios-haga-20261229012131-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "29/12 01:22",
+   "titulo": "'Madrid-Beijing', puente al óleo entre dos capitales imperiales",
+   "url": "https://www.abc.es/espana/madrid/madridbeijing-puente-oleo-dos-capitales-imperiales-20261229012141-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "29/12 01:21",
+   "titulo": "Una antigua megafábrica de Villaverde se transformará en un barrio de más de 2.200 pisos",
+   "url": "https://www.abc.es/espana/madrid/antigua-megafabrica-villaverde-transformara-nuevo-barrio-22000-20261229012147-nt.html"
   },
   {
    "medio": "ABC",
@@ -1889,44 +1825,44 @@
    "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/hombre-anos-herido-tras-recibir-golpe-vaca-20261228192753-nt.html"
   },
   {
-   "medio": "ABC",
+   "medio": "La Razón",
    "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "28/12 19:26",
-   "titulo": "Madrid relanza el proyecto de las antiguas cocheras de Cuatro Caminos tras tumbar el Supremo el anterior",
-   "url": "https://www.abc.es/espana/madrid/madrid-relanza-proyecto-antiguas-cocheras-cuatro-caminos-20261228131100-nt.html"
+   "grupo": "planeta",
+   "hora": "29/12 03:31",
+   "titulo": "Las minorías del Congreso pasan revista ante el Rey: solo UPN confirma su \"sí\" a Feijóo",
+   "url": "https://www.larazon.es/espana/minorias-congreso-pasan-revista-rey-solo-upn-confirma-feijoo_202612296b32c216ca3ee244ee0e7ba2.html"
   },
   {
-   "medio": "ABC",
+   "medio": "La Razón",
    "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "28/12 19:15",
-   "titulo": "Muere un trabajador de 46 años tras precipitarse desde el tejado de una nave en Pepino (Toledo)",
-   "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/muere-trabajador-anos-tras-precipitarse-tejado-nave-20261228191539-nt.html"
+   "grupo": "planeta",
+   "hora": "29/12 03:27",
+   "titulo": "Génova señala a Abascal: «La pelota está en su tejado»",
+   "url": "https://www.larazon.es/espana/genova-senala-abascal-pelota-esta-tejado_202612296b331aafe379b114e4e7651b.html"
   },
   {
-   "medio": "ABC",
+   "medio": "La Razón",
    "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "28/12 19:13",
-   "titulo": "Detenido ocho veces en el mismo año un ladrón en la zona de Benavente (Zamora) con 25 arrestos en su historial",
-   "url": "https://www.abc.es/espana/castilla-leon/detenido-ocho-veces-ano-robos-bares-zona-20261228191307-nt.html"
+   "grupo": "planeta",
+   "hora": "29/12 03:00",
+   "titulo": "Anticorrupción analiza los pagos bajo sospecha del PSOE a sus abogados",
+   "url": "https://www.larazon.es/espana/anticorrupcion-analiza-pagos-sospecha-psoe-sus-abogados_202612296b33142f182d56027dbbad51.html"
   },
   {
-   "medio": "ABC",
+   "medio": "La Razón",
    "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "28/12 18:58",
-   "titulo": "El Córdoba CF comienza a preparar la visita del Andorra con Álex Martín, Juan Gutiérrez y Adilson al margen",
-   "url": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/cordoba-comienza-preparar-visita-andorra-alex-martin-20261228185727-nts.html"
+   "grupo": "planeta",
+   "hora": "29/12 02:00",
+   "titulo": "Al abrigo de la Corona en un año de crisis, tragedias y tensión política",
+   "url": "https://www.larazon.es/espana/abrigo-corona-ano-crisis-tragedias-tension-politica_202612296b32b823e379b114e4e71ccd.html"
   },
   {
-   "medio": "ABC",
+   "medio": "La Razón",
    "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "28/12 18:51",
-   "titulo": "La juez Biedma acude a la Policía tras recibir un «último aviso»: «Van a ocurrir hechos muy graves»",
-   "url": "https://www.abc.es/espana/extremadura/juez-biedma-acude-policia-tras-recibir-ultimo-20261228121201-nt.html"
+   "grupo": "planeta",
+   "hora": "29/12 01:00",
+   "titulo": "En busca del juez perdido",
+   "url": "https://www.larazon.es/espana/busca-juez-perdido_202612296b32f80d187d0d4959c295bd.html"
   },
   {
    "medio": "La Razón",
@@ -2007,46 +1943,6 @@
    "hora": "28/12 14:25",
    "titulo": "Vox obtendrá casi medio millón de euros al año por su grupo parlamentario en el Senado",
    "url": "https://www.larazon.es/espana/vox-obtendra-casi-medio-millon-euros-ano-grupo-parlamentario-senado_202612286b326339e379b114e4e6d045.html"
-  },
-  {
-   "medio": "La Razón",
-   "linea": "conservadora",
-   "grupo": "planeta",
-   "hora": "28/12 13:46",
-   "titulo": "La Audiencia Nacional sospecha que el PSOE usó \"intermediarios\" para pagar a Leire Díez",
-   "url": "https://www.larazon.es/espana/audiencia-nacional-sospecha-que-psoe-uso-intermediarios-pagar-leire-diez_202612286b325a39e379b114e4e6c64a.html"
-  },
-  {
-   "medio": "La Razón",
-   "linea": "conservadora",
-   "grupo": "planeta",
-   "hora": "28/12 13:25",
-   "titulo": "Sánchez enmudece con el ataque de Trump a Cuba",
-   "url": "https://www.larazon.es/espana/sanchez-enmudece-ataque-trump-cuba_202612286b325529187d0d4959c20181.html"
-  },
-  {
-   "medio": "La Razón",
-   "linea": "conservadora",
-   "grupo": "planeta",
-   "hora": "28/12 13:11",
-   "titulo": "Lo que Pedro Sánchez decía sobre Cuba en 2021 y que cobra actualidad tras la ofensiva de Trump: «Cuba no es una democracia»",
-   "url": "https://www.larazon.es/espana/que-pedro-sanchez-decia-cuba-2021-que-cobra-actualidad-ofensiva-trump-cuba-democracia_202612286b324f1e182d56027dbb07f0.html"
-  },
-  {
-   "medio": "La Razón",
-   "linea": "conservadora",
-   "grupo": "planeta",
-   "hora": "28/12 12:52",
-   "titulo": "Almudena Lastra pide al Supremo que anule su reemplazo al apreciar \"desviación de poder\" de Peramato",
-   "url": "https://www.larazon.es/espana/almudena-lastra-pide-supremo-que-anule-reemplazo-apreciar-desviacion-poder-peramato_202612286b324d64e379b114e4e6b8fa.html"
-  },
-  {
-   "medio": "La Razón",
-   "linea": "conservadora",
-   "grupo": "planeta",
-   "hora": "28/12 12:46",
-   "titulo": "Pedro Sánchez, sobre sus hijas: \"La política exige muchas horas y he tenido que renunciar a muchos momentos con ellas\"",
-   "url": "https://www.larazon.es/espana/pedro-sanchez-sus-hijas-politica-exige-muchas-horas-tenido-que-renunciar-muchos-momentos-ellas_202612286b324bb2e379b114e4e6b6ae.html"
   },
   {
    "medio": "El Español",
@@ -2137,12 +2033,12 @@
    "url": "https://www.elespanol.com/espana/politica/20261228/ano-maricarmen-alumbro-nuevo-vivienda-primera-huelga-general-oposicion/1003744489456_0.html"
   },
   {
-   "medio": "El Español",
+   "medio": "El Debate",
    "linea": "conservadora",
-   "grupo": "el-espanol",
-   "hora": "27/12 18:36",
-   "titulo": "Treinta empleados municipales del Ayuntamiento de San Javier se forman en el uso del desfibrilador semiautomático",
-   "url": "https://www.elespanol.com/espana/murcia/20261227/treinta-empleados-municipales-ayuntamiento-san-javier-forman-uso-desfibrilador-semiautomatico/1003744508292_0.html"
+   "grupo": "el-debate",
+   "hora": "29/12 01:37",
+   "titulo": "Dos muertos en un accidente múltiple con varios coches y una moto en Málaga",
+   "url": "https://www.eldebate.com/espana/andalucia/20261229/dos-muertos-accidente-multiple-varios-coches-moto-malaga_496149.html"
   },
   {
    "medio": "El Debate",
@@ -2455,14 +2351,6 @@
    "hora": "28/12 16:31",
    "titulo": "Nochevieja 2026 en Castellón: programa de actos para celebrar el final de año en la ciudad",
    "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261228/nochevieja-2026-castellon-programa-actos-celebrar-final-ano-ciudad_496034.html"
-  },
-  {
-   "medio": "El Debate",
-   "linea": "conservadora",
-   "grupo": "el-debate",
-   "hora": "28/12 16:30",
-   "titulo": "Palma del Río estrena su pasarela ciclopeatonal tras casi 20 años de reivindicaciones vecinales",
-   "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/provincia/20261228/palma-rio-estrena-pasarela-ciclopeatonal-casi-20-anos-reivindicaciones-vecinales_496035.html"
   },
   {
    "medio": "The Objective",
@@ -2855,14 +2743,6 @@
    "hora": "28/12 00:28",
    "titulo": "‘Contra las elecciones’",
    "url": "https://www.lavanguardia.com/politica/20261228/11717835/elecciones.html"
-  },
-  {
-   "medio": "La Vanguardia",
-   "linea": "centro",
-   "grupo": "godo",
-   "hora": "27/12 18:53",
-   "titulo": "En libertad el preso de ETA Esparza Luri tras cumplir 22 años de prisión",
-   "url": "https://www.lavanguardia.com/politica/20261227/11717744/libertad-preso-eta-esparza-luri-cumplir-22-anos-prision.html"
   },
   {
    "medio": "20minutos",
