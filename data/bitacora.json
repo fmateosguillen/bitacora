@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-30",
       "numero": 30,
-      "resumen": "La tarifa regulada del gas tendrá nuevos precios desde el 1 de enero. Además, la Asamblea de Murcia baja las multas por contaminar el Mar Menor y la Guardia Civil detiene al presunto autor del ciberataque a Tráfico. Por la tarde: los precios suben un 3,5 % en un año y siguen en 2027 los descuentos del transporte público.",
+      "resumen": "La tarifa regulada del gas tendrá nuevos precios desde el 1 de enero. Además, la Asamblea de Murcia baja las multas por contaminar el Mar Menor y la Guardia Civil detiene al presunto autor del ciberataque a Tráfico. Por la tarde: los precios suben un 3,5 % en un año y siguen en 2027 los descuentos del transporte público. Por la noche: Madrid recurre al Constitucional la norma estatal de vivienda y el Supremo rechaza una denuncia contra Pedro Sánchez.",
       "hechos": [
         {
           "id": "2026-12-30-gas-tarifa-regulada-enero",
@@ -420,6 +420,139 @@
           ],
           "territorios": [
             "castilla-la-mancha"
+          ]
+        },
+        {
+          "id": "2026-12-30-madrid-recurso-decreto-vivienda",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Madrid recurre al Constitucional la norma estatal de vivienda",
+          "resumen": "La Comunidad de Madrid presentó este miércoles un recurso ante el Tribunal Constitucional. Va contra la norma urgente de vivienda que el Gobierno central aprobó el 6 de octubre, conocida como «decreto Maricarmen». El Gobierno madrileño, que preside Isabel Díaz Ayuso, ya había anunciado el recurso en noviembre.",
+          "queSignifica": "La norma sigue en vigor mientras el Constitucional decide. Entre otras cosas, permite alargar algunos alquileres y para hasta finales de 2030 ciertos desahucios de familias vulnerables. Madrid dice que la vivienda es competencia suya. El consejero de Vivienda, José María García Gómez, añade que «nos genera cargas económicas». Se refiere a que las administraciones tienen dos meses para ofrecer otra casa a esas familias. Si no lo hacen, responden de lo que se deba al propietario. En las noticias consultadas no aparece una respuesta del Gobierno central a este recurso. Andalucía también ha anunciado el suyo.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "El Español: Madrid lleva el decreto de vivienda al Constitucional",
+              "url": "https://www.elespanol.com/madrid/comunidad/20261230/ayuso-lleva-decreto-maricarmen-constitucional-invasion-competencias-comprometer-cuentas/1003744511657_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es (con EFE): Madrid recurre al Constitucional el decreto de vivienda",
+              "url": "https://www.eldiario.es/madrid/gobierno-ayuso-recurre-constitucional-decreto-vivienda-gobierno-invasion-competencias_1_13766773.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: Madrid lleva al Constitucional el decreto de vivienda",
+              "url": "https://www.eldebate.com/espana/madrid/20261230/ayuso-consuma-amenaza-lleva-constitucional-decreto-maricarmen-invasion-competencias_496649.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "vivienda",
+            "justicia",
+            "territorial"
+          ],
+          "subtemas": [
+            "alquiler"
+          ],
+          "etiquetas": [
+            "desahucios",
+            "decreto Maricarmen",
+            "Tribunal Constitucional",
+            "Comunidad de Madrid",
+            "alquiler",
+            "Isabel Díaz Ayuso"
+          ],
+          "territorios": [
+            "madrid"
+          ]
+        },
+        {
+          "id": "2026-12-30-supremo-denuncia-sanchez-amnistia",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "El Supremo rechaza una denuncia contra Sánchez por la ley de amnistía",
+          "resumen": "El Tribunal Supremo ha archivado una denuncia del colectivo Manos Limpias contra Pedro Sánchez, presidente del Gobierno en funciones. Lo acusaba de prevaricación (decidir algo injusto a propósito), cohecho (soborno) y tráfico de influencias. La denuncia se basaba en una entrevista de noviembre a Carles Puigdemont, expresidente de la Generalitat, sobre cómo se negoció la ley de amnistía.",
+          "queSignifica": "El Supremo no abre ninguna investigación a Sánchez por este asunto. La ley de amnistía perdonó los delitos ligados al proceso independentista de Cataluña. El tribunal dice que esos hechos «ya han dado lugar a resolución de archivo», porque rechazó antes una denuncia parecida. Recuerda que para investigar a un presidente hacen falta «sólidos indicios». También dice que revisar si una ley respeta la Constitución le toca al Tribunal Constitucional, que ya avaló esta. La decisión no cambia la ley.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: el Supremo rechaza la denuncia de Manos Limpias contra Sánchez por la amnistía",
+              "url": "https://www.eldiario.es/politica/supremo-tumba-ultimo-manos-limpias-imputar-sanchez-amnistia-no-bastan-conjeturas_1_13766117.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Libertad Digital: el Supremo descarta imputar a Sánchez por la amnistía",
+              "url": "https://www.libertaddigital.com/espana/2026-12-30/el-supremo-descarta-imputar-a-sanchez-por-la-amnistia-a-pesar-de-puigdemont-pero-apela-a-la-responsabilidad-politica-7511340/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Público (con EFE): el Supremo no ve delito de Sánchez en lo que contó Puigdemont",
+              "url": "https://www.publico.es/politica/tribunales/supremo-ve-delito-sanchez-revelaciones-puigdemont-sobre-amnistia.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate (con agencias): el Supremo rechaza investigar a Sánchez por la amnistía",
+              "url": "https://www.eldebate.com/espana/20261230/supremo-rechaza-investigar-sanchez-revelaciones-puigdemont-sobre-amnistia_496716.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Pedro Sánchez",
+            "amnistía",
+            "Tribunal Supremo",
+            "Manos Limpias",
+            "Carles Puigdemont",
+            "denuncia"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-30-dgt-ciberataque-prision",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Un juez envía a prisión al detenido por el ciberataque a Tráfico",
+          "resumen": "Un juzgado de Barcelona ordenó este miércoles prisión provisional sin fianza para el detenido por el ataque informático a la Dirección General de Tráfico (DGT). Está investigado por revelar secretos y por entrar sin permiso en sistemas informáticos. Lo comunicó el Tribunal Superior de Justicia de Cataluña.",
+          "queSignifica": "Prisión provisional significa que espera en la cárcel mientras se investiga. No es una condena: todavía no ha habido juicio. «Sin fianza» quiere decir que no puede salir pagando dinero. Las noticias consultadas no recogen qué dice su defensa. Para ti no cambia nada en los trámites: la DGT mantiene ampliados los plazos hasta que sus servicios vuelvan a funcionar con seguridad.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es (con Europa Press): prisión provisional para el detenido por el ciberataque a la DGT",
+              "url": "https://www.eldiario.es/catalunya/prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt_1_13766651.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Crónica Global (El Español): prisión sin fianza para el detenido en Barcelona",
+              "url": "https://cronicaglobal.elespanol.com/vida/20261230/prision-fianza-hacker-detenido-barcelona-ataque-dgt/1003742824280_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "infoLibre: investigan si el detenido atacó también a otras entidades",
+              "url": "https://www.infolibre.es/justicia/investigan-si-hacker-chino-detenido-colapsar-dgt-ataco-renfe-aena-hacienda_1_2243706.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "seguridad",
+            "justicia"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "DGT",
+            "Tráfico",
+            "ciberataque",
+            "prisión provisional",
+            "Barcelona",
+            "juez"
+          ],
+          "territorios": [
+            "estado"
           ]
         }
       ]
