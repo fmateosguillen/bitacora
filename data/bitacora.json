@@ -2,6 +2,252 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-30",
+      "numero": 30,
+      "resumen": "La tarifa regulada del gas tendrá nuevos precios desde el 1 de enero. Además, la Asamblea de Murcia baja las multas por contaminar el Mar Menor y la Guardia Civil detiene al presunto autor del ciberataque a Tráfico.",
+      "hechos": [
+        {
+          "id": "2026-12-30-gas-tarifa-regulada-enero",
+          "tipo": "boe",
+          "partidos": [],
+          "titulo": "La tarifa regulada del gas cambia de precio el 1 de enero",
+          "resumen": "El BOE publica este miércoles los precios de la tarifa regulada del gas natural (TUR) desde el 1 de enero de 2027. Un piso que gasta entre 5.000 y 15.000 kWh al año pagará 8,15 € fijos al mes. A eso se suman unos 5,6 céntimos por cada kWh, sin contar impuestos.",
+          "queSignifica": "Te afecta si tienes la tarifa regulada, no si tienes un contrato de precio libre con una compañía. Con un gasto de 10.000 kWh al año, saldrían unos 55 € al mes de media, sin impuestos. También pueden usar esta tarifa las comunidades de vecinos con calefacción central. El coste del gas dentro de la tarifa no puede subir más de un 15 % respecto al de octubre. Es un límite que fijó el Gobierno en septiembre. El precio se revisa cada tres meses, así que la próxima revisión toca el 1 de abril.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: resolución de 23 de diciembre de 2026 con la tarifa de último recurso de gas natural",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27477",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "La Moncloa: medidas del plan de respuesta a la guerra en Oriente Próximo",
+              "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/presidencia/Paginas/2026/plan-respuesta-guerra-oriente.aspx?qfr=2",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "consumo",
+            "medio_ambiente"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "gas",
+            "TUR",
+            "tarifa regulada",
+            "calefacción",
+            "factura",
+            "comunidades de vecinos",
+            "BOE"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-30-murcia-ley-mar-menor-multas",
+          "tipo": "votacion",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "podemos"
+          ],
+          "titulo": "Murcia baja las multas por contaminar el Mar Menor",
+          "resumen": "El parlamento de Murcia, la Asamblea Regional, aprobó este martes un cambio en la ley que protege el Mar Menor. Votaron a favor PP, Vox y dos diputados que antes eran de Vox. Votaron en contra PSOE, Podemos e Izquierda Unida. La multa mínima por una falta grave baja de 5.001 a 1.001 €, y por una leve, de 2.000 a 600 €.",
+          "queSignifica": "Afecta sobre todo a los agricultores y ganaderos de la zona del Mar Menor, una laguna salada a la que llegan nitratos, que vienen sobre todo de los abonos. Las multas se igualan a las de la norma estatal. Además, quien contamine ya no perderá siempre las ayudas públicas: podrá perderlas. María Casajús (PP) dice que «lo que está prohibido, sigue prohibido». Antonio Martínez Nieto (Vox) lo llama «acto de justicia y de reparación». Carmina Fernández (PSOE) pregunta «a quién quiere satisfacer» el PP «con tanta prisa», y su partido anuncia que irá a los tribunales. María Marín (Podemos) critica que se quiten controles.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: PP y Vox rebajan las sanciones por contaminar el Mar Menor",
+              "url": "https://www.eldiario.es/murcia/politica/pp-vox-descafeinan-sanciones-contaminar-mar-menor_1_13763943.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: Murcia aprueba la modificación de la ley del Mar Menor",
+              "url": "https://www.eldebate.com/sociedad/sociedad-medio-ambiente/20261229/murcia-aprueba-modificacion-ley-mar-menor-rebaja-sanciones-contaminar_496404.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: PP y Vox modifican la Ley del Mar Menor para adaptar las multas a la norma estatal",
+              "url": "https://www.elespanol.com/espana/20261229/pp-vox-modifican-ley-mar-menor-adaptar-multas-norma-estatal-reduccion/1003744510615_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: la Asamblea de Murcia modifica la ley del Mar Menor",
+              "url": "https://www.democrata.es/politica/la-asamblea-de-murcia-modifica-la-ley-del-mar-menor-con-el-rechazo-del-psoe-podemos-e-iu-av/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "medio_ambiente"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Mar Menor",
+            "Murcia",
+            "multas",
+            "contaminación",
+            "agricultores",
+            "nitratos",
+            "Asamblea Regional"
+          ],
+          "territorios": [
+            "murcia"
+          ],
+          "documentoEsperado": "la ley en el Boletín Oficial de la Región de Murcia (BORM)"
+        },
+        {
+          "id": "2026-12-30-dgt-ciberataque-detenido",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Detenido en Barcelona el presunto autor del ciberataque a Tráfico",
+          "resumen": "La Guardia Civil detuvo este martes en Barcelona a un hombre. Cree que es el autor del ataque informático a la Dirección General de Tráfico (DGT) del 21 de diciembre. También cree que usó una herramienta de inteligencia artificial para lanzar muchas acciones a la vez.",
+          "queSignifica": "La detención no arregla todavía los servicios. Siguen con problemas las matriculaciones, los cambios de dueño de un coche y el pago de multas. Los plazos de esos trámites siguen ampliados hasta que todo vuelva a funcionar, así que no los pierdes. El detenido está investigado, no condenado: ahora decide un juez. La Guardia Civil mira también si participó en otros ataques a administraciones y empresas.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: la Guardia Civil detiene en Barcelona al presunto autor del ciberataque a la DGT",
+              "url": "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Ara: detenido en Barcelona el presunto autor del ciberataque que ha paralizado la DGT",
+              "url": "https://es.ara.cat/sociedad/detenido-barcelona-presunto-autor-ciberataque-paralizado-dgt_1_5956943.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: la Guardia Civil detiene en Barcelona al presunto autor del ciberataque a la DGT",
+              "url": "https://theobjective.com/sociedad/suceso/2026-12-30/guardia-civil-barcelona-ciberataque-dgt/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "seguridad",
+            "consumo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "DGT",
+            "Tráfico",
+            "ciberataque",
+            "Guardia Civil",
+            "multas",
+            "matriculación",
+            "inteligencia artificial"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-30-castilla-y-leon-vivienda-protegida",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Castilla y León pone 17,8 millones para vivienda protegida en 2027",
+          "resumen": "La Junta de Castilla y León (el Gobierno regional) destina 17,8 millones de euros a construir vivienda protegida en 2027. Lo aprobó este martes. También dará casi un millón para 34 viviendas en Segovia y Palencia. Serán para menores de 35 años, en alquiler con opción a compra.",
+          "queSignifica": "La vivienda protegida tiene un precio limitado y pide cumplir unos requisitos. El dinero va a Somacyl, la empresa pública que promueve las casas, no a las familias. Por ahora no hay nada que pedir: la Junta no ha dicho cuántas viviendas saldrán de los 17,8 millones ni en qué municipios. Además, dará 1,3 millones para arreglar viviendas de alquiler social en una decena de municipios.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Junta de Castilla y León: acuerdos del Consejo de Gobierno del 29 de diciembre de 2026",
+              "url": "https://comunicacion.jcyl.es/web/jcyl/Comunicacion/es/Plantilla100Detalle/1281372051501/ConsejoGobierno/1285710607119/Comunicacion",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "El Español: la Junta destina casi 18 millones a promover vivienda protegida",
+              "url": "https://www.elespanol.com/castilla-y-leon/region/20261229/oficial-junta-destina-meur-promover-vivienda-protegida-alquiler-asequible-venta-bonificada/1003744510204_0.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "vivienda"
+          ],
+          "subtemas": [
+            "alquiler",
+            "compra"
+          ],
+          "etiquetas": [
+            "vivienda protegida",
+            "Castilla y León",
+            "Somacyl",
+            "jóvenes",
+            "alquiler",
+            "Segovia",
+            "Palencia"
+          ],
+          "territorios": [
+            "castilla-y-leon"
+          ]
+        },
+        {
+          "id": "2026-12-30-castilla-la-mancha-ayudas-violencia-genero",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Castilla-La Mancha abre las ayudas de 2027 para víctimas de violencia de género",
+          "resumen": "El Gobierno de Castilla-La Mancha ha anunciado cinco ayudas para víctimas de violencia de género en 2027. Suman 742.000 €, un 4,5 % más que en 2026. Las convocatorias salen en su boletín oficial (DOCM) desde este miércoles 30 de diciembre.",
+          "queSignifica": "Las hijas e hijos de mujeres asesinadas pueden recibir 7.200 € al año hasta los 21 años, o hasta los 25 si tienen una discapacidad. Hay un pago único para mujeres con pocos ingresos y dificultades para encontrar trabajo. También hay ayudas por lesiones graves, pisos tutelados y becas de estudios de hasta 2.500 €. Las becas se piden hasta el 31 de julio de 2027; las demás ayudas, durante todo el año. Si sufres violencia, el teléfono gratuito 016 atiende las 24 horas.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Gobierno de Castilla-La Mancha: ayudas por valor de 742.000 euros para víctimas de violencia de género para 2027",
+              "url": "https://www.castillalamancha.es/node/1014399",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "igualdad"
+          ],
+          "subtemas": [
+            "violencia_genero"
+          ],
+          "etiquetas": [
+            "violencia de género",
+            "Castilla-La Mancha",
+            "ayudas",
+            "orfandad",
+            "becas",
+            "pisos tutelados",
+            "016"
+          ],
+          "territorios": [
+            "castilla-la-mancha"
+          ]
+        },
+        {
+          "id": "2026-12-30-madrid-auxiliares-conversacion",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Madrid tendrá su propio programa de auxiliares de idiomas en los colegios",
+          "resumen": "La Comunidad de Madrid empezará en enero un programa propio de auxiliares de conversación. Son personas que ayudan a los alumnos a practicar otro idioma en clase. Habrá más de 1.460 en más de 840 centros públicos bilingües, y empezarán a llegar el 11 de enero.",
+          "queSignifica": "Si tus hijos van a un centro público bilingüe de Madrid, pueden tener un auxiliar en clase tras las vacaciones. Trabajan siempre con el profesor, que sigue al cargo del grupo. Hasta ahora se usaba el modelo del Gobierno central. La Comunidad dice que en el suyo todos los auxiliares estarán dados de alta en la Seguridad Social. La nota no dice cuánto cuesta.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Comunidad de Madrid: nuevo programa de auxiliares de conversación, con 1.460 efectivos",
+              "url": "https://www.comunidad.madrid/noticias/2026/12/29/comunidad-madrid-estrenara-enero-su-nuevo-programa-auxiliares-conversacion-incorporara-1460-efectivos",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "educacion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "auxiliares de conversación",
+            "Madrid",
+            "colegios bilingües",
+            "inglés",
+            "idiomas",
+            "profesores"
+          ],
+          "territorios": [
+            "madrid"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-29",
       "numero": 29,
       "resumen": "El Rey propone a Alberto Núñez Feijóo (PP) como candidato a presidente del Gobierno y el Congreso fija el debate para el 12 y 13 de enero. Además, el Tribunal Supremo rechaza repetir las elecciones generales en Melilla, como pedía Vox.",
@@ -137,8 +383,13 @@
           "titulo": "El Supremo rechaza repetir las elecciones generales en Melilla",
           "resumen": "El Tribunal Supremo ha rechazado este martes el recurso de Vox contra el resultado de las elecciones generales del 29-N en Melilla. Vox pedía anularlas y repetir la votación en tres meses. La sentencia dice que ninguna de las irregularidades que denuncia «viene avalada por datos».",
           "queSignifica": "El resultado de Melilla queda como estaba: el PSOE conserva su diputado y sus dos senadores. Vox hablaba, entre otras cosas, de una supuesta compra de votos y de electores que no vivían en la ciudad. Antes, la Junta Electoral Central, que vigila las elecciones, ya había rechazado sus quejas. Contra la sentencia solo queda pedir amparo al Tribunal Constitucional, que protege los derechos fundamentales. Santiago Abascal, líder de Vox, dijo que si hay alguna posibilidad de recurso «recurriremos y si no, simplemente acataremos». El PSOE lo llamó «victoria de la democracia».",
-          "sello": "contrastado",
+          "sello": "oficial",
           "fuentes": [
+            {
+              "nombre": "Poder Judicial: el Tribunal Supremo desestima el recurso de Vox y declara válida la proclamación de diputados y senadores por Melilla",
+              "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-desestima-el-recurso-contencioso-electoral-de-VOX-y-declara-valida-la-proclamacion-de-diputados-y-senadores-por-Melilla",
+              "tipo": "oficial"
+            },
             {
               "nombre": "El Español: el Tribunal Supremo rechaza el recurso electoral de Vox por el resultado del 29-N en Melilla",
               "url": "https://www.elespanol.com/espana/tribunales/20261229/tribunal-supremo-rechaza-recurso-electoral-vox-resultado-melilla/1003744509867_0.html",
@@ -188,8 +439,7 @@
           ],
           "territorios": [
             "melilla"
-          ],
-          "documentoEsperado": "la sentencia del Tribunal Supremo en la web del Poder Judicial"
+          ]
         },
         {
           "id": "2026-12-29-partidos-ataque-cuba",
