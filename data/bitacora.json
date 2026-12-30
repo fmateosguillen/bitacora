@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-30",
       "numero": 30,
-      "resumen": "La tarifa regulada del gas tendrá nuevos precios desde el 1 de enero. Además, la Asamblea de Murcia baja las multas por contaminar el Mar Menor y la Guardia Civil detiene al presunto autor del ciberataque a Tráfico.",
+      "resumen": "La tarifa regulada del gas tendrá nuevos precios desde el 1 de enero. Además, la Asamblea de Murcia baja las multas por contaminar el Mar Menor y la Guardia Civil detiene al presunto autor del ciberataque a Tráfico. Por la tarde: los precios suben un 3,5 % en un año y siguen en 2027 los descuentos del transporte público.",
       "hechos": [
         {
           "id": "2026-12-30-gas-tarifa-regulada-enero",
@@ -243,6 +243,183 @@
           ],
           "territorios": [
             "madrid"
+          ]
+        },
+        {
+          "id": "2026-12-30-supremo-jueces-dana-mazon",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "El Supremo archiva la querella contra los jueces que no investigaron a Mazón",
+          "resumen": "El Tribunal Supremo ha archivado una querella contra los jueces valencianos que decidieron no investigar a Carlos Mazón por la dana de octubre de 2024. Mazón era entonces presidente de la Generalitat Valenciana. La querella la presentó la Asociación Preeminencia del Derecho.",
+          "queSignifica": "Una querella es una acusación que alguien lleva ante un juez. Esta decía que los jueces actuaron mal a propósito. El Supremo responde que su decisión estaba bien razonada y no fue arbitraria. Escribe que «no toda conducta política o socialmente discutible» e incluso reprobable «tiene encaje en un precepto penal», es decir, que no siempre es delito. Por tanto, Mazón sigue sin estar investigado. La jueza que lleva el caso había pedido investigarlo, y el tribunal superior valenciano lo rechazó en marzo.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: el Supremo archiva la querella contra los jueces que descartaron imputar a Mazón",
+              "url": "https://www.eldiario.es/comunitat-valenciana/supremo-archiva-querella-abogado-jueces-descartaron-imputar-mazon-dana_1_13766381.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: el Supremo avala no imputar a Carlos Mazón por la dana",
+              "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/supremo-avala-no-imputar-carlos-mazon-dana-valencia_496638.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: el Supremo avala no imputar a Mazón por la dana",
+              "url": "https://theobjective.com/espana/tribunales/2026-12-30/supremo-avala-mazon-dana-valencia/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "dana",
+            "Carlos Mazón",
+            "Tribunal Supremo",
+            "Valencia",
+            "querella",
+            "jueces"
+          ],
+          "territorios": [
+            "comunidad-valenciana"
+          ]
+        },
+        {
+          "id": "2026-12-30-transporte-publico-descuentos-2027",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Los descuentos del transporte público siguen durante todo 2027",
+          "resumen": "El Ministerio de Transportes ha detallado este miércoles las ayudas al transporte público para 2027. Van del 1 de enero al 31 de diciembre. El Abono Único, que sirve para trenes y autobuses del Estado, sigue a 60 € al mes. Para quienes nacieron desde el 1 de enero de 2001 cuesta 30 €.",
+          "queSignifica": "Si solo usas Cercanías o Rodalies, el abono mensual cuesta 20 €, o 10 € si naciste entre 2001 y 2012. Los niños nacidos desde 2013 viajan gratis en esos trenes. El Abono Único vale 30 días y cubre también la Media Distancia de Renfe y los autobuses entre comunidades. Los jóvenes deben registrarse antes en la web del ministerio. En el metro y el autobús urbano, el Estado paga un 20 % de descuento, y cada comunidad o ayuntamiento decide si lo amplía. El Congreso dio el visto bueno a estas ayudas el 22 de diciembre.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "La Moncloa: ayudas al transporte público 2027",
+              "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/Paginas/2026/ayudas-descuentos-transporte-publico-2027.aspx?qfr=2",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "consumo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "transporte público",
+            "Abono Único",
+            "Cercanías",
+            "Renfe",
+            "autobús",
+            "jóvenes",
+            "descuentos"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-30-ipc-diciembre-precios",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Los precios suben un 3,5 % en un año, menos que en noviembre",
+          "resumen": "El Instituto Nacional de Estadística (INE) ha publicado este miércoles un primer cálculo de los precios de diciembre. Son un 3,5 % más altos que hace un año. En noviembre la subida era del 4 %. Es el dato más bajo desde junio.",
+          "queSignifica": "Los precios no bajan respecto a hace un año: siguen subiendo, pero más despacio. Algo que costaba 100 € hace un año cuesta ahora, de media, 103,50 €. El INE lo explica sobre todo por los carburantes, que se han abaratado. Sin contar la energía ni los alimentos frescos, la subida es del 2,6 %. El Ministerio de Economía dice que es «señal de que la inflación energética no se ha extendido» al resto de la compra. El dato definitivo sale el 14 de enero.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Demócrata: el IPC baja al 3,5 % en diciembre por los carburantes",
+              "url": "https://www.democrata.es/economia/el-ipc-baja-al-3-5-en-diciembre-por-los-carburantes-su-menor-tasa-desde-junio/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Público: la inflación se modera al 3,5 % en diciembre",
+              "url": "https://www.publico.es/economia/inflacion-modera-3-5-diciembre-carburantes.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: la inflación se modera en diciembre y cierra el año en el 3,5 %",
+              "url": "https://www.elespanol.com/invertia/economia/20261230/inflacion-modera-diciembre-cierra-ano-bajada-precios-carburantes/1003744510905_0.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "consumo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "IPC",
+            "inflación",
+            "precios",
+            "INE",
+            "carburantes",
+            "gasolina",
+            "cesta de la compra"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-30-castilla-la-mancha-vacunas-2027",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Castilla-La Mancha cambia su calendario de vacunas para 2027",
+          "resumen": "El Gobierno de Castilla-La Mancha ha autorizado este miércoles gastar unos 23 millones de euros en vacunas para 2027. Son 486.400 dosis de 17 vacunas distintas. También ha explicado los cambios del calendario de vacunas de ese año.",
+          "queSignifica": "La vacuna del virus del papiloma será para mujeres y hombres de hasta 25 años que no la tengan, con una sola dosis. La segunda dosis contra el sarampión, la rubeola y las paperas se adelanta a los 3 años, igual que la de la varicela. Desaparece la dosis de los 14 años. Las vacunas del calendario son gratis. Además, la prueba del talón, que se hace a los recién nacidos, detecta ya hasta 37 enfermedades. Desde el 1 de marzo buscará cuatro más.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Gobierno de Castilla-La Mancha: gasto de 23 millones en vacunas para 2027",
+              "url": "https://www.castillalamancha.es/node/1014475",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "sanidad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "vacunas",
+            "calendario de vacunación",
+            "papiloma",
+            "prueba del talón",
+            "Castilla-La Mancha",
+            "niños"
+          ],
+          "territorios": [
+            "castilla-la-mancha"
+          ]
+        },
+        {
+          "id": "2026-12-30-castilla-la-mancha-terapias-respiratorias",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Castilla-La Mancha pagará 107,8 millones por tratamientos respiratorios en casa",
+          "resumen": "El Gobierno de Castilla-La Mancha ha autorizado este miércoles contratar el servicio de tratamientos respiratorios a domicilio. Costará 107,8 millones de euros en cinco años.",
+          "queSignifica": "Afecta a quienes usan en casa oxígeno o la máquina para la apnea del sueño (CPAP), entre otros aparatos. Las empresas que ganen el contrato los instalarán y mantendrán, y podrán seguir al paciente a distancia. Por ahora no tienes que hacer nada: falta elegir a esas empresas, y el Gobierno regional no ha dicho cuándo empezará el nuevo servicio.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Gobierno de Castilla-La Mancha: 107,8 millones para terapias respiratorias a domicilio",
+              "url": "https://www.castillalamancha.es/node/1014473",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "sanidad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "apnea del sueño",
+            "CPAP",
+            "oxígeno en casa",
+            "Castilla-La Mancha",
+            "SESCAM",
+            "sanidad"
+          ],
+          "territorios": [
+            "castilla-la-mancha"
           ]
         }
       ]
