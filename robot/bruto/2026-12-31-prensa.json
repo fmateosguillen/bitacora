@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-31",
- "generado": "2026-12-31 01:32 (hora peninsular)",
+ "generado": "2026-12-31 08:45 (hora peninsular)",
  "nota": "Solo pistas. Para publicar, abre las noticias y aplica la regla de oro.",
  "temas": [
   {
@@ -13,6 +13,7 @@
    ],
    "medios": [
     "20minutos",
+    "El Debate",
     "El Español",
     "El Mundo",
     "El País",
@@ -20,8 +21,7 @@
     "La Razón",
     "La Vanguardia",
     "The Objective",
-    "elDiario.es",
-    "infoLibre"
+    "elDiario.es"
    ],
    "palabras": [
     "sanchez",
@@ -43,11 +43,6 @@
      "url": "https://www.eldiario.es/politica/sanchez-visita-tumba-azana-francia-dias-abandonar-moncloa_1_13765876.html"
     },
     {
-     "medio": "infoLibre",
-     "titulo": "Sánchez regresa a la tumba de Azaña en uno de sus últimos actos como presidente",
-     "url": "https://www.infolibre.es/politica/sanchez-regresa-tumba-azana-ultimos-actos-presidente_1_2243735.html"
-    },
-    {
      "medio": "El Mundo",
      "titulo": "Sánchez viaja a Francia para hacer una simbólica ofrenda floral en la tumba de Azaña en el que previsiblemente será su último viaje como presidente",
      "url": "https://www.elmundo.es/espana/2026/12/30/6b34df1b21efa0a11c8b45aa.html"
@@ -59,23 +54,28 @@
     },
     {
      "medio": "El Español",
-     "titulo": "Moncloa justifica la visita de Sánchez a la tumba de Azaña como protesta porque Feijóo derogará la Ley de Memoria",
-     "url": "https://www.elespanol.com/espana/politica/20261230/moncloa-justifica-visita-tumba-azana-protesta-feijoo-derogara-ley-memoria-democratica/1003744511362_0.html"
+     "titulo": "Última hora política, en directo | Sánchez promete a nietos de republicanos españoles que intentará recuperar el poder tras visitar la tumba de Azaña",
+     "url": "https://www.elespanol.com/espana/politica/20261231/ultima-hora-politica-directo-sanchez-promete-nietos-republicanos-espanoles-intentara-recuperar-poder-visitar-tumba-azana/1003744512172_10.html"
     },
     {
      "medio": "El Español",
-     "titulo": "Sánchez viaja en el Falcon a la tumba de Azaña: se despide del poder estimulando el paralelismo entre la caída de la República y su derrota electoral",
-     "url": "https://www.elespanol.com/espana/politica/20261230/sanchez-viaja-francia-despide-moncloa-tumba-azana-dia-despues-encargo-rey-feijoo/1003744511165_0.html"
+     "titulo": "Sánchez promete a nietos de republicanos españoles que intentará recuperar el poder tras visitar la tumba de Azaña",
+     "url": "https://www.elespanol.com/espana/politica/20261231/sanchez-promete-nietos-republicanos-espanoles-intentara-recuperar-poder-visitar-tumba-azana/1003744512105_0.html"
     },
     {
-     "medio": "The Objective",
-     "titulo": "Sánchez visita la tumba de Azaña como broche simbólico a sus ocho años de Gobierno",
-     "url": "https://theobjective.com/espana/politica/2026-12-30/sanchez-visita-tumba-azana/"
+     "medio": "El Español",
+     "titulo": "El PP lamenta que Sánchez quiera \"mantener un muro que los españoles quieren derribar\" al visitar la tumba de Azaña",
+     "url": "https://www.elespanol.com/espana/politica/20261231/pp-lamenta-sanchez-quiera-mantener-muro-espanoles-quieren-derribar-visitar-tumba-azana/1003744512024_0.html"
+    },
+    {
+     "medio": "El Español",
+     "titulo": "Moncloa justifica la visita de Sánchez a la tumba de Azaña como protesta porque Feijóo derogará la Ley de Memoria",
+     "url": "https://www.elespanol.com/espana/politica/20261230/moncloa-justifica-visita-tumba-azana-protesta-feijoo-derogara-ley-memoria-democratica/1003744511362_0.html"
     }
    ]
   },
   {
-   "grupos": 8,
+   "grupos": 7,
    "lineas": [
     "agencia",
     "centro",
@@ -86,86 +86,84 @@
     "20minutos",
     "El Debate",
     "El Español",
+    "El País",
     "Europa Press",
-    "La Razón",
     "La Vanguardia",
-    "The Objective",
-    "elDiario.es"
+    "The Objective"
    ],
    "palabras": [
     "feijo",
-    "ataque",
-    "cuba",
-    "armengo",
-    "psoe",
-    "eeuu"
+    "nuev",
+    "vox",
+    "exigenc",
+    "primer",
+    "page"
    ],
    "titulares": [
     {
-     "medio": "elDiario.es",
-     "titulo": "Armengol citará a los líderes territoriales del PSOE para cerrar el calendario orgánico en cuanto Feijóo sea presidente",
-     "url": "https://www.eldiario.es/politica/armengol-citara-lideres-territoriales-psoe-cerrar-calendario-organico-feijoo-sea-presidente_1_13766679.html"
-    },
-    {
-     "medio": "La Razón",
-     "titulo": "Feijóo apremia a Abascal para cerrar el acuerdo de Gobierno",
-     "url": "https://www.larazon.es/espana/feijoo-apremia-abascal-cerrar-acuerdo-gobierno_202612306b3469d6ca3ee244ee0faa2f.html"
+     "medio": "El País",
+     "titulo": "El discurso migratorio de Vox amenaza con enfrentar a la Iglesia con el nuevo Gobierno",
+     "url": "https://elpais.com/espana/2026-12-31/el-discurso-migratorio-de-vox-amenaza-con-enfrentar-a-la-iglesia-con-el-nuevo-gobierno.html"
     },
     {
      "medio": "El Español",
-     "titulo": "Última hora política, en directo | Armengol critica la \"tibieza\" de Feijóo y que Abascal ponga la \"alfombra roja\" en el ataque de EEUU a Cuba",
-     "url": "https://www.elespanol.com/espana/politica/20261230/ultima-hora-politica-directo-pp-vox-siguen-negociando-acuerdo-programatico-determinara-no-gobierno-coalicion/1003744510902_10.html"
-    },
-    {
-     "medio": "El Español",
-     "titulo": "Feijóo hace suyas palabras de Abascal y el líder de Vox le anticipa sus posiciones: gestos que auguran la coalición",
-     "url": "https://www.elespanol.com/espana/politica/20261230/feijoo-hace-palabras-abascal-lider-vox-anticipa-posiciones-gestos-auguran-coalicion/1003744510831_0.html"
+     "titulo": "El primer examen exterior de Feijóo: el pulso con Marruecos y las exigencias de Vox ponen a prueba al nuevo Gobierno",
+     "url": "https://www.elespanol.com/espana/20261230/primer-examen-exterior-feijoo-pulso-marruecos-exigencias-vox-ponen-prueba-nuevo-gobierno/1003744510079_0.html"
     },
     {
      "medio": "El Debate",
-     "titulo": "PSOE y sindicatos se manifiestan en Madrid tras el ataque de EE.UU. a Cuba, en directo",
-     "url": "https://www.eldebate.com/espana/madrid/20261230/marcha-madrid-apoyo-cuba-ataque-eeuu-directo_496814.html"
+     "titulo": "El Partido Socialista de Page presenta a Feijóo su lista de propósitos y exigencias para el nuevo año",
+     "url": "https://www.eldebate.com/espana/castilla-la-mancha/20261231/partido-socialista-page-presenta-feijoo-lista-propositos-exigencias-nuevo-ano_496773.html"
     },
     {
      "medio": "The Objective",
-     "titulo": "VÍDEO | Escándalo en EEUU: Sánchez envió drones a Cuba | OBJETIVO DIRECTO",
-     "url": "https://theobjective.com/videos/espana/2026-12-30/eeuu-sanchez-drones-cuba-objetivo-directo/"
+     "titulo": "El Gobierno de Page ofrece «diálogo y colaboración» a Feijóo de cara a 2027",
+     "url": "https://theobjective.com/espana/politica/2026-12-30/gobierno-page-ofrece-dialogo-feijoo/"
     },
     {
-     "medio": "The Objective",
-     "titulo": "Guardiola reivindica su coalición con Vox en Extremadura y recuerda que «no fue fácil»",
-     "url": "https://theobjective.com/espana/politica/2026-12-30/guardiola-reivindica-coalicion-vox-extremadura/"
+     "medio": "La Vanguardia",
+     "titulo": "Feijóo será investido el día 13 pero aún no sabe si Vox estará en su Gobierno",
+     "url": "https://www.lavanguardia.com/politica/20261230/11719051/feijoo-sera-investido-dia-13-aun-vox-estara-gobierno.html"
     },
     {
-     "medio": "The Objective",
-     "titulo": "Armengol reivindica el sanchismo y pide a la militancia del PSOE movilizarse de cara a mayo",
-     "url": "https://theobjective.com/espana/politica/2026-12-30/armengol-pide-militancia-psoe-elecciones-mayo/"
+     "medio": "20minutos",
+     "titulo": "Feijóo, ante su primera misión en Bruselas: tendrá solo una semana para preparar la cita en la que la UE se lo juega todo",
+     "url": "https://www.20minutos.es/internacional/feijoo-ante-su-primera-mision-bruselas-tendra-solo-una-semana-para-preparar-cumbre-que-ue-se-juega-todo_7078979_0.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "El año en que Feijóo llevó de nuevo al poder nacional al PP tras haber teñido España de azul en cuatro elecciones autonómicas",
+     "url": "https://www.20minutos.es/nacional/ano-que-feijoo-llevo-nuevo-poder-nacional-pp-tras-haber-tenido-espana-azul-cuatro-elecciones-autonomicas_7074494_0.html"
+    },
+    {
+     "medio": "Europa Press",
+     "titulo": "Elma Saiz afirma que las divergencias entre PP y Vox sobre el ataque a Cuba revelan la \"falta de liderazgo\" de Feijóo",
+     "url": "https://www.europapress.es/nacional/noticia-elma-saiz-afirma-divergencias-pp-vox-ataque-cuba-revelan-falta-liderazgo-feijoo-20261230100359.html"
     }
    ]
   },
   {
-   "grupos": 7,
+   "grupos": 6,
    "lineas": [
-    "centro",
+    "agencia",
     "conservadora",
     "progresista"
    ],
    "medios": [
-    "El Confidencial",
-    "El Debate",
     "El Mundo",
     "El País",
+    "Europa Press",
     "La Razón",
     "The Objective",
-    "elDiario.es"
+    "infoLibre"
    ],
    "palabras": [
-    "civil",
-    "guardi",
-    "ciberat",
-    "prision",
     "dgt",
-    "detenid"
+    "prision",
+    "detenid",
+    "cuba",
+    "ciberat",
+    "eeuu"
    ],
    "titulares": [
     {
@@ -174,9 +172,9 @@
      "url": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html"
     },
     {
-     "medio": "elDiario.es",
-     "titulo": "La Guardia Civil detiene en Barcelona a un 'hacker' chino por el ciberataque contra la DGT",
-     "url": "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html"
+     "medio": "infoLibre",
+     "titulo": "Investigan si el hacker chino detenido por colapsar la DGT atacó Renfe, Aena y Hacienda",
+     "url": "https://www.infolibre.es/justicia/investigan-si-hacker-chino-detenido-colapsar-dgt-ataco-renfe-aena-hacienda_1_2243706.html"
     },
     {
      "medio": "El Mundo",
@@ -189,86 +187,24 @@
      "url": "https://www.larazon.es/espana/prision-autor-ciberataque-que-afectado-servicios-dgt_202612306b350fd3a7447d0a78cee7a0.html"
     },
     {
-     "medio": "El Debate",
-     "titulo": "Procesado un capitán de la Guardia Civil por facilitar las operaciones de narcotráfico en el Puerto de Valencia",
-     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/procesado-capitan-guardia-civil-facilitar-operaciones-narcotrafico-puerto-valencia_496756.html"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "Guardias civiles salvan a una niña de dos años que sufrió un grave atragantamiento antes de embarcar a Marruecos",
-     "url": "https://www.eldebate.com/espana/andalucia/cadiz/20261230/guardias-civiles-salvan-nina-dos-anos-sufrio-grave-atragantamiento-antes-embarcar-marruecos_496723.html"
+     "medio": "The Objective",
+     "titulo": "El origen chino cobra fuerza en la investigación de los drones enviados desde España a Cuba",
+     "url": "https://theobjective.com/espana/2026-12-31/drones-espana-cuba-tecnologia-china-exiger/"
     },
     {
      "medio": "The Objective",
-     "titulo": "La Audiencia Nacional procesa a un capitán de la Guardia Civil por presunto tráfico de drogas",
-     "url": "https://theobjective.com/espana/tribunales/2026-12-30/audiencia-nacional-procesa-capitan-guardia-civil/"
+     "titulo": "El estudiante que hackeó el sistema de la DGT se enfrenta hasta a 11 años de prisión",
+     "url": "https://theobjective.com/espana/tribunales/2026-12-31/estudiante-sistema-dgt-prision/"
+    },
+    {
+     "medio": "The Objective",
+     "titulo": "VÍDEO | Escándalo en EEUU: Sánchez envió drones a Cuba | OBJETIVO DIRECTO",
+     "url": "https://theobjective.com/videos/espana/2026-12-30/eeuu-sanchez-drones-cuba-objetivo-directo/"
     },
     {
      "medio": "The Objective",
      "titulo": "Prisión sin fianza para el joven detenido por el ciberataque a la DGT en Barcelona",
      "url": "https://theobjective.com/espana/tribunales/2026-12-30/prision-fianza-ciberataque-dgt/"
-    }
-   ]
-  },
-  {
-   "grupos": 6,
-   "lineas": [
-    "agencia",
-    "centro",
-    "conservadora",
-    "progresista"
-   ],
-   "medios": [
-    "20minutos",
-    "El Confidencial",
-    "Europa Press",
-    "La Vanguardia",
-    "The Objective",
-    "elDiario.es"
-   ],
-   "palabras": [
-    "suprem",
-    "mazon",
-    "amnisti",
-    "sanchez",
-    "dana",
-    "investi"
-   ],
-   "titulares": [
-    {
-     "medio": "elDiario.es",
-     "titulo": "El Supremo tumba el último intento de Manos Limpias para imputar a Sánchez por la amnistía: \"No bastan conjeturas\"",
-     "url": "https://www.eldiario.es/politica/supremo-tumba-ultimo-manos-limpias-imputar-sanchez-amnistia-no-bastan-conjeturas_1_13766117.html"
-    },
-    {
-     "medio": "The Objective",
-     "titulo": "El Supremo no ve delito de Sánchez en las revelaciones de Puigdemont sobre la amnistía",
-     "url": "https://theobjective.com/espana/tribunales/2026-12-30/supremo-delito-sanchez-revelaciones-puigedmont/"
-    },
-    {
-     "medio": "The Objective",
-     "titulo": "El Tribunal Supremo avala no imputar a Carlos Mazón por la dana de Valencia",
-     "url": "https://theobjective.com/espana/tribunales/2026-12-30/supremo-avala-mazon-dana-valencia/"
-    },
-    {
-     "medio": "El Confidencial",
-     "titulo": "Revés en el Supremo para la querella contra los jueces que no investigaron a Carlos Mazón por la dana: qué se les reprochaba y por qué no prospera",
-     "url": "https://www.elconfidencial.com/espana/2026-12-30/supremo-archiva-denuncia-tsj-valencia-1tps_4496466/"
-    },
-    {
-     "medio": "La Vanguardia",
-     "titulo": "El Supremo archiva una denuncia contra los jueces que rechazaron investigar a Mazón",
-     "url": "https://www.lavanguardia.com/politica/20261230/11719604/supremo-archiva-denuncia-jueces-rechazaron-investigar-mazon.html"
-    },
-    {
-     "medio": "20minutos",
-     "titulo": "El Supremo no ve indicios de delito de Sánchez en las revelaciones de Puigdemont sobre la amnistía",
-     "url": "https://www.20minutos.es/nacional/supremo-no-ve-indicios-delito-sanchez-las-relevaciones-puigdemont-sobre-amnistia_7079187_0.html"
-    },
-    {
-     "medio": "Europa Press",
-     "titulo": "El TS archiva una querella contra fiscal y magistrados del TSJCV que rechazaron investigar a Mazón por la dana",
-     "url": "https://www.europapress.es/comunitat-valenciana/noticia-ts-archiva-querella-contra-fiscal-magistrados-tsjcv-rechazaron-investigar-mazon-dana-20261230144205.html"
     }
    ]
   },
@@ -283,17 +219,17 @@
     "20minutos",
     "El Español",
     "El Mundo",
-    "La Razón",
     "La Vanguardia",
+    "The Objective",
     "elDiario.es"
    ],
    "palabras": [
     "vox",
-    "negocia",
     "feijo",
-    "form",
+    "negocia",
+    "coalici",
     "clandes",
-    "acelera"
+    "acus"
    ],
    "titulares": [
     {
@@ -302,24 +238,19 @@
      "url": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html"
     },
     {
-     "medio": "elDiario.es",
-     "titulo": "Feijóo presiona a Vox para acelerar su llegada a la Moncloa mientras Abascal enfría que el acuerdo sea inminente",
-     "url": "https://www.eldiario.es/politica/feijoo-presiona-vox-acelerar-llegada-moncloa-abascal-enfria-acuerdo-sea-inminente_1_13765093.html"
-    },
-    {
      "medio": "El Mundo",
      "titulo": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
      "url": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html"
     },
     {
-     "medio": "La Razón",
-     "titulo": "El Gobierno reprocha a PP y Vox que estén negociando de forma \"clandestina\": \"No sabemos ni de qué están hablando\"",
-     "url": "https://www.larazon.es/espana/gobierno-reprocha-vox-que-esten-negociando-forma-clandestina-sabemos-que-estan-hablando_202612306b34da90e379b114e4e89cb8.html"
+     "medio": "El Español",
+     "titulo": "Feijóo hace suyas palabras de Abascal y el líder de Vox le anticipa sus posiciones: gestos que auguran la coalición",
+     "url": "https://www.elespanol.com/espana/politica/20261230/feijoo-hace-palabras-abascal-lider-vox-anticipa-posiciones-gestos-auguran-coalicion/1003744510831_0.html"
     },
     {
-     "medio": "El Español",
-     "titulo": "El primer examen exterior de Feijóo: el pulso con Marruecos y las exigencias de Vox ponen a prueba al nuevo Gobierno",
-     "url": "https://www.elespanol.com/espana/20261230/primer-examen-exterior-feijoo-pulso-marruecos-exigencias-vox-ponen-prueba-nuevo-gobierno/1003744510079_0.html"
+     "medio": "The Objective",
+     "titulo": "Guardiola reivindica su coalición con Vox en Extremadura y recuerda que «no fue fácil»",
+     "url": "https://theobjective.com/espana/politica/2026-12-30/guardiola-reivindica-coalicion-vox-extremadura/"
     },
     {
      "medio": "La Vanguardia",
@@ -330,61 +261,71 @@
      "medio": "20minutos",
      "titulo": "Elma Saiz acusa al PP y Vox de negociar de forma \"clandestina\" y evita decir si se presentará a las primarias del PSOE",
      "url": "https://www.20minutos.es/nacional/elma-saiz-acusa-pp-vox-negociar-forma-clandestina-evita-decir-si-se-presentara-las-primarias-psoe_7079130_0.html"
-    },
-    {
-     "medio": "20minutos",
-     "titulo": "Este es el nuevo premio que habrá por primera vez en la Lotería del Niño 2027",
-     "url": "https://www.20minutos.es/nacional/nuevo-premio-loteria-nino-2027_7077597_0.html"
     }
    ]
   },
   {
-   "grupos": 4,
+   "grupos": 5,
    "lineas": [
-    "agencia",
     "centro",
     "conservadora",
     "progresista"
    ],
    "medios": [
     "20minutos",
-    "El País",
-    "Europa Press",
-    "The Objective"
+    "ABC",
+    "El Confidencial",
+    "El Debate",
+    "infoLibre"
    ],
    "palabras": [
-    "vox",
-    "politic",
-    "derech",
-    "otegi",
-    "2027",
-    "junt"
+    "horari",
+    "nochevi",
+    "ener",
+    "superme",
+    "valenci",
+    "nuev"
    ],
    "titulares": [
     {
-     "medio": "El País",
-     "titulo": "Esteban Beltrán, poeta y director de Amnistía Internacional: “El gobierno de PP y Vox puede significar un retroceso en derechos humanos”",
-     "url": "https://elpais.com/espana/2026-12-30/esteban-beltran-poeta-y-director-de-amnistia-internacional-el-gobierno-de-pp-y-vox-puede-significar-un-retroceso-en-derechos-humanos.html"
+     "medio": "infoLibre",
+     "titulo": "El nuevo esclavismo invisible en el TintaLibre de enero",
+     "url": "https://www.infolibre.es/tintalibre/nuevo-esclavismo-invisible-tintalibre-enero_1_2243628.html"
     },
     {
-     "medio": "The Objective",
-     "titulo": "Otegi alerta de que PP y Vox impulsarán en 2027 políticas «contra los derechos»",
-     "url": "https://theobjective.com/espana/politica/2026-12-30/otegi-pp-vox-derechos/"
+     "medio": "ABC",
+     "titulo": "Supermercados y centros comerciales que abren en Granada el 1 de enero: estos son los horarios de Año Nuevo",
+     "url": "https://www.abc.es/espana/andalucia/granada/supermercados-centros-comerciales-abren-granada-enero-horarios-20261231074107-nts.html"
     },
     {
-     "medio": "The Objective",
-     "titulo": "Montero ve a Moreno «muy cómodo» con las «políticas de recorte» junto a Vox",
-     "url": "https://theobjective.com/espana/politica/2026-12-30/montero-moreno-comodo-politicas-recorte-vox/"
+     "medio": "ABC",
+     "titulo": "Supermercados y centros comerciales que abren en Almería el 1 de enero: estos son los horarios de Año Nuevo",
+     "url": "https://www.abc.es/espana/andalucia/almeria/supermercados-centros-comerciales-abren-almeria-enero-horarios-20261231074037-nts.html"
     },
     {
-     "medio": "20minutos",
-     "titulo": "El acuerdo de PP y Vox entra en terreno incierto: Feijóo empuja para gobernar juntos pero Abascal no descarta un apoyo \"ley a ley\"",
-     "url": "https://www.20minutos.es/nacional/acuerdo-pp-vox-entra-terreno-incierto-feijoo-empuja-para-gobernar-juntos-pero-abascal-no-descarta-un-apoyo-ley-ley_7078831_0.html"
+     "medio": "ABC",
+     "titulo": "Horario especial de Mercadona hoy, jueves 31 de diciembre, por Nochevieja: a qué hora abren y cierran sus supermercados",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/horario-especial-mercadona-hoy-jueves-diciembre-nochevieja-20261231053000-nt.html"
     },
     {
-     "medio": "Europa Press",
-     "titulo": "Otegi traslada a los vascos un mensaje \"de absoluta tranquilidad\" ante las políticas del \"bloque reaccionario\" para 2027",
-     "url": "https://www.europapress.es/euskadi/noticia-otegi-traslada-vascos-mensaje-absoluta-tranquilidad-politicas-bloque-reaccionario-2027-20261230130253.html"
+     "medio": "ABC",
+     "titulo": "Castillo de Nochevieja en Valencia y espectáculo de drones hoy: horario y ubicación",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/castillo-nochevieja-valencia-espectaculo-drones-hoy-horario-20261231050000-nt.html"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "Horarios del TRAM de Alicante antes y después de las campanadas de Nochevieja",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/alicante/horarios-tram-alicante-despues-campanadas-nochevieja-20261231050000-nt.html"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "Fiesta de Nochevieja en la Plaza del Ayuntamiento de Valencia: horarios y actuaciones",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/fiesta-nochevieja-plaza-ayuntamiento-valencia-horarios-actuaciones-20261231050000-nt.html"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "Nueva jornada laboral para profesores, sanitarios y funcionarios de la Generalitat Valenciana desde el 1 de enero",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/nueva-jornada-laboral-profesores-sanitarios-funcionarios-generalitat-20261231050000-nt.html"
     }
    ]
   },
@@ -392,112 +333,78 @@
    "grupos": 4,
    "lineas": [
     "centro",
-    "conservadora"
-   ],
-   "medios": [
-    "ABC",
-    "El Confidencial",
-    "El Debate",
-    "The Objective"
-   ],
-   "palabras": [
-    "viviend",
-    "explosi",
-    "caraban",
-    "madrid",
-    "herid",
-    "afect"
-   ],
-   "titulares": [
-    {
-     "medio": "ABC",
-     "titulo": "Una explosión en Carabanchel (Madrid) afecta a tres viviendas y obliga a movilizar 10 dotaciones de bomberos",
-     "url": "https://www.abc.es/espana/madrid/explosion-carabanchel-madrid-afecta-tres-viviendas-obliga-20261230230045-nt.html"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "Una explosión e incendio en Carabanchel deja nueve heridos, entre ellos cuatro policías y dos menores, y afecta a tres viviendas",
-     "url": "https://www.eldebate.com/espana/madrid/20261230/explosion-e-incendio-carabanchel-deja-nueve-heridos-entre-ellos-cuatro-policias-dos-menores-afecta-tres-viviendas_496834.html"
-    },
-    {
-     "medio": "The Objective",
-     "titulo": "Nueve personas atendidas tras la explosión de una vivienda en Carabanchel (Madrid)",
-     "url": "https://theobjective.com/sociedad/suceso/2026-12-30/nueve-personas-atendidas-carabanchel-explosion-vivienda/"
-    },
-    {
-     "medio": "The Objective",
-     "titulo": "Madrid recurre ante Constitucional el decreto estatal de vivienda por invadir competencias",
-     "url": "https://theobjective.com/espana/tribunales/2026-12-30/madrid-recurre-constitucional-decreto-estatal-vivienda/"
-    },
-    {
-     "medio": "El Confidencial",
-     "titulo": "Un hombre resulta herido grave en el incendio de una caseta prefabricada en Villaviciosa",
-     "url": "https://www.elconfidencial.com/espana/2026-12-30/herido-grave-incendio-caseta-villaviciosa-1tna-1tps_4496476/"
-    },
-    {
-     "medio": "El Confidencial",
-     "titulo": "Herido grave un trabajador de 50 años tras caer de una escalera en una obra en Villacañas (Toledo)",
-     "url": "https://www.elconfidencial.com/espana/2026-12-30/trabajador-herido-grave-caida-escalera-1tna-1tps_4496424/"
-    }
-   ]
-  },
-  {
-   "grupos": 3,
-   "lineas": [
     "conservadora",
     "progresista"
    ],
    "medios": [
-    "La Razón",
+    "20minutos",
+    "Cadena SER",
     "The Objective",
     "elDiario.es"
    ],
    "palabras": [
-    "conden",
-    "suprem",
-    "onu",
-    "revisar",
-    "garzon",
-    "dictame"
+    "2026",
+    "diciemb",
+    "politic",
+    "repas",
+    "comprob",
+    "resulta"
    ],
    "titulares": [
     {
      "medio": "elDiario.es",
-     "titulo": "Baltasar Garzón critica que el Supremo incumple el dictamen de la ONU al descartar revisar su condena",
-     "url": "https://www.eldiario.es/politica/baltasar-garzon-critica-supremo-incumple-dictamen-onu-descartar-revisar-condena_1_13767083.html"
+     "titulo": "Así te hemos contado la última hora sobre la actualidad política el 30 de diciembre de 2026",
+     "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13765567.html"
     },
     {
-     "medio": "La Razón",
-     "titulo": "Garzón critica que el Supremo incumple el dictamen de la ONU al descartar revisar su condena",
-     "url": "https://www.larazon.es/espana/garzon-critica-que-supremo-incumple-dictamen-onu-descartar-revisar-condena_202612306b34e89da7447d0a78ceb26a.html"
+     "medio": "Cadena SER",
+     "titulo": "El repaso político de un 2026 marcado por el cambio de gobierno en 'El Pulso' de Hoy por Hoy",
+     "url": "https://cadenaser.com/nacional/2026/12/31/el-repaso-politico-de-un-2026-marcado-por-el-cambio-de-gobierno-en-el-pulso-de-hoy-por-hoy-cadena-ser/"
     },
     {
      "medio": "The Objective",
-     "titulo": "Garzón acusa al Supremo de desoír a la ONU tras negarse a revisar su condena",
-     "url": "https://theobjective.com/espana/politica/2026-12-30/garzon-critica-supremo-onu/"
+     "titulo": "El año que THE OBJECTIVE volvió a romper su techo: un repaso a las exclusivas de 2026",
+     "url": "https://theobjective.com/espana/politica/2026-12-31/the-objective-exclusivas/"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "Comprobar Bonoloto: resultados de hoy, miércoles 30 de diciembre de 2026",
+     "url": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-miercoles-30-diciembre-2026_7079288_0.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "Comprobar ONCE: resultados de hoy, miércoles 30 de diciembre de 2026",
+     "url": "https://www.20minutos.es/nacional/comprobar-once-resultados-hoy-miercoles-30-diciembre-2026_7079289_0.html"
     }
    ]
   },
   {
-   "grupos": 3,
+   "grupos": 4,
    "lineas": [
     "centro",
-    "conservadora"
+    "conservadora",
+    "progresista"
    ],
    "medios": [
     "20minutos",
     "El Mundo",
-    "La Vanguardia"
+    "La Vanguardia",
+    "infoLibre"
    ],
    "palabras": [
-    "alvarez",
     "toled",
-    "grup",
-    "recorte",
-    "reafirm",
-    "pese"
+    "alvarez",
+    "cayetan",
+    "inocent",
+    "sant",
+    "reafirm"
    ],
    "titulares": [
+    {
+     "medio": "infoLibre",
+     "titulo": "Cayetana Álvarez de Toledo y los Santos Inocentes",
+     "url": "https://www.infolibre.es/club-infolibre/librepensadores/cayetana-alvarez-toledo-santos-inocentes_129_2243304.html"
+    },
     {
      "medio": "El Mundo",
      "titulo": "Álvarez de Toledo se reafirma en el recorte a los grupos parlamentarios pese a las protestas",
@@ -516,33 +423,255 @@
    ]
   },
   {
-   "grupos": 2,
+   "grupos": 4,
+   "lineas": [
+    "centro",
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "20minutos",
+    "ABC",
+    "Cadena SER",
+    "El Debate"
+   ],
+   "palabras": [
+    "2026",
+    "san",
+    "silvest",
+    "recorri",
+    "carrer",
+    "horari"
+   ],
+   "titulares": [
+    {
+     "medio": "Cadena SER",
+     "titulo": "\"Yo soy de Elda, señores\": ingenio y orgullo eldense en la San Silvestre",
+     "url": "https://cadenaser.com/comunitat-valenciana/2026/12/31/yo-soy-de-elda-senores-ingenio-y-orgullo-eldense-en-la-san-silvestre-radio-elda/"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "Recorrido de la San Silvestre Vallecana 2026, kilómetro a kilómetro: dónde ganar tiempo y en qué punto empieza la cuesta de la Albufera",
+     "url": "https://www.abc.es/espana/madrid/recorrido-san-silvestre-vallecana-2026-kilometro-kilometro-20261231040000-nt.html"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "San Silvestre Toledana 2026 hoy: horario, recorrido y cortes de tráfico previstos hoy por la carrera en Toledo",
+     "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/san-silvestre-toledana-2026-hoy-horario-recorrido-cortes-traficos-carrera-toledo-20261231050000-nt.html"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "Cursa dels Nassos 2026 hoy: horario, recorrido y cortes de tráfico en Barcelona por la carrera",
+     "url": "https://www.abc.es/espana/cataluna/cursa-dels-nassos-2026-hoy-horario-recorrido-20261231050000-nt.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "Barcelona cierra 2026 con un 74 % más de jóvenes y adultos que quieren bautizarse",
+     "url": "https://www.eldebate.com/espana/cataluna/barcelona/20261231/barcelona-cierra-2026-74-jovenes-adultos-quieren-bautizarse_496633.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "El independentismo cierra 2026 en horas bajas, con un regreso descafeinado de Puigdemont y con Orriols al acecho",
+     "url": "https://www.eldebate.com/espana/cataluna/20261231/independentismo-cierra-2026-horas-bajas-regreso-descafeinado-puigdemont-orriols-acecho_496763.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "Una mujer asesinada cada semana en 2026: la violencia machista persiste mientras crece su normalización entre los jóvenes",
+     "url": "https://www.20minutos.es/nacional/una-mujer-asesinada-cada-semana-2026-violencia-machista-persiste-mientras-crece-su-normalizacion-entre-los-jovenes_7078273_0.html"
+    }
+   ]
+  },
+  {
+   "grupos": 4,
+   "lineas": [
+    "agencia",
+    "centro",
+    "conservadora"
+   ],
+   "medios": [
+    "El Debate",
+    "Europa Press",
+    "La Razón",
+    "La Vanguardia"
+   ],
+   "palabras": [
+    "mazon",
+    "suprem",
+    "dana",
+    "juec",
+    "magistr",
+    "rechaza"
+   ],
+   "titulares": [
+    {
+     "medio": "La Razón",
+     "titulo": "El Supremo avala a los jueces que no imputaron a Mazón por la dana: \"No hay indicios de responsabilidad penal\"",
+     "url": "https://www.larazon.es/espana/supremo-avala-que-impute-mazon-dana-hay-indicios-responsabilidad-penal_202612306b34fa4aca3ee244ee101f4e.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "Quién es Vicente Magro, el magistrado del Supremo antiokupas que fue senador y ahora exonera a Mazón ante la jueza de la dana",
+     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261231/quien-vicente-magro-magistrado-supremo-antiokupas-senador-ahora-exonera-mazon-ante-jueza-dana_496676.html"
+    },
+    {
+     "medio": "La Vanguardia",
+     "titulo": "El Supremo archiva una denuncia contra los jueces que rechazaron investigar a Mazón",
+     "url": "https://www.lavanguardia.com/politica/20261230/11719604/supremo-archiva-denuncia-jueces-rechazaron-investigar-mazon.html"
+    },
+    {
+     "medio": "Europa Press",
+     "titulo": "El TS archiva una querella contra fiscal y magistrados del TSJCV que rechazaron investigar a Mazón por la dana",
+     "url": "https://www.europapress.es/comunitat-valenciana/noticia-ts-archiva-querella-contra-fiscal-magistrados-tsjcv-rechazaron-investigar-mazon-dana-20261230144205.html"
+    }
+   ]
+  },
+  {
+   "grupos": 3,
+   "lineas": [
+    "agencia",
+    "centro",
+    "progresista"
+   ],
+   "medios": [
+    "Europa Press",
+    "La Vanguardia",
+    "elDiario.es"
+   ],
+   "palabras": [
+    "psoe",
+    "armengo",
+    "militan",
+    "eleccio",
+    "mayo",
+    "ganar"
+   ],
+   "titulares": [
+    {
+     "medio": "elDiario.es",
+     "titulo": "Armengol citará a los líderes territoriales del PSOE para cerrar el calendario orgánico en cuanto Feijóo sea presidente",
+     "url": "https://www.eldiario.es/politica/armengol-citara-lideres-territoriales-psoe-cerrar-calendario-organico-feijoo-sea-presidente_1_13766679.html"
+    },
+    {
+     "medio": "La Vanguardia",
+     "titulo": "Armengol arenga a la militancia del PSOE para ganar en las elecciones de mayo",
+     "url": "https://www.lavanguardia.com/politica/20261230/11719734/armengol-arenga-militancia-psoe-ganar-elecciones-mayo.html"
+    },
+    {
+     "medio": "Europa Press",
+     "titulo": "Armengol pide a la militancia del PSOE defender el legado de Sánchez y movilizarse ya para ganar las elecciones de mayo",
+     "url": "https://www.europapress.es/nacional/noticia-armengol-pide-militancia-psoe-defender-legado-sanchez-movilizarse-ya-ganar-elecciones-mayo-20261230113841.html"
+    }
+   ]
+  },
+  {
+   "grupos": 3,
+   "lineas": [
+    "centro",
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "20minutos",
+    "Cadena SER",
+    "The Objective"
+   ],
+   "palabras": [
+    "2026",
+    "histori",
+    "madur",
+    "camp",
+    "caso",
+    "landalu"
+   ],
+   "titulares": [
+    {
+     "medio": "Cadena SER",
+     "titulo": "Las borrascas, el Tratado de Gibraltar y el Caso Landaluce marcan un 2026 histórico en el Campo de Gibraltar",
+     "url": "https://cadenaser.com/andalucia/2026/12/31/las-borrascas-el-tratado-de-gibraltar-y-el-caso-landaluce-marcan-un-2026-historico-en-el-campo-de-gibraltar-radio-algeciras/"
+    },
+    {
+     "medio": "The Objective",
+     "titulo": "De la captura de Maduro a la cara oculta de la Luna: 2026 en 26 fotos para la historia",
+     "url": "https://theobjective.com/internacional/2026-12-31/2026-imagenes-fotos-26-noticias/"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "Desde la detención de Maduro hasta las elecciones del 29N: lo más destacado de 2026, en fotos",
+     "url": "https://www.20minutos.es/nacional/desde-detencion-maduro-hasta-las-elecciones-29n-mas-destacado-2026-fotos_7072427_1.html"
+    }
+   ]
+  },
+  {
+   "grupos": 3,
    "lineas": [
     "centro",
     "progresista"
    ],
    "medios": [
-    "El Confidencial",
-    "El País"
+    "El País",
+    "La Vanguardia",
+    "infoLibre"
    ],
    "palabras": [
-    "traslad",
-    "sito",
-    "minanc",
-    "carcel",
-    "cordob",
-    "ponteve"
+    "derech",
+    "interna",
+    "human",
+    "directo",
+    "signifi",
+    "esteban"
    ],
    "titulares": [
     {
      "medio": "El País",
-     "titulo": "Interior traslada a Sito Miñanco desde la cárcel pontevedresa de A Lama a la de Córdoba",
-     "url": "https://elpais.com/espana/2026-12-30/interior-traslada-a-sito-minanco-desde-la-carcel-pontevedresa-de-a-lama-a-la-de-cordoba.html"
+     "titulo": "Esteban Beltrán, poeta y director de Amnistía Internacional: “El gobierno de PP y Vox puede significar un retroceso en derechos humanos”",
+     "url": "https://elpais.com/espana/2026-12-30/esteban-beltran-poeta-y-director-de-amnistia-internacional-el-gobierno-de-pp-y-vox-puede-significar-un-retroceso-en-derechos-humanos.html"
     },
     {
-     "medio": "El Confidencial",
-     "titulo": "Prisiones envía a Sito Miñanco lejos de Galicia: a qué cárcel lo trasladan y por qué lo alejan de su tierra",
-     "url": "https://www.elconfidencial.com/espana/2026-12-30/sito-minanco-trasladado-prision-cordoba-1tps_4496030/"
+     "medio": "infoLibre",
+     "titulo": "Europa renuncia al derecho internacional ante Estados Unidos",
+     "url": "https://www.infolibre.es/opinion/ideas-propias/europa-renuncia-derecho-internacional-estados-unidos_129_2243716.html"
+    },
+    {
+     "medio": "La Vanguardia",
+     "titulo": "Ayuso evidencia su distancia con Feijóo sobre Cuba al obviar la contención y el derecho internacional",
+     "url": "https://www.lavanguardia.com/politica/20261230/11719352/ayuso-evidencia-distancia-feijoo-sobre-cuba-obviar-contencion-derecho-internacional.html"
+    }
+   ]
+  },
+  {
+   "grupos": 3,
+   "lineas": [
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "El Debate",
+    "La Razón",
+    "infoLibre"
+   ],
+   "palabras": [
+    "nuev",
+    "viviend",
+    "luch",
+    "tabler",
+    "clas",
+    "dibuj"
+   ],
+   "titulares": [
+    {
+     "medio": "infoLibre",
+     "titulo": "El año en que la vivienda cambió el tablero político y dibujó una nueva lucha de clases",
+     "url": "https://www.infolibre.es/economia-y-sociedad/vivienda/ano-vivienda-cambio-tablero-politico-dibujo-nueva-lucha-clases_1_2243597.html"
+    },
+    {
+     "medio": "La Razón",
+     "titulo": "Medios marroquíes se burlan de Feijóo que, como nuevo Don Quijote, lucha contra los molinos de viento de Rabat",
+     "url": "https://www.larazon.es/espana/medios-marroquies-burlan-feijoo-que-como-nuevo-don-quijote-lucha-molinoes-viento-rabat_202612306b3552cea7447d0a78cf2da9.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "Luz verde a 165 nuevas viviendas en una parcela de 22.000 m2 a menos de un kilómetro de la Castellana",
+     "url": "https://www.eldebate.com/espana/madrid/20261231/luz-verde-165-nuevas-viviendas-parcela-22000-m2-menos-kilometro-castellana_496340.html"
     }
    ]
   },
@@ -557,90 +686,23 @@
     "El País"
    ],
    "palabras": [
-    "begon",
-    "gomez",
-    "juici",
-    "karatek",
-    "juez",
-    "guajard"
+    "fronter",
+    "ceut",
+    "cronolo",
+    "mayor",
+    "colaps",
+    "estrate"
    ],
    "titulares": [
     {
      "medio": "El País",
-     "titulo": "El juez Ignacio de Torres Guajardo, un karateka de cinturón negro al frente del juicio contra Begoña Gómez",
-     "url": "https://elpais.com/espana/2026-12-30/el-juez-ignacio-de-torres-guajardo-un-karateka-de-cinturon-negro-al-frente-del-juicio-contra-begona-gomez.html"
+     "titulo": "Ceuta: cronología del mayor colapso de la frontera",
+     "url": "https://elpais.com/espana/2026-12-31/ceuta-cronologia-del-mayor-colapso-de-la-frontera.html"
     },
     {
      "medio": "El Mundo",
-     "titulo": "Begoña Gómez, de la Moncloa al banquillo: pendiente del juicio y la Fiscalía Europea",
-     "url": "https://www.elmundo.es/espana/2026/12/30/6b33ff10e4d4d8951d8b4587.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "centro",
-    "progresista"
-   ],
-   "medios": [
-    "El Confidencial",
-    "El País"
-   ],
-   "palabras": [
-    "prestig",
-    "asegura",
-    "zanjar",
-    "franci",
-    "reclama",
-    "acuerda"
-   ],
-   "titulares": [
-    {
-     "medio": "El País",
-     "titulo": "España y Francia acuerdan con la aseguradora del ‘Prestige’ zanjar las reclamaciones 24 años después",
-     "url": "https://elpais.com/espana/galicia/2026-12-30/espana-y-francia-acuerdan-con-la-aseguradora-del-prestige-zanjar-las-reclamaciones-24-anos-despues.html"
-    },
-    {
-     "medio": "El Confidencial",
-     "titulo": "Acuerdo con la aseguradora para cerrar el caso Prestige tras 24 años de pleitos: qué incluye el pacto y qué supone para Galicia",
-     "url": "https://www.elconfidencial.com/espana/2026-12-30/prestige-acuerdo-espana-francia-1tps_4496026/"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "centro",
-    "progresista"
-   ],
-   "medios": [
-    "20minutos",
-    "elDiario.es"
-   ],
-   "palabras": [
-    "diciemb",
-    "2026",
-    "comprob",
-    "resulta",
-    "miercol",
-    "contad"
-   ],
-   "titulares": [
-    {
-     "medio": "elDiario.es",
-     "titulo": "Así te hemos contado la última hora sobre la actualidad política el 30 de diciembre de 2026",
-     "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13765567.html"
-    },
-    {
-     "medio": "20minutos",
-     "titulo": "Comprobar Bonoloto: resultados de hoy, miércoles 30 de diciembre de 2026",
-     "url": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-miercoles-30-diciembre-2026_7079288_0.html"
-    },
-    {
-     "medio": "20minutos",
-     "titulo": "Comprobar ONCE: resultados de hoy, miércoles 30 de diciembre de 2026",
-     "url": "https://www.20minutos.es/nacional/comprobar-once-resultados-hoy-miercoles-30-diciembre-2026_7079289_0.html"
+     "titulo": "De la frontera de Ceuta a Moncloa: los sectores estratégicos que ya controla la tecnología china",
+     "url": "https://www.elmundo.es/espana/2026/12/30/6b35473efc6c8337308b4578.html"
     }
    ]
   },
@@ -651,27 +713,120 @@
     "progresista"
    ],
    "medios": [
-    "La Razón",
-    "infoLibre"
+    "El País",
+    "The Objective"
    ],
    "palabras": [
-    "trump",
-    "cuba",
-    "batall",
-    "sucesio",
-    "guerr",
-    "derech"
+    "civil",
+    "capitan",
+    "guardi",
+    "colar",
+    "valenci",
+    "acusad"
    ],
    "titulares": [
     {
-     "medio": "infoLibre",
-     "titulo": "Cuba y la batalla por la sucesión de Trump",
-     "url": "https://www.infolibre.es/opinion/ideas-propias/cuba-batalla-sucesion-trump_129_2243661.html"
+     "medio": "El País",
+     "titulo": "El juez deja al borde del banquillo a un capitán de la Guardia Civil acusado de ayudar a colar alijos de cocaína por el puerto de Valencia",
+     "url": "https://elpais.com/espana/2026-12-30/el-juez-deja-al-borde-del-banquillo-a-un-capitan-de-la-guardia-civil-que-ayudo-a-colar-grandes-alijos-de-cocaina-por-el-puerto-de-valencia.html"
     },
     {
-     "medio": "La Razón",
-     "titulo": "Juan Carlos Monedero contrapone el apoyo de Abascal a Trump en Cuba con la guerra de 1898: «Tenemos una derecha garbancera sin altura de miras»",
-     "url": "https://www.larazon.es/espana/juan-carlos-monedero-contrapone-apoyo-abascal-trump-cuba-guerra-1898-tenemos-derecha-garbancera-altura-miras_202612306b34f5a4187d0d4959c426e7.html"
+     "medio": "The Objective",
+     "titulo": "La Audiencia Nacional procesa a un capitán de la Guardia Civil por presunto tráfico de drogas",
+     "url": "https://theobjective.com/espana/tribunales/2026-12-30/audiencia-nacional-procesa-capitan-guardia-civil/"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "The Objective",
+    "elDiario.es"
+   ],
+   "palabras": [
+    "revisar",
+    "suprem",
+    "garzon",
+    "onu",
+    "conden",
+    "dictame"
+   ],
+   "titulares": [
+    {
+     "medio": "elDiario.es",
+     "titulo": "Baltasar Garzón critica que el Supremo incumple el dictamen de la ONU al descartar revisar su condena",
+     "url": "https://www.eldiario.es/politica/baltasar-garzon-critica-supremo-incumple-dictamen-onu-descartar-revisar-condena_1_13767083.html"
+    },
+    {
+     "medio": "The Objective",
+     "titulo": "Garzón acusa al Supremo de desoír a la ONU tras negarse a revisar su condena",
+     "url": "https://theobjective.com/espana/politica/2026-12-30/garzon-critica-supremo-onu/"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "Cadena SER",
+    "El Español"
+   ],
+   "palabras": [
+    "muere",
+    "acciden",
+    "trafic",
+    "camione",
+    "albore",
+    "joven"
+   ],
+   "titulares": [
+    {
+     "medio": "Cadena SER",
+     "titulo": "Muere un camionero en un accidente de tráfico en Alborea",
+     "url": "https://cadenaser.com/castillalamancha/2026/12/31/muere-un-camionero-en-un-accidente-de-trafico-en-alborea-radio-albacete/"
+    },
+    {
+     "medio": "El Español",
+     "titulo": "Muere un joven de 24 años y otro resulta herido grave tras un accidente de tráfico en Cúllar (Granada)",
+     "url": "https://www.elespanol.com/espana/andalucia/20261230/muere-joven-anos-resulta-herido-grave-accidente-trafico-cullar-granada/1003744510931_0.html"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "Cadena SER",
+    "The Objective"
+   ],
+   "palabras": [
+    "dron",
+    "cuban",
+    "capacid",
+    "cia",
+    "trump",
+    "eeuu"
+   ],
+   "titulares": [
+    {
+     "medio": "Cadena SER",
+     "titulo": "Un informe de la CIA contradice a Trump y asegura que los drones cubanos no tienen capacidad para alcanzar a EEUU",
+     "url": "https://cadenaser.com/nacional/2026/12/31/un-informe-de-la-cia-contradice-a-trump-y-asegura-que-los-drones-cubanos-no-tienen-capacidad-para-alcanzar-a-eeuu-cadena-ser/"
+    },
+    {
+     "medio": "The Objective",
+     "titulo": "Los drones cubanos que señalan a España son iguales a los que usan los terroristas hutíes",
+     "url": "https://theobjective.com/espana/2026-12-31/drones-cubanos-senalan-espana-terroristas-huties/"
     }
    ]
   },
@@ -686,69 +841,23 @@
     "El Debate"
    ],
    "palabras": [
-    "2026",
-    "cierr",
-    "abarrot",
-    "ucam",
-    "murci",
-    "victori"
+    "2027",
+    "bienven",
+    "pequen",
+    "particu",
+    "nochevi",
+    "infanti"
    ],
    "titulares": [
     {
      "medio": "Cadena SER",
-     "titulo": "UCAM Murcia cierra 2026 con victoria ante un Palacio abarrotado",
-     "url": "https://cadenaser.com/murcia/2026/12/30/ucam-murcia-cierra-2026-con-victoria-ante-un-palacio-abarrotado-radio-murcia/"
-    },
-    {
-     "medio": "Cadena SER",
-     "titulo": "RGS2 cierra un 2026 en su proyecto empresarial y proyección internacional",
-     "url": "https://cadenaser.com/castillalamancha/2026/12/30/rgs2-cierra-un-2026-en-su-proyecto-empresarial-y-proyeccion-internacional-ser-alcazar/"
-    },
-    {
-     "medio": "Cadena SER",
-     "titulo": "PLD Space cierra 2026 con avances decisivos en el programa MIURA 5 y en su consolidación industrial y comercial",
-     "url": "https://cadenaser.com/comunitat-valenciana/2026/12/30/pld-space-cierra-2026-con-avances-decisivos-en-el-programa-miura-5-y-en-su-consolidacion-industrial-y-comercial-radio-elche/"
+     "titulo": "Los pequeños ondenses dan la bienvenida a 2027 con su particular Nochevieja infantil",
+     "url": "https://cadenaser.com/comunitat-valenciana/2026/12/31/los-pequenos-ondenses-dan-la-bienvenida-a-2027-con-su-particular-nochevieja-infantil-radio-castellon/"
     },
     {
      "medio": "El Debate",
-     "titulo": "Asaja Córdoba cierra 2026 con la preocupación por los precios del aceite y el futuro de la PAC",
-     "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/economia/20261230/asaja-cordoba-cierra-2026-preocupacion-precios-aceite-futuro-pac_496751.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "conservadora",
-    "progresista"
-   ],
-   "medios": [
-    "ABC",
-    "Cadena SER"
-   ],
-   "palabras": [
-    "nuev",
-    "ucrani",
-    "eleccio",
-    "concier",
-    "boicote",
-    "ruso"
-   ],
-   "titulares": [
-    {
-     "medio": "Cadena SER",
-     "titulo": "Ucrania boicotea el Concierto de Año Nuevo de Viena por la elección de un director ruso",
-     "url": "https://cadenaser.com/nacional/2026/12/30/ucrania-boicotea-el-concierto-de-ano-nuevo-de-viena-por-la-eleccion-de-un-director-ruso-cadena-ser/"
-    },
-    {
-     "medio": "Cadena SER",
-     "titulo": "Entra en vigor la nueva tregua de Año Nuevo entre Rusia y Ucrania",
-     "url": "https://cadenaser.com/nacional/2026/12/30/rusia-y-ucrania-se-preparan-para-una-nueva-tregua-por-ano-nuevo-entre-ataques-mortales-y-un-intercambio-de-prisioneros-cadena-ser/"
-    },
-    {
-     "medio": "ABC",
-     "titulo": "El nuevo triunfo de Juanma Moreno en las elecciones autonómicas no sirvió para evitar el pacto",
-     "url": "https://www.abc.es/espana/andalucia/nuevo-triunfo-juanma-moreno-elecciones-autonomicas-sirvio-20261231213743-nts.html"
+     "titulo": "Córdoba da la bienvenida al 2027 con un fin de semana largo que va de las doce uvas a los roscones gigantes",
+     "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/cultura/20261231/cordoba-da-bienvenida-2027-fin-semana-largo-doce-uvas-roscones-gigantes_496637.html"
     }
    ]
   },
@@ -756,422 +865,319 @@
    "grupos": 2,
    "lineas": [
     "agencia",
-    "conservadora"
-   ],
-   "medios": [
-    "Europa Press",
-    "La Razón"
-   ],
-   "palabras": [
-    "470",
-    "2026",
-    "casi",
-    "audienc",
-    "act",
-    "viaj"
-   ],
-   "titulares": [
-    {
-     "medio": "La Razón",
-     "titulo": "Los Reyes cierran 2026 con casi 470 actos, 236 audiencias y 24 viajes al extranjero",
-     "url": "https://www.larazon.es/espana/reyes-cierran-2026-casi-470-actos-236-audiencias-24-viajes-extranjero_202612306b34d687187d0d4959c3ff2e.html"
-    },
-    {
-     "medio": "Europa Press",
-     "titulo": "El 2026 de la Familia Real: más de 230 audiencias y casi 470 actividades, incluida la primera visita a Ceuta y Melilla",
-     "url": "https://www.europapress.es/nacional/noticia-2026-familia-real-mas-230-audiencias-casi-470-actividades-incluida-primera-visita-ceuta-melilla-20261230102947.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "centro",
-    "conservadora"
-   ],
-   "medios": [
-    "20minutos",
-    "El Debate"
-   ],
-   "palabras": [
-    "gripe",
-    "ingres",
-    "repunte",
-    "galici",
-    "onda",
-    "epidemi"
-   ],
-   "titulares": [
-    {
-     "medio": "El Debate",
-     "titulo": "Galicia entra en la onda epidémica de la gripe con un repunte del 75 % en los ingresos en la última semana",
-     "url": "https://www.eldebate.com/espana/galicia/20261230/galicia-entra-onda-epidemica-gripe-repunte-75-ingresos-ultima-semana_496765.html"
-    },
-    {
-     "medio": "20minutos",
-     "titulo": "Los ingresos hospitalarios por gripe superan ya los del año pasado y los contagios siguen disparados entre menores en plena Navidad",
-     "url": "https://www.20minutos.es/nacional/los-ingresos-hospitalarios-por-gripe-superan-ya-los-ano-pasado-los-contagios-siguen-disparados-entre-menores-plena-navidad_7079131_0.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "centro",
-    "conservadora"
-   ],
-   "medios": [
-    "20minutos",
-    "The Objective"
-   ],
-   "palabras": [
-    "eta",
-    "baraj",
-    "atentad",
-    "madrid",
-    "homenaj",
-    "victim"
-   ],
-   "titulares": [
-    {
-     "medio": "The Objective",
-     "titulo": "Madrid homenajea a las víctimas del atentado de ETA en Barajas 20 años después",
-     "url": "https://theobjective.com/espana/madrid/2026-12-30/madrid-homenajea-victimas-eta/"
-    },
-    {
-     "medio": "20minutos",
-     "titulo": "Del asesinato de Carrero Blanco al atentado de la T-4 en Barajas: 20 años desde que ETA dejó de matar en Madrid",
-     "url": "https://www.20minutos.es/nacional/asesinato-carrero-blanco-atentado-t-4-barajas-20-anos-desde-que-eta-dejo-matar-madrid_7078646_0.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
     "progresista"
    ],
    "medios": [
     "Cadena SER",
-    "elDiario.es"
+    "Europa Press"
    ],
    "palabras": [
-    "vox",
-    "investi",
-    "funcion",
-    "escenar",
-    "debate",
-    "lej"
+    "2027",
+    "politic",
+    "marcara",
+    "mensaje",
+    "traslad",
+    "reaccio"
    ],
    "titulares": [
-    {
-     "medio": "elDiario.es",
-     "titulo": "Cómo funciona el debate de investidura y qué escenarios hay para PP-Vox",
-     "url": "https://www.eldiario.es/politica/funciona-debate-investidura-escenarios-hay-pp-vox_1_13764736.html"
-    },
     {
      "medio": "Cadena SER",
-     "titulo": "PP y Vox, lejos de decidir cómo quieren convivir a menos de dos semanas de la investidura",
-     "url": "https://cadenaser.com/nacional/2026/12/30/pp-y-vox-lejos-de-decidir-como-quieren-convivir-a-menos-de-dos-semanas-de-la-investidura-cadena-ser/"
+     "titulo": "Las claves políticas que marcarán el año 2027 en España",
+     "url": "https://cadenaser.com/video/nacional/2026/12/31/las-claves-politicas-que-marcaran-el-ano-2027-en-espana-cadena-ser/"
+    },
+    {
+     "medio": "Europa Press",
+     "titulo": "Otegi traslada a los vascos un mensaje \"de absoluta tranquilidad\" ante las políticas del \"bloque reaccionario\" para 2027",
+     "url": "https://www.europapress.es/euskadi/noticia-otegi-traslada-vascos-mensaje-absoluta-tranquilidad-politicas-bloque-reaccionario-2027-20261230130253.html"
     }
    ]
   },
   {
    "grupos": 2,
    "lineas": [
+    "centro",
     "conservadora"
    ],
    "medios": [
-    "ABC",
-    "El Mundo"
+    "20minutos",
+    "ABC"
    ],
    "palabras": [
-    "fronter",
-    "monclo",
-    "ceut",
-    "estrate",
-    "control",
-    "sur"
-   ],
-   "titulares": [
-    {
-     "medio": "El Mundo",
-     "titulo": "Ni los millones de la UE ni la buena sintonía de Moncloa: Marruecos sigue teniendo la llave de la frontera sur",
-     "url": "https://www.elmundo.es/espana/2026/12/31/6b3551f2fc6c83d4158b45bd.html"
-    },
-    {
-     "medio": "El Mundo",
-     "titulo": "De la frontera de Ceuta a Moncloa: los sectores estratégicos que ya controla la tecnología china",
-     "url": "https://www.elmundo.es/espana/2026/12/30/6b35473efc6c8337308b4578.html"
-    },
-    {
-     "medio": "El Mundo",
-     "titulo": "Vivas pide a Feijóo \"una estrategia de Estado\" para Ceuta con \"10 ejes prioritarios\": de devolver a los 11.000 inmigrantes que quedan en la ciudad a mejoras fiscales",
-     "url": "https://www.elmundo.es/espana/2026/12/30/6b33c931e4d4d889758b45aa.html"
-    },
-    {
-     "medio": "ABC",
-     "titulo": "Prohens reclama en Formentera recuperar el control de fronteras ante la crisis migratoria",
-     "url": "https://www.abc.es/espana/baleares/prohens-reclama-formentera-recuperar-control-fronteras-ante-20261230220325-nt.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "conservadora"
-   ],
-   "medios": [
-    "ABC",
-    "El Debate"
-   ],
-   "palabras": [
-    "millon",
-    "eur",
-    "aprueb",
-    "viviend",
-    "constru",
-    "nuev"
-   ],
-   "titulares": [
-    {
-     "medio": "ABC",
-     "titulo": "Pozuelo logra desbloquear la construcción de un barrio con 5.500 viviendas",
-     "url": "https://www.abc.es/espana/madrid/pozuelo-logra-desbloquear-construccion-barrio-5500-viviendas-20261231002801-nt.html"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "El Govern aprueba ocho millones de euros para construir 33 nuevas viviendas y alojamientos públicos en Ibiza",
-     "url": "https://www.eldebate.com/espana/baleares/20261230/govern-aprueba-ocho-millones-euros-construir-33-nuevas-viviendas-alojamientos-publicos-ibiza_496776.html"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "El Consorcio de Bomberos de Valencia aprueba 111 millones de euros para el presupuesto más alto de su historia",
-     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/consorcio-bomberos-valencia-aprueba-111-millones-euros-presupuesto-alto-historia_496729.html"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "La Junta de Gobierno Local aprueba el nuevo contrato de transporte urbano de Castellón por más de 158 millones de euros",
-     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/junta-gobierno-local-aprueba-nuevo-contrato-transporte-urbano-castellon-158-millones-euros_496725.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "conservadora"
-   ],
-   "medios": [
-    "ABC",
-    "El Debate"
-   ],
-   "palabras": [
-    "cordob",
-    "patrimo",
-    "despide",
-    "humanid",
-    "sever",
-    "correct"
-   ],
-   "titulares": [
-    {
-     "medio": "ABC",
-     "titulo": "El Córdoba Patrimonio de la Humanidad despide el año con un severo correctivo a manos de Inter (7-2)",
-     "url": "https://www.abc.es/espana/andalucia/cordoba/cordoba-patrimonio-humanidad-despide-ano-severo-correctivo-20261230223818-nts.html"
-    },
-    {
-     "medio": "ABC",
-     "titulo": "Córdoba despide el 2026: doce hitos de un dramático año para pasar página",
-     "url": "https://www.abc.es/espana/andalucia/cordoba/cordoba-despide-2026-doce-hitos-ano-pasar-20261230201449-nts.html"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "El Córdoba Patrimonio, lejos de su paso al frente en Madrid (7-2)",
-     "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/deportes/20261230/cordoba-patrimonio-lejos-paso-frente-madrid-72_496833.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "conservadora"
-   ],
-   "medios": [
-    "ABC",
-    "El Debate"
-   ],
-   "palabras": [
-    "millon",
-    "diputac",
     "2027",
-    "plen",
-    "presupu",
-    "sori"
+    "nos",
+    "subir",
+    "gas",
+    "vida",
+    "encuent"
    ],
    "titulares": [
     {
      "medio": "ABC",
-     "titulo": "El Pleno de la Diputación de Soria aprueba el presupuesto de 2027, con 95,46 millones",
-     "url": "https://www.abc.es/espana/castilla-leon/pleno-diputacion-soria-aprueba-presupuesto-2027-9546-20261230205317-nt.html"
+     "titulo": "2027: que nos encuentre la vida",
+     "url": "https://www.abc.es/espana/andalucia/cordoba/2027-encuentre-vida-20261231082257-nts.html"
     },
     {
-     "medio": "El Debate",
-     "titulo": "La Diputación de Alicante adquiere el edificio del Sabadell para albergar la nueva sede de SUMA por diez millones",
-     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/diputacion-alicante-adquiere-edificio-sabadell-albergar-nueva-sede-suma-diez-millones_496787.html"
+     "medio": "20minutos",
+     "titulo": "Luz, agua, gas, teléfono, correos, transporte, gasolinas... todo lo que nos subirá de precio en 2027",
+     "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/luz-agua-gas-telefono-correos-transporte-gasolinas-todo-que-nos-subira-precio-2027_7079078_0.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "La tarifa regulada del gas que tienen más de tres millones de hogares subirá en enero una media de 8,5%",
+     "url": "https://www.20minutos.es/nacional/tarifa-regulada-gas-que-tienen-mas-tres-millones-hogares-subira-enero-una-media-8-5_7079067_0.html"
     }
    ]
   },
   {
    "grupos": 2,
    "lineas": [
+    "centro",
     "conservadora"
    ],
    "medios": [
-    "ABC",
-    "El Debate"
+    "20minutos",
+    "La Razón"
    ],
    "palabras": [
-    "nieve",
-    "tempora",
-    "incerti",
-    "inici",
-    "timid",
-    "esqui"
+    "trump",
+    "cuba",
+    "carl",
+    "guerr",
+    "derech",
+    "apoy"
    ],
    "titulares": [
     {
-     "medio": "ABC",
-     "titulo": "«Incertidumbre» y poca nieve en un tímido inicio de la temporada de esquí",
-     "url": "https://www.abc.es/espana/castilla-leon/incertidumbre-poca-nieve-timido-inicio-temporada-esqui-20261226204408-nt.html"
+     "medio": "La Razón",
+     "titulo": "Juan Carlos Monedero contrapone el apoyo de Abascal a Trump en Cuba con la guerra de 1898: «Tenemos una derecha garbancera sin altura de miras»",
+     "url": "https://www.larazon.es/espana/juan-carlos-monedero-contrapone-apoyo-abascal-trump-cuba-guerra-1898-tenemos-derecha-garbancera-altura-miras_202612306b34f5a4187d0d4959c426e7.html"
     },
     {
-     "medio": "El Debate",
-     "titulo": "El tiempo da un giro en Galicia: nieve en Nochevieja y un temporal marítimo con olas de 8 metros",
-     "url": "https://www.eldebate.com/espana/galicia/20261230/tiempo-da-giro-galicia-nieve-nochevieja-temporal-maritimo-olas-8-metros_496513.html"
+     "medio": "20minutos",
+     "titulo": "Carlos Malo de Molina, analista político: \"Si a Trump le funciona bien lo de Cuba, su gran jugada será ir a por Nicaragua\"",
+     "url": "https://www.20minutos.es/nacional/carlos-malo-molina-analista-politico-si-trump-le-funciona-bien-cuba-su-gran-jugada-sera-ir-por-nicaragua_7078841_0.html"
     }
    ]
   },
   {
    "grupos": 2,
    "lineas": [
+    "centro",
     "conservadora"
    ],
    "medios": [
-    "ABC",
-    "El Debate"
-   ],
-   "palabras": [
-    "apuest",
-    "jacome",
-    "orense",
-    "robert",
-    "polici",
-    "gonzale"
-   ],
-   "titulares": [
-    {
-     "medio": "ABC",
-     "titulo": "El PP apuesta por el policía Roberto González para desbancar a Jácome en Orense",
-     "url": "https://www.abc.es/espana/galicia/pp-apuesta-policia-roberto-gonzalez-desbancar-jacome-20261230202441-nt.html"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "El PP apuesta por el policía Roberto González para disputar a Jácome la alcaldía de Orense",
-     "url": "https://www.eldebate.com/espana/galicia/20261230/pp-apuesta-policia-roberto-gonzalez-disputar-jacome-alcaldia-orense_496825.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "conservadora"
-   ],
-   "medios": [
-    "ABC",
-    "El Debate"
-   ],
-   "palabras": [
-    "cordob",
-    "plaz",
-    "ofert",
-    "ayuntam",
-    "emple",
-    "polici"
-   ],
-   "titulares": [
-    {
-     "medio": "ABC",
-     "titulo": "El Ayuntamiento de Córdoba aprueba la oferta de empleo de 2026: 25 plazas de bombero, 24 de policía o 22 para ordenanza",
-     "url": "https://www.abc.es/espana/andalucia/cordoba/ayuntamiento-cordoba-aprueba-oferta-empleo-2026-plazas-20261230165231-nts.html"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "El Ayuntamiento de Córdoba da luz verde a una Oferta de Empleo Público de 166 plazas",
-     "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/actualidad/20261230/ayuntamiento-cordoba-da-luz-verde-oferta-empleo-publico-166-plazas_496777.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "conservadora"
-   ],
-   "medios": [
-    "El Debate",
-    "El Español"
-   ],
-   "palabras": [
-    "trafic",
-    "acciden",
-    "result",
-    "cullar",
-    "herid",
-    "muere"
-   ],
-   "titulares": [
-    {
-     "medio": "El Español",
-     "titulo": "Muere un joven de 24 años y otro resulta herido grave tras un accidente de tráfico en Cúllar (Granada)",
-     "url": "https://www.elespanol.com/espana/andalucia/20261230/muere-joven-anos-resulta-herido-grave-accidente-trafico-cullar-granada/1003744510931_0.html"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "Sufre un accidente de tráfico y acaba detenido por tráfico de drogas en Redondela",
-     "url": "https://www.eldebate.com/espana/galicia/20261230/sufre-accidente-trafico-acaba-detenido-trafico-drogas-redondela_496660.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "conservadora"
-   ],
-   "medios": [
-    "El Debate",
+    "El Confidencial",
     "The Objective"
    ],
    "palabras": [
-    "casa",
-    "eli",
-    "fiscali",
-    "protegi",
-    "jose",
-    "suel"
+    "joven",
+    "suprem",
+    "menor",
+    "relacio",
+    "mantuv",
+    "absuelv"
    ],
    "titulares": [
     {
-     "medio": "El Debate",
-     "titulo": "La Fiscalía pide 4 años de cárcel para José Elías, el propietario de La Sirena, por levantar su casa en suelo protegido",
-     "url": "https://www.eldebate.com/espana/20261230/fiscalia-pide-4-anos-carcel-jose-elias-propietario-sirena-levantar-casa-suelo-protegido_496770.html"
+     "medio": "The Objective",
+     "titulo": "El Supremo absuelve a un joven de 18 años que mantuvo relaciones con una menor de 12",
+     "url": "https://theobjective.com/espana/tribunales/2026-12-31/supremo-joven-relaciones-menor/"
     },
     {
-     "medio": "The Objective",
-     "titulo": "Fiscalía pide 4 años para el empresario José Elías por construir su casa en espacio protegido",
-     "url": "https://theobjective.com/espana/tribunales/2026-12-30/fiscalia-empresario-jose-elias-contruir-casa/"
+     "medio": "El Confidencial",
+     "titulo": "El Supremo avala absolver a un joven de 18 años por abuso sexual a una menor de 12 porque su madurez \"desborda su edad\"",
+     "url": "https://www.elconfidencial.com/espana/2026-12-31/tribunal-supremo-confirma-absolucion-1tps_4496725/"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
+    "conservadora"
+   ],
+   "medios": [
+    "El Debate",
+    "El Mundo"
+   ],
+   "palabras": [
+    "despide",
+    "reivind",
+    "transfo",
+    "histori",
+    "oportun",
+    "lopez"
+   ],
+   "titulares": [
+    {
+     "medio": "El Mundo",
+     "titulo": "\"Una oportunidad histórica\": López Miras despide el año con la ilusión de poder transformar en \"hechos\" sus reivindicaciones",
+     "url": "https://www.elmundo.es/murcia/2026/12/30/6b34ddbde9cf4aca438b45a0.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "El homenaje con el que Salamanca despide el año y reivindica el legado de Miguel de Unamuno",
+     "url": "https://www.eldebate.com/espana/castilla-y-leon/20261231/homenaje-salamanca-despide-ano-reivindica-legado-miguel-unamuno_496784.html"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
+    "conservadora"
+   ],
+   "medios": [
+    "ABC",
+    "El Debate"
+   ],
+   "palabras": [
+    "cordob",
+    "empres",
+    "crece",
+    "000",
+    "estanc",
+    "cifr"
+   ],
+   "titulares": [
+    {
+     "medio": "ABC",
+     "titulo": "La cifra de empresas se estanca en Córdoba en 46.712 mientras crece en España",
+     "url": "https://www.abc.es/espana/andalucia/cordoba/cifra-empresas-estanca-cordoba-46712-crece-espana-20261231082143-nts.html"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "Córdoba, decimosexta provincia de España con menos empresas por cada 1.000 habitantes",
+     "url": "https://www.abc.es/espana/andalucia/cordoba/cordoba-decimosexta-provincia-espana-empresas-1000-habitantes-20261231082140-nts.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "La población extranjera en Córdoba crece un 55 % en cinco años y ya supera las 34.000 personas",
+     "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/economia/20261231/poblacion-extranjera-cordoba-crece-55-cinco-anos-supera-34000-personas_495162.html"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
+    "conservadora"
+   ],
+   "medios": [
+    "ABC",
+    "El Debate"
+   ],
+   "palabras": [
+    "senad",
+    "monter",
+    "psoe",
+    "mari",
+    "salt",
+    "jesu"
+   ],
+   "titulares": [
+    {
+     "medio": "ABC",
+     "titulo": "El PSOE andaluz se prepara para la salida de María Jesús Montero tras su salto al Senado: «No aguanta otra campaña»",
+     "url": "https://www.abc.es/espana/andalucia/psoe-andaluz-prepara-escenario-maria-jesus-montero-20261230070717-nts.html"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "María Jesús Montero cobrará 2.272 euros más de sueldo en 14 pagas tras su elección como vicepresidenta del Senado",
+     "url": "https://www.abc.es/espana/andalucia/maria-jesus-montero-cobrara-2272-euros-sueldo-20261231065756-nts.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "El salto de Montero al Senado fractura definitivamente al PSOE: «Andalucía parece una sucursal de Ferraz»",
+     "url": "https://www.eldebate.com/espana/andalucia/20261231/salto-montero-senado-fractura-definitivamente-psoe-andalucia-parece-sucursal-ferraz_496644.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "Montero, Torres o la sucesora de Ábalos en Transportes: el PSOE concentra a sanchistas en el Senado",
+     "url": "https://www.eldebate.com/espana/20261231/montero-torres-sucesora-abalos-transportes-psoe-concentra-sanchistas-senado_496006.html"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
+    "conservadora"
+   ],
+   "medios": [
+    "ABC",
+    "El Debate"
+   ],
+   "palabras": [
+    "puert",
+    "xacobe",
+    "sant",
+    "abre",
+    "histori",
+    "inici"
+   ],
+   "titulares": [
+    {
+     "medio": "ABC",
+     "titulo": "La Puerta Santa se abre para dar inicio al Xacobeo más ambicioso de la historia",
+     "url": "https://www.abc.es/espana/galicia/santiago-abre-puerta-santa-iniciar-xacobeo-ambicioso-20261230060004-nt.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "¿Cuándo se puede cruzar la Puerta Santa de Santiago durante el Xacobeo 2027?",
+     "url": "https://www.eldebate.com/espana/galicia/20261231/cuando-puede-cruzar-puerta-santa-santiago-durante-xacobeo-2027_496514.html"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
+    "centro"
+   ],
+   "medios": [
+    "20minutos",
+    "El Confidencial"
+   ],
+   "palabras": [
+    "avis",
+    "nochevi",
+    "metr",
+    "olas",
+    "aemet",
+    "galleg"
+   ],
+   "titulares": [
+    {
+     "medio": "El Confidencial",
+     "titulo": "Llega Nochevieja a España y la Aemet avisa: aviso naranja por olas de 6 a 8 metros en el litoral gallego y cantábrico y estas serán las zonas más afectadas",
+     "url": "https://www.elconfidencial.com/espana/2026-12-31/borrasca-eric-temporal-maritimo-1tps_4496722/"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "La borrasca Eric despide 2026 con ocho comunidades en aviso por nieve, viento y olas de hasta ocho metros",
+     "url": "https://www.20minutos.es/nacional/borrasca-eric-despide-2026-con-ocho-comunidades-aviso-por-nieve-viento-olas-hasta-ocho-metros_7079246_0.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "¿Lloverá en Nochevieja? Esta es la predicción de la AEMET para el último día del año",
+     "url": "https://www.20minutos.es/nacional/llovera-nochevieja-prediccion-aemet-ultimo-dia-ano_7079036_0.html"
     }
    ]
   }
  ],
  "titulares": [
+  {
+   "medio": "El País",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "31/12 05:30",
+   "titulo": "El discurso migratorio de Vox amenaza con enfrentar a la Iglesia con el nuevo Gobierno",
+   "url": "https://elpais.com/espana/2026-12-31/el-discurso-migratorio-de-vox-amenaza-con-enfrentar-a-la-iglesia-con-el-nuevo-gobierno.html"
+  },
+  {
+   "medio": "El País",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "31/12 05:30",
+   "titulo": "Ceuta: cronología del mayor colapso de la frontera",
+   "url": "https://elpais.com/espana/2026-12-31/ceuta-cronologia-del-mayor-colapso-de-la-frontera.html"
+  },
   {
    "medio": "El País",
    "linea": "progresista",
@@ -1293,52 +1299,100 @@
    "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13765567.html"
   },
   {
-   "medio": "elDiario.es",
+   "medio": "infoLibre",
    "linea": "progresista",
-   "grupo": "eldiario",
-   "hora": "29/12 22:01",
-   "titulo": "Los grupos minoritarios estallan contra el hachazo económico de PP y Vox: “La motosierra nunca es para ellos”",
-   "url": "https://www.eldiario.es/politica/grupos-minoritarios-estallan-hachazo-economico-pp-vox-motosierra_1_13765096.html"
-  },
-  {
-   "medio": "elDiario.es",
-   "linea": "progresista",
-   "grupo": "eldiario",
-   "hora": "29/12 22:01",
-   "titulo": "Feijóo presiona a Vox para acelerar su llegada a la Moncloa mientras Abascal enfría que el acuerdo sea inminente",
-   "url": "https://www.eldiario.es/politica/feijoo-presiona-vox-acelerar-llegada-moncloa-abascal-enfria-acuerdo-sea-inminente_1_13765093.html"
-  },
-  {
-   "medio": "elDiario.es",
-   "linea": "progresista",
-   "grupo": "eldiario",
-   "hora": "29/12 22:01",
-   "titulo": "La marquesa Cayetana comienza a dar lecciones de etiqueta a los campesinos",
-   "url": "https://www.eldiario.es/politica/marquesa-cayetana-comienza-dar-lecciones-etiqueta-campesinos_129_13764944.html"
-  },
-  {
-   "medio": "elDiario.es",
-   "linea": "progresista",
-   "grupo": "eldiario",
-   "hora": "29/12 21:51",
-   "titulo": "La Guardia Civil detiene en Barcelona a un 'hacker' chino por el ciberataque contra la DGT",
-   "url": "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html"
-  },
-  {
-   "medio": "elDiario.es",
-   "linea": "progresista",
-   "grupo": "eldiario",
-   "hora": "29/12 19:35",
-   "titulo": "Cómo funciona el debate de investidura y qué escenarios hay para PP-Vox",
-   "url": "https://www.eldiario.es/politica/funciona-debate-investidura-escenarios-hay-pp-vox_1_13764736.html"
+   "grupo": "infolibre",
+   "hora": "30/12 19:20",
+   "titulo": "2026, el año en que Europa derribó sus barreras frente a la ultraderecha",
+   "url": "https://www.infolibre.es/internacional/2026-ano-europa-derribo-barreras-frente-ultraderecha_1_2243246.html"
   },
   {
    "medio": "infoLibre",
    "linea": "progresista",
    "grupo": "infolibre",
-   "hora": "30/12 06:00",
-   "titulo": "El manual de los bulos de PP y Vox y el contagio del pensamiento ultra",
-   "url": "https://www.infolibre.es/politica/manual-bulos-pp-vox-contagio-pensamiento-ultra_1_2243313.html"
+   "hora": "30/12 19:20",
+   "titulo": "El año en que la vivienda cambió el tablero político y dibujó una nueva lucha de clases",
+   "url": "https://www.infolibre.es/economia-y-sociedad/vivienda/ano-vivienda-cambio-tablero-politico-dibujo-nueva-lucha-clases_1_2243597.html"
+  },
+  {
+   "medio": "infoLibre",
+   "linea": "progresista",
+   "grupo": "infolibre",
+   "hora": "30/12 19:20",
+   "titulo": "Investigan si el hacker chino detenido por colapsar la DGT atacó Renfe, Aena y Hacienda",
+   "url": "https://www.infolibre.es/justicia/investigan-si-hacker-chino-detenido-colapsar-dgt-ataco-renfe-aena-hacienda_1_2243706.html"
+  },
+  {
+   "medio": "infoLibre",
+   "linea": "progresista",
+   "grupo": "infolibre",
+   "hora": "31/12 06:00",
+   "titulo": "Una década de ley mordaza sin derogar deja un saldo de casi 3 millones de multas",
+   "url": "https://www.infolibre.es/politica/decada-ley-mordaza-derogar-deja-saldo-3-millones-multas_1_2243750.html"
+  },
+  {
+   "medio": "infoLibre",
+   "linea": "progresista",
+   "grupo": "infolibre",
+   "hora": "30/12 19:20",
+   "titulo": "Ayuso, Feijóo y un informe de la UCO que pedía imputar a Sánchez: los mejores memes de 2026",
+   "url": "https://www.infolibre.es/opinion/humor/tuitometro/ayuso-feijoo-informe-uco-pedia-imputar-sanchez-mejores-memes-2026_1_2242941.html"
+  },
+  {
+   "medio": "infoLibre",
+   "linea": "progresista",
+   "grupo": "infolibre",
+   "hora": "31/12 06:00",
+   "titulo": "‘Armala’: las viudas de Gaza y los límites del feminismo institucional",
+   "url": "https://www.infolibre.es/mediapart/armala-viudas-gaza-limites-feminismo-institucional_1_2243664.html"
+  },
+  {
+   "medio": "infoLibre",
+   "linea": "progresista",
+   "grupo": "infolibre",
+   "hora": "31/12 06:00",
+   "titulo": "El desconocido gigante de hielo antártico cuya fusión podría elevar varios metros el nivel del mar",
+   "url": "https://www.infolibre.es/medioambiente/desconocido-gigante-hielo-antartico-cuya-fusion-elevar-metros-nivel-mar_1_2243746.html"
+  },
+  {
+   "medio": "infoLibre",
+   "linea": "progresista",
+   "grupo": "infolibre",
+   "hora": "31/12 06:01",
+   "titulo": "‘Ink’, implacable relato sobre el momento en que el periodismo se condenó (y con él, la clase obrera)",
+   "url": "https://www.infolibre.es/cultura/cine/ink-implacable-relato-momento-periodismo-condeno-clase-obrera_1_2243569.html"
+  },
+  {
+   "medio": "infoLibre",
+   "linea": "progresista",
+   "grupo": "infolibre",
+   "hora": "30/12 19:20",
+   "titulo": "Europa renuncia al derecho internacional ante Estados Unidos",
+   "url": "https://www.infolibre.es/opinion/ideas-propias/europa-renuncia-derecho-internacional-estados-unidos_129_2243716.html"
+  },
+  {
+   "medio": "infoLibre",
+   "linea": "progresista",
+   "grupo": "infolibre",
+   "hora": "30/12 19:20",
+   "titulo": "'Qui dia passa, any empeny'",
+   "url": "https://www.infolibre.es/opinion/columnas/lengua-suelta/qui-dia-passa-any-empeny_129_2243658.html"
+  },
+  {
+   "medio": "infoLibre",
+   "linea": "progresista",
+   "grupo": "infolibre",
+   "hora": "31/12 06:01",
+   "titulo": "La división de las derechas",
+   "url": "https://www.infolibre.es/del-ayer-y-del-hoy/division-derechas_129_2243253.html"
+  },
+  {
+   "medio": "infoLibre",
+   "linea": "progresista",
+   "grupo": "infolibre",
+   "hora": "31/12 06:01",
+   "titulo": "El Estado del bienestar en la UE y en EEUU: dos formas de entender el progreso",
+   "url": "https://www.infolibre.es/opinion/plaza-publica/bienestar-ue-eeuu-formas-entender-progreso_129_2243538.html"
   },
   {
    "medio": "infoLibre",
@@ -1347,14 +1401,6 @@
    "hora": "30/12 06:00",
    "titulo": "De Caracas a La Habana, un año de amenazas a Cuba",
    "url": "https://www.infolibre.es/mediapart/caracas-habana-ano-amenazas-cuba_1_2243644.html"
-  },
-  {
-   "medio": "infoLibre",
-   "linea": "progresista",
-   "grupo": "infolibre",
-   "hora": "30/12 15:22",
-   "titulo": "Sánchez regresa a la tumba de Azaña en uno de sus últimos actos como presidente",
-   "url": "https://www.infolibre.es/politica/sanchez-regresa-tumba-azana-ultimos-actos-presidente_1_2243735.html"
   },
   {
    "medio": "infoLibre",
@@ -1369,32 +1415,8 @@
    "linea": "progresista",
    "grupo": "infolibre",
    "hora": "30/12 06:00",
-   "titulo": "‘La democracia ilustrada’ cierra 50 años de historia y sátira contra la desmemoria",
-   "url": "https://www.infolibre.es/la-memoria-que-somos/la-democracia-ilustrada/democracia-ilustrada-cierra-50-anos-historia-satira-desmemoria_1_2243665.html"
-  },
-  {
-   "medio": "infoLibre",
-   "linea": "progresista",
-   "grupo": "infolibre",
-   "hora": "30/12 06:00",
-   "titulo": "El nuevo esclavismo invisible en el TintaLibre de enero",
-   "url": "https://www.infolibre.es/tintalibre/nuevo-esclavismo-invisible-tintalibre-enero_1_2243628.html"
-  },
-  {
-   "medio": "infoLibre",
-   "linea": "progresista",
-   "grupo": "infolibre",
-   "hora": "30/12 06:00",
-   "titulo": "‘Harry Potter’ y la magia de una marca formidable",
-   "url": "https://www.infolibre.es/continuara/harry-potter-magia-marca-formidable_1_2243680.html"
-  },
-  {
-   "medio": "infoLibre",
-   "linea": "progresista",
-   "grupo": "infolibre",
-   "hora": "30/12 06:00",
-   "titulo": "Cuba y la batalla por la sucesión de Trump",
-   "url": "https://www.infolibre.es/opinion/ideas-propias/cuba-batalla-sucesion-trump_129_2243661.html"
+   "titulo": "El manual de los bulos de PP y Vox y el contagio del pensamiento ultra",
+   "url": "https://www.infolibre.es/politica/manual-bulos-pp-vox-contagio-pensamiento-ultra_1_2243313.html"
   },
   {
    "medio": "infoLibre",
@@ -1409,336 +1431,352 @@
    "linea": "progresista",
    "grupo": "infolibre",
    "hora": "30/12 06:00",
-   "titulo": "La marquesa y la incultura",
-   "url": "https://www.infolibre.es/club-infolibre/librepensadores/marquesa-incultura_129_2243302.html"
+   "titulo": "El nuevo esclavismo invisible en el TintaLibre de enero",
+   "url": "https://www.infolibre.es/tintalibre/nuevo-esclavismo-invisible-tintalibre-enero_1_2243628.html"
   },
   {
    "medio": "infoLibre",
    "linea": "progresista",
    "grupo": "infolibre",
-   "hora": "30/12 06:00",
-   "titulo": "Cuba",
-   "url": "https://www.infolibre.es/club-infolibre/librepensadores/cuba_129_2243605.html"
+   "hora": "31/12 06:01",
+   "titulo": "Hasta nunca, 2026",
+   "url": "https://www.infolibre.es/club-infolibre/librepensadores/2026_129_2243614.html"
+  },
+  {
+   "medio": "infoLibre",
+   "linea": "progresista",
+   "grupo": "infolibre",
+   "hora": "31/12 06:01",
+   "titulo": "Felices fiestas",
+   "url": "https://www.infolibre.es/club-infolibre/librepensadores/felices-fiestas_129_2243284.html"
+  },
+  {
+   "medio": "infoLibre",
+   "linea": "progresista",
+   "grupo": "infolibre",
+   "hora": "31/12 06:01",
+   "titulo": "Cayetana Álvarez de Toledo y los Santos Inocentes",
+   "url": "https://www.infolibre.es/club-infolibre/librepensadores/cayetana-alvarez-toledo-santos-inocentes_129_2243304.html"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 23:58",
-   "titulo": "La Cañada Real desde dentro: cómo una olímpica ha inculcado los valores del deporte a los niños en riesgo de exclusión social",
-   "url": "https://cadenaser.com/nacional/2026/12/30/la-canada-real-desde-dentro-como-una-olimpica-ha-inculcado-los-valores-del-deporte-a-los-ninos-en-riesgo-de-exclusion-social-cadena-ser/"
+   "hora": "31/12 08:40",
+   "titulo": "Muere un camionero en un accidente de tráfico en Alborea",
+   "url": "https://cadenaser.com/castillalamancha/2026/12/31/muere-un-camionero-en-un-accidente-de-trafico-en-alborea-radio-albacete/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "31/12 00:16",
-   "titulo": "De Los Santos, entre la crítica y la esperanza: \"La situación es caótica\"",
-   "url": "https://cadenaser.com/andalucia/2026/12/30/de-los-santos-entre-la-critica-y-la-esperanza-la-situacion-es-caotica-ser-malaga/"
+   "hora": "31/12 06:35",
+   "titulo": "El repaso político de un 2026 marcado por el cambio de gobierno en 'El Pulso' de Hoy por Hoy",
+   "url": "https://cadenaser.com/nacional/2026/12/31/el-repaso-politico-de-un-2026-marcado-por-el-cambio-de-gobierno-en-el-pulso-de-hoy-por-hoy-cadena-ser/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "31/12 00:14",
-   "titulo": "Nedovic devuelve la ilusión y el Unicaja sigue opositando a la Copa (90-83)",
-   "url": "https://cadenaser.com/andalucia/2026/12/30/nedovic-devuelve-la-ilusion-y-el-unicaja-sigue-opositando-a-la-copa-90-83-ser-malaga/"
+   "hora": "31/12 08:39",
+   "titulo": "Invertirán más de 11 millones para mejorar la calidad del agua en el Consorcio Plan Écija",
+   "url": "https://cadenaser.com/andalucia/2026/12/31/invertiran-mas-de-11-millones-para-mejorar-la-calidad-del-agua-en-el-consorcio-plan-ecija-ser-andalucia-centro/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 23:29",
-   "titulo": "Netanyahu se niega a abandonar la residencia destinada al primer ministro Eisenkot",
-   "url": "https://cadenaser.com/nacional/2026/12/30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot-cadena-ser/"
+   "hora": "31/12 08:38",
+   "titulo": "El Marco Polo de Italo Calvino: traficante de sueños",
+   "url": "https://cadenaser.com/castillayleon/2026/12/31/el-marco-polo-de-italo-calvino-traficante-de-suenos-radio-bierzo/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 23:14",
-   "titulo": "Carlos Botana: \"En cuanto se forme el nuevo Gobierno, pediré ir a Madrid para reclamar la categoría de puerto nodal\"",
-   "url": "https://cadenaser.com/galicia/2026/12/30/carlos-botana-en-cuanto-se-forme-el-nuevo-gobierno-pedire-ir-a-madrid-para-reclamar-la-categoria-de-puerto-nodal-radio-vigo/"
+   "hora": "31/12 08:38",
+   "titulo": "Haría denuncia en el SEPRONA y la Guardia Civil los vertidos de aguas fecales en el norte de Lanzarote",
+   "url": "https://cadenaser.com/canarias/2026/12/31/haria-denuncia-en-el-seprona-y-la-guardia-civil-los-vertidos-de-aguas-fecales-en-el-norte-de-lanzarote-ser-lanzarote/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 22:59",
-   "titulo": "Una experta en ciberseguridad destapa la cara oculta de los ciberataques: \"Estamos teniendo más brechas de las que nos comunican\"",
-   "url": "https://cadenaser.com/nacional/2026/12/30/una-experta-en-ciberseguridad-destapa-la-cara-oculta-de-los-ciberataques-estamos-teniendo-mas-brechas-de-las-que-nos-comunican-cadena-ser/"
+   "hora": "31/12 08:38",
+   "titulo": "El efecto mariposa que pudo cambiar la historia de Bellingham en el Real Madrid: el fichaje que nunca llegó y que acabó marcando su futuro",
+   "url": "https://cadenaser.com/nacional/2026/12/31/el-efecto-mariposa-que-pudo-cambiar-la-historia-de-bellingham-en-el-real-madrid-el-fichaje-que-nunca-llego-y-que-acabo-marcando-su-futuro-cadena-ser/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 23:06",
-   "titulo": "UCAM Murcia cierra 2026 con victoria ante un Palacio abarrotado",
-   "url": "https://cadenaser.com/murcia/2026/12/30/ucam-murcia-cierra-2026-con-victoria-ante-un-palacio-abarrotado-radio-murcia/"
+   "hora": "31/12 08:36",
+   "titulo": "Un informe de la CIA contradice a Trump y asegura que los drones cubanos no tienen capacidad para alcanzar a EEUU",
+   "url": "https://cadenaser.com/nacional/2026/12/31/un-informe-de-la-cia-contradice-a-trump-y-asegura-que-los-drones-cubanos-no-tienen-capacidad-para-alcanzar-a-eeuu-cadena-ser/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 23:06",
-   "titulo": "Ucrania boicotea el Concierto de Año Nuevo de Viena por la elección de un director ruso",
-   "url": "https://cadenaser.com/nacional/2026/12/30/ucrania-boicotea-el-concierto-de-ano-nuevo-de-viena-por-la-eleccion-de-un-director-ruso-cadena-ser/"
+   "hora": "30/12 18:14",
+   "titulo": "La compañía lorquina Del Molino Producciones llena las diez funciones de 'El Grinch' en el Teatro Romea de Murcia",
+   "url": "https://cadenaser.com/murcia/2026/12/30/la-compania-lorquina-del-molino-producciones-llena-las-diez-funciones-de-el-grinch-en-el-teatro-romea-de-murcia-radio-lorca/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 23:03",
-   "titulo": "Rosa Castells: \"El MACA garantiza que siempre vas a salir del museo siendo una persona diferente\"",
-   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/30/rosa-castells-el-maca-garantiza-que-siempre-vas-a-salir-del-museo-siendo-una-persona-diferente-radio-alicante/"
+   "hora": "30/12 09:51",
+   "titulo": "La Federación de Mujeres de Lorca presenta un protocolo para saber cómo actuar ante una agresión sexual",
+   "url": "https://cadenaser.com/murcia/2026/12/30/la-federacion-de-mujeres-de-lorca-presenta-un-protocolo-para-saber-como-actuar-ante-una-agresion-sexual-radio-lorca/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 23:01",
-   "titulo": "Una experta en videojuegos desmonta el mito de que los hombres juegan más que las mujeres",
-   "url": "https://cadenaser.com/nacional/2026/12/30/una-experta-en-videojuegos-desmonta-el-mito-de-que-los-hombres-juegan-mas-que-las-mujeres-cadena-ser/"
+   "hora": "30/12 18:44",
+   "titulo": "'Fosca', de Inma Pelegrín, se convierte en el libro más vendido de la historia de la librería Futuro Imperfecto de Lorca",
+   "url": "https://cadenaser.com/murcia/2026/12/30/fosca-de-inma-pelegrin-se-convierte-en-el-libro-mas-vendido-de-la-historia-de-la-libreria-futuro-imperfecto-de-lorca-radio-lorca/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 23:01",
-   "titulo": "Abel Caballero: \"Le pido al Gobierno saliente y al entrante que acuerden la gratuidad total e inmediata de toda la AP-9\"",
-   "url": "https://cadenaser.com/galicia/2026/12/30/abel-caballero-le-pido-al-gobierno-saliente-y-al-entrante-que-acuerden-la-gratuidad-total-e-inmediata-de-toda-la-ap-9-radio-vigo/"
+   "hora": "31/12 08:32",
+   "titulo": "Montitxelvo recupera el Camí del Molinet con una inversión municipal de 21.838 euros",
+   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/31/montitxelvo-recupera-el-cami-del-molinet-con-una-inversion-municipal-de-21838-euros-radio-ontinyent/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 22:54",
-   "titulo": "Óscar Sielva: \"Este 2026 no ha salido nada, se han hecho muchas cosas mal y a la vista está dónde estamos\"",
-   "url": "https://cadenaser.com/aragon/2026/12/30/oscar-sielva-este-2026-no-ha-salido-nada-se-han-hecho-muchas-cosas-mal-y-a-la-vista-esta-donde-estamos-radio-huesca/"
+   "hora": "31/12 08:32",
+   "titulo": "Nules promociona un año más el consumo de clemenules en Nochevieja",
+   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/31/nules-promociona-un-ano-mas-el-consumo-de-clemenules-en-nochevieja-radio-castellon/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 12:15",
-   "titulo": "Lobe Huesca La Magia apuesta por la continuidad de Imru Duke y vuelve al Palacio ante Benicarló en un partido solidario",
-   "url": "https://cadenaser.com/aragon/2026/12/30/lobe-huesca-la-magia-apuesta-por-la-continuidad-de-imru-duke-y-quiere-hacerse-fuerte-en-casa-ante-benicarlo-radio-huesca/"
+   "hora": "31/12 08:30",
+   "titulo": "Aquí Catalunya: el no pessebre de Nadal de Manuel Delgado i conversem amb l'escriptora Laura Gost",
+   "url": "https://cadenaser.com/cataluna/2026/12/31/aqui-catalunya-el-no-pessebre-de-nadal-de-manuel-delgado-i-conversem-amb-lescriptora-laura-gost-sercat/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 12:41",
-   "titulo": "El Huesca hace oficial la llegada de Alex Domínguez para reforzar la portería",
-   "url": "https://cadenaser.com/aragon/2026/12/30/el-huesca-hace-oficial-la-llegada-de-alex-dominguez-para-reforzar-la-porteria-radio-huesca/"
+   "hora": "30/12 14:10",
+   "titulo": "La vivienda ha sido la gran protagonista de 2026",
+   "url": "https://cadenaser.com/baleares/2026/12/30/la-vivienda-ha-sido-la-gran-protagonista-de-2026-radio-mallorca/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 22:52",
-   "titulo": "Un extrabajador de Rockstar revela cómo funciona el secretismo detrás de 'GTA VI': \" \"No se debe hablar del producto de manera individualista\"",
-   "url": "https://cadenaser.com/nacional/2026/12/30/un-extrabajador-de-rockstar-revela-como-funciona-el-secretismo-detras-de-gta-vi-no-se-debe-hablar-del-producto-de-manera-individualista-cadena-ser/"
+   "hora": "31/12 08:20",
+   "titulo": "Burriana clausura las XXIX Jornadas Multideportivas y de Hábitos Saludables de Navidad",
+   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/31/burriana-clausura-las-xxix-jornadas-multideportivas-y-de-habitos-saludables-de-navidad-radio-castellon/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 22:51",
-   "titulo": "Carlos Botana: \"Queremos entrar como socio en la gestión del apartadero ferroviario de la Plisan\"",
-   "url": "https://cadenaser.com/galicia/2026/12/30/carlos-botana-queremos-entrar-como-socio-en-la-gestion-del-apartadero-ferroviario-de-la-plisan-radio-vigo/"
+   "hora": "31/12 08:27",
+   "titulo": "Platos preparados, el tsunami de Ozempic y otro número 1: resumen gastronómico de 2026",
+   "url": "https://cadenaser.com/nacional/2026/12/31/platos-preparados-el-tsunami-de-ozempic-y-otro-numero-1-resumen-gastronomico-de-2026-cadena-ser/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 22:35",
-   "titulo": "\"¿Por qué esperar a la jubilación para hacer lo que queremos?\": tres amigos juntan más de 60.000 euros para dar la vuelta al mundo",
-   "url": "https://cadenaser.com/nacional/2026/12/30/por-que-esperar-a-la-jubilacion-para-hacer-lo-que-queremos-tres-amigos-juntan-mas-de-60000-euros-para-dar-la-vuelta-al-mundo-cadena-ser/"
+   "hora": "31/12 08:26",
+   "titulo": "Jubilarse en 2027: peores condiciones en Canarias que en el resto de España",
+   "url": "https://cadenaser.com/canarias/2026/12/31/jubilarse-en-2027-peores-condiciones-en-canarias-que-en-el-resto-de-espana-ser-las-palmas/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 22:25",
-   "titulo": "Entra en vigor la nueva tregua de Año Nuevo entre Rusia y Ucrania",
-   "url": "https://cadenaser.com/nacional/2026/12/30/rusia-y-ucrania-se-preparan-para-una-nueva-tregua-por-ano-nuevo-entre-ataques-mortales-y-un-intercambio-de-prisioneros-cadena-ser/"
+   "hora": "30/12 14:19",
+   "titulo": "Baleares recurre por novena vez el traslado de menores no acompañados desde Melilla y Canarias",
+   "url": "https://cadenaser.com/baleares/2026/12/30/baleares-recurre-por-novena-vez-el-traslado-de-menores-no-acompanados-desde-melilla-y-canarias-radio-mallorca/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 22:22",
-   "titulo": "Álvaro Arbeloa, sentenciado: el Fulham pierde contra el Arsenal y el despido del español puede ser inminente",
-   "url": "https://cadenaser.com/nacional/2026/12/30/alvaro-arbeloa-sentenciado-el-fulham-pierde-contra-el-arsenal-y-el-despido-del-espanol-puede-ser-inminente-cadena-ser/"
+   "hora": "30/12 18:36",
+   "titulo": "Tuberculosis, la amenaza que acecha",
+   "url": "https://cadenaser.com/castillayleon/2026/12/30/tuberculosis-la-amenaza-que-acecha-radio-bierzo/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 22:19",
-   "titulo": "El Elda Prestigio ante La Rioja (24-14) en su vuelta a la liga",
-   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/30/el-elda-prestigio-ante-la-rioja-24-14-en-su-vuelta-a-la-liga-radio-elda/"
+   "hora": "30/12 14:33",
+   "titulo": "Mikel Alonso, neurocientífico bilbaíno: \"Nuestro cerebro no está pendiente de que seamos felices, sino de sobrevivir\"",
+   "url": "https://cadenaser.com/euskadi/2026/12/30/mikel-alonso-neurocientifico-bilbaino-nuestro-cerebro-no-esta-pendiente-de-que-seamos-felices-sino-de-sobrevivir-radio-bilbao/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 22:09",
-   "titulo": "Loles León defiende las discusiones familiares en Navidad: \"Nos hemos quitado las caretas\"",
-   "url": "https://cadenaser.com/nacional/2026/12/30/loles-leon-defiende-las-discusiones-familiares-en-navidad-nos-hemos-quitado-las-caretas-cadena-ser/"
+   "hora": "31/12 08:03",
+   "titulo": "Linares refuerza la seguridad de Nochevieja en la recta final del dispositivo navideño",
+   "url": "https://cadenaser.com/andalucia/2026/12/31/linares-refuerza-la-seguridad-de-nochevieja-en-la-recta-final-del-dispositivo-navideno-radio-linares/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 22:02",
-   "titulo": "Susana Herrán abandona la Alcaldía de Castro Urdiales tras convertirse en diputada del Congreso",
-   "url": "https://cadenaser.com/cantabria/2026/12/30/susana-herran-abandona-la-alcaldia-de-castro-urdiales-tras-convertirse-en-diputada-del-congreso-ser-castro-urdiales/"
+   "hora": "31/12 08:16",
+   "titulo": "Los pequeños ondenses dan la bienvenida a 2027 con su particular Nochevieja infantil",
+   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/31/los-pequenos-ondenses-dan-la-bienvenida-a-2027-con-su-particular-nochevieja-infantil-radio-castellon/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 11:41",
-   "titulo": "Detenido un directivo del Club Hielo Jaca tras detectar una cámara de grabación no autorizada en un vestuario femenino",
-   "url": "https://cadenaser.com/aragon/2026/12/30/el-club-hielo-jaca-destituye-a-un-directivo-tras-detectar-una-camara-de-grabacion-no-autorizada-en-un-vestuario-femenino-radio-jaca-ser-pirineos/"
+   "hora": "30/12 09:15",
+   "titulo": "Las reservas para Nochevieja se disparan en el interior de la provincia de Castellón",
+   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/30/las-reservas-para-nochevieja-se-disparan-en-el-interior-de-la-provincia-de-castellon-radio-castellon/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 20:32",
-   "titulo": "San Silvestre en Logroño: estas son las afecciones al tráfico y los cambios en los autobuses de la capital",
-   "url": "https://cadenaser.com/rioja/2026/12/30/san-silvestre-en-logrono-estas-son-las-afecciones-al-trafico-y-los-cambios-en-los-autobuses-de-la-capital-radio-rioja/"
+   "hora": "31/12 08:00",
+   "titulo": "Acaba el mandato de Guterres con una ONU cada vez más impotente frente a la escalada de violencia mundial",
+   "url": "https://cadenaser.com/nacional/2026/12/31/acaba-el-mandato-de-guterres-con-una-onu-cada-vez-mas-impotente-frente-a-la-escalada-de-violencia-mundial-cadena-ser/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 21:55",
-   "titulo": "La San Silvestre eldense reúne a 6.223 participantes en su 44ª edición",
-   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/30/la-san-silvestre-eldense-reune-a-6223-participantes-en-su-44-edicion-radio-elda/"
+   "hora": "31/12 08:06",
+   "titulo": "Consejos para la vida diaria de los mayores con Reifs",
+   "url": "https://cadenaser.com/andalucia/2026/12/31/consejos-para-la-vida-diaria-de-los-mayores-con-reifs-radio-jaen/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 21:20",
-   "titulo": "Una desarrolladora de videojuegos, tajante sobre las críticas a la protagonista de 'GTA VI': \"Sigue siendo un sector muy masculinizado\"",
-   "url": "https://cadenaser.com/nacional/2026/12/30/una-desarrolladora-de-videojuegos-tajante-sobre-las-criticas-a-la-protagonista-de-gta-vi-sigue-siendo-un-sector-muy-masculinizado-cadena-ser/"
+   "hora": "31/12 08:05",
+   "titulo": "Jaén Merece Más asegura que el tranvía no cumple con las frecuencias y pide a la Junta que lo corrija",
+   "url": "https://cadenaser.com/andalucia/2026/12/31/jaen-merece-mas-asegura-que-el-tranvia-no-cumple-con-las-frecuencias-y-pide-a-la-junta-que-lo-corrija-radio-jaen/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 21:19",
-   "titulo": "La SD Huesca abrirá la jornada 20 el viernes 15 de enero",
-   "url": "https://cadenaser.com/aragon/2026/12/30/la-sd-huesca-abrira-la-jornada-20-el-viernes-15-de-enero-radio-huesca/"
+   "hora": "31/12 08:03",
+   "titulo": "Las borrascas, el Tratado de Gibraltar y el Caso Landaluce marcan un 2026 histórico en el Campo de Gibraltar",
+   "url": "https://cadenaser.com/andalucia/2026/12/31/las-borrascas-el-tratado-de-gibraltar-y-el-caso-landaluce-marcan-un-2026-historico-en-el-campo-de-gibraltar-radio-algeciras/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 21:16",
-   "titulo": "El Barça de Sekulic toca fondo en Estambul con una sonrojante derrota (101-75) ante Anadolu Efes",
-   "url": "https://cadenaser.com/nacional/2026/12/30/el-barca-de-sekulic-toca-fondo-en-estambul-con-una-sonrojante-derrota-ante-anadolu-efes-cadena-ser/"
+   "hora": "31/12 08:03",
+   "titulo": "La Hermandad de Donantes de sangre anuncia sus primeras citas del año",
+   "url": "https://cadenaser.com/castillayleon/2026/12/31/la-hermandad-de-donantes-de-sangre-anuncia-sus-primeras-citas-del-ano-radio-aranda/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 21:12",
-   "titulo": "Ton Ripoll, jugador del Sabadell: \"Hem demostrat que podem competir contra tothom\"",
-   "url": "https://cadenaser.com/cataluna/2026/12/30/ton-ripoll-jugador-del-sabadell-hem-demostrat-que-podem-competir-contra-tothom-sercat/"
+   "hora": "31/12 08:00",
+   "titulo": "Comisiones Obreras pide a Educación que aclare si la caída de Educarm es por un ciberataque",
+   "url": "https://cadenaser.com/murcia/2026/12/31/comisiones-obreras-pide-a-educacion-que-aclare-si-la-caida-de-educarm-es-por-un-ciberataque-radio-murcia/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 20:48",
-   "titulo": "\"Las bombas no tienen nombre ni apellido\": La comunidad cubana en Extremadura condena el ataque de EEUU contra Cuba",
-   "url": "https://cadenaser.com/extremadura/2026/12/30/las-bombas-no-tienen-nombre-ni-apellido-la-comunidad-cubana-en-extremadura-condena-el-ataque-de-eeuu-contra-cuba-radio-extremadura/"
+   "hora": "31/12 07:57",
+   "titulo": "Las claves políticas que marcarán el año 2027 en España",
+   "url": "https://cadenaser.com/video/nacional/2026/12/31/las-claves-politicas-que-marcaran-el-ano-2027-en-espana-cadena-ser/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 10:48",
-   "titulo": "Un desembarco blanquiazul para la historia: 1.500 tinerfeñistas en el sector visitante y la mirada puesta en los 2.000 para animar al CD Tenerife en el derbi",
-   "url": "https://cadenaser.com/canarias/2026/12/30/un-desembarco-blanquiazul-para-la-historia-1500-tinerfenistas-en-el-sector-visitante-y-la-mirada-puesta-en-los-2000-para-animar-al-cd-tenerife-en-el-derbi-radio-club-tenerife/"
+   "hora": "31/12 07:48",
+   "titulo": "\"Yo soy de Elda, señores\": ingenio y orgullo eldense en la San Silvestre",
+   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/31/yo-soy-de-elda-senores-ingenio-y-orgullo-eldense-en-la-san-silvestre-radio-elda/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 20:22",
-   "titulo": "PP y Vox, lejos de decidir cómo quieren convivir a menos de dos semanas de la investidura",
-   "url": "https://cadenaser.com/nacional/2026/12/30/pp-y-vox-lejos-de-decidir-como-quieren-convivir-a-menos-de-dos-semanas-de-la-investidura-cadena-ser/"
+   "hora": "30/12 17:03",
+   "titulo": "Arturo Lezcano: \"Simbolicamente, en Cuba creouse a Galicia contemporánea\"",
+   "url": "https://cadenaser.com/galicia/2026/12/30/arturo-lezcano-simbolicamente-en-cuba-creouse-a-galicia-contemporanea-radio-coruna/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 19:34",
-   "titulo": "La regeneración soy yo",
-   "url": "https://cadenaser.com/andalucia/2026/12/30/la-regeneracion-soy-yo-radio-sevilla/"
+   "hora": "31/12 07:46",
+   "titulo": "El Leyma Coruña conquista el derbi gallego ante el Breogán y logra su primera victoria a domicilio (97-104)",
+   "url": "https://cadenaser.com/galicia/2026/12/31/el-leyma-coruna-conquista-el-derbi-gallego-ante-el-breogan-y-logra-su-primera-victoria-a-domicilio-97-104-radio-coruna/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 20:00",
-   "titulo": "Mayor presencia de gente joven, uno de los objetivos del banco de sangre para este 2027",
-   "url": "https://cadenaser.com/extremadura/2026/12/30/mayor-presencia-de-gente-joven-uno-de-los-objetivos-del-banco-de-sangre-para-este-2027-radio-extremadura/"
+   "hora": "31/12 07:47",
+   "titulo": "El euríbor se dispara en 2026 y encarece las hipotecas más de mil euros al año",
+   "url": "https://cadenaser.com/nacional/2026/12/31/el-euribor-se-dispara-en-2026-y-encarece-las-hipotecas-mas-de-mil-euros-al-ano-cadena-ser/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 19:51",
-   "titulo": "El Gobierno regional y los sindicatos llegan a un acuerdo para mejorar las condiciones de los bomberos del CEIS e incorporar 120 efectivos hasta 2029",
-   "url": "https://cadenaser.com/murcia/2026/12/30/el-gobierno-regional-y-los-sindicatos-llegan-a-un-acuerdo-para-mejorar-las-condiciones-de-los-bomberos-del-ceis-e-incorporar-120-efectivos-hasta-2029-radio-murcia/"
+   "hora": "31/12 07:45",
+   "titulo": "Así despidió Jerez a su payaso 'Tranquilino'",
+   "url": "https://cadenaser.com/andalucia/2026/12/31/asi-despidio-jerez-a-su-payaso-tranquilino-radio-jerez/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 19:49",
-   "titulo": "La supervisora de efectos visuales de 'La Bola Negra' explica los secretos de la película: \"Si no lo decimos, nadie lo iba a saber\"",
-   "url": "https://cadenaser.com/nacional/2026/12/30/la-supervisora-de-efectos-visuales-de-la-bola-negra-explica-los-secretos-de-la-pelicula-si-no-lo-decimos-nadie-lo-iba-a-saber-cadena-ser/"
+   "hora": "31/12 07:42",
+   "titulo": "Rafa Calatayud Giner recoge más de tres décadas de trayectoria musical en su primer libro, 'Un músico cualquiera'",
+   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/31/rafa-calatayud-giner-recoge-mas-de-tres-decadas-de-trayectoria-musical-en-su-primer-libro-un-musico-cualquiera-radio-ontinyent/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 19:47",
-   "titulo": "RGS2 cierra un 2026 en su proyecto empresarial y proyección internacional",
-   "url": "https://cadenaser.com/castillalamancha/2026/12/30/rgs2-cierra-un-2026-en-su-proyecto-empresarial-y-proyeccion-internacional-ser-alcazar/"
+   "hora": "31/12 07:42",
+   "titulo": "Condenado a seis meses de prisión por humillar al portero de su edificio de Benicàssim por su condición de extranjero",
+   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/31/condenado-a-seis-meses-de-prision-por-humillar-al-portero-de-su-edificio-de-benicassim-por-su-condicion-de-extranjero-radio-castellon/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 19:47",
-   "titulo": "PLD Space cierra 2026 con avances decisivos en el programa MIURA 5 y en su consolidación industrial y comercial",
-   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/30/pld-space-cierra-2026-con-avances-decisivos-en-el-programa-miura-5-y-en-su-consolidacion-industrial-y-comercial-radio-elche/"
+   "hora": "31/12 07:40",
+   "titulo": "Cómo hacer palomitas de langostino: \"Al nivel de las croquetas, no llegan a la mesa\"",
+   "url": "https://cadenaser.com/nacional/2026/12/31/como-hacer-palomitas-de-langostino-al-nivel-de-las-croquetas-no-llegan-a-la-mesa-cadena-ser/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 19:42",
-   "titulo": "Los Reyes Magos llenan de ilusión el Hospital Universitario del Vinalopó con su visita a los pacientes",
-   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/30/los-reyes-magos-llenan-de-ilusion-el-hospital-universitario-del-vinalopo-con-su-visita-a-los-pacientes-radio-elche/"
+   "hora": "30/12 09:08",
+   "titulo": "Qué hacer en Nochevieja y Año Nuevo en la Costera, la Ribera y la Canal: todos los planes para cerrar y abrir el año",
+   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/30/que-hacer-en-nochevieja-y-ano-nuevo-en-la-costera-la-ribera-y-la-canal-todos-los-planes-del-30-31-y-1-radio-xativa/"
   },
   {
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "30/12 09:13",
-   "titulo": "Giovanni Montà, investigador de la UPV, galardonado por sus trabajos contra la sumisión química y el tratamiento del cáncer",
-   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/30/giovanni-monta-investigador-de-la-upv-galardonado-por-sus-trabajos-contra-la-sumision-quimica-y-el-tratamiento-del-cancer-radio-valencia/"
+   "hora": "31/12 07:37",
+   "titulo": "La Junta compra por cerca de un millón de euros un edificio para la nueva sede judicial en Estepa",
+   "url": "https://cadenaser.com/andalucia/2026/12/31/la-junta-compra-por-cerca-de-un-millon-de-euros-un-edificio-para-la-nueva-sede-judicial-en-estepa-ser-andalucia-centro/"
   },
   {
    "medio": "El Mundo",
@@ -1901,36 +1939,196 @@
    "url": "https://www.elmundo.es/espana/2026/12/30/6b34b78221efa0d12c8b456f.html"
   },
   {
-   "medio": "El Mundo",
+   "medio": "ABC",
    "linea": "conservadora",
-   "grupo": "unidad-editorial",
-   "hora": "30/12 02:20",
-   "titulo": "El año más negro de la violencia machista tras una ruptura: el 56% de las víctimas mortales, asesinadas por ex parejas",
-   "url": "https://www.elmundo.es/espana/2026/12/30/6b2d1c14e9cf4a85558b4584.html"
+   "grupo": "vocento",
+   "hora": "31/12 08:26",
+   "titulo": "Cultos al Niño Jesús en la agenda de las hermandades de Córdoba",
+   "url": "https://www.abc.es/espana/andalucia/cordoba/semana-santa/cultos-nino-jesus-agenda-hermandades-cordoba-20261231082616-nts.html"
   },
   {
-   "medio": "El Mundo",
+   "medio": "ABC",
    "linea": "conservadora",
-   "grupo": "unidad-editorial",
-   "hora": "30/12 02:20",
-   "titulo": "Vivas pide a Feijóo \"una estrategia de Estado\" para Ceuta con \"10 ejes prioritarios\": de devolver a los 11.000 inmigrantes que quedan en la ciudad a mejoras fiscales",
-   "url": "https://www.elmundo.es/espana/2026/12/30/6b33c931e4d4d889758b45aa.html"
+   "grupo": "vocento",
+   "hora": "31/12 08:23",
+   "titulo": "Aucorsa alcanza los 21,7 millones de pasajeros hasta noviembre y se asegura un ejercicio histórico",
+   "url": "https://www.abc.es/espana/andalucia/cordoba/aucorsa-alcanza-217-millones-pasajeros-noviembre-asegura-20261231082136-nts.html"
   },
   {
-   "medio": "El Mundo",
+   "medio": "ABC",
    "linea": "conservadora",
-   "grupo": "unidad-editorial",
-   "hora": "30/12 00:01",
-   "titulo": "Begoña Gómez, de la Moncloa al banquillo: pendiente del juicio y la Fiscalía Europea",
-   "url": "https://www.elmundo.es/espana/2026/12/30/6b33ff10e4d4d8951d8b4587.html"
+   "grupo": "vocento",
+   "hora": "31/12 08:22",
+   "titulo": "2027: que nos encuentre la vida",
+   "url": "https://www.abc.es/espana/andalucia/cordoba/2027-encuentre-vida-20261231082257-nts.html"
   },
   {
-   "medio": "El Mundo",
+   "medio": "ABC",
    "linea": "conservadora",
-   "grupo": "unidad-editorial",
-   "hora": "29/12 22:46",
-   "titulo": "Emma Larreta sobrevivió a 27 puñaladas de su ex pareja: \"Vino a por mí para matarme\"",
-   "url": "https://www.elmundo.es/espana/2026/12/29/6b2d1e9cfdddffad1b8b457e.html"
+   "grupo": "vocento",
+   "hora": "31/12 08:22",
+   "titulo": "La cifra de empresas se estanca en Córdoba en 46.712 mientras crece en España",
+   "url": "https://www.abc.es/espana/andalucia/cordoba/cifra-empresas-estanca-cordoba-46712-crece-espana-20261231082143-nts.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 08:21",
+   "titulo": "Córdoba, decimosexta provincia de España con menos empresas por cada 1.000 habitantes",
+   "url": "https://www.abc.es/espana/andalucia/cordoba/cordoba-decimosexta-provincia-espana-empresas-1000-habitantes-20261231082140-nts.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 07:55",
+   "titulo": "Recorrido de la San Silvestre Vallecana 2026, kilómetro a kilómetro: dónde ganar tiempo y en qué punto empieza la cuesta de la Albufera",
+   "url": "https://www.abc.es/espana/madrid/recorrido-san-silvestre-vallecana-2026-kilometro-kilometro-20261231040000-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 07:46",
+   "titulo": "El PSOE andaluz se prepara para la salida de María Jesús Montero tras su salto al Senado: «No aguanta otra campaña»",
+   "url": "https://www.abc.es/espana/andalucia/psoe-andaluz-prepara-escenario-maria-jesus-montero-20261230070717-nts.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 07:41",
+   "titulo": "Supermercados y centros comerciales que abren en Granada el 1 de enero: estos son los horarios de Año Nuevo",
+   "url": "https://www.abc.es/espana/andalucia/granada/supermercados-centros-comerciales-abren-granada-enero-horarios-20261231074107-nts.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 07:40",
+   "titulo": "Supermercados y centros comerciales que abren en Almería el 1 de enero: estos son los horarios de Año Nuevo",
+   "url": "https://www.abc.es/espana/andalucia/almeria/supermercados-centros-comerciales-abren-almeria-enero-horarios-20261231074037-nts.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 07:22",
+   "titulo": "Cazorla celebra el renacer del 'tabaco de pastor' y halla una flor única en el mundo",
+   "url": "https://www.abc.es/espana/andalucia/jaen/cazorla-celebra-renacer-tabaco-pastor-halla-flor-20261231072243-nts.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 07:15",
+   "titulo": "El tren de la Costa, el eterno proyecto que nunca se encarrila en Málaga",
+   "url": "https://www.abc.es/espana/andalucia/malaga/tren-costa-eterno-proyecto-nunca-encarrila-malaga-20261231071523-nts.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 07:15",
+   "titulo": "Almería, territorio de expansión para las narcolanchas: las mafias convierten su costa en una base logística",
+   "url": "https://www.abc.es/espana/andalucia/almeria/almeria-territorio-expansion-narcolanchas-mafias-convierten-costa-20261231071501-nts.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 06:58",
+   "titulo": "La gripe y el Covid causan estragos en las Urgencias de Granada y Málaga con picos en Sevilla",
+   "url": "https://www.abc.es/espana/andalucia/gripe-covid-causan-estragos-urgencias-granada-malaga-20261231065854-nts.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 06:57",
+   "titulo": "María Jesús Montero cobrará 2.272 euros más de sueldo en 14 pagas tras su elección como vicepresidenta del Senado",
+   "url": "https://www.abc.es/espana/andalucia/maria-jesus-montero-cobrara-2272-euros-sueldo-20261231065756-nts.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 06:30",
+   "titulo": "Así es el castillo cerca de Madrid que se compraron Santiago Segura y José Mota: una fortaleza medieval a los pies de la Sierra de Guadarrama",
+   "url": "https://www.abc.es/espana/castilla-leon/castillo-cerca-madrid-compraron-santiago-segura-jose-20261231063000-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 06:00",
+   "titulo": "La Puerta Santa se abre para dar inicio al Xacobeo más ambicioso de la historia",
+   "url": "https://www.abc.es/espana/galicia/santiago-abre-puerta-santa-iniciar-xacobeo-ambicioso-20261230060004-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 05:30",
+   "titulo": "Horario especial de Mercadona hoy, jueves 31 de diciembre, por Nochevieja: a qué hora abren y cierran sus supermercados",
+   "url": "https://www.abc.es/espana/comunidad-valenciana/horario-especial-mercadona-hoy-jueves-diciembre-nochevieja-20261231053000-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 05:00",
+   "titulo": "San Silvestre Toledana 2026 hoy: horario, recorrido y cortes de tráfico previstos hoy por la carrera en Toledo",
+   "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/san-silvestre-toledana-2026-hoy-horario-recorrido-cortes-traficos-carrera-toledo-20261231050000-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 05:00",
+   "titulo": "Castillo de Nochevieja en Valencia y espectáculo de drones hoy: horario y ubicación",
+   "url": "https://www.abc.es/espana/comunidad-valenciana/castillo-nochevieja-valencia-espectaculo-drones-hoy-horario-20261231050000-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 05:00",
+   "titulo": "Cursa dels Nassos 2026 hoy: horario, recorrido y cortes de tráfico en Barcelona por la carrera",
+   "url": "https://www.abc.es/espana/cataluna/cursa-dels-nassos-2026-hoy-horario-recorrido-20261231050000-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 05:00",
+   "titulo": "Horarios del TRAM de Alicante antes y después de las campanadas de Nochevieja",
+   "url": "https://www.abc.es/espana/comunidad-valenciana/alicante/horarios-tram-alicante-despues-campanadas-nochevieja-20261231050000-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 05:00",
+   "titulo": "Fiesta de Nochevieja en la Plaza del Ayuntamiento de Valencia: horarios y actuaciones",
+   "url": "https://www.abc.es/espana/comunidad-valenciana/fiesta-nochevieja-plaza-ayuntamiento-valencia-horarios-actuaciones-20261231050000-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 05:00",
+   "titulo": "Nueva jornada laboral para profesores, sanitarios y funcionarios de la Generalitat Valenciana desde el 1 de enero",
+   "url": "https://www.abc.es/espana/comunidad-valenciana/nueva-jornada-laboral-profesores-sanitarios-funcionarios-generalitat-20261231050000-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "31/12 05:00",
+   "titulo": "Horarios de Metrovalencia en Nochevieja: servicio ininterrumpido el 31 de diciembre y el 1 de enero",
+   "url": "https://www.abc.es/espana/comunidad-valenciana/horarios-metrovalencia-nochevieja-servicios-especiales-diciembre-enero-20261231050000-nt.html"
   },
   {
    "medio": "ABC",
@@ -1941,196 +2139,60 @@
    "url": "https://www.abc.es/espana/madrid/caza-kevin-pistolero-ejecuto-tiro-cabeza-gerente-20261231005517-nt.html"
   },
   {
-   "medio": "ABC",
+   "medio": "La Razón",
    "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "31/12 00:55",
-   "titulo": "El ex jefe de los espías de Marruecos denuncia que el régimen filtra imágenes de su hija de tres años obtenidas por Pegasus",
-   "url": "https://www.abc.es/espana/jefe-espias-marruecos-denuncia-regimen-filtra-imagenes-20261231005247-nt.html"
+   "grupo": "planeta",
+   "hora": "31/12 03:47",
+   "titulo": "Feijóo busca espantar el espíritu de las «dos almas» en la coalición",
+   "url": "https://www.larazon.es/espana/feijoo-busca-espantar-espiritu-dos-almas-coalicion_202612316b3551b9187d0d4959c48e20.html"
   },
   {
-   "medio": "ABC",
+   "medio": "La Razón",
    "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "31/12 00:54",
-   "titulo": "Las «travesuras» nacionalistas ante el Rey",
-   "url": "https://www.abc.es/espana/travesuras-nacionalista-actos-rey-20261231005311-nt.html"
+   "grupo": "planeta",
+   "hora": "31/12 03:46",
+   "titulo": "Política Zootrópolis",
+   "url": "https://www.larazon.es/espana/politica-zootropolis_202612316b3504cda7447d0a78ced943.html"
   },
   {
-   "medio": "ABC",
+   "medio": "La Razón",
    "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "31/12 00:30",
-   "titulo": "Salvador Bartolozzi, el rey mago de los cuentos",
-   "url": "https://www.abc.es/espana/madrid/salvador-bartolozzi-rey-mago-cuentos-20261231002846-nt.html"
+   "grupo": "planeta",
+   "hora": "31/12 03:46",
+   "titulo": "El Tribunal Supremo ultima su decisión definitiva sobre la «ley de nietos», que apunta a enero",
+   "url": "https://www.larazon.es/espana/tribunal-supremo-ultima-decision-definitiva-ley-nietos-que-apunta-enero_202612316b3539c9187d0d4959c4787d.html"
   },
   {
-   "medio": "ABC",
+   "medio": "La Razón",
    "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "31/12 00:29",
-   "titulo": "El Ayuntamiento amplía los carriles en superficie de la A-5 para minimizar los atascos tras la apertura del túnel",
-   "url": "https://www.abc.es/espana/madrid/ayuntamiento-amplia-carriles-superficie-minimizar-atascos-tras-20261231002819-nt.html"
+   "grupo": "planeta",
+   "hora": "31/12 03:45",
+   "titulo": "La \"diplomacia del puro\": el arma de Aznar y Felipe para la batalla que le espera al PP en Bruselas",
+   "url": "https://www.larazon.es/espana/diplomacia-puro-arma-aznar-felipe-batalla-que-espera-bruselas_202612316b355791a7447d0a78cf3248.html"
   },
   {
-   "medio": "ABC",
+   "medio": "La Razón",
    "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "31/12 00:29",
-   "titulo": "Nochevieja en Madrid: aluvión de fiestas para decir adiós a 2026",
-   "url": "https://www.abc.es/espana/madrid/fiestas-decir-adios-2026-20261231002831-nt.html"
+   "grupo": "planeta",
+   "hora": "31/12 03:45",
+   "titulo": "Vox quiere llegar al día 12 con pacto: «No habrá vacaciones; no es momento»",
+   "url": "https://www.larazon.es/espana/vox-quiere-llegar-dia-12-pacto-habra-vacaciones-momento_202612316b354b42ca3ee244ee107804.html"
   },
   {
-   "medio": "ABC",
+   "medio": "La Razón",
    "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "31/12 00:29",
-   "titulo": "Pozuelo logra desbloquear la construcción de un barrio con 5.500 viviendas",
-   "url": "https://www.abc.es/espana/madrid/pozuelo-logra-desbloquear-construccion-barrio-5500-viviendas-20261231002801-nt.html"
+   "grupo": "planeta",
+   "hora": "31/12 03:00",
+   "titulo": "Zarrías une fuerzas con la exabogada de Koldo para que Pedraz pierda el \"caso cloacas\"",
+   "url": "https://www.larazon.es/espana/zarrias-une-fuerzas-exabogada-koldo-que-pedraz-pierda-caso-cloacas_202612316b35b730187d0d4959c4db8a.html"
   },
   {
-   "medio": "ABC",
+   "medio": "La Razón",
    "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "31/12 00:00",
-   "titulo": "CC.OO. denuncia el colapso de las Urgencias del Reina Sofía y de la atención primaria en Córdoba",
-   "url": "https://www.abc.es/espana/andalucia/cordoba/ccoo-denuncia-colapso-urgencias-reina-sofia-atencion-20261230235917-nts.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "30/12 23:09",
-   "titulo": "El Córdoba Patrimonio de la Humanidad despide el año con un severo correctivo a manos de Inter (7-2)",
-   "url": "https://www.abc.es/espana/andalucia/cordoba/cordoba-patrimonio-humanidad-despide-ano-severo-correctivo-20261230223818-nts.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "30/12 23:00",
-   "titulo": "Una explosión en Carabanchel (Madrid) afecta a tres viviendas y obliga a movilizar 10 dotaciones de bomberos",
-   "url": "https://www.abc.es/espana/madrid/explosion-carabanchel-madrid-afecta-tres-viviendas-obliga-20261230230045-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "30/12 22:53",
-   "titulo": "Javier Fernández, líder del PSOE de Sevilla: «María Jesús Montero quiere guiar el partido hasta el congreso regional y me parece bien»",
-   "url": "https://www.abc.es/espana/andalucia/lider-psoe-sevilla-pide-poner-neuronas-municipales-20261230211204-nts.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "30/12 22:03",
-   "titulo": "Prohens reclama en Formentera recuperar el control de fronteras ante la crisis migratoria",
-   "url": "https://www.abc.es/espana/baleares/prohens-reclama-formentera-recuperar-control-fronteras-ante-20261230220325-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "30/12 21:53",
-   "titulo": "El nuevo triunfo de Juanma Moreno en las elecciones autonómicas no sirvió para evitar el pacto",
-   "url": "https://www.abc.es/espana/andalucia/nuevo-triunfo-juanma-moreno-elecciones-autonomicas-sirvio-20261231213743-nts.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "30/12 21:53",
-   "titulo": "Del agua al fuego: la Naturaleza golpeó Andalucía como nunca lo había hecho",
-   "url": "https://www.abc.es/espana/andalucia/agua-fuego-naturaleza-golpeo-andalucia-nunca-20261231173404-nts.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "30/12 21:52",
-   "titulo": "2026, el año negro de la alta velocidad en Andalucía",
-   "url": "https://www.abc.es/espana/andalucia/ano-negro-alta-velocidad-andalucia-20261231213636-nts.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "30/12 21:14",
-   "titulo": "Golpe a golpe, verso a verso",
-   "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/golpe-golpe-verso-verso-20261230204359-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "30/12 21:00",
-   "titulo": "La Policía Local de Cabra investiga un caso extremo de maltrato animal: halla un garduña muerta en un saco arrojado al río",
-   "url": "https://www.abc.es/espana/andalucia/cordoba/policia-local-cabra-investiga-extremo-maltrato-animal-20261230205833-nts.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "30/12 20:53",
-   "titulo": "El Pleno de la Diputación de Soria aprueba el presupuesto de 2027, con 95,46 millones",
-   "url": "https://www.abc.es/espana/castilla-leon/pleno-diputacion-soria-aprueba-presupuesto-2027-9546-20261230205317-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "30/12 20:45",
-   "titulo": "Fracaso del comunismo",
-   "url": "https://www.abc.es/espana/castilla-leon/fracaso-comunismo-20261230204551-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "30/12 20:44",
-   "titulo": "«Incertidumbre» y poca nieve en un tímido inicio de la temporada de esquí",
-   "url": "https://www.abc.es/espana/castilla-leon/incertidumbre-poca-nieve-timido-inicio-temporada-esqui-20261226204408-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "30/12 20:35",
-   "titulo": "El PP apuesta por el policía Roberto González para desbancar a Jácome en Orense",
-   "url": "https://www.abc.es/espana/galicia/pp-apuesta-policia-roberto-gonzalez-desbancar-jacome-20261230202441-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "30/12 20:34",
-   "titulo": "El Movimiento Ciudadano de Córdoba denuncia «la proliferación de las transgresiones de las normas» con los veladores",
-   "url": "https://www.abc.es/espana/andalucia/cordoba/movimiento-ciudadano-cordoba-denuncia-proliferacion-transgresiones-normas-20261230143427-nts.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "30/12 20:34",
-   "titulo": "El Ayuntamiento de Córdoba aprueba la oferta de empleo de 2026: 25 plazas de bombero, 24 de policía o 22 para ordenanza",
-   "url": "https://www.abc.es/espana/andalucia/cordoba/ayuntamiento-cordoba-aprueba-oferta-empleo-2026-plazas-20261230165231-nts.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "30/12 20:29",
-   "titulo": "Seis años de prisión por odio al conserje extranjero de su edificio: le lanzaba calzonzillos y preservativos",
-   "url": "https://www.abc.es/espana/comunidad-valenciana/seis-anos-prision-odio-conserje-extranjero-edificio-20261230202932-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "30/12 20:26",
-   "titulo": "Córdoba despide el 2026: doce hitos de un dramático año para pasar página",
-   "url": "https://www.abc.es/espana/andalucia/cordoba/cordoba-despide-2026-doce-hitos-ano-pasar-20261230201449-nts.html"
+   "grupo": "planeta",
+   "hora": "31/12 02:00",
+   "titulo": "Tiempo de vacas flacas",
+   "url": "https://www.larazon.es/espana/tiempo-vacas-flacas_202612316b35a920a7447d0a78cf7174.html"
   },
   {
    "medio": "La Razón",
@@ -2197,60 +2259,36 @@
    "url": "https://www.larazon.es/espana/pedro-sanchez-cierra-ano-francia-homenaje-manuel-azana_202612306b34f3cde379b114e4e8bbeb.html"
   },
   {
-   "medio": "La Razón",
+   "medio": "El Español",
    "linea": "conservadora",
-   "grupo": "planeta",
-   "hora": "30/12 13:00",
-   "titulo": "Feijóo apremia a Abascal para cerrar el acuerdo de Gobierno",
-   "url": "https://www.larazon.es/espana/feijoo-apremia-abascal-cerrar-acuerdo-gobierno_202612306b3469d6ca3ee244ee0faa2f.html"
+   "grupo": "el-espanol",
+   "hora": "31/12 07:08",
+   "titulo": "Última hora política, en directo | Sánchez promete a nietos de republicanos españoles que intentará recuperar el poder tras visitar la tumba de Azaña",
+   "url": "https://www.elespanol.com/espana/politica/20261231/ultima-hora-politica-directo-sanchez-promete-nietos-republicanos-espanoles-intentara-recuperar-poder-visitar-tumba-azana/1003744512172_10.html"
   },
   {
-   "medio": "La Razón",
+   "medio": "El Español",
    "linea": "conservadora",
-   "grupo": "planeta",
-   "hora": "30/12 12:18",
-   "titulo": "Garzón critica que el Supremo incumple el dictamen de la ONU al descartar revisar su condena",
-   "url": "https://www.larazon.es/espana/garzon-critica-que-supremo-incumple-dictamen-onu-descartar-revisar-condena_202612306b34e89da7447d0a78ceb26a.html"
+   "grupo": "el-espanol",
+   "hora": "31/12 05:00",
+   "titulo": "Sánchez promete a nietos de republicanos españoles que intentará recuperar el poder tras visitar la tumba de Azaña",
+   "url": "https://www.elespanol.com/espana/politica/20261231/sanchez-promete-nietos-republicanos-espanoles-intentara-recuperar-poder-visitar-tumba-azana/1003744512105_0.html"
   },
   {
-   "medio": "La Razón",
+   "medio": "El Español",
    "linea": "conservadora",
-   "grupo": "planeta",
-   "hora": "30/12 11:45",
-   "titulo": "Irene Montero continúa figurando como eurodiputada un mes después de anunciar que dejaría un cargo remunerado con más de 11.000 euros brutos mensuales",
-   "url": "https://www.larazon.es/espana/irene-montero-continua-figurando-como-eurodiputada-mes-despues-anunciar-que-dejaria-cargo-remunerado-mas-11000-euros-brutos-mensuales_202612306b34e01ba7447d0a78cea729.html"
+   "grupo": "el-espanol",
+   "hora": "31/12 05:00",
+   "titulo": "El PP lamenta que Sánchez quiera \"mantener un muro que los españoles quieren derribar\" al visitar la tumba de Azaña",
+   "url": "https://www.elespanol.com/espana/politica/20261231/pp-lamenta-sanchez-quiera-mantener-muro-espanoles-quieren-derribar-visitar-tumba-azana/1003744512024_0.html"
   },
   {
-   "medio": "La Razón",
+   "medio": "El Español",
    "linea": "conservadora",
-   "grupo": "planeta",
-   "hora": "30/12 11:18",
-   "titulo": "El Gobierno reprocha a PP y Vox que estén negociando de forma \"clandestina\": \"No sabemos ni de qué están hablando\"",
-   "url": "https://www.larazon.es/espana/gobierno-reprocha-vox-que-esten-negociando-forma-clandestina-sabemos-que-estan-hablando_202612306b34da90e379b114e4e89cb8.html"
-  },
-  {
-   "medio": "La Razón",
-   "linea": "conservadora",
-   "grupo": "planeta",
-   "hora": "30/12 11:03",
-   "titulo": "Los militares, a la espera de que PP y Vox respondan a sus reclamaciones: \"Su silencio es preocupante\"",
-   "url": "https://www.larazon.es/espana/militares-espera-que-vox-respondan-sus-reclamaciones-silencio-preocupante_202612306b34d6f1e379b114e4e898fc.html"
-  },
-  {
-   "medio": "La Razón",
-   "linea": "conservadora",
-   "grupo": "planeta",
-   "hora": "30/12 11:01",
-   "titulo": "Los Reyes cierran 2026 con casi 470 actos, 236 audiencias y 24 viajes al extranjero",
-   "url": "https://www.larazon.es/espana/reyes-cierran-2026-casi-470-actos-236-audiencias-24-viajes-extranjero_202612306b34d687187d0d4959c3ff2e.html"
-  },
-  {
-   "medio": "La Razón",
-   "linea": "conservadora",
-   "grupo": "planeta",
-   "hora": "30/12 10:28",
-   "titulo": "Arancha González Laya advierte de las discrepancias entre PP y Vox sobre Cuba: «Un gobierno no puede tener dos posturas en asuntos de estado»",
-   "url": "https://www.larazon.es/espana/arancha-gonzalez-laya-advierte-discrepancias-vox-cuba-gobierno-puede-tener-dos-posturas-asuntos-estado_202612306b34ce22187d0d4959c3f577.html"
+   "grupo": "el-espanol",
+   "hora": "31/12 05:00",
+   "titulo": "La peor Nochevieja de un presidente 20 años después, ZP tras la T-4: \"Necesito saber en qué nos hemos equivocado\"",
+   "url": "https://www.elespanol.com/espana/20261231/peor-nochevieja-presidente-anos-despues-zp-t-4-necesito-saber-equivocado/1003744511348_0.html"
   },
   {
    "medio": "El Español",
@@ -2368,321 +2406,393 @@
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 23:03",
-   "titulo": "Una explosión e incendio en Carabanchel deja nueve heridos, entre ellos cuatro policías y dos menores, y afecta a tres viviendas",
-   "url": "https://www.eldebate.com/espana/madrid/20261230/explosion-e-incendio-carabanchel-deja-nueve-heridos-entre-ellos-cuatro-policias-dos-menores-afecta-tres-viviendas_496834.html"
+   "hora": "31/12 07:47",
+   "titulo": "Mercadona cambia el horario de sus supermercados en toda España",
+   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261231/mercadona-cambia-horario-supermercados-toda-espana_496844.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 22:38",
-   "titulo": "El Córdoba Patrimonio, lejos de su paso al frente en Madrid (7-2)",
-   "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/deportes/20261230/cordoba-patrimonio-lejos-paso-frente-madrid-72_496833.html"
+   "hora": "31/12 07:30",
+   "titulo": "Aemet pone fecha al regreso de las lluvias en Valencia y activa cuatro alertas en la provincia",
+   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261231/aemet-pone-fecha-lluvias-valencia-activa-cuatro-alertas-provincia_496843.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 22:05",
-   "titulo": "Galicia entra en la onda epidémica de la gripe con un repunte del 75 % en los ingresos en la última semana",
-   "url": "https://www.eldebate.com/espana/galicia/20261230/galicia-entra-onda-epidemica-gripe-repunte-75-ingresos-ultima-semana_496765.html"
+   "hora": "31/12 04:30",
+   "titulo": "¿Desde cuándo se toman las uvas en la Puerta del Sol? El origen de una tradición centenaria",
+   "url": "https://www.eldebate.com/espana/madrid/20261231/desde-cuando-toman-uvas-puerta-sol-origen-tradicion-centenaria_495436.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 21:47",
-   "titulo": "Prohens apela a la convivencia y reclama al nuevo Gobierno respuestas en vivienda, turismo e inmigración",
-   "url": "https://www.eldebate.com/espana/baleares/20261230/prohens-apela-convivencia-reclama-nuevo-gobierno-respuestas-vivienda-turismo-e-inmigracion_496639.html"
+   "hora": "31/12 04:30",
+   "titulo": "Barcelona cierra 2026 con un 74 % más de jóvenes y adultos que quieren bautizarse",
+   "url": "https://www.eldebate.com/espana/cataluna/barcelona/20261231/barcelona-cierra-2026-74-jovenes-adultos-quieren-bautizarse_496633.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 21:00",
-   "titulo": "Sufre un accidente de tráfico y acaba detenido por tráfico de drogas en Redondela",
-   "url": "https://www.eldebate.com/espana/galicia/20261230/sufre-accidente-trafico-acaba-detenido-trafico-drogas-redondela_496660.html"
+   "hora": "31/12 04:30",
+   "titulo": "Mieres reabre el conflicto centenario de las vacas 'okupas' con un acuerdo que indigna a los pueblos de León",
+   "url": "https://www.eldebate.com/espana/castilla-y-leon/20261231/mieres-reabre-conflicto-centenario-vacas-okupas-acuerdo-indigna-pueblos-leon_496689.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 20:55",
-   "titulo": "El PP apuesta por el policía Roberto González para disputar a Jácome la alcaldía de Orense",
-   "url": "https://www.eldebate.com/espana/galicia/20261230/pp-apuesta-policia-roberto-gonzalez-disputar-jacome-alcaldia-orense_496825.html"
+   "hora": "31/12 04:30",
+   "titulo": "El barrio aislado entre tres de las principales carreteras de Madrid que enfrenta a PP y PSOE",
+   "url": "https://www.eldebate.com/espana/madrid/20261231/barrio-aislado-entre-tres-principales-carreteras-madrid-enfrenta-pp-psoe_496684.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 20:20",
-   "titulo": "El independentismo mallorquín agita el fantasma de los ‘Països Catalans’ entre proclamas contra PSOE, PP y Vox",
-   "url": "https://www.eldebate.com/espana/baleares/20261230/independentismo-mallorquin-agita-fantasma-paisos-catalans-entre-proclamas-contra-psoe-pp-vox_496694.html"
+   "hora": "31/12 04:30",
+   "titulo": "Quién es Vicente Magro, el magistrado del Supremo antiokupas que fue senador y ahora exonera a Mazón ante la jueza de la dana",
+   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261231/quien-vicente-magro-magistrado-supremo-antiokupas-senador-ahora-exonera-mazon-ante-jueza-dana_496676.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 20:16",
-   "titulo": "Varios cientos de personas marchan en Madrid contra el ataque de EE.UU. a Cuba, con la presencia del PSOE y sindicatos",
-   "url": "https://www.eldebate.com/espana/20261230/varios-cientos-personas-marchan-madrid-contra-ataque-eeuu-cuba-presencia-psoe-sindicatos_496820.html"
+   "hora": "31/12 04:30",
+   "titulo": "Choque entre la Xunta y el Gobierno saliente por Sargadelos mientras la fábrica despide el año cerrada",
+   "url": "https://www.eldebate.com/espana/galicia/20261231/choque-entre-xunta-gobierno-saliente-sargadelos-mientras-fabrica-despide-ano-cerrada_496675.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 20:00",
-   "titulo": "El tiempo da un giro en Galicia: nieve en Nochevieja y un temporal marítimo con olas de 8 metros",
-   "url": "https://www.eldebate.com/espana/galicia/20261230/tiempo-da-giro-galicia-nieve-nochevieja-temporal-maritimo-olas-8-metros_496513.html"
+   "hora": "31/12 04:30",
+   "titulo": "El salto de Montero al Senado fractura definitivamente al PSOE: «Andalucía parece una sucursal de Ferraz»",
+   "url": "https://www.eldebate.com/espana/andalucia/20261231/salto-montero-senado-fractura-definitivamente-psoe-andalucia-parece-sucursal-ferraz_496644.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 19:22",
-   "titulo": "PSOE y sindicatos se manifiestan en Madrid tras el ataque de EE.UU. a Cuba, en directo",
-   "url": "https://www.eldebate.com/espana/madrid/20261230/marcha-madrid-apoyo-cuba-ataque-eeuu-directo_496814.html"
+   "hora": "31/12 04:30",
+   "titulo": "El cementerio medieval que el romanticismo convirtió en santuario independentista",
+   "url": "https://www.eldebate.com/espana/cataluna/20261231/cementerio-medieval-romanticismo-convirtio-santuario-independentista_496642.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 18:54",
-   "titulo": "El PSOE de La Coruña pide aplazar la renovación de su dirección federal hasta después de las elecciones",
-   "url": "https://www.eldebate.com/espana/galicia/20261230/psoe-coruna-pide-aplazar-renovacion-direccion-federal-hasta-despues-elecciones_496732.html"
+   "hora": "31/12 04:30",
+   "titulo": "Córdoba da la bienvenida al 2027 con un fin de semana largo que va de las doce uvas a los roscones gigantes",
+   "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/cultura/20261231/cordoba-da-bienvenida-2027-fin-semana-largo-doce-uvas-roscones-gigantes_496637.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 18:50",
-   "titulo": "«El ruido ha quedado atrás gracias a vuestro apoyo»: el mensaje de Mañueco para despedir un año marcado por las elecciones",
-   "url": "https://www.eldebate.com/espana/castilla-y-leon/20261230/ruido-quedado-atras-gracias-vuestro-apoyo-mensaje-manueco-despedir-ano-electoral_496795.html"
+   "hora": "31/12 04:30",
+   "titulo": "El futuro del museo Thyssen en Málaga sigue en el aire: cesión de quince años vencida y prórroga agotada",
+   "url": "https://www.eldebate.com/espana/andalucia/malaga/20261231/futuro-museo-thyssen-malaga-sigue-aire-cesion-quince-anos-vencida-prorroga-agotada_496543.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 18:25",
-   "titulo": "El Ayuntamiento de Córdoba da luz verde a una Oferta de Empleo Público de 166 plazas",
-   "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/actualidad/20261230/ayuntamiento-cordoba-da-luz-verde-oferta-empleo-publico-166-plazas_496777.html"
+   "hora": "31/12 04:30",
+   "titulo": "Las cárceles catalanas, al límite: el Govern añadirá una tercera cama en numerosas celdas",
+   "url": "https://www.eldebate.com/espana/cataluna/20261231/carceles-catalanas-limite-govern-anadira-tercera-cama-numerosas-celdas_496714.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 18:12",
-   "titulo": "La Coordinadora de Estibadores aparta de sus cargos a los dos trabajadores que siguen en prisión por la trama del Puerto de Valencia",
-   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/coordinadora-estibadores-aparta-cargos-dos-trabajadores-siguen-prision-trama-puerto-valencia_496790.html"
+   "hora": "31/12 04:30",
+   "titulo": "Metrovalencia ofrece servicio durante la Nochevieja de manera continuada hasta el inicio del servicio del 1 de enero",
+   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261231/metrovalencia-ofrece-servicio-durante-nochevieja-manera-continuada-hasta-inicio-servicio-1-enero_496528.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 18:09",
-   "titulo": "La Diputación de Alicante adquiere el edificio del Sabadell para albergar la nueva sede de SUMA por diez millones",
-   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/diputacion-alicante-adquiere-edificio-sabadell-albergar-nueva-sede-suma-diez-millones_496787.html"
+   "hora": "31/12 04:30",
+   "titulo": "¿Cuándo se puede cruzar la Puerta Santa de Santiago durante el Xacobeo 2027?",
+   "url": "https://www.eldebate.com/espana/galicia/20261231/cuando-puede-cruzar-puerta-santa-santiago-durante-xacobeo-2027_496514.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 18:04",
-   "titulo": "Valencia, la quinta mejor ciudad europea para «disfrutar de la Navidad y el invierno al sol»",
-   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/valencia-quinta-mejor-ciudad-europea-disfrutar-navidad-invierno-sol_496785.html"
+   "hora": "31/12 04:30",
+   "titulo": "El próximo campo de batalla del aborto",
+   "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/opinion/20261231/proximo-campo-batalla-aborto_496511.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 18:00",
-   "titulo": "El Govern aprueba ocho millones de euros para construir 33 nuevas viviendas y alojamientos públicos en Ibiza",
-   "url": "https://www.eldebate.com/espana/baleares/20261230/govern-aprueba-ocho-millones-euros-construir-33-nuevas-viviendas-alojamientos-publicos-ibiza_496776.html"
+   "hora": "31/12 04:30",
+   "titulo": "El pueblo de Valladolid que sorprende con una floración de lavanda similar a la Provenza francesa",
+   "url": "https://www.eldebate.com/espana/castilla-y-leon/20261231/pueblo-valladolid-sorprende-floracion-lavanda-similar-provenza-francesa_496391.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 17:46",
-   "titulo": "Guardiola reivindica su coalición con Vox y subraya que se han puesto los «cimientos» de un proyecto «a dos legislaturas vista»",
-   "url": "https://www.eldebate.com/espana/20261230/guardiola-reivindica-coalicion-vox-subraya-han-puesto-cimientos-proyecto-dos-legislaturas-vista_496466.html"
+   "hora": "31/12 04:30",
+   "titulo": "Horario y lugar para ver el gran castillo tras las Campanadas 2027 en Valencia",
+   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261231/horario-lugar-ver-gran-castillo-campanadas-2027-valencia_496385.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 17:43",
-   "titulo": "Jóvenes cordobeses representan la historia de los Herodes para poder acudir a la visita del Papa a Seúl",
-   "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/religion-y-cofradias/20261230/jovenes-cordobeses-representan-historia-herodes-poder-acudir-visita-papa-seul_492933.html"
+   "hora": "31/12 04:30",
+   "titulo": "Luz verde a 165 nuevas viviendas en una parcela de 22.000 m2 a menos de un kilómetro de la Castellana",
+   "url": "https://www.eldebate.com/espana/madrid/20261231/luz-verde-165-nuevas-viviendas-parcela-22000-m2-menos-kilometro-castellana_496340.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 17:39",
-   "titulo": "Asaja Córdoba cierra 2026 con la preocupación por los precios del aceite y el futuro de la PAC",
-   "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/economia/20261230/asaja-cordoba-cierra-2026-preocupacion-precios-aceite-futuro-pac_496751.html"
+   "hora": "31/12 04:30",
+   "titulo": "La 'Guía Repsol' pone el foco en estos tres bares gallegos para celebrar la Tardevieja",
+   "url": "https://www.eldebate.com/espana/galicia/20261231/guia-repsol-pone-foco-estos-tres-bares-gallegos-celebrar-tardevieja_496284.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 17:38",
-   "titulo": "La Fiscalía pide 4 años de cárcel para José Elías, el propietario de La Sirena, por levantar su casa en suelo protegido",
-   "url": "https://www.eldebate.com/espana/20261230/fiscalia-pide-4-anos-carcel-jose-elias-propietario-sirena-levantar-casa-suelo-protegido_496770.html"
+   "hora": "31/12 04:30",
+   "titulo": "Nochevieja 2026 en Valencia con campanadas infantiles: horario, programa de actos y ubicación",
+   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261231/nochevieja-2026-valencia-campanadas-infantiles-horario-programa-actos-ubicacion_496155.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 17:35",
-   "titulo": "Edificios emblemáticos de Madrid se transforman en maquetas de LEGO en una exposición gratuita el COAM",
-   "url": "https://www.eldebate.com/espana/madrid/20261230/edificios-emblematicos-madrid-transforman-maquetas-lego-exposicion-gratuita-coam_496767.html"
+   "hora": "31/12 04:30",
+   "titulo": "Nochevieja 2026 en Valencia: campanadas y normas para la fiesta en la Plaza del Ayuntamiento",
+   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261231/nochevieja-2026-valencia-campanadas-normas-fiesta-plaza-ayuntamiento_496154.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 17:20",
-   "titulo": "Madrid mantendrá sus tarifas de transporte público congeladas en 2027: estos serán los precios",
-   "url": "https://www.eldebate.com/espana/madrid/20261230/madrid-mantendra-tarifas-transporte-publico-congeladas-2027-estos-seran-precios_496760.html"
+   "hora": "31/12 04:30",
+   "titulo": "El fenómeno Borja Sanjuán revienta las listas electorales del PSOE en Valencia",
+   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261231/fenomeno-borja-sanjuan-revienta-listas-electorales-psoe-valencia_495782.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 17:18",
-   "titulo": "Procesado un capitán de la Guardia Civil por facilitar las operaciones de narcotráfico en el Puerto de Valencia",
-   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/procesado-capitan-guardia-civil-facilitar-operaciones-narcotrafico-puerto-valencia_496756.html"
+   "hora": "31/12 04:30",
+   "titulo": "Hubo un golpe «retrógrado» y yo sin enterarme",
+   "url": "https://www.eldebate.com/espana/baleares/20261231/hubo-golpe-retrogrado-enterarme_496695.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 17:16",
-   "titulo": "Cae un grupo de atracadores que había sembrado el pánico entre los comerciantes de dos barrios de Palma",
-   "url": "https://www.eldebate.com/espana/baleares/20261230/cae-grupo-atracadores-habia-sembrado-panico-entre-comerciantes-dos-barrios-palma_496753.html"
+   "hora": "31/12 04:30",
+   "titulo": "Morant abre otro frente en el PSOE alicantino al imponer un candidato sin primarias contra la militancia",
+   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261231/morant-abre-otro-frente-psoe-alicantino-imponer-candidato-primarias-contra-militancia_496742.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 17:05",
-   "titulo": "El acusado de matar al logopeda de su hijo en Valencia sale de la cárcel: «Que no se toque a los niños y dureza con los violadores»",
-   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/acusado-matar-logopeda-hijo-valencia-sale-carcel-no-toque-ninos-dureza-violadores_496748.html"
+   "hora": "31/12 04:30",
+   "titulo": "Nochevieja 2026 en Alicante para niños y mayores: horarios y ubicación",
+   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261231/nochevieja-2026-alicante-ninos-mayores-horarios-ubicacion_496720.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 17:02",
-   "titulo": "Los sindicatos denuncian siete despidos en Sargadelos en plena Nochebuena en medio del cierre de la fábrica",
-   "url": "https://www.eldebate.com/espana/galicia/20261230/sindicatos-denuncian-siete-despidos-sargadelos-plena-nochebuena-medio-cierre-fabrica_496749.html"
+   "hora": "31/12 04:30",
+   "titulo": "2026, el año en el que la regularización de Sánchez sumó 3.000 inmigrantes demandantes de empleo, el 93 % sin estudios",
+   "url": "https://www.eldebate.com/espana/baleares/20261231/2026-ano-regularizacion-sanchez-sumo-3000-inmigrantes-demandantes-empleo-93-estudios_492895.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 16:44",
-   "titulo": "La Xunta limita a 20 toneladas las capturas de sardina",
-   "url": "https://www.eldebate.com/espana/galicia/20261230/xunta-limita-20-toneladas-capturas-sardina_496647.html"
+   "hora": "31/12 04:30",
+   "titulo": "Guía para disfrutar de la Nochevieja en Andalucía: campanadas al aire libre, uvas gratis y cotillones",
+   "url": "https://www.eldebate.com/espana/andalucia/20261231/guia-disfrutar-nochevieja-andalucia-campanadas-aire-libre-uvas-gratis-cotillones_496757.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 16:42",
-   "titulo": "La fábrica de campeones de Rafa Nadal cumple diez años con siete tenistas entre los mejores del mundo",
-   "url": "https://www.eldebate.com/espana/baleares/20261230/fabrica-campeones-rafa-nadal-cumple-diez-anos-siete-tenistas-entre-mejores-mundo_496731.html"
+   "hora": "31/12 04:30",
+   "titulo": "El independentismo cierra 2026 en horas bajas, con un regreso descafeinado de Puigdemont y con Orriols al acecho",
+   "url": "https://www.eldebate.com/espana/cataluna/20261231/independentismo-cierra-2026-horas-bajas-regreso-descafeinado-puigdemont-orriols-acecho_496763.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 16:38",
-   "titulo": "Carrasco traslada su apoyo a la comunidad cubana de Castellón en su reivindicación por la libertad y la democracia",
-   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/carrasco-traslada-apoyo-comunidad-cubana-castellon-reivindicacion-libertad-democracia_496740.html"
+   "hora": "31/12 04:30",
+   "titulo": "El campo de Castilla-La Mancha hace balance del 2026: «Un año perdido» y ocho grandes retos para 2027",
+   "url": "https://www.eldebate.com/espana/castilla-la-mancha/20261231/campo-castilla-mancha-hace-balance-2026-ano-perdido-ocho-grandes-retos-2027_496775.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 16:36",
-   "titulo": "Un muerto y dos heridos tras chocar frontalmente dos vehículos en Sahagún (León)",
-   "url": "https://www.eldebate.com/espana/castilla-y-leon/20261230/muerto-dos-heridos-chocar-frontalmente-dos-vehiculos-sahagun-leon_496736.html"
+   "hora": "31/12 04:30",
+   "titulo": "El homenaje con el que Salamanca despide el año y reivindica el legado de Miguel de Unamuno",
+   "url": "https://www.eldebate.com/espana/castilla-y-leon/20261231/homenaje-salamanca-despide-ano-reivindica-legado-miguel-unamuno_496784.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 16:33",
-   "titulo": "Detenido al ser pillado 'in fraganti' mientras robaba en una casa de Cañero",
-   "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/actualidad/20261230/detenido-pillado-in-fraganti-mientras-robaba-casa-canero_496737.html"
+   "hora": "31/12 04:30",
+   "titulo": "Reino Unido refuerza su base naval de Gibraltar en plena polémica con España por la soberanía del Peñón",
+   "url": "https://www.eldebate.com/espana/defensa/20261231/reino-unido-refuerza-base-naval-gibraltar-plena-polemica-espana-soberania-penon_496816.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 16:29",
-   "titulo": "Castellón amplía la red de taquillas inteligentes del sistema de marketplace municipal con dos nuevos puntos ya instalados",
-   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/castellon-amplia-red-taquillas-inteligentes-sistema-marketplace-municipal-dos-nuevos-puntos-instalados_496734.html"
+   "hora": "31/12 04:30",
+   "titulo": "La población extranjera en Córdoba crece un 55 % en cinco años y ya supera las 34.000 personas",
+   "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/economia/20261231/poblacion-extranjera-cordoba-crece-55-cinco-anos-supera-34000-personas_495162.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 16:27",
-   "titulo": "Pacma lanza una campaña de firmas contra la caza del lobo en Castilla y León: «Es un grave retroceso medioambiental»",
-   "url": "https://www.eldebate.com/espana/castilla-y-leon/20261230/pacma-lanza-campana-firmas-contra-caza-lobo-castilla-leon-grave-retroceso-medioambiental_496722.html"
+   "hora": "31/12 04:30",
+   "titulo": "Adeu, Armengol, adeu",
+   "url": "https://www.eldebate.com/espana/20261231/adeu-armengol-adeu_496796.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 16:25",
-   "titulo": "Carrasco felicita la Navidad a los usuarios del Hogar Virgen de Lidón y destaca la importancia de cuidar «a quienes tanto nos han cuidado»",
-   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/carrasco-felicita-navidad-usuarios-hogar-virgen-lidon-destaca-importancia-cuidar-quienes-tanto-han-cuidado_496730.html"
+   "hora": "31/12 04:30",
+   "titulo": "Del niño asesino de Valladolid al triple crimen de Miranda, la crónica negra de Castilla y León en 2026",
+   "url": "https://www.eldebate.com/espana/castilla-y-leon/20261231/nino-asesino-valladolid-triple-crimen-miranda-cronica-negra-castilla-leon-2026_495293.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 16:21",
-   "titulo": "El Consorcio de Bomberos de Valencia aprueba 111 millones de euros para el presupuesto más alto de su historia",
-   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/consorcio-bomberos-valencia-aprueba-111-millones-euros-presupuesto-alto-historia_496729.html"
+   "hora": "31/12 04:25",
+   "titulo": "Vecinos de Pozuelo rechazan que Sánchez se mude a un chalet allí: «Muy socialista por su parte»",
+   "url": "https://www.eldebate.com/espana/madrid/20261231/vecinos-pozuelo-rechazan-sanchez-mude-chalet-alli-socialista-parte_496711.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 16:20",
-   "titulo": "Guardias civiles salvan a una niña de dos años que sufrió un grave atragantamiento antes de embarcar a Marruecos",
-   "url": "https://www.eldebate.com/espana/andalucia/cadiz/20261230/guardias-civiles-salvan-nina-dos-anos-sufrio-grave-atragantamiento-antes-embarcar-marruecos_496723.html"
+   "hora": "31/12 04:25",
+   "titulo": "2026, el año en que el Supremo frenó las trampas electorales de Sánchez",
+   "url": "https://www.eldebate.com/espana/20261231/2026-ano-supremo-freno-trampas-electorales-sanchez_496043.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 16:18",
-   "titulo": "La Junta de Gobierno Local aprueba el nuevo contrato de transporte urbano de Castellón por más de 158 millones de euros",
-   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/junta-gobierno-local-aprueba-nuevo-contrato-transporte-urbano-castellon-158-millones-euros_496725.html"
+   "hora": "31/12 04:25",
+   "titulo": "El Partido Socialista de Page presenta a Feijóo su lista de propósitos y exigencias para el nuevo año",
+   "url": "https://www.eldebate.com/espana/castilla-la-mancha/20261231/partido-socialista-page-presenta-feijoo-lista-propositos-exigencias-nuevo-ano_496773.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 16:08",
-   "titulo": "La historia de Serengueti, una cría de leona que su madre rechazó y que han salvado en el Safari de Madrid",
-   "url": "https://www.eldebate.com/espana/madrid/20261230/historia-serengueti-cria-leona-madre-rechazo-han-salvado-safari-madrid_496713.html"
+   "hora": "31/12 04:25",
+   "titulo": "Vox marca las líneas desde las consejerías de Desregulación para 2027: menos burocracia y recorte del gasto",
+   "url": "https://www.eldebate.com/espana/20261231/vox-marca-lineas-desde-consejerias-desregulacion-2027-menos-burocracia-recorte-gasto_490379.html"
   },
   {
    "medio": "El Debate",
    "linea": "conservadora",
    "grupo": "el-debate",
-   "hora": "30/12 16:07",
-   "titulo": "Vivir gratis junto al mar en Galicia a cambio de cuidar un jardín: la oferta viral en La Coruña",
-   "url": "https://www.eldebate.com/espana/galicia/20261230/vivir-gratis-junto-mar-galicia-cambio-cuidar-jardin-e-invernadero-oferta-viral-coruna_496700.html"
+   "hora": "31/12 04:25",
+   "titulo": "Montero, Torres o la sucesora de Ábalos en Transportes: el PSOE concentra a sanchistas en el Senado",
+   "url": "https://www.eldebate.com/espana/20261231/montero-torres-sucesora-abalos-transportes-psoe-concentra-sanchistas-senado_496006.html"
+  },
+  {
+   "medio": "The Objective",
+   "linea": "conservadora",
+   "grupo": "the-objective",
+   "hora": "31/12 07:16",
+   "titulo": "El Supremo absuelve a un joven de 18 años que mantuvo relaciones con una menor de 12",
+   "url": "https://theobjective.com/espana/tribunales/2026-12-31/supremo-joven-relaciones-menor/"
+  },
+  {
+   "medio": "The Objective",
+   "linea": "conservadora",
+   "grupo": "the-objective",
+   "hora": "31/12 05:25",
+   "titulo": "Cuba permitió usar a los socios tabaqueros de Bono la marca de ron Comandante Fidel",
+   "url": "https://theobjective.com/espana/2026-12-31/bono-cuba-ron-comandante-apadrinado-por-fidel/"
+  },
+  {
+   "medio": "The Objective",
+   "linea": "conservadora",
+   "grupo": "the-objective",
+   "hora": "31/12 05:25",
+   "titulo": "De la captura de Maduro a la cara oculta de la Luna: 2026 en 26 fotos para la historia",
+   "url": "https://theobjective.com/internacional/2026-12-31/2026-imagenes-fotos-26-noticias/"
+  },
+  {
+   "medio": "The Objective",
+   "linea": "conservadora",
+   "grupo": "the-objective",
+   "hora": "31/12 05:25",
+   "titulo": "El origen chino cobra fuerza en la investigación de los drones enviados desde España a Cuba",
+   "url": "https://theobjective.com/espana/2026-12-31/drones-espana-cuba-tecnologia-china-exiger/"
+  },
+  {
+   "medio": "The Objective",
+   "linea": "conservadora",
+   "grupo": "the-objective",
+   "hora": "31/12 05:25",
+   "titulo": "Los drones cubanos que señalan a España son iguales a los que usan los terroristas hutíes",
+   "url": "https://theobjective.com/espana/2026-12-31/drones-cubanos-senalan-espana-terroristas-huties/"
+  },
+  {
+   "medio": "The Objective",
+   "linea": "conservadora",
+   "grupo": "the-objective",
+   "hora": "31/12 05:25",
+   "titulo": "Igualdad detecta mal uso de fondos contra la violencia de género en 1.349 ayuntamientos",
+   "url": "https://theobjective.com/espana/politica/2026-12-31/igualdad-detecta-mal-uso-violencia-de-genero/"
+  },
+  {
+   "medio": "The Objective",
+   "linea": "conservadora",
+   "grupo": "the-objective",
+   "hora": "31/12 05:25",
+   "titulo": "El año que THE OBJECTIVE volvió a romper su techo: un repaso a las exclusivas de 2026",
+   "url": "https://theobjective.com/espana/politica/2026-12-31/the-objective-exclusivas/"
+  },
+  {
+   "medio": "The Objective",
+   "linea": "conservadora",
+   "grupo": "the-objective",
+   "hora": "31/12 05:25",
+   "titulo": "La disidencia cubana aplaude al ministrable Abascal: «No es tiempo de equidistancias»",
+   "url": "https://theobjective.com/espana/politica/2026-12-31/disidencia-cubana-aplaude-abascal/"
+  },
+  {
+   "medio": "The Objective",
+   "linea": "conservadora",
+   "grupo": "the-objective",
+   "hora": "31/12 05:25",
+   "titulo": "El estudiante que hackeó el sistema de la DGT se enfrenta hasta a 11 años de prisión",
+   "url": "https://theobjective.com/espana/tribunales/2026-12-31/estudiante-sistema-dgt-prision/"
   },
   {
    "medio": "The Objective",
@@ -2705,7 +2815,7 @@
    "linea": "conservadora",
    "grupo": "the-objective",
    "hora": "30/12 20:45",
-   "titulo": "Fiscalía pide 4 años para el empresario José Elías por construir su casa en espacio protegido",
+   "titulo": "Piden cuatro años para el empresario José Elías por construir su casa en un espacio protegido",
    "url": "https://theobjective.com/espana/tribunales/2026-12-30/fiscalia-empresario-jose-elias-contruir-casa/"
   },
   {
@@ -2773,84 +2883,68 @@
    "url": "https://theobjective.com/espana/tribunales/2026-12-30/prision-fianza-ciberataque-dgt/"
   },
   {
-   "medio": "The Objective",
-   "linea": "conservadora",
-   "grupo": "the-objective",
-   "hora": "30/12 13:51",
-   "titulo": "Covite denuncia «la especial gravedad» de algunos episodios de «radicalización violenta»",
-   "url": "https://theobjective.com/espana/2026-12-30/covite-gravedad-radicalizacion/"
-  },
-  {
-   "medio": "The Objective",
-   "linea": "conservadora",
-   "grupo": "the-objective",
-   "hora": "30/12 13:49",
-   "titulo": "Madrid recurre ante Constitucional el decreto estatal de vivienda por invadir competencias",
-   "url": "https://theobjective.com/espana/tribunales/2026-12-30/madrid-recurre-constitucional-decreto-estatal-vivienda/"
-  },
-  {
-   "medio": "The Objective",
-   "linea": "conservadora",
-   "grupo": "the-objective",
-   "hora": "30/12 13:38",
-   "titulo": "El Tribunal Supremo avala no imputar a Carlos Mazón por la dana de Valencia",
-   "url": "https://theobjective.com/espana/tribunales/2026-12-30/supremo-avala-mazon-dana-valencia/"
-  },
-  {
-   "medio": "The Objective",
-   "linea": "conservadora",
-   "grupo": "the-objective",
-   "hora": "30/12 13:15",
-   "titulo": "Otegi alerta de que PP y Vox impulsarán en 2027 políticas «contra los derechos»",
-   "url": "https://theobjective.com/espana/politica/2026-12-30/otegi-pp-vox-derechos/"
-  },
-  {
-   "medio": "The Objective",
-   "linea": "conservadora",
-   "grupo": "the-objective",
-   "hora": "30/12 13:01",
-   "titulo": "Montero ve a Moreno «muy cómodo» con las «políticas de recorte» junto a Vox",
-   "url": "https://theobjective.com/espana/politica/2026-12-30/montero-moreno-comodo-politicas-recorte-vox/"
-  },
-  {
-   "medio": "The Objective",
-   "linea": "conservadora",
-   "grupo": "the-objective",
-   "hora": "30/12 12:43",
-   "titulo": "Alianza Verde lleva a la Fiscalía la gestión de la Junta en el Centro del Lobo de Zamora",
-   "url": "https://theobjective.com/espana/castilla-y-leon/2026-12-30/alianza-verde-fiscalia-lobo-zamora/"
-  },
-  {
-   "medio": "The Objective",
-   "linea": "conservadora",
-   "grupo": "the-objective",
-   "hora": "30/12 12:35",
-   "titulo": "Armengol reivindica el sanchismo y pide a la militancia del PSOE movilizarse de cara a mayo",
-   "url": "https://theobjective.com/espana/politica/2026-12-30/armengol-pide-militancia-psoe-elecciones-mayo/"
-  },
-  {
-   "medio": "The Objective",
-   "linea": "conservadora",
-   "grupo": "the-objective",
-   "hora": "30/12 12:21",
-   "titulo": "Madrid homenajea a las víctimas del atentado de ETA en Barajas 20 años después",
-   "url": "https://theobjective.com/espana/madrid/2026-12-30/madrid-homenajea-victimas-eta/"
-  },
-  {
-   "medio": "The Objective",
-   "linea": "conservadora",
-   "grupo": "the-objective",
-   "hora": "30/12 12:07",
-   "titulo": "Sánchez visita la tumba de Azaña como broche simbólico a sus ocho años de Gobierno",
-   "url": "https://theobjective.com/espana/politica/2026-12-30/sanchez-visita-tumba-azana/"
+   "medio": "El Confidencial",
+   "linea": "centro",
+   "grupo": "el-confidencial",
+   "hora": "31/12 08:02",
+   "titulo": "El Supremo avala absolver a un joven de 18 años por abuso sexual a una menor de 12 porque su madurez \"desborda su edad\"",
+   "url": "https://www.elconfidencial.com/espana/2026-12-31/tribunal-supremo-confirma-absolucion-1tps_4496725/"
   },
   {
    "medio": "El Confidencial",
    "linea": "centro",
    "grupo": "el-confidencial",
-   "hora": "30/12 16:20",
-   "titulo": "La Guardia Civil desmantela un grupo delictivo que dirigía tres puntos de venta de droga en Jumilla",
-   "url": "https://www.elconfidencial.com/espana/2026-12-30/guardia-civil-desarticula-droga-jumilla-1tna-1tps_4496486/"
+   "hora": "31/12 07:31",
+   "titulo": "Llega Nochevieja a España y la Aemet avisa: aviso naranja por olas de 6 a 8 metros en el litoral gallego y cantábrico y estas serán las zonas más afectadas",
+   "url": "https://www.elconfidencial.com/espana/2026-12-31/borrasca-eric-temporal-maritimo-1tps_4496722/"
+  },
+  {
+   "medio": "El Confidencial",
+   "linea": "centro",
+   "grupo": "el-confidencial",
+   "hora": "31/12 06:30",
+   "titulo": "Daniel Fontanals, detective privado: \"Si haces una jornada normal, yo creo que te quedas en los 3.500 o 4.000 euros\"",
+   "url": "https://www.elconfidencial.com/espana/2026-12-31/detectives-privados-investigacion-empresarial-1hms_4492895/"
+  },
+  {
+   "medio": "El Confidencial",
+   "linea": "centro",
+   "grupo": "el-confidencial",
+   "hora": "31/12 05:45",
+   "titulo": "Cortes de tráfico en Madrid, hoy 31 de diciembre, por la San Silvestre Vallecana en Nochevieja: horarios, zonas y calles afectadas",
+   "url": "https://www.elconfidencial.com/espana/madrid/2026-12-31/1qrt-cortes-trafico-madrid-hoy-nochevieja-san-silvestre-calles-horarios_4494756/"
+  },
+  {
+   "medio": "El Confidencial",
+   "linea": "centro",
+   "grupo": "el-confidencial",
+   "hora": "31/12 05:00",
+   "titulo": "Sanabria se queda sin visitas a sus lobos en Navidad: el enredo político que golpea su reclamo turístico",
+   "url": "https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-31/sanabria-navidad-centro-lobo-iberico-enredo-politico_4496559/"
+  },
+  {
+   "medio": "El Confidencial",
+   "linea": "centro",
+   "grupo": "el-confidencial",
+   "hora": "31/12 05:00",
+   "titulo": "La Generalitat alerta de las estafas digitales en Navidad y detalla cómo evitarlas",
+   "url": "https://www.elconfidencial.com/espana/cataluna/2026-12-31/prevencion-estafas-digitales-navidad-generalitat-bra_4494939/"
+  },
+  {
+   "medio": "El Confidencial",
+   "linea": "centro",
+   "grupo": "el-confidencial",
+   "hora": "31/12 05:00",
+   "titulo": "Horarios de Mercadona, Lidl, Dia o Carrefour: estos son los supermercados de España que abren el 31 de diciembre y el 1 de enero",
+   "url": "https://www.elconfidencial.com/espana/2026-12-31/horarios-supermercados-abren-31-diciembre-1-enero-mercadona-lidl-carrefour-1qrt-1tna_4496103/"
+  },
+  {
+   "medio": "El Confidencial",
+   "linea": "centro",
+   "grupo": "el-confidencial",
+   "hora": "31/12 04:45",
+   "titulo": "Pérez Reverte, escritor, sobre Sánchez: \"No ha leído ni a Maquiavelo, ni a Bodino, ni a Spinoza, es evidente, pero lo tiene en los genes\"",
+   "url": "https://www.elconfidencial.com/espana/madrid/2026-12-31/perez-reverte-maquiavelo-spinoza-genes-1qrt_4493413/"
   },
   {
    "medio": "El Confidencial",
@@ -2861,76 +2955,28 @@
    "url": "https://www.elconfidencial.com/espana/2026-12-30/guardia-civil-detiene-jovenes-lesiones-1tna-1tps_4496488/"
   },
   {
-   "medio": "El Confidencial",
+   "medio": "La Vanguardia",
    "linea": "centro",
-   "grupo": "el-confidencial",
-   "hora": "30/12 16:13",
-   "titulo": "Un hombre resulta herido grave en el incendio de una caseta prefabricada en Villaviciosa",
-   "url": "https://www.elconfidencial.com/espana/2026-12-30/herido-grave-incendio-caseta-villaviciosa-1tna-1tps_4496476/"
+   "grupo": "godo",
+   "hora": "31/12 06:00",
+   "titulo": "¿Matrimonio o noviazgo?",
+   "url": "https://www.lavanguardia.com/politica/20261231/11719826/matrimonio-noviazgo.html"
   },
   {
-   "medio": "El Confidencial",
+   "medio": "La Vanguardia",
    "linea": "centro",
-   "grupo": "el-confidencial",
-   "hora": "30/12 16:07",
-   "titulo": "Revés en el Supremo para la querella contra los jueces que no investigaron a Carlos Mazón por la dana: qué se les reprochaba y por qué no prospera",
-   "url": "https://www.elconfidencial.com/espana/2026-12-30/supremo-archiva-denuncia-tsj-valencia-1tps_4496466/"
+   "grupo": "godo",
+   "hora": "31/12 06:00",
+   "titulo": "Illa, obligado a cambiar el paso ante la llegada de Feijóo a la Moncloa",
+   "url": "https://www.lavanguardia.com/politica/20261231/11719690/illa-obligado-cambiar-paso-llegada-feijoo-moncloa.html"
   },
   {
-   "medio": "El Confidencial",
+   "medio": "La Vanguardia",
    "linea": "centro",
-   "grupo": "el-confidencial",
-   "hora": "30/12 16:07",
-   "titulo": "Detenido por conducir aparentemente drogado e intentar agredir a varios guardias civiles en Mallorca",
-   "url": "https://www.elconfidencial.com/espana/2026-12-30/detenido-conducir-drogado-mallorca-1tna-1tps_4496465/"
-  },
-  {
-   "medio": "El Confidencial",
-   "linea": "centro",
-   "grupo": "el-confidencial",
-   "hora": "30/12 15:48",
-   "titulo": "Detenido en dos días consecutivos por robar coches de alquiler en Palma",
-   "url": "https://www.elconfidencial.com/espana/2026-12-30/detenido-robo-coches-alquiler-palma-1tna-1tps_4496439/"
-  },
-  {
-   "medio": "El Confidencial",
-   "linea": "centro",
-   "grupo": "el-confidencial",
-   "hora": "30/12 15:44",
-   "titulo": "Herido grave un trabajador de 50 años tras caer de una escalera en una obra en Villacañas (Toledo)",
-   "url": "https://www.elconfidencial.com/espana/2026-12-30/trabajador-herido-grave-caida-escalera-1tna-1tps_4496424/"
-  },
-  {
-   "medio": "El Confidencial",
-   "linea": "centro",
-   "grupo": "el-confidencial",
-   "hora": "30/12 13:46",
-   "titulo": "La FEMP cierra el año de su 45 aniversario reforzando su \"defensa del municipalismo\"",
-   "url": "https://www.elconfidencial.com/espana/2026-12-30/femp-aniversario-municipalismo-espanol-1hms-1svm_4496358/"
-  },
-  {
-   "medio": "El Confidencial",
-   "linea": "centro",
-   "grupo": "el-confidencial",
-   "hora": "30/12 08:50",
-   "titulo": "Prisiones envía a Sito Miñanco lejos de Galicia: a qué cárcel lo trasladan y por qué lo alejan de su tierra",
-   "url": "https://www.elconfidencial.com/espana/2026-12-30/sito-minanco-trasladado-prision-cordoba-1tps_4496030/"
-  },
-  {
-   "medio": "El Confidencial",
-   "linea": "centro",
-   "grupo": "el-confidencial",
-   "hora": "30/12 08:44",
-   "titulo": "Acuerdo con la aseguradora para cerrar el caso Prestige tras 24 años de pleitos: qué incluye el pacto y qué supone para Galicia",
-   "url": "https://www.elconfidencial.com/espana/2026-12-30/prestige-acuerdo-espana-francia-1tps_4496026/"
-  },
-  {
-   "medio": "El Confidencial",
-   "linea": "centro",
-   "grupo": "el-confidencial",
-   "hora": "30/12 08:04",
-   "titulo": "Prisión provisional para el estudiante de 21 años detenido por el ciberataque a la DGT: utilizó una IA ofensiva y automatizada",
-   "url": "https://www.elconfidencial.com/espana/2026-12-30/detenido-ciberataque-dgt-inteligencia-artificial-1tna-1tps_4496010/"
+   "grupo": "godo",
+   "hora": "31/12 06:00",
+   "titulo": "El año en el que el PP no llegó solo",
+   "url": "https://www.lavanguardia.com/politica/20261231/11719678/ano-pp-llego.html"
   },
   {
    "medio": "La Vanguardia",
@@ -3016,41 +3062,89 @@
    "medio": "20minutos",
    "linea": "centro",
    "grupo": "20minutos",
-   "hora": "30/12 07:02",
-   "titulo": "El acuerdo de PP y Vox entra en terreno incierto: Feijóo empuja para gobernar juntos pero Abascal no descarta un apoyo \"ley a ley\"",
-   "url": "https://www.20minutos.es/nacional/acuerdo-pp-vox-entra-terreno-incierto-feijoo-empuja-para-gobernar-juntos-pero-abascal-no-descarta-un-apoyo-ley-ley_7078831_0.html"
+   "hora": "31/12 05:00",
+   "titulo": "Luz, agua, gas, teléfono, correos, transporte, gasolinas... todo lo que nos subirá de precio en 2027",
+   "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/luz-agua-gas-telefono-correos-transporte-gasolinas-todo-que-nos-subira-precio-2027_7079078_0.html"
   },
   {
    "medio": "20minutos",
    "linea": "centro",
    "grupo": "20minutos",
-   "hora": "30/12 07:03",
-   "titulo": "El PSOE despide 2026 tras perder la Moncloa y con un horizonte incierto para superar el liderazgo \"irrepetible\" de Sánchez",
-   "url": "https://www.20minutos.es/nacional/psoe-despide-2026-tras-perder-moncloa-con-un-horizonte-incierto-que-busca-superar-liderazgo-irrepetible-pedro-sanchez_7073265_0.html"
+   "hora": "31/12 06:55",
+   "titulo": "Feijóo, ante su primera misión en Bruselas: tendrá solo una semana para preparar la cita en la que la UE se lo juega todo",
+   "url": "https://www.20minutos.es/internacional/feijoo-ante-su-primera-mision-bruselas-tendra-solo-una-semana-para-preparar-cumbre-que-ue-se-juega-todo_7078979_0.html"
   },
   {
    "medio": "20minutos",
    "linea": "centro",
    "grupo": "20minutos",
-   "hora": "30/12 07:03",
-   "titulo": "Los cubanos en España, entre la esperanza y la incertidumbre tras el ataque de EEUU: \"Llevamos años soñando con esto\"",
-   "url": "https://www.20minutos.es/madrid/los-cubanos-espana-entre-esperanza-incertidumbre-tras-ataque-eeuu-llevamos-anos-sonando-con-esto_7078383_0.html"
+   "hora": "30/12 14:05",
+   "titulo": "Elma Saiz acusa al PP y Vox de negociar de forma \"clandestina\" y evita decir si se presentará a las primarias del PSOE",
+   "url": "https://www.20minutos.es/nacional/elma-saiz-acusa-pp-vox-negociar-forma-clandestina-evita-decir-si-se-presentara-las-primarias-psoe_7079130_0.html"
   },
   {
    "medio": "20minutos",
    "linea": "centro",
    "grupo": "20minutos",
-   "hora": "30/12 07:31",
-   "titulo": "El año en el que la crisis de la vivienda estalló en las calles: precios récord, hipotecas más caras y frenazo en las compras",
-   "url": "https://www.20minutos.es/nacional/ano-que-crisis-vivienda-estallo-las-calles-precios-record-hipotecas-mas-caras-frenazo-las-compras_7074989_0.html"
+   "hora": "31/12 06:55",
+   "titulo": "El año en que Feijóo llevó de nuevo al poder nacional al PP tras haber teñido España de azul en cuatro elecciones autonómicas",
+   "url": "https://www.20minutos.es/nacional/ano-que-feijoo-llevo-nuevo-poder-nacional-pp-tras-haber-tenido-espana-azul-cuatro-elecciones-autonomicas_7074494_0.html"
   },
   {
    "medio": "20minutos",
    "linea": "centro",
    "grupo": "20minutos",
-   "hora": "30/12 07:35",
-   "titulo": "Los embalses cierran 2026 con su mejor nivel en 12 años tras rozar máximos históricos en primavera: \"Ha habido un cambio de ciclo\"",
-   "url": "https://www.20minutos.es/nacional/los-embalses-cierran-2026-con-su-mejor-nivel-12-anos-tras-rozar-maximos-historicos-primavera-ha-habido-un-cambio-ciclo_7076196_0.html"
+   "hora": "31/12 06:56",
+   "titulo": "Una mujer asesinada cada semana en 2026: la violencia machista persiste mientras crece su normalización entre los jóvenes",
+   "url": "https://www.20minutos.es/nacional/una-mujer-asesinada-cada-semana-2026-violencia-machista-persiste-mientras-crece-su-normalizacion-entre-los-jovenes_7078273_0.html"
+  },
+  {
+   "medio": "20minutos",
+   "linea": "centro",
+   "grupo": "20minutos",
+   "hora": "30/12 17:02",
+   "titulo": "Los ingresos hospitalarios por gripe superan ya los del año pasado y los contagios siguen disparados entre menores en plena Navidad",
+   "url": "https://www.20minutos.es/nacional/los-ingresos-hospitalarios-por-gripe-superan-ya-los-ano-pasado-los-contagios-siguen-disparados-entre-menores-plena-navidad_7079131_0.html"
+  },
+  {
+   "medio": "20minutos",
+   "linea": "centro",
+   "grupo": "20minutos",
+   "hora": "31/12 07:31",
+   "titulo": "La borrasca Eric despide 2026 con ocho comunidades en aviso por nieve, viento y olas de hasta ocho metros",
+   "url": "https://www.20minutos.es/nacional/borrasca-eric-despide-2026-con-ocho-comunidades-aviso-por-nieve-viento-olas-hasta-ocho-metros_7079246_0.html"
+  },
+  {
+   "medio": "20minutos",
+   "linea": "centro",
+   "grupo": "20minutos",
+   "hora": "31/12 07:30",
+   "titulo": "Carpe diem a todes, y feliz año nuevo 2027",
+   "url": "https://www.20minutos.es/nacional/blogs/1-de-cada10/carpe-diem-todes-feliz-ano-nuevo-2027_7073391_0.html"
+  },
+  {
+   "medio": "20minutos",
+   "linea": "centro",
+   "grupo": "20minutos",
+   "hora": "30/12 13:16",
+   "titulo": "Mercadona, Lidl, Carrefour o Aldi... Estos son los horarios de los supermercados para Nochevieja y Año Nuevo",
+   "url": "https://www.20minutos.es/nacional/mercadona-lidl-carrefour-aldi-horarios-supermercados-nochevieja-ano-nuevo_7079051_0.html"
+  },
+  {
+   "medio": "20minutos",
+   "linea": "centro",
+   "grupo": "20minutos",
+   "hora": "31/12 07:13",
+   "titulo": "Desde la detención de Maduro hasta las elecciones del 29N: lo más destacado de 2026, en fotos",
+   "url": "https://www.20minutos.es/nacional/desde-detencion-maduro-hasta-las-elecciones-29n-mas-destacado-2026-fotos_7072427_1.html"
+  },
+  {
+   "medio": "20minutos",
+   "linea": "centro",
+   "grupo": "20minutos",
+   "hora": "31/12 06:56",
+   "titulo": "Carlos Malo de Molina, analista político: \"Si a Trump le funciona bien lo de Cuba, su gran jugada será ir a por Nicaragua\"",
+   "url": "https://www.20minutos.es/nacional/carlos-malo-molina-analista-politico-si-trump-le-funciona-bien-cuba-su-gran-jugada-sera-ir-por-nicaragua_7078841_0.html"
   },
   {
    "medio": "20minutos",
@@ -3088,22 +3182,6 @@
    "medio": "20minutos",
    "linea": "centro",
    "grupo": "20minutos",
-   "hora": "30/12 17:02",
-   "titulo": "Los ingresos hospitalarios por gripe superan ya los del año pasado y los contagios siguen disparados entre menores en plena Navidad",
-   "url": "https://www.20minutos.es/nacional/los-ingresos-hospitalarios-por-gripe-superan-ya-los-ano-pasado-los-contagios-siguen-disparados-entre-menores-plena-navidad_7079131_0.html"
-  },
-  {
-   "medio": "20minutos",
-   "linea": "centro",
-   "grupo": "20minutos",
-   "hora": "30/12 14:05",
-   "titulo": "Elma Saiz acusa al PP y Vox de negociar de forma \"clandestina\" y evita decir si se presentará a las primarias del PSOE",
-   "url": "https://www.20minutos.es/nacional/elma-saiz-acusa-pp-vox-negociar-forma-clandestina-evita-decir-si-se-presentara-las-primarias-psoe_7079130_0.html"
-  },
-  {
-   "medio": "20minutos",
-   "linea": "centro",
-   "grupo": "20minutos",
    "hora": "30/12 16:11",
    "titulo": "El Supremo no ve indicios de delito de Sánchez en las revelaciones de Puigdemont sobre la amnistía",
    "url": "https://www.20minutos.es/nacional/supremo-no-ve-indicios-delito-sanchez-las-relevaciones-puigdemont-sobre-amnistia_7079187_0.html"
@@ -3131,14 +3209,6 @@
    "hora": "30/12 13:37",
    "titulo": "Las distribuidoras deberán facilitar a REE antes del 15 de febrero datos de sus clientes conectados para dar seguridad al sistema",
    "url": "https://www.20minutos.es/nacional/las-distribuidoras-deberan-facilitar-ree-antes-15-febrero-datos-sus-clientes-conectados-para-dar-seguridad-sistema_7079110_0.html"
-  },
-  {
-   "medio": "20minutos",
-   "linea": "centro",
-   "grupo": "20minutos",
-   "hora": "30/12 13:16",
-   "titulo": "Mercadona, Lidl, Carrefour o Aldi... Estos son los horarios de los supermercados para Nochevieja y Año Nuevo",
-   "url": "https://www.20minutos.es/nacional/mercadona-lidl-carrefour-aldi-horarios-supermercados-nochevieja-ano-nuevo_7079051_0.html"
   },
   {
    "medio": "20minutos",
@@ -3195,30 +3265,6 @@
    "hora": "30/12 07:54",
    "titulo": "El Rey sabrá algo más",
    "url": "https://www.20minutos.es/nacional/rey-sabra-algo-mas_7078906_3.html"
-  },
-  {
-   "medio": "20minutos",
-   "linea": "centro",
-   "grupo": "20minutos",
-   "hora": "30/12 07:37",
-   "titulo": "Del asesinato de Carrero Blanco al atentado de la T-4 en Barajas: 20 años desde que ETA dejó de matar en Madrid",
-   "url": "https://www.20minutos.es/nacional/asesinato-carrero-blanco-atentado-t-4-barajas-20-anos-desde-que-eta-dejo-matar-madrid_7078646_0.html"
-  },
-  {
-   "medio": "20minutos",
-   "linea": "centro",
-   "grupo": "20minutos",
-   "hora": "30/12 07:30",
-   "titulo": "Política, cultura y emoción",
-   "url": "https://www.20minutos.es/nacional/blogs/1-de-cada10/politica-cultura-emocion_7078658_0.html"
-  },
-  {
-   "medio": "20minutos",
-   "linea": "centro",
-   "grupo": "20minutos",
-   "hora": "30/12 05:00",
-   "titulo": "Este es el nuevo premio que habrá por primera vez en la Lotería del Niño 2027",
-   "url": "https://www.20minutos.es/nacional/nuevo-premio-loteria-nino-2027_7077597_0.html"
   },
   {
    "medio": "Europa Press",
