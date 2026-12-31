@@ -187,6 +187,30 @@ publicada el 27-dic-2025, con obligaciones desde el 28-dic-2026).
   diputación o un ayuntamiento, el de su provincia (`sevilla`). Si afecta a
   varias, pon todas. Ids válidos: los de `lib/territorios.dart` (un test lo
   comprueba). Nunca mezcles `estado` con otros.
+- `dibujo`: el dibujo que mejor representa **lo que cuenta la noticia**, no su
+  tema. Quien lo vea sin leer debe pensar en ese asunto: unos peajes llevan
+  `peaje`, no `consumo` (una cesta de la compra). Si ninguno encaja, pon
+  `ninguno`: sin dibujo es mejor que con uno que confunda. Pon siempre uno,
+  también si la noticia es de una comunidad (la app enseña el mapa, pero usa
+  el dibujo si ese día ya ha salido). Los que hay:
+  - Política: `cortes` (Congreso y Senado), `gobierno`, `partidos` (banderas
+    sin siglas), `elecciones` (urna), `reunion` (negociaciones, contactos,
+    traspaso), `corona` (el Rey, Casa Real), `calendario` (fechas y plazos),
+    `territorial` (reparto entre comunidades), `europa` (globo: Unión Europea
+    y exterior).
+  - Justicia y seguridad: `justicia`, `corrupcion` (lupa sobre documentos:
+    investigaciones y control de cuentas), `seguridad` (escudo),
+    `ciberataque`, `trafico`.
+  - Dinero y trabajo: `impuestos` (recibo y monedas: también déficit y
+    fondos), `consumo` (cesta de la compra: solo precios y alimentación),
+    `empleo`, `pensiones`, `vivienda`, `turismo`, `campo` (tractor).
+  - Suministros y transporte: `luz`, `gas`, `agua`, `gasolina`, `telefono`
+    (atención al cliente, telefonía), `peaje`, `transporte` (autobús), `tren`,
+    `patinete`, `barco`, `basura`.
+  - Personas y servicios: `sanidad`, `vacuna`, `mascarilla`, `educacion`,
+    `cultura`, `videojuego`, `television`, `igualdad`, `inmigracion` (maleta y
+    pasaporte: viajar o instalarse aquí), `discapacidad`, `bebe` (nacimientos
+    y permisos), `medio_ambiente` (montes y molinos de viento).
 - `id`: `AAAA-MM-DD-palabra-clave`, en minúsculas y sin tildes.
 - `documentoEsperado` (opcional, solo con sello `contrastado`): qué documento
   oficial concreto va a publicarse y aún no ha salido, dicho para cualquiera y
