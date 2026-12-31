@@ -165,9 +165,18 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
    **Se publica solo**: el workflow «Aprobar solas las entradas del robot»
    repite las comprobaciones (también que los enlaces existen) y, si todo
    pasa, lo fusiona sin esperar a Javi. Si falla, se queda abierto y a Javi
-   le llega un aviso. Por eso los cambios en `data/gobierno.json`,
-   `data/congreso.json` u otros archivos van en un PR aparte, que sí revisa
-   Javi.
+   le llega un aviso. Por eso los cambios en `data/congreso.json` u otros
+   archivos van en un PR aparte, que sí revisa Javi.
+   **La cabecera del Gobierno (`data/gobierno.json`) también se publica
+   sola**, en cualquiera de las tres pasadas, pero en su propio PR: rama
+   `robot/DIA-cabecera`, solo con ese archivo, titulado «Cabecera: …».
+   Actualízala en cuanto cambie algo de sus fases (fecha de la investidura,
+   resultado de la votación, nuevo Gobierno). Pon en `actualizado` la fecha de
+   hoy, conserva las fuentes que hay y añade las nuevas: una oficial o tres
+   medios distintos. Si cambian el presidente o la situación del Gobierno,
+   tiene que ser una oficial. Compruébala antes con
+   `git show origin/main:data/gobierno.json > /tmp/gob.json && python3 robot/validar_cabecera.py DIA /tmp/gob.json data/gobierno.json --sin-enlaces`.
+   Si la rama ya existe y su PR está cerrado, créala de nuevo desde `main`.
 8. Siempre, haya entrada o no, completa `robot/registro/DIA.md` en `main` con
    qué fuentes has revisado, qué has incluido y qué has descartado y por qué.
    Anota también cuántas búsquedas has hecho por nivel (barrido, estado,
@@ -229,6 +238,8 @@ Son para no perder lo que pase durante el día. Deben ser rápidas y gastar poco
    - Pasa antes `robot/validar_entrada.py` igual que en el paso 7. Estos PR
      también se publican solos si pasan las comprobaciones.
    - Anota en el registro qué has añadido.
+   - Si la novedad cambia la cabecera del Gobierno, actualízala también en su
+     propio PR `robot/DIA-cabecera` (paso 7).
 
 ## Reglas de los commits
 
