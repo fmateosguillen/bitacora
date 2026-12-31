@@ -78,18 +78,55 @@ def suelo(y=SUELO):
           f"h{random.randint(25, 90)}", w=1.4) for _ in range(14))
 
 
-def cielo():
-    return "".join(P(f"M{x} {y}q{n / 4} -7 {n / 2} 0t{n / 2} 0", w=1.5)
-                   for x, y, n in [(80, 60, 90), (110, 70, 120), (95, 80, 60),
-                                   (540, 48, 100), (570, 58, 80), (520, 68, 130)])
+def cielo(izq=230, der=518):
+    """Nubes a los lados: de 80 a izq y de der a 650, para no pisar el dibujo."""
+    o = ""
+    for a, b, filas in ((80, izq, ((0, 60, .6), (.2, 70, .8), (.1, 80, .4))),
+                        (der, 650, ((.17, 48, .7), (.4, 58, .6), (0, 68, 1)))):
+        for f, y, n in filas:
+            x, n = a + f * (b - a), n * (b - a)
+            if b > a:
+                o += P(f"M{x:.0f} {y}q{n / 4:.0f} -7 {n / 2:.0f} 0t{n / 2:.0f} 0", w=1.5)
+    return o
 
 
-def rayos(cx, cy, r, a0=195, a1=345, n=16):
+def rayos(cx, cy, rx, ry, a0=200, a1=340, n=16, hueco=0):
+    """Destellos en arco. hueco = grados sin rayos arriba, para figuras altas."""
     o = ""
     for i in range(n):
-        a = math.radians(a0 + (a1 - a0) * i / (n - 1))
-        o += P(f"M{pt(cx, cy, r, a)}L{pt(cx, cy, r + (34 if i % 2 else 20), a)}", w=1.3)
+        g = a0 + (a1 - a0) * i / (n - 1)
+        if abs(g - 270) < hueco / 2:
+            continue
+        a = math.radians(g)
+        x, y = cx + rx * math.cos(a), cy + ry * math.sin(a)
+        k = 30 if i % 2 else 18
+        o += P(f"M{x:.1f} {y:.1f}l{k * math.cos(a):.1f} {k * math.sin(a):.1f}", w=1.3)
     return o
+
+
+def dentro(d, contenido):
+    """Recorta el contenido a la forma d: nada se sale de ella."""
+    dentro.n += 1
+    return (f'<clipPath id="c{dentro.n}"><path d="{d}"/></clipPath>'
+            f'<g clip-path="url(#c{dentro.n})">{contenido}</g>')
+
+
+dentro.n = 0
+
+
+def bajar(s, y):
+    return f'<g transform="translate(0 {y})">{s}</g>'
+
+
+def tomo(x, y, w, h, f):
+    """Libro cerrado visto por el corte: lomo a la izquierda, tapas que
+    sobresalen y hojas cerradas por la derecha."""
+    s = poly(f"M{x + 26} {y + 7}H{x + w - 12}V{y + h - 7}H{x + 26}z", w=2)
+    n = (h - 14) // 5
+    s += "".join(P(f"M{x + 30} {y + 7 + i * 5}H{x + w - 16}", w=1) for i in range(1, n))
+    d = (f"M{x + w} {y}H{x + 16}Q{x} {y} {x} {y + h / 2}Q{x} {y + h} {x + 16} {y + h}"
+         f"H{x + w}V{y + h - 8}H{x + 30}Q{x + 20} {y + h / 2} {x + 30} {y + 8}H{x + w}z")
+    return s + poly(d, f)
 
 
 def renglones(x, y, w, n, paso=12, grosor=1.6):
@@ -115,43 +152,42 @@ def pluma(x, y, a=0):
 # ---------------------------------------------------------------- Justicia
 
 def justicia_1():  # balanza
-    o = rayos(360, 190, 150) + suelo()
+    o = rayos(360, 190, 156, 156, 236, 304, 9) + suelo()
     o += poly("M352 80h16l5 150h-26z", H2) + poly("M300 262q8 -30 60 -32q52 2 60 32z", H1)
     o += P("M206 92Q283 62 360 84Q437 62 514 92Q437 76 360 98Q283 76 206 92z", TINTA)
     o += poly(circ(360, 63, 15), H2)
     for x in (206, 514):
         o += P(f"M{x} 92L{x - 52} 188M{x} 92L{x + 52} 188M{x} 92V188", w=1.6)
+        o += poly(circ(x, 92, 4), TINTA)
         o += poly(f"M{x - 60} 188h120q-10 36 -60 36t-60 -36z", H1)
-        o += P(f"M{x + 10} 219q38 -5 44 -28", w=5)
     return o
 
 
-def justicia_2():  # expedientes atados (en España los jueces no usan mazo)
-    o = cielo() + suelo()
-    for x, y, w, f in ((226, 214, 268, H1), (240, 166, 250, H3), (222, 118, 262, H1)):
-        o += poly(rect(x, y, w, 48), f)
-        o += poly(rect(x + 10, y + 9, w - 10, 30), w=1.8)
-        o += "".join(P(f"M{x + 14} {y + 14 + i * 5}h{w - 18}", w=1) for i in range(5))
-        o += poly(rect(x + w * .62, y, 16, 48), H2, 2)
-    o += poly("M222 118l34 -34h262l-34 34z") + poly("M384 118l34 -34h16l-34 34z", H2, 2)
-    o += P("M300 104h64M310 96h48", w=3)
-    o += poly("M409 98q-34 -34 -44 -12q-2 18 44 12z", H2, 2.2)
-    return o + poly("M409 98q34 -34 48 -12q2 18 -48 12z", H2, 2.2) + P("M409 98l-14 22M409 98l20 22", w=4)
+def justicia_2():  # libros de leyes apilados, por el lomo (aquí no se usa mazo)
+    o = rayos(360, 176, 206, 118, 200, 340, 16) + suelo()
+    for x, y, w, f, t in ((196, 210, 328, H1, "CÓDIGO CIVIL"), (220, 158, 296, H3, "CÓDIGO PENAL"),
+                          (204, 106, 304, H1, "CONSTITUCIÓN")):
+        lomo = f"M{x + 8} {y}h{w - 16}q8 0 8 8v36q0 8 -8 8h{16 - w}q-8 0 -8 -8v-36q0 -8 8 -8z"
+        o += poly(lomo, f)
+        for bx in (x + 18, x + w - 34):
+            o += poly(rect(bx, y, 6, 52), w=1.8) + poly(rect(bx + 10, y, 6, 52), w=1.8)
+        o += poly(rect(x + 44, y + 9, w - 88, 34), w=2)
+        o += (f'<text x="{x + w / 2}" y="{y + 32}" text-anchor="middle" font-size="18" '
+              f'font-weight="bold" font-family="DejaVu Serif, serif" letter-spacing="1">{t}</text>')
+    return o
 
 
 def justicia_3():  # libro de leyes abierto y pluma
-    o = cielo() + suelo()
-    o += poly("M170 242L190 100H530L550 242z", H2)
-    o += poly("M360 116Q290 84 200 100L184 234Q290 214 360 244z")
-    o += poly("M360 116Q430 84 520 100L536 234Q430 214 360 244z")
-    o += P("M360 116V244", w=3.2)
+    s = poly("M170 242L190 100H530L550 242z", H2)
+    izq = "M360 116Q290 84 200 100L184 234Q290 214 360 236z"
+    der = "M360 116Q430 84 520 100L536 234Q430 214 360 236z"
+    s += poly(izq) + poly(der) + P("M360 116V236", w=3.2)
     for i in range(8):
         y = 122 + i * 13
-        o += P(f"M{212 - i * 1.5:.0f} {y}q70 -12 128 8", w=1.6)
-        if i < 6:
-            o += P(f"M{380} {y + 8}q60 -20 {128 + i} -8", w=1.6)
-    o += P("M212 108h30", w=5) + poly("M344 240l0 34l10 -8l10 8l0 -34z", H2)
-    return o + pluma(440, 214, 8)
+        s += P(f"M{212 - i * 1.5:.1f} {y}q70 -12 {130 + i * 1.5:.1f} 8", w=1.6)
+        s += P(f"M378 {y + 8}q60 -20 {130 + i * 1.5:.1f} -8", w=1.6)
+    s += pluma(440, 210, 8)
+    return cielo(180, 545) + suelo() + bajar(s, 20)
 
 
 # ---------------------------------------------------------------- Gobierno
@@ -182,31 +218,33 @@ def gobierno_2():  # cartera de ministro
     o += P("M206 164q76 24 154 24t154 -24", w=1.4)
     o += poly(rect(336, 178, 48, 40), H2) + poly(circ(360, 193, 6), TINTA) + P("M360 193v14", w=4)
     for x in (236, 484):
-        o += poly(rect(x - 9, 108, 18, 150), HV, 2)
+        o += poly(rect(x - 9, 108, 18, 154), HV, 2)
     return o
 
 
-def gobierno_3():  # decreto con sello de lacre
-    o = suelo()
-    o += poly("M226 40H470q18 0 18 18t-18 18H452V262H208V58q0 -18 18 -18z")
-    o += poly("M452 76V58q0 -18 18 -18t18 18t-18 18z", H2)
-    o += P("M250 74h150", w=6) + renglones(238, 100, 184, 7, 14)
-    o += poly("M384 214l-14 52l20 -10l12 16l10 -52z", H1) + poly("M404 214l16 52l-20 -10z", H1)
-    rim = "M" + "L".join(pt(398, 208, 32 if i % 2 else 27, math.pi * 2 * i / 24)
+def gobierno_3():  # decreto enrollado con sello de lacre, y tintero
+    o = suelo() + poly(rect(212, 48, 232, 196))
+    for y in (34, 236):
+        o += poly(f"M204 {y}h248q8 0 8 12t-8 12h-248q-8 0 -8 -12t8 -12z", HV)
+        o += poly(circ(204, y + 12, 6, 12), w=2) + poly(circ(452, y + 12, 6, 12), w=2)
+    o += P("M250 80h156", w=6) + renglones(236, 104, 184, 6, 14)
+    o += poly("M374 200l-10 32l14 -6l8 8l6 -30z", H1, 2) + poly("M402 200l10 32l-14 -6l-8 8l-6 -30z", H1, 2)
+    rim = "M" + "L".join(pt(388, 188, 28 if i % 2 else 23, math.pi * 2 * i / 24)
                          for i in range(24)) + "z"
-    o += poly(rim, H2) + poly(circ(398, 208, 17)) + P("M390 208l6 7l11 -14", w=3)
-    return o + poly(rect(520, 206, 60, 56), H1) + poly(rect(530, 194, 40, 12)) + pluma(548, 190, -4)
+    o += poly(rim, H2) + poly(circ(388, 188, 15)) + P("M381 188l5 6l10 -12", w=3)
+    o += pluma(548, 190, -4)
+    return o + poly("M530 206v-12h40v12q14 4 14 18v38h-68v-38q0 -14 14 -18z", H1) + P("M530 206h40", w=1.8)
 
 
 # ---------------------------------------------------------------- Cortes
 
 def cortes_1():  # palacio con columnas
     o = cielo() + suelo()
-    for bx in (130, 460):
-        o += poly(rect(bx, 130, 130, 132))
+    for bx in (124, 470):
+        o += poly(rect(bx, 130, 126, 132))
         for i in range(3):
-            for y in (150, 208):
-                o += poly(rect(bx + 16 + i * 38, y, 20, 34), H2)
+            for y in (150, 206):
+                o += poly(rect(bx + 14 + i * 34 + (6 if bx > 300 else 0), y, 20, 34), H2)
     o += poly(rect(250, 118, 220, 144), H2)
     for i in range(6):
         x = 262 + i * 36
@@ -219,25 +257,27 @@ def cortes_1():  # palacio con columnas
     return o + P("M360 52V18") + poly("M360 18q14 -7 26 0t24 0v16q-12 7 -24 0t-26 0z", HV)
 
 
-def cortes_2():  # hemiciclo
+def cortes_2():  # hemiciclo: cuatro bloques de asientos con sus pasillos
     cx, cy = 360, 256
     o = suelo()
-    for f, r in enumerate((212, 180, 148, 116)):
-        o += P(f"M{cx - r - 14} {cy}A{r + 14} {r + 14} 0 0 1 {cx + r + 14} {cy}", w=1.6)
-        n = round(r / 9.2)
-        for i in range(n):
-            a = math.pi + math.pi * (i + .5) / n
-            if abs(a - 1.5 * math.pi) < 9 / r or abs(abs(a - 1.5 * math.pi) - math.pi / 4) < 7 / r:
-                continue
-            x, y = cx + r * math.cos(a), cy + r * math.sin(a)
-            o += giro(poly(f"M{x - 9:.1f} {y + 9:.1f}v-12q0 -7 9 -7t9 7v12z", H2, 1.8),
-                      math.degrees(a) + 90, round(x, 1), round(y, 1))
+    for r, n in ((212, 7), (180, 6), (148, 5), (116, 4)):
+        o += P(f"M{cx - r - 15} {cy + 4}A{r + 15} {r + 15} 0 0 1 {cx + r + 15} {cy + 4}", w=1.6)
+        for bloque in range(4):
+            pasillo = 13 / r
+            a0 = math.pi + bloque * math.pi / 4 + (pasillo if bloque else .035)
+            a1 = math.pi + (bloque + 1) * math.pi / 4 - (pasillo if bloque < 3 else .035)
+            for i in range(n):
+                a = a0 + (a1 - a0) * (i + .5) / n
+                x, y = cx + r * math.cos(a), cy + r * math.sin(a)
+                o += giro(poly(f"M{x - 8:.1f} {y + 9:.1f}v-12q0 -7 8 -7t8 7v12z", H2, 1.8),
+                          round(math.degrees(a) + 90, 1), round(x, 1), round(y, 1))
     o += poly(rect(296, 226, 128, 36), H1) + poly(rect(288, 218, 144, 10))
-    return o + poly(rect(334, 196, 52, 24), H2) + P("M352 196v-14M368 196v-14", w=2)
+    o += poly(rect(334, 196, 52, 22), H2)
+    return o + P("M350 196v-10M370 196v-10", w=2) + poly(circ(350, 183, 4), TINTA) + poly(circ(370, 183, 4), TINTA)
 
 
 def cortes_3():  # tribuna con micrófonos
-    o = rayos(360, 150, 150, 200, 340, 14) + suelo()
+    o = rayos(360, 150, 165, 120, 190, 350, 20, hueco=66) + suelo()
     o += poly("M278 132h164l-18 130H296z", H1) + poly("M314 156h92l-8 76h-76z")
     o += P(circ(360, 192, 24)) + P(circ(360, 192, 18), H2, 1.4)
     o += poly("M258 132l18 -26h168l18 26z") + poly("M306 126l8 -14h92l8 14z", w=1.8)
@@ -250,7 +290,7 @@ def cortes_3():  # tribuna con micrófonos
 # ---------------------------------------------------------------- El resto
 
 def elecciones_1():  # urna
-    o = cielo() + suelo()
+    o = cielo(225) + suelo()
     o += giro(poly(rect(312, 28, 100, 82)) + P("M312 28l50 40l50 -40"), -8, 360, 70)
     o += poly(rect(246, 112, 228, 150))
     o += P(rect(258, 124, 204, 126), w=1.4)
@@ -261,7 +301,7 @@ def elecciones_1():  # urna
 
 
 def partidos_1():  # banderines iguales, sin color ni siglas
-    o = cielo() + suelo()
+    o = suelo()
     for i, x in enumerate((150, 270, 390, 510)):
         y = 60 if i % 2 else 78
         o += P(f"M{x} {SUELO}V{y - 14}", w=5) + poly(circ(x, y - 18, 6), TINTA)
@@ -270,7 +310,7 @@ def partidos_1():  # banderines iguales, sin color ni siglas
 
 
 def igualdad_1():  # dos símbolos sobre el mismo escalón
-    o = suelo() + rayos(360, 170, 160, 205, 335, 14)
+    o = suelo() + rayos(370, 170, 226, 126, 205, 335, 14)
     o += poly(rect(180, 224, 360, 38), H1) + poly(rect(166, 212, 388, 14))
     for x, y in ((258, 108), (454, 168)):
         aro = circ(x, y, 40) + circ(x, y, 27)
@@ -281,36 +321,36 @@ def igualdad_1():  # dos símbolos sobre el mismo escalón
 
 
 def vivienda_1():
-    o = cielo() + suelo()
+    o = cielo(205) + suelo()
 
     def casa(x, w, h, t):
         y = SUELO - h
-        s = poly(rect(x, y, w, h)) + poly(rect(x + w * .72, y, w * .28, h), H1)
-        s += poly(f"M{x - 12} {y}L{x + w / 2} {y - t}L{x + w + 12} {y}z", H2)
+        s = poly(rect(x, y, w, h)) + poly(rect(x + w * .74, y, w * .26, h), H1)
+        s += poly(f"M{x - 9} {y}L{x + w / 2} {y - t}L{x + w + 9} {y}z", H2)
         n = max(1, h // 58)
         for r in range(n):
             for c in range(2):
-                X, Y = x + 14 + c * w * .36, y + 16 + r * 54
+                X, Y = x + 11 + c * w * .34, y + 16 + r * 54
                 if r == n - 1 and c == 0:
-                    s += poly(f"M{X} 262v-42q12 -14 24 0v42z", H2)
+                    s += poly(f"M{X} 262v-42q11 -14 22 0v42z", H2)
                 else:
-                    s += poly(rect(X, Y, 24, 30), H3) + P(f"M{X + 12} {Y}v30M{X - 4} {Y + 34}h32", w=1.6)
+                    s += poly(rect(X, Y, 21, 30), H3) + P(f"M{X + 10.5} {Y}v30M{X - 3} {Y + 34}h27", w=1.6)
         return s
-    o += poly(rect(250, 54, 22, 50), H1) + P("M260 48q-14 -14 4 -22t2 -20", w=1.5)
-    return o + casa(120, 104, 96, 38) + casa(224, 112, 150, 40) + casa(490, 110, 100, 44) + casa(348, 126, 144, 34)
+    o += poly(rect(244, 54, 20, 48), H1) + P("M254 46q-14 -12 4 -20t2 -16", w=1.5)
+    return o + casa(96, 104, 96, 38) + casa(222, 112, 150, 40) + casa(356, 126, 144, 34) + casa(504, 110, 100, 44)
 
 
-def engranaje(cx, cy, r, n, f):
+def engranaje(cx, cy, r, n, f, giro_=0):
     d = []
     for i in range(n):
         for k, rr in ((-.30, r), (-.18, r + 16), (.18, r + 16), (.30, r)):
-            d.append(pt(cx, cy, rr, 2 * math.pi * (i + k) / n))
+            d.append(pt(cx, cy, rr, 2 * math.pi * (i + k) / n + math.radians(giro_)))
     return (poly("M" + "L".join(d) + "z", f) + poly(circ(cx, cy, r * .62))
             + poly(circ(cx, cy, r * .26), H2))
 
 
 def empleo_1():  # engranajes y llave
-    o = suelo() + engranaje(280, 168, 74, 12, H1) + engranaje(412, 112, 46, 9, H2)
+    o = suelo() + engranaje(270, 170, 74, 12, H1, -24) + engranaje(408, 108.6, 46, 9, H2, 176)
     k = poly("M470 128h26v104h-26z", HV)
     k += poly("M456 128q-14 -40 14 -58v30h26v-30q28 18 14 58z", H1)
     k += poly(circ(483, 236, 22), H1) + poly(circ(483, 236, 9))
@@ -318,26 +358,29 @@ def empleo_1():  # engranajes y llave
 
 
 def pensiones_1():  # reloj de arena y monedas
-    o = suelo() + rayos(300, 170, 150, 205, 335, 14)
-    o += poly("M246 72h108q0 52 -42 82q42 30 42 82H246q0 -52 42 -82q-42 -30 -42 -82z")
-    o += P("M262 104q38 10 76 0q-8 24 -38 46q-30 -22 -38 -46z", H2, 1.6)
-    o += P("M300 150v50", w=2) + P("M256 234q44 -58 88 0z", H2, 1.6)
+    o = suelo() + rayos(300, 180, 172, 142, 200, 340, 16)
+    vidrio = ("M258 72H342Q342 122 306 150V158Q342 186 342 236H258Q258 186 294 158V150"
+              "Q258 122 258 72z")
+    o += poly(vidrio)
+    arena = P("M250 106q50 10 100 0V152H250z", H2, 1.8)
+    arena += P("M300 150v60", w=2) + P("M250 240Q300 172 350 240z", H2, 1.8)
+    o += dentro(vidrio, arena) + P(vidrio)
     for y in (54, 236):
         o += poly(rect(232, y, 136, 18), H1)
-    for x in (240, 352):
-        o += poly(rect(x, 72, 8, 164), "none", 2)
-    return o + poly(rect(226, 252, 148, 10)) + monedas(446, 256, 5) + monedas(518, 256, 3)
+    for x in (238, 354):
+        o += poly(rect(x, 72, 8, 164), w=2)
+    return o + poly(rect(226, 253, 148, 9)) + monedas(446, 252, 5) + monedas(518, 252, 3)
 
 
 def impuestos_1():  # recibo con % y monedas
-    o = cielo() + suelo()
-    z = "".join("l10 -10l10 10" for _ in range(9))
+    o = cielo(165) + suelo()
     o += poly(f"M180 262V48h180v214" + "".join("l-10 -10l-10 10" for _ in range(9)) + "z")
     o += P("M204 76h90", w=6) + renglones(204, 100, 132, 6, 16) + P("M204 206h132", w=3)
     o += P("M292 222h44", w=6)
-    o += monedas(424, 256, 4) + monedas(494, 256, 7) + monedas(564, 256, 10)
-    o += poly(circ(424, 140, 32), H1) + poly(circ(424, 140, 23))
-    o += P("M414 152l20 -24", w=3) + P(circ(415, 132, 4), w=2.4) + P(circ(433, 148, 4), w=2.4)
+    o += monedas(424, 252, 4) + monedas(494, 252, 7) + monedas(564, 252, 10)
+    o += bajar(poly(circ(424, 140, 32), H1) + poly(circ(424, 140, 23))
+               + P("M414 152l20 -24", w=3) + P(circ(415, 132, 4), w=2.4)
+               + P(circ(433, 148, 4), w=2.4), 24)
     return o
 
 
@@ -347,18 +390,20 @@ def sanidad_1():  # maletín y fonendo
     o += poly("M226 104h268q14 0 14 14v144H212V118q0 -14 14 -14z", H1)
     o += poly(circ(360, 180, 52)) + poly("M346 142h28v24h24v28h-24v24h-28v-24h-24v-28h24z", TINTA)
     o += P("M212 128h296", w=1.6)
-    o += P("M548 110q-6 64 24 70t26 -70M572 180q0 60 -34 66", w=4)
-    return o + poly(circ(528, 246, 13), H2) + P("M548 110l-8 -8M598 110l8 -8", w=5)
+    # Fonendoscopio: olivas, tubos que se juntan y campana en el suelo.
+    o += P("M550 112q-2 40 26 58q28 -18 26 -58", w=3)
+    o += P("M576 170q4 44 -4 62q-6 12 -20 14", w=5.5)
+    o += giro(poly(circ(550, 108, 4, 7), TINTA), 20, 550, 108)
+    o += giro(poly(circ(602, 108, 4, 7), TINTA), -20, 602, 108)
+    return o + poly(circ(537, 246, 16), H2) + poly(circ(537, 246, 8))
 
 
 def educacion_1():  # libros y birrete
-    o = suelo() + rayos(360, 150, 165, 205, 335, 14)
-    for x, y, w, f in ((232, 224, 256, H1), (250, 188, 220, H2), (240, 152, 236, H3)):
-        o += poly(rect(x, y, w, 38 if y == 224 else 36), f)
-        o += poly(f"M{x + w} {y + 6}h-{w - 34}q-12 12 0 24h{w - 34}z", w=1.8)
-        o += P(f"M{x + 40} {y + 14}h{w - 44}M{x + 40} {y + 22}h{w - 44}", w=1)
-    o += poly("M304 104v34q56 24 112 0v-34z", H1) + poly("M360 58L474 98L360 138L246 98z", H2)
-    return o + P("M360 98L448 112V150", w=2.4) + poly("M440 150h16l5 30h-26z", HV, 2)
+    o = suelo() + rayos(360, 170, 172, 124, 200, 340, 16)
+    o += tomo(222, 224, 272, 38, H1) + tomo(246, 186, 236, 38, H2) + tomo(232, 148, 252, 38, H3)
+    o += poly("M304 100v36q56 22 112 0v-36z", H1) + poly("M360 54L474 94L360 134L246 94z", H2)
+    o += P("M360 94L442 107V146", w=2.6) + poly(circ(360, 94, 5, 3), TINTA)
+    return o + poly("M435 146h14l5 30h-24z", HV, 2)
 
 
 def inmigracion_1():  # maleta y pasaporte
@@ -373,42 +418,48 @@ def inmigracion_1():  # maleta y pasaporte
     return o + s + P("M510 166h48M514 242h40", w=5)
 
 
-def territorial_1():  # mapa desplegado con ruta y brújula
-    o = suelo()
-    d = "M130 74L250 46L370 74L490 46L590 70V226L490 204L370 232L250 204L130 230z"
-    o += poly(d) + P("M250 46V204M370 74V232M490 46V204", w=1.8)
-    o += P("M250 46L370 74V232L250 204z", H1, .01) + P("M490 46L590 70V226L490 204z", H1, .01)
-    o += P("M150 120q40 -30 70 0t60 10t50 40t70 -10t60 20t50 -30t60 6", w=1.8)
-    o += P("M220 84q30 30 20 60t30 70M420 64q-20 40 10 70t0 78", w=1.5)
-    for x, y in ((206, 150), (330, 124), (520, 128)):
-        o += poly(f"M{x} {y}q-20 -26 -20 -38a20 20 0 0 1 40 0q0 12 -20 38z", H2) + poly(circ(x, y - 38, 7))
-    return o
+def territorial_1():  # mapa desplegado con una ruta entre tres puntos
+    papel = "M130 74L250 46L370 74L490 46L590 70V226L490 204L370 232L250 204L130 230z"
+    s = poly(papel)
+    s += P("M250 46L370 74V232L250 204z", H1, .01) + P("M490 46L590 70V226L490 204z", H1, .01)
+    s += dentro(papel, P("M216 40q-18 44 4 80t-10 120M424 40q-26 50 6 84t-10 120", w=1.6))
+    ruta = "M172 158C222 190 280 186 318 160S390 176 426 178S500 180 532 150"
+    s += f'<path d="{ruta}" fill="none" stroke="#fff" stroke-width="9"/>'
+    s += (f'<path d="{ruta}" fill="none" stroke="#000" stroke-width="3.4" '
+          'stroke-dasharray="11 8" stroke-linecap="round"/>')
+    s += P("M250 46V204M370 74V232M490 46V204", w=1.8) + P(papel)
+    for x, y in ((172, 158), (318, 160), (532, 150)):
+        s += poly(f"M{x} {y}q-20 -26 -20 -38a20 20 0 0 1 40 0q0 12 -20 38z", H2) + poly(circ(x, y - 38, 7))
+    return suelo() + bajar(s, 30)
 
 
-def europa_1():  # globo terráqueo
-    cx, cy = 360, 138
+def europa_1():  # globo terráqueo, con el eje inclinado y su soporte
+    cx, cy, r, brazo = 360, 128, 88, 104
+    esfera = circ(cx, cy, r)
+    t = "".join(P(circ(cx, cy, k, r), w=1.3) for k in (30, 64))
+    t += P(f"M{cx - r} {cy}h{2 * r}M{cx - r} {cy - 44}h{2 * r}M{cx - r} {cy + 44}h{2 * r}", w=1.3)
+    t += poly("M322 66q30 -20 58 -4q26 -4 40 16q-14 18 -36 12q-6 18 -26 12q-10 16 -28 8q8 -18 -8 -24z", H2, 2)
+    t += poly("M330 120q34 -12 62 4q22 24 0 46q-10 34 -28 30q-14 -26 -14 -40q-28 -6 -20 -40z", H2, 2)
+    t += poly("M288 92q14 -8 18 8t-12 30q-14 -10 -6 -38z", H2, 2)
+    eje = math.radians(-90 + 23)
+    polo = [pt(cx, cy, brazo, eje), pt(cx, cy, brazo, eje + math.pi)]
     o = cielo() + suelo()
-    o += P(f"M{cx - 88} {cy + 70}A112 112 0 1 0 {cx + 44} {cy - 103}", w=7)
-    o += poly(circ(cx, cy, 92))
-    for r in (30, 66):
-        o += P(circ(cx, cy, r, 92), w=1.3)
-    o += P(f"M{cx - 92} {cy}h184M{cx - 80} {cy - 46}h160M{cx - 80} {cy + 46}h160", w=1.3)
-    o += poly("M322 74q30 -20 58 -4q26 -4 40 16q-14 18 -36 12q-6 18 -26 12q-10 16 -28 8q8 -18 -8 -24z", H2, 2)
-    o += poly("M330 128q34 -12 62 4q22 24 0 46q-10 34 -28 30q-14 -26 -14 -40q-28 -6 -20 -40z", H2, 2)
-    o += poly("M286 100q14 -8 18 8t-12 30q-14 -10 -6 -38z", H2, 2)
-    return o + poly("M348 246h24l6 -12h-36z", H1) + poly("M296 262q10 -18 64 -18t64 18z", H1)
+    o += P(f"M{polo[0]}L{pt(cx, cy, r, eje)}M{polo[1]}L{pt(cx, cy, r, eje + math.pi)}", w=5)
+    o += P(f"M{polo[0]}A{brazo} {brazo} 0 0 1 {polo[1]}", w=7)
+    o += poly(esfera) + dentro(esfera, giro(t, 23, cx, cy)) + P(esfera)
+    return o + poly("M350 234h20l6 14h-32z", H2) + poly("M296 262q10 -16 64 -16t64 16z", H1)
 
 
 def medio_ambiente_1():  # montes, árboles y molinos
-    o = cielo() + suelo()
+    o = cielo(200, 650) + suelo()
     o += poly("M96 262L214 104L268 168L330 88L470 262z") + P("M214 104L268 168L240 262H176z", H1, .01)
-    o += P("M330 88L470 262H360z", H1, .01) + P("M304 122l16 14l12 -12l14 16l12 -14", w=1.8)
+    o += P("M330 88L470 262H360z", H1, .01) + poly("M330 88L302 124l16 12l12 -12l14 16l13 -17z", w=2)
     for x, y, r in ((520, 92, 56), (612, 128, 42)):
         o += poly(f"M{x - 3} {y}h6l4 {SUELO - y}h-14z", w=2)
         for k in range(3):
             o += giro(poly(f"M{x} {y}q10 -10 5 -{r}q-12 {r * .5} -5 {r}z", H2, 1.8), 20 + 120 * k, x, y)
         o += poly(circ(x, y, 5), TINTA)
-    for x, h in ((130, 74), (172, 56), (424, 82), (466, 60)):
+    for x, h in ((120, 74), (176, 56), (420, 82), (478, 60)):
         o += P(f"M{x} {SUELO}v-14", w=6)
         for k in range(3):
             w, y = 30 - k * 7, SUELO - 12 - k * h * .28
@@ -417,20 +468,19 @@ def medio_ambiente_1():  # montes, árboles y molinos
 
 
 def seguridad_1():  # escudo y llave
-    o = suelo() + rayos(360, 160, 160, 200, 340, 16)
-    d = "M360 38q46 28 100 26q8 130 -100 192q-108 -62 -100 -192q54 2 100 -26z"
-    o += poly(d, H1) + poly("M360 60q36 20 80 20q4 102 -80 152q-84 -50 -80 -152q44 0 80 -20z")
-    o += P("M360 60q36 20 80 20q4 102 -80 152z", H2, 1.4)
-    k = poly(circ(360, 116, 24), "none", 3) + poly(circ(360, 116, 11), H2)
-    k += poly("M354 140h12v66h-12zM366 178h18v10h-18zM366 194h13v10h-13z", TINTA)
-    return o + poly(circ(360, 116, 34), w=.01) + poly(rect(344, 140, 48, 72), w=.01) + k
+    o = suelo() + rayos(360, 150, 168, 124, 190, 350, 20, hueco=70)
+    s = poly("M360 38q46 28 100 26q8 130 -100 192q-108 -62 -100 -192q54 2 100 -26z", H1)
+    s += poly("M360 60q36 20 80 20q4 102 -80 152q-84 -50 -80 -152q44 0 80 -20z")
+    s += poly("M354 134h12v68h-12zM366 172h20v11h-20zM366 189h14v11h-14z", TINTA)
+    s += poly(circ(360, 114, 25), H2, 3) + poly(circ(360, 114, 11))
+    return o + bajar(s, 6)
 
 
 def corrupcion_1():  # lupa sobre un documento
-    o = suelo() + cielo()
-    o += giro(poly(rect(236, 42, 168, 212), H1), -7, 320, 150)
+    o = suelo() + cielo(215)
+    o += giro(poly(rect(238, 44, 160, 206), H1), -6, 238, 250)
     o += poly(rect(246, 42, 168, 220)) + P("M268 70h80", w=6) + renglones(268, 94, 124, 11, 14)
-    m = poly(rect(444, 212, 19, 26), HV) + poly("M440 234h27v64q-13 10 -27 0z", H1)
+    m = poly(rect(405, 214, 18, 24), HV) + poly("M400 236h28v54q-14 10 -28 0z", H1)
     o += giro(m, -45, 414, 156)
     aro = circ(414, 156, 62) + circ(414, 156, 50)
     o += poly(circ(414, 156, 50)) + f'<path d="{aro}" fill="#fff" fill-rule="evenodd"/>'
@@ -439,19 +489,26 @@ def corrupcion_1():  # lupa sobre un documento
     return o + P("M378 128q8 -12 22 -16", w=1.8)
 
 
-def consumo_1():  # cesta de la compra
-    o = cielo() + suelo()
-    o += giro(poly("M300 150V48q14 -16 28 0v102z", H3), -10, 314, 150)
-    o += P("M306 74l14 8M306 94l14 8M306 114l14 8", w=1.6)
+def consumo_1():  # cesta de la compra con la etiqueta del precio
+    o = cielo(205) + suelo()
+    pan = poly("M300 150V48q14 -16 28 0v102z", H3)
+    pan += P("M304 66l18 8M304 88l18 8M304 110l18 8", w=1.8)
+    o += giro(pan, -10, 314, 150)
     o += poly("M352 150V84q0 -10 8 -14V44h22v26q8 4 8 14v66z") + poly(rect(352, 98, 38, 28), H2, 2)
-    o += poly(circ(426, 128, 25), H1) + P("M426 104q2 -16 14 -20", w=3)
+    o += poly(rect(358, 36, 26, 10), TINTA, 2)
+    o += P("M426 104q2 -16 14 -20", w=3) + poly(circ(426, 128, 25), H1)
     o += poly(circ(270, 134, 20), H2)
-    o += poly("M228 152h264l-28 110H256z", H1)
-    for i in range(1, 9):
-        o += P(f"M{228 + i * 29} 152L{256 + i * 23} 262", w=1.6)
-    o += P("M236 184h248M244 218h232", w=1.6) + poly(rect(216, 142, 288, 18), HV)
-    s = poly("M548 178l22 -20h50v92h-72z") + P(circ(570, 180, 5), w=2)
-    return o + s + P("M560 206h48M560 222h48", w=2) + P("M560 238h30", w=5)
+    cesta = "M228 152h264l-28 110H256z"
+    o += poly(cesta, H1)
+    lineas = "".join(P(f"M{228 + i * 29.3:.0f} 152L{256 + i * 23.1:.0f} 262", w=1.6) for i in range(1, 9))
+    o += dentro(cesta, lineas + P("M220 184h280M220 218h280", w=1.6)) + P(cesta)
+    o += poly(rect(216, 142, 288, 18), HV)
+    # Etiqueta colgada del asa con un cordel.
+    o += P("M494 156q34 -18 52 20", w=2)
+    e = poly("M546 166l24 20v66h-48v-66z") + poly(circ(546, 182, 4), w=2)
+    e += ('<text x="546" y="232" text-anchor="middle" font-size="36" font-weight="bold" '
+          'font-family="DejaVu Serif, serif">€</text>')
+    return o + giro(e, -8, 546, 176)
 
 
 DIBUJOS = {n[:-2] + "-" + n[-1]: f for n, f in list(globals().items())

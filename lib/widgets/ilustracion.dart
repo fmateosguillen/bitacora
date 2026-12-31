@@ -17,7 +17,7 @@ import '../theme.dart';
 const dibujosTema = <String, List<String>>{
   'justicia': [
     'una balanza',
-    'una pila de expedientes atados con una cinta',
+    'tres libros de leyes apilados: Constitución, Código Penal y Código Civil',
     'un libro de leyes abierto con una pluma',
   ],
   'gobierno': [
