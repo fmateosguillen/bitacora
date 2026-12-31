@@ -2,6 +2,265 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-31",
+      "numero": 31,
+      "resumen": "Galicia publica su presupuesto de 2027 y baja varios impuestos, y España y Francia cierran el caso Prestige con un acuerdo con la aseguradora. Además, Navarra sube un 30 % las ayudas a las víctimas del terrorismo.",
+      "hechos": [
+        {
+          "id": "2026-12-31-galicia-presupuesto-impuestos-2027",
+          "tipo": "ley",
+          "partidos": [
+            "pp",
+            "psoe",
+            "bng"
+          ],
+          "titulo": "Galicia publica su presupuesto de 2027 y baja varios impuestos",
+          "resumen": "El Diario Oficial de Galicia publica este jueves dos leyes. Una es el presupuesto de la Xunta (el Gobierno gallego) para 2027 y otra cambia varios impuestos. El presupuesto suma unos 17.190 millones de euros, contando el pago de deudas. De cada 3 euros, más de uno va a sanidad.",
+          "queSignifica": "Si vives en Galicia, baja un poco la parte gallega del impuesto sobre la renta (IRPF). Son 25 céntimos menos por cada 100 €, hasta los primeros 60.000 € de renta. Según la Xunta, se notará ya en la próxima declaración de la renta. También baja del 1,5 % al 1,2 % el impuesto por firmar escrituras ante notario. No baja si la casa cuesta más de 350.000 € o si ya tienes otra. El PP aprobó las cuentas en el Parlamento el 14 de diciembre y rechazó las 981 enmiendas (propuestas de cambio) de BNG y PSOE. Noa Presas, del BNG, dice que la subida del gasto «no compensa» el alza de los precios. Alberto Pazos Couñago, del PP, responde que esas enmiendas «suponen recortes» en los colegios concertados.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Diario Oficial de Galicia: ley de presupuestos de 2027",
+              "url": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioC3B0-231226-0001_es.html",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Diario Oficial de Galicia: ley de medidas fiscales y administrativas",
+              "url": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioC3B0-231226-0002_es.html",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Xunta de Galicia: los beneficios fiscales para 2027",
+              "url": "https://www.xunta.gal/es/notas-de-prensa/-/nova/029581/los-beneficios-fiscales-xunta-para-ano-2027-alcanzan-los-814-cerca-del-90-son",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "elDiario.es: la Xunta rebaja tramos del IRPF y el impuesto a la firma de la compra de vivienda nueva",
+              "url": "https://www.eldiario.es/galicia/xunta-rebaja-tramos-irpf-frente-inflacion-impuesto-firma-compra-vivienda-nueva_1_13591031.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: el PP gallego aprueba las cuentas de 2027 sin aceptar las 981 enmiendas",
+              "url": "https://www.democrata.es/galicia/ampliacion-el-ppdeg-aprueba-las-cuentas-gallegas-de-2027-sin-aceptar-las-981-enmiendas-de-la-oposicion/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "impuestos",
+            "territorial",
+            "vivienda"
+          ],
+          "subtemas": [
+            "presupuestos"
+          ],
+          "etiquetas": [
+            "Galicia",
+            "Xunta",
+            "presupuesto",
+            "IRPF",
+            "declaración de la renta",
+            "notario",
+            "comprar casa",
+            "DOG"
+          ],
+          "territorios": [
+            "galicia"
+          ]
+        },
+        {
+          "id": "2026-12-31-prestige-acuerdo-aseguradora",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "España y Francia cierran el caso Prestige con un acuerdo con la aseguradora",
+          "resumen": "España y Francia han pactado con la aseguradora del petrolero «Prestige», que se hundió frente a Galicia en 2002. El acuerdo pone fin a los pleitos por la marea negra. Se conoció el martes por un escrito de la Audiencia Provincial de A Coruña, que da por pagado lo que se debía a España.",
+          "queSignifica": "Más de 250 afectados podrán cobrar lo que les faltaba, como cofradías de pescadores, empresas y la propia Xunta (el Gobierno gallego). Son unos 21 millones de euros, según elDiario.es y la agencia EFE. Antes, el tribunal tiene que aprobar el reparto, y las partes pueden presentar alegaciones. Lo que paga la aseguradora en total no se sabe, porque el acuerdo es confidencial. Si sobra dinero, irá a las cuentas del Estado.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: España y Francia firman un acuerdo con la aseguradora del Prestige",
+              "url": "https://www.eldiario.es/galicia/espana-francia-firman-acuerdo-aseguradora-prestige-zanjar-reclamaciones-caso-25-anos-despues_1_13763922.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: se cierra el caso Prestige tras un acuerdo con la aseguradora",
+              "url": "https://www.eldebate.com/espana/galicia/20261229/cierra-caso-prestige-acuerdo-aseguradora-24-anos-despues-catastrofe_496484.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "La Región (con Europa Press): España y Francia cierran el caso judicial del Prestige",
+              "url": "https://www.laregion.es/galicia/espana-francia-cierran-caso-judicial_1_20261230-4546942.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Libertad Digital (con EFE): el caso Prestige se cierra con un acuerdo extrajudicial confidencial",
+              "url": "https://www.libertaddigital.com/sociedad/2026-12-30/el-caso-prestige-se-cierra-con-un-acuerdo-extrajudicial-confidencial-7511013/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "medio_ambiente"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Prestige",
+            "chapapote",
+            "marea negra",
+            "petrolero",
+            "indemnizaciones",
+            "A Coruña",
+            "aseguradora"
+          ],
+          "territorios": [
+            "galicia"
+          ]
+        },
+        {
+          "id": "2026-12-31-navarra-ley-victimas-terrorismo",
+          "tipo": "ley",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "bildu",
+            "upn",
+            "geroabai"
+          ],
+          "titulo": "Navarra sube un 30 % las ayudas a las víctimas del terrorismo",
+          "resumen": "El BOE publica este jueves la nueva ley navarra de víctimas del terrorismo, en vigor desde el 4 de diciembre. Navarra añade un 30 % a lo que paga el Estado por muerte, heridas o secuestro. La ley vale para atentados desde el 1 de enero de 1960, aunque no en los daños materiales.",
+          "queSignifica": "Afecta a las víctimas navarras reconocidas por el Estado y a sus familias. Quienes ya cobraron la ayuda del Estado tienen cuatro años para pedir este añadido. También hay ayudas de vivienda, estudios y atención psicológica. El Parlamento navarro la aprobó en noviembre. Votaron a favor PSOE, Geroa Bai y Contigo-Zurekin. Se abstuvieron UPN, EH Bildu y PP. Vox votó en contra. Javier Lecumberri, del PSOE, dice que «es una buena ley». Isabel Olave, de UPN, la ve «buena» en las indemnizaciones, pero «injusta y mediocre por lo que no contiene». Emilio Jiménez, de Vox, dice que presentaron más de 160 enmiendas (propuestas de cambio) y «ni tan siquiera se dignaron a debatirlas».",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: Ley Foral 20/2026 de reconocimiento y reparación de las víctimas del terrorismo",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27603",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Instituto Nacional de Administración Pública (INAP): contenido de la ley navarra",
+              "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1271846",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: Navarra aprueba una nueva ley de víctimas del terrorismo",
+              "url": "https://www.eldiario.es/navarra/navarra-aprueba-nueva-ley-victimas-terrorismo-incrementa-30-indemnizaciones_1_13659140.amp.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: el Parlamento de Navarra da luz verde a la ley de víctimas",
+              "url": "https://www.democrata.es/comunidad-foral-de-navarra/el-parlamento-de-navarra-da-luz-verde-a-la-nueva-ley-de-victimas-del-terrorismo-con-solo-el-respaldo-de-los-socios-del-gobierno/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "seguridad",
+            "territorial"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "víctimas del terrorismo",
+            "ETA",
+            "Navarra",
+            "indemnización",
+            "ayudas",
+            "ley foral"
+          ],
+          "territorios": [
+            "navarra"
+          ]
+        },
+        {
+          "id": "2026-12-31-baleares-recursos-menores-migrantes",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Baleares recurre el traslado de dos menores migrantes desde Melilla",
+          "resumen": "El Govern (el Gobierno balear) acordó este miércoles recurrir ante los tribunales el traslado de dos menores extranjeros que llegaron solos a Melilla. Los envía la Delegación del Gobierno, dentro del reparto entre comunidades. Con estos, Baleares ha recurrido nueve traslados: seis desde Canarias y tres desde Melilla.",
+          "queSignifica": "Ahora decide un juez, y el reparto entre comunidades sigue en vigor. El portavoz del Govern, Antoni Costa, explicó los motivos. El Govern duda de la edad de los dos jóvenes, que no tienen documentos. También dice que no se tuvo en cuenta que querían ir a otros lugares. El Estado fija en 434 las plazas normales de Baleares para estos menores. El 18 de diciembre el Govern atendía a 910, según sus datos.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Última Hora: el Govern impugna dos traslados más de menores desde Melilla",
+              "url": "https://www.ultimahora.es/noticias/local/2026/12/30/2779431/govern-impugna-dos-traslados-mas-menores-desde-melilla-lleva-llevado-nueve-tribunales.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Ara Balears: el Govern recurre dos nuevos traslados de menores migrantes de Melilla",
+              "url": "https://es.arabalears.cat/politica/gobierno-recurre-nuevos-traslados-menores-migrantes-melilla-baleares_1_5957057.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata (con agencias): Baleares suma dos recursos y eleva el total a nueve",
+              "url": "https://www.democrata.es/politica/baleares-suma-dos-recursos-contra-traslados-de-menores-desde-melilla-y-eleva-el-total-a-nueve/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "inmigracion",
+            "territorial",
+            "justicia"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "menores migrantes",
+            "menores no acompañados",
+            "Baleares",
+            "Melilla",
+            "Antoni Costa",
+            "reparto",
+            "recurso"
+          ],
+          "territorios": [
+            "baleares",
+            "melilla"
+          ]
+        },
+        {
+          "id": "2026-12-31-canarias-consejero-diaz-matoso",
+          "tipo": "gobierno",
+          "partidos": [
+            "cc"
+          ],
+          "titulo": "Canarias cambia a su consejero de Política Territorial y Aguas",
+          "resumen": "Manuel Miranda, de Coalición Canaria, dejó el martes el Gobierno de Canarias. Era consejero (como un ministro, pero de la comunidad) de Política Territorial y Aguas. Desde el miércoles lo sustituye Andrés Díaz Matoso, que era director general de Ganadería.",
+          "queSignifica": "La consejería se ocupa del uso del suelo y del agua en las islas. El cambio no afecta directamente a la gente. Miranda se retira de la política después de 31 años. Dice que se va por motivos «estrictamente personales» y niega que haya «ninguna disensión» con el Gobierno canario.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Radio Televisión Canaria: Manuel Miranda deja la política tras 31 años",
+              "url": "https://rtvc.es/manuel-miranda-deja-la-politica-tras-31-anos-de-trayectoria-30-diciembre-2026/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Diario de Avisos (con Europa Press): Manuel Miranda se retira de la política",
+              "url": "https://diariodeavisos.elespanol.com/2026/12/manuel-miranda-dimite-de-la-politica/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Canarias Ahora, de elDiario.es (con EFE): Andrés Díaz asume la Consejería de Política Territorial",
+              "url": "https://www.eldiario.es/canariasahora/politica/andres-diaz-asume-consejeria-politica-territorial-gobierno-canario-dimision-manuel-miranda_1_13766739.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno",
+            "territorial"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Canarias",
+            "Manuel Miranda",
+            "Andrés Díaz Matoso",
+            "consejero",
+            "dimisión",
+            "agua"
+          ],
+          "territorios": [
+            "canarias"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-30",
       "numero": 30,
       "resumen": "La tarifa regulada del gas tendrá nuevos precios desde el 1 de enero. Además, la Asamblea de Murcia baja las multas por contaminar el Mar Menor y la Guardia Civil detiene al presunto autor del ciberataque a Tráfico. Por la tarde: los precios suben un 3,5 % en un año y siguen en 2027 los descuentos del transporte público. Por la noche: Madrid recurre al Constitucional la norma estatal de vivienda y el Supremo rechaza una denuncia contra Pedro Sánchez.",
