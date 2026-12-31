@@ -59,6 +59,16 @@ class AjustesScreen extends StatelessWidget {
           value: st.daltonismo,
           onChanged: st.setDaltonismo,
         ),
+        SwitchListTile(
+          contentPadding: EdgeInsets.zero,
+          title: const Text('Dibujos en las noticias'),
+          subtitle: const Text(
+            'Un mapa o un dibujo encima de cada noticia. Quítalos si prefieres '
+            'ver solo texto.',
+          ),
+          value: st.dibujos,
+          onChanged: st.setDibujos,
+        ),
         const TituloSeccion('Tu zona'),
         Text(
           'Elige si quieres verlo todo o solo lo de tu provincia, tu '

@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../models.dart';
 import '../theme.dart';
 import '../widgets/comunes.dart';
+import '../widgets/ilustracion.dart';
 
 class HechoScreen extends StatelessWidget {
   final Hecho hecho;
@@ -17,6 +18,8 @@ class HechoScreen extends StatelessWidget {
       body: ListView(
         padding: margenLista(context, 20, 8, 20),
         children: [
+          IlustracionHecho(hecho),
+          const SizedBox(height: 12),
           Text(
             fechaLarga(hecho.fecha),
             textAlign: TextAlign.center,
