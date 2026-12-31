@@ -210,6 +210,8 @@ def main():
             "temas": [t for t in h.get("temas", []) if t in validos][:3],
             "subtemas": [t for t in h.get("subtemas", []) if t in validos],
             "etiquetas": [str(e) for e in h.get("etiquetas", [])][:8],
+            # El plan B no elige dibujo: mejor ninguno que uno que no encaje.
+            "dibujo": "ninguno",
             "territorios": [t for t in h.get("territorios", []) if t in territorios]
             or ["estado"],
         }

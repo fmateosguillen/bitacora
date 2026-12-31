@@ -30,7 +30,7 @@ Hecho _hecho(List<String> territorios, List<String> temas) => Hecho.fromJson({
 
 void main() {
   test('Todos los dibujos existen y cada tema tiene el suyo', () {
-    for (final e in dibujosTema.entries) {
+    for (final e in dibujos.entries) {
       for (var n = 1; n <= e.value.length; n++) {
         final f = File('assets/dibujos/${e.key}-$n.webp');
         expect(f.existsSync(), isTrue, reason: 'falta ${f.path}');
@@ -40,12 +40,56 @@ void main() {
         (jsonDecode(File('data/temas.json').readAsStringSync())
                 as Map<String, dynamic>)['temas']
             as List;
-    // Un tema nuevo sin dibujo no rompe nada: la noticia sale sin imagen.
     expect(
-      dibujosTema.keys.toSet().difference({for (final t in temas) t['id']}),
+      {for (final t in temas) t['id']}.difference(dibujos.keys.toSet()),
       isEmpty,
     );
   });
+
+  test('El dibujo elegido manda sobre el tema, y «ninguno» no pone nada', () {
+    Hecho h(String? dibujo) => Hecho.fromJson({
+      'id': 'prueba',
+      'tipo': 'gobierno',
+      'titulo': 'Suben los peajes',
+      'resumen': 'Resumen.',
+      'queSignifica': 'Nada.',
+      'sello': 'oficial',
+      'fuentes': <Map<String, dynamic>>[],
+      'temas': ['consumo'],
+      'territorios': ['estado'],
+      'dibujo': ?dibujo,
+    }, DateTime(2026, 12, 31));
+    expect(Ilustracion.de(h('peaje'))!.archivo, endsWith('/peaje-1.webp'));
+    expect(Ilustracion.de(h(null))!.archivo, endsWith('/consumo-1.webp'));
+    expect(Ilustracion.de(h('ninguno')), isNull);
+    // Uno que esta versión de la app no conoce: tampoco se inventa otro.
+    expect(Ilustracion.de(h('submarino')), isNull);
+  });
+
+  test(
+    'Los dibujos de las noticias, de la guía y de la app son los mismos',
+    () {
+      final archivos = {
+        for (final f in Directory('assets/dibujos').listSync())
+          f.uri.pathSegments.last.replaceFirst(RegExp(r'-\d+\.webp$'), ''),
+      };
+      expect(archivos, dibujos.keys.toSet());
+      final guia = File('robot/GUIA-REDACCION.md').readAsStringSync();
+      for (final d in dibujos.keys) {
+        expect(guia, contains('`$d`'), reason: '$d no está en la guía');
+      }
+      for (final e in cargarDatos().entradas) {
+        for (final h in e.hechos) {
+          if (h.dibujo == null) continue;
+          expect(
+            {...dibujos.keys, 'ninguno'},
+            contains(h.dibujo),
+            reason: h.id,
+          );
+        }
+      }
+    },
+  );
 
   test('Mapa si es de una zona, dibujo si es de toda España', () {
     final galicia = Ilustracion.de(_hecho(['galicia'], ['sanidad']))!;

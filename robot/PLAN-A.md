@@ -129,7 +129,8 @@ suscripción de Javi (no gasta API ni necesita el ordenador encendido).
    descarte.
 6. Escribe la entrada nueva al principio de `entradas` en `data/bitacora.json`
    (número = el mayor + 1, `fecha` = `DIA`), con el formato de las entradas que
-   ya hay y todos los campos de la guía, incluido `territorios`. Si algo cambia
+   ya hay y todos los campos de la guía, incluidos
+   `territorios` y `dibujo` (el que encaje con lo que cuenta, o `ninguno`). Si algo cambia
    la cabecera (gobierno, fases) o los escaños, actualiza también
    `data/gobierno.json` o `data/congreso.json`. Si el BOE publica los
    resultados oficiales de las generales (Junta Electoral Central), ponlo en

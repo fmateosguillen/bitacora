@@ -10,11 +10,13 @@ import '../models.dart';
 import '../territorios.dart';
 import '../theme.dart';
 
-/// Dibujos a tinta de cada tema (`assets/dibujos/tema-n.webp`) y lo que se
+/// Dibujos a tinta (`assets/dibujos/nombre-n.webp`) y lo que se
 /// ve en ellos, para los lectores de pantalla. Los hace
-/// robot/dibujos/generar_dibujos.py. Los temas que más salen llevan varios,
-/// que se van turnando.
-const dibujosTema = <String, List<String>>{
+/// robot/dibujos/generar_dibujos.py. Los primeros son los de los temas (los que
+/// más salen llevan varios, que se van turnando); los demás son de asuntos
+/// concretos y los elige quien escribe la noticia, en su campo «dibujo». La
+/// lista está también en robot/GUIA-REDACCION.md.
+const dibujos = <String, List<String>>{
   'justicia': [
     'una balanza',
     'tres libros de leyes apilados: Constitución, Código Penal y Código Civil',
@@ -46,18 +48,45 @@ const dibujosTema = <String, List<String>>{
   'seguridad': ['un escudo con una llave'],
   'corrupcion': ['una lupa sobre unos documentos'],
   'consumo': ['una cesta de la compra'],
+  // Asuntos concretos.
+  'peaje': ['una cabina de peaje con la barrera bajada y un coche'],
+  'carretera': ['un coche en una carretera que va hacia los montes'],
+  'transporte': ['un autobús en su parada'],
+  'tren': ['un tren de frente'],
+  'trafico': ['un semáforo y una señal de velocidad'],
+  'patinete': ['un patinete eléctrico'],
+  'gasolina': ['un surtidor de gasolina'],
+  'gas': ['una olla sobre un fogón de gas'],
+  'luz': ['una bombilla encendida'],
+  'agua': ['un grifo que gotea sobre un vaso'],
+  'telefono': ['un teléfono de mesa'],
+  'barco': ['un barco de carga en el mar'],
+  'ciberataque': ['un ordenador portátil con un candado en la pantalla'],
+  'videojuego': ['un mando de videoconsola'],
+  'vacuna': ['una jeringuilla y un frasco'],
+  'mascarilla': ['una mascarilla sanitaria'],
+  'corona': ['una corona sobre un cojín'],
+  'reunion': ['una mesa con dos sillas, una frente a otra'],
+  'turismo': ['una sombrilla y una hamaca al sol'],
+  'television': ['un televisor con antena'],
+  'basura': ['un contenedor y una bolsa de basura'],
+  'discapacidad': ['una tarjeta con el símbolo de la silla de ruedas'],
+  'bebe': ['un cochecito de bebé'],
+  'calendario': ['un calendario con un día marcado'],
+  'cultura': ['una máscara de teatro y una entrada'],
+  'campo': ['un tractor'],
 };
 
-/// Qué imagen le toca a un hecho: el mapa de su territorio o el dibujo de su
-/// tema principal.
+/// Qué imagen le toca a un hecho: el mapa de su territorio, el dibujo que se le
+/// haya elegido o, si no se eligió ninguno, el de su tema principal.
 class Ilustracion {
   final Set<String> provincias; // no vacío = mapa
   final String? archivo;
   final String descripcion;
   const Ilustracion._(this.provincias, this.archivo, this.descripcion);
 
-  /// Null si no hay nada que dibujar (por ejemplo, un tema nuevo que todavía
-  /// no tiene dibujo). [turno] elige entre los dibujos de un mismo tema.
+  /// Null si no hay nada que encaje: mejor sin dibujo que con uno que confunda.
+  /// [turno] elige entre los dibujos de un mismo tema.
   static Ilustracion? de(Hecho h, {int turno = 0, bool conMapa = true}) {
     if (conMapa && !h.territorios.contains(todoElPais)) {
       final provincias = <String>{};
@@ -74,13 +103,13 @@ class Ilustracion {
         );
       }
     }
-    for (final tema in h.temas) {
-      final ds = dibujosTema[tema];
+    for (final nombre in h.dibujo == null ? h.temas : [h.dibujo]) {
+      final ds = dibujos[nombre];
       if (ds == null) continue;
       final n = turno % ds.length;
       return Ilustracion._(
         const {},
-        'assets/dibujos/$tema-${n + 1}.webp',
+        'assets/dibujos/$nombre-${n + 1}.webp',
         'Dibujo: ${ds[n]}',
       );
     }

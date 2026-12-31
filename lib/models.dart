@@ -171,6 +171,9 @@ class Hecho {
   // Solo en hechos contrastados: el documento oficial que se espera y que el
   // robot busca cada mañana durante un mes («el decreto en el DOE»…).
   final String? documentoEsperado;
+  // Qué dibujo le va (los de widgets/ilustracion.dart) o «ninguno». Si falta,
+  // se usa el de su tema.
+  final String? dibujo;
   DateTime fecha;
 
   Hecho({
@@ -188,6 +191,7 @@ class Hecho {
     this.etiquetas = const [],
     this.territorios = const ['estado'],
     this.documentoEsperado,
+    this.dibujo,
   });
 
   factory Hecho.fromJson(Map<String, dynamic> j, DateTime fecha) => Hecho(
@@ -206,6 +210,7 @@ class Hecho {
         .cast<String>(),
     etiquetas: ((j['etiquetas'] as List?) ?? const []).cast<String>(),
     documentoEsperado: j['documentoEsperado'] as String?,
+    dibujo: j['dibujo'] as String?,
   );
 }
 
