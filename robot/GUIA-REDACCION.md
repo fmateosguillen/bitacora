@@ -205,8 +205,10 @@ publicada el 27-dic-2025, con obligaciones desde el 28-dic-2026).
     fondos), `consumo` (cesta de la compra: solo precios y alimentación),
     `empleo`, `pensiones`, `vivienda`, `turismo`, `campo` (tractor).
   - Suministros y transporte: `luz`, `gas`, `agua`, `gasolina`, `telefono`
-    (atención al cliente, telefonía), `peaje`, `transporte` (autobús), `tren`,
-    `patinete`, `barco`, `basura`.
+    (atención al cliente, telefonía), `basura`. Todo lo que trate de
+    transportes lleva uno de estos: `peaje`, `transporte` (autobús: transporte
+    público), `tren`, `patinete`, `barco` y, si ninguno es más concreto,
+    `carretera` (obras, autovías, Ministerio de Transportes, camiones).
   - Personas y servicios: `sanidad`, `vacuna`, `mascarilla`, `educacion`,
     `cultura`, `videojuego`, `television`, `igualdad`, `inmigracion` (maleta y
     pasaporte: viajar o instalarse aquí), `discapacidad`, `bebe` (nacimientos

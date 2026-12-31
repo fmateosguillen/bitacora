@@ -50,6 +50,7 @@ const dibujos = <String, List<String>>{
   'consumo': ['una cesta de la compra'],
   // Asuntos concretos.
   'peaje': ['una cabina de peaje con la barrera bajada y un coche'],
+  'carretera': ['un coche en una carretera que va hacia los montes'],
   'transporte': ['un autobús en su parada'],
   'tren': ['un tren de frente'],
   'trafico': ['un semáforo y una señal de velocidad'],

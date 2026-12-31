@@ -549,6 +549,29 @@ def peaje_1():  # cabina de peaje, barrera y coche
     return o + coche(474)
 
 
+def carretera_1():  # carretera que se pierde entre montes, con un coche de espaldas
+    o = cielo(170, 610) + poly(circ(452, 70, 22), H2)
+    o += poly("M40 150L150 92L214 128L286 66L352 118L400 96L486 142L560 104L680 150z", H1)
+    # La calzada llega hasta el borde de abajo, así que no se cierra ahí.
+    ancho = lambda y: 10 + (y - 150) * 1.75
+    o += f'<path d="M350 150h20L{360 + ancho(304)} 304H{360 - ancho(304)}z" fill="#fff"/>'
+    o += f'<path d="M350 150h20L{360 + ancho(304)} 304H{360 - ancho(304)}z" fill="{H2}"/>'
+    for lado in (-1, 1):  # raya blanca del arcén
+        o += (f'<path d="M{360 + lado * 8} 151L{360 + lado * ancho(304) * .93:.1f} 304'
+              f'H{360 + lado * ancho(304) * .86:.1f}z" fill="#fff"/>')
+        o += P(f"M{360 + lado * 10} 150L{360 + lado * ancho(304):.1f} 304")
+    for y, h in ((162, 9), (180, 15), (206, 24), (244, 38)):
+        a, b = ancho(y) * .05, ancho(y + h) * .05
+        o += poly(f"M{360 - a:.1f} {y}H{360 + a:.1f}L{360 + b:.1f} {y + h}H{360 - b:.1f}z", w=1.6)
+    # Coche de espaldas en el carril derecho.
+    o += poly(rect(398, 262, 14, 14), TINTA) + poly(rect(454, 262, 14, 14), TINTA)
+    c = "M392 264v-22q0 -8 8 -10l10 -22q2 -4 8 -4h30q6 0 8 4l10 22q8 2 8 10v22z"
+    o += f'<path d="{c}" fill="#fff"/>' + poly(c, H1)
+    o += poly("M412 230l8 -16h26l8 16z", w=2) + poly(rect(397, 240, 13, 8), w=2)
+    o += poly(rect(456, 240, 13, 8), w=2) + poly(rect(421, 246, 24, 10), w=2)
+    return o
+
+
 def transporte_1():  # autobús en su parada
     o = cielo(150, 610) + suelo()
     o += poly("M196 246V104q0 -14 14 -14h284q14 0 14 14v142z", H1)
