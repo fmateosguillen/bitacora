@@ -27,7 +27,8 @@ class Forma {
   Forma(this.id, this.nombre, this.contorno) : limites = contorno.getBounds();
 }
 
-Path _path(List anillos) {
+/// Contorno a partir de anillos [x0, y0, x1, y1…].
+Path trazo(List anillos) {
   final p = Path()..fillType = PathFillType.evenOdd;
   for (final a in anillos) {
     final r = (a as List).cast<num>();
@@ -164,9 +165,9 @@ class Mapas {
     return _espana = MapaEspana(
       [
         for (final p in j['provincias'] as List)
-          Forma(p['id'] as String, p['nombre'] as String, _path(p['anillos'])),
+          Forma(p['id'] as String, p['nombre'] as String, trazo(p['anillos'])),
       ],
-      [for (final c in j['comunidades'] as List) _path(c['anillos'])],
+      [for (final c in j['comunidades'] as List) trazo(c['anillos'])],
       recuadro,
       [
         for (final r in (j['recuadros'] as List?) ?? const [])
@@ -192,7 +193,7 @@ class Mapas {
       ) as Map<String, dynamic>;
       return _provincias[id] = MapaProvincia([
         for (final m in j['municipios'] as List)
-          Forma(m['ine'] as String, m['nombre'] as String, _path(m['anillos'])),
+          Forma(m['ine'] as String, m['nombre'] as String, trazo(m['anillos'])),
       ]);
     } catch (_) {
       return null;

@@ -29,6 +29,9 @@ class AppState extends ChangeNotifier {
   /// Modo daltonismo: colores que se distinguen y separaciones en las barras.
   bool daltonismo = false;
 
+  /// Dibujos y mapas encima de cada noticia.
+  bool dibujos = true;
+
   /// APK más nueva en GitHub (null si no hay o si se ha descartado el aviso).
   VersionNueva? versionNueva;
   DateTime? ultimaActualizacion;
@@ -59,6 +62,7 @@ class AppState extends ChangeNotifier {
     bienvenidaVista = _prefs.getBool('bienvenida') ?? false;
     escalaTexto = _prefs.getDouble('escala') ?? 1.0;
     daltonismo = _prefs.getBool('daltonismo') ?? false;
+    dibujos = _prefs.getBool('dibujos') ?? true;
     modo = ThemeMode.values[_prefs.getInt('modo') ?? ThemeMode.system.index];
     partidosSeguidos = (_prefs.getStringList('partidos') ?? []).toSet();
     final guardadas = (_prefs.getStringList('territorios') ?? []).toSet();
@@ -138,6 +142,12 @@ class AppState extends ChangeNotifier {
   void setDaltonismo(bool v) {
     daltonismo = v;
     _prefs.setBool('daltonismo', v);
+    notifyListeners();
+  }
+
+  void setDibujos(bool v) {
+    dibujos = v;
+    _prefs.setBool('dibujos', v);
     notifyListeners();
   }
 

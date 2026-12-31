@@ -24,6 +24,7 @@ El contenido se actualiza solo: la app descarga los datos de la carpeta `data/` 
 | Carpeta | Contenido |
 | --- | --- |
 | `lib/` | La app (Flutter) |
+| `assets/` | Los mapas y los dibujos a tinta de las noticias (se generan con `robot/generar_mapa.py` y `robot/dibujos/`) |
 | `data/` | Los datos: `gobierno.json`, `congreso.json`, `bitacora.json` (histórico), `leyes.json` y `promesas.json` |
 | `.github/workflows/` | Compilación automática del APK |
 
