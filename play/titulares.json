@@ -1,0 +1,38 @@
+{
+  "_nota": "Titular encima de cada captura de Google Play, en el orden en que salen. Cambia el texto y ejecuta: python3 play/montar_capturas.py. Un salto de línea con \\n. Máximo 2 líneas cortas.",
+  "capturas": [
+    {
+      "pantalla": "inicio",
+      "titular": "Abres la app y ya sabes\nqué ha pasado hoy"
+    },
+    {
+      "pantalla": "noticia-que-significa",
+      "titular": "¿Y esto a mí\nen qué me afecta?"
+    },
+    {
+      "pantalla": "promesas",
+      "titular": "Lo prometieron.\n¿Lo han hecho?"
+    },
+    {
+      "pantalla": "noticia",
+      "titular": "¿De dónde sale esto?\nTe dejamos el enlace"
+    },
+    {
+      "pantalla": "gobierno",
+      "titular": "¿Para cuándo\nun Gobierno nuevo?"
+    },
+    {
+      "pantalla": "mapa",
+      "titular": "Busca tu pueblo\ny mira quién ganó"
+    },
+    {
+      "pantalla": "constitucion",
+      "titular": "La Constitución,\nsin ser abogado"
+    },
+    {
+      "pantalla": "noche-noticia",
+      "titular": "Para leer en la cama\nsin quedarte ciego",
+      "fondo": "noche"
+    }
+  ]
+}

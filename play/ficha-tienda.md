@@ -12,7 +12,7 @@ Bitácora: Diario político
 ## Descripción breve (máx. 80)
 
 ```
-La política española explicada cada día, con fuentes oficiales y sin ruido.
+Lo que pasa en el Congreso y en el BOE, contado para que se entienda.
 ```
 
 ## Descripción completa (máx. 4000)
@@ -72,7 +72,7 @@ Todos están en `play/graficos/`:
 |---|---|---|
 | Icono de la app | `icono-512.png` | 512 × 512 PNG |
 | Gráfico destacado | `grafico-destacado-1024x500.png` | 1024 × 500 PNG/JPG |
-| Capturas de teléfono | `capturas/*.png` (7, en orden) | de 2 a 8; 1080 × 1920 |
+| Capturas de teléfono | `capturas/*.png` (8, en orden; se montan con `python3 play/montar_capturas.py` a partir de `pantallas/` y `play/titulares.json`) | de 2 a 8; 1080 × 1920 |
 
 ## Notas de la versión (primera subida)
 
