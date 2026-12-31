@@ -68,7 +68,7 @@ dentro está el .aab). Si quieres uno al momento, en esa misma pantalla pulsa
    y sube los gráficos de `play/graficos/`:
    - Icono: `icono-512.png`
    - Gráfico destacado: `grafico-destacado-1024x500.png`
-   - Capturas de teléfono: las 6 de `capturas/`, en orden.
+   - Capturas de teléfono: las 8 de `capturas/`, en orden.
 3. **Contenido de la app**: sigue [`contenido-app.md`](contenido-app.md)
    formulario por formulario.
 4. **Firma de apps de Google Play**: déjala activada (es lo normal). Google
