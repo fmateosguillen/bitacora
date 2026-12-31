@@ -153,7 +153,7 @@ class _BitacoraScreenState extends State<BitacoraScreen> {
                   'Iremos añadiendo legislaturas anteriores.',
             ),
           for (final h in resultados) ...[
-            HechoCard(h, mostrarFecha: true),
+            HechoCard(h, mostrarFecha: true, conDibujo: false),
             const SizedBox(height: 10),
           ],
         ],

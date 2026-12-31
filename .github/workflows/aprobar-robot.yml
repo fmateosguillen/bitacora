@@ -8,12 +8,15 @@ name: Aprobar solas las entradas del robot (y avisar de los PR a revisar)
 #   3. cumplen las comprobaciones de robot/validar_entrada.py (fuentes
 #      españolas, regla de oro, enlaces que existen, formato, temas…),
 #   4. y pasan los tests de la app.
+# Los cambios de la cabecera del Gobierno (ramas robot/DIA-cabecera) también
+# se publican solos si solo tocan data/gobierno.json y cumplen
+# robot/validar_cabecera.py. Lo pidió Javi el 31-dic-2026.
 # Si algo falla, el PR se queda abierto, se explica el motivo en un
 # comentario y se abre un aviso para Javi. Cualquier otro PR (código de la
-# app, workflows, partidos nuevos, gobierno…) lo sigue aprobando Javi.
+# app, workflows, partidos nuevos, escaños…) lo sigue aprobando Javi.
 #
 # Seguridad: el script de comprobación sale siempre de main (checkout de
-# main). De la rama del robot solo se lee data/bitacora.json, nunca se
+# main). De la rama del robot solo se lee el JSON propuesto, nunca se
 # ejecuta su código. Solo actúa con PR de ramas de este mismo repositorio
 # (los de copias ajenas reciben un permiso de solo lectura y se ignoran).
 #
@@ -65,8 +68,14 @@ jobs:
       - name: ¿Es una entrada diaria y solo toca datos de la Bitácora?
         id: mirar
         run: |
-          DIA=$(echo "$RAMA" | sed -nE 's#^robot/([0-9]{4}-[0-9]{2}-[0-9]{2})(-tarde|-noche)?$#\1#p')
-          echo "dia=$DIA" >> "$GITHUB_OUTPUT"
+          DIA=$(echo "$RAMA" | sed -nE 's#^robot/([0-9]{4}-[0-9]{2}-[0-9]{2})(-tarde|-noche|-cabecera)?$#\1#p')
+          case "$RAMA" in
+            *-cabecera) ARCHIVO=data/gobierno.json; VALIDADOR=robot/validar_cabecera.py; PERMITIDOS='data/gobierno\.json' ;;
+            *) ARCHIVO=data/bitacora.json; VALIDADOR=robot/validar_entrada.py; PERMITIDOS='data/bitacora\.json|robot/registro/[^/]+\.md' ;;
+          esac
+          {
+            echo "dia=$DIA"; echo "archivo=$ARCHIVO"; echo "validador=$VALIDADOR"
+          } >> "$GITHUB_OUTPUT"
           if [ -z "$DIA" ]; then
             echo "La rama $RAMA no es de una pasada diaria. La revisa Javi."
             bash robot/avisar.sh "PR #$PR para revisar: $TITULO_PR" \
@@ -75,10 +84,10 @@ jobs:
           fi
           gh api "repos/${{ github.repository }}/pulls/$PR/files?per_page=100" --jq '.[].filename' > archivos.txt
           cat archivos.txt
-          OTROS=$(grep -vxE 'data/bitacora\.json|robot/registro/[^/]+\.md' archivos.txt || true)
+          OTROS=$(grep -vxE "$PERMITIDOS" archivos.txt || true)
           if [ -n "$OTROS" ]; then
             {
-              echo "Esta propuesta del robot toca archivos que no son la Bitácora del día, así que **no se aprueba sola**. Revísala tú:"
+              echo "Esta propuesta del robot toca archivos que no le tocan, así que **no se aprueba sola**. Revísala tú:"
               echo
               echo "$OTROS" | sed 's/^/- `/; s/$/`/'
               echo
@@ -97,14 +106,14 @@ jobs:
         if: steps.mirar.outputs.seguir == 'si'
         run: |
           git fetch -q origin "$SHA"
-          git show "$SHA:data/bitacora.json" > "$RUNNER_TEMP/propuesta.json"
+          git show "$SHA:${{ steps.mirar.outputs.archivo }}" > "$RUNNER_TEMP/propuesta.json"
 
       - name: Comprobar la entrada (fuentes, regla de oro, formato)
         if: steps.mirar.outputs.seguir == 'si'
         id: validar
         run: |
           set +e
-          python3 robot/validar_entrada.py "${{ steps.mirar.outputs.dia }}" data/bitacora.json "$RUNNER_TEMP/propuesta.json" > motivos.txt 2>&1
+          python3 "${{ steps.mirar.outputs.validador }}" "${{ steps.mirar.outputs.dia }}" "${{ steps.mirar.outputs.archivo }}" "$RUNNER_TEMP/propuesta.json" > motivos.txt 2>&1
           echo "codigo=$?" >> "$GITHUB_OUTPUT"
           cat motivos.txt
 
@@ -119,14 +128,14 @@ jobs:
         if: steps.mirar.outputs.seguir == 'si' && steps.validar.outputs.codigo == '0'
         id: tests
         run: |
-          cp "$RUNNER_TEMP/propuesta.json" data/bitacora.json
+          cp "$RUNNER_TEMP/propuesta.json" "${{ steps.mirar.outputs.archivo }}"
           flutter pub get
           set +e
           flutter test > tests.txt 2>&1
           CODIGO=$?
           tail -n 40 tests.txt
           echo "codigo=$CODIGO" >> "$GITHUB_OUTPUT"
-          git checkout data/bitacora.json
+          git checkout -- "${{ steps.mirar.outputs.archivo }}"
 
       - name: Aprobar y publicar
         if: steps.mirar.outputs.seguir == 'si' && steps.validar.outputs.codigo == '0' && steps.tests.outputs.codigo == '0'
@@ -145,10 +154,13 @@ jobs:
               -f body=$'Ha pasado todas las comprobaciones (fuentes españolas, regla de oro, enlaces, formato y tests) y se ha publicado sola.\n\n---\n_Comprobación automática de Bitácora_' >/dev/null
             # Lo que fusiona este robot no lanza otros workflows (norma de GitHub
             # para evitar bucles), así que el aviso al móvil se pide a mano.
-            FUSION=$(grep -o '"sha": *"[0-9a-f]*"' fusion.txt | head -1 | grep -o '[0-9a-f]\{40\}')
-            gh api -X POST "repos/${{ github.repository }}/actions/workflows/avisos.yml/dispatches" \
-              -f ref=main -f "inputs[prueba]=false" -f "inputs[commit]=$FUSION" \
-              || echo "No se ha podido lanzar el aviso al móvil."
+            # La cabecera no manda aviso: solo lo mandan los hechos.
+            if [ "${{ steps.mirar.outputs.archivo }}" = "data/bitacora.json" ]; then
+              FUSION=$(grep -o '"sha": *"[0-9a-f]*"' fusion.txt | head -1 | grep -o '[0-9a-f]\{40\}')
+              gh api -X POST "repos/${{ github.repository }}/actions/workflows/avisos.yml/dispatches" \
+                -f ref=main -f "inputs[prueba]=false" -f "inputs[commit]=$FUSION" \
+                || echo "No se ha podido lanzar el aviso al móvil."
+            fi
           fi
           echo "codigo=$CODIGO" >> "$GITHUB_OUTPUT"
 
@@ -178,7 +190,7 @@ jobs:
           } > comentario.md
           gh api "repos/${{ github.repository }}/issues/$PR/comments" -F body=@comentario.md >/dev/null
           gh api -X POST "repos/${{ github.repository }}/issues/$PR/assignees" -f 'assignees[]=fmateosguillen' >/dev/null || true
-          bash robot/avisar.sh "PR #$PR: la Bitácora del $DIA necesita tu revisión" \
+          bash robot/avisar.sh "PR #$PR: la propuesta del $DIA necesita tu revisión" \
             "Una propuesta del robot no ha pasado las comprobaciones automáticas y no se ha publicado sola. Mira el motivo y apruébala o recházala: https://github.com/${{ github.repository }}/pull/$PR"
 
   # GitHub no te avisa de los PR que se abren con tu propia cuenta (los del

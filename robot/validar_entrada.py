@@ -165,6 +165,23 @@ def ids_territorios() -> set[str]:
     return ids | {"estado"}
 
 
+def ids_dibujos() -> set[str]:
+    """Dibujos que tiene la app (assets/dibujos/nombre-1.webp…)."""
+    return {f.stem.rsplit("-", 1)[0]
+            for f in (RAIZ / "assets/dibujos").glob("*.webp")} | {"ninguno"}
+
+
+def comprobar_dibujo(h: dict, obligatorio: bool) -> None:
+    pre = f"Hecho «{h.get('id', '(sin id)')}»: "
+    if "dibujo" not in h:
+        if obligatorio:
+            errores.append(pre + "le falta el campo «dibujo» (guía, sección 5): "
+                           "el que mejor encaje o «ninguno».")
+    elif h["dibujo"] not in ids_dibujos():
+        errores.append(pre + f"el dibujo «{h['dibujo']}» no existe. "
+                       "Si ninguno encaja, pon «ninguno».")
+
+
 def comprobar_hecho(h: dict, dia: str, temas: dict, partidos: set, terr: set,
                     comprobar_enlaces: bool) -> None:
     hid = h.get("id", "(sin id)")
@@ -407,6 +424,7 @@ def main() -> int:
             if antes.get(h.get("id")) == h:
                 continue
             comprobar_hecho(h, dia, temas, partidos, terr, comprobar_enlaces)
+            comprobar_dibujo(h, obligatorio=h.get("id") not in antes)
 
     if errores:
         for e in errores:

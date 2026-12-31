@@ -232,7 +232,7 @@ class PartidoScreen extends StatelessWidget {
             )
           else
             for (final h in hechos) ...[
-              HechoCard(h, mostrarFecha: true),
+              HechoCard(h, mostrarFecha: true, conDibujo: false),
               const SizedBox(height: 10),
             ],
           const TituloSeccion('Promesas'),

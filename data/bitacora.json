@@ -2,6 +2,1978 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2026-12-31",
+      "numero": 31,
+      "resumen": "Feijóo invita a los partidos a reunirse con él desde el 7 de enero, y el PSOE irá, pero ERC, BNG y Compromís no. Además, suben los peajes, y España y Francia cierran el caso Prestige.",
+      "hechos": [
+        {
+          "id": "2026-12-31-galicia-presupuesto-impuestos-2027",
+          "tipo": "ley",
+          "partidos": [
+            "pp",
+            "psoe",
+            "bng"
+          ],
+          "titulo": "Galicia publica su presupuesto de 2027 y baja varios impuestos",
+          "resumen": "El Diario Oficial de Galicia publica este jueves dos leyes. Una es el presupuesto de la Xunta (el Gobierno gallego) para 2027 y otra cambia varios impuestos. El presupuesto suma unos 17.190 millones de euros, contando el pago de deudas. De cada 3 euros, más de uno va a sanidad.",
+          "queSignifica": "Si vives en Galicia, baja un poco la parte gallega del impuesto sobre la renta (IRPF). Son 25 céntimos menos por cada 100 €, hasta los primeros 60.000 € de renta. Según la Xunta, se notará ya en la próxima declaración de la renta. También baja del 1,5 % al 1,2 % el impuesto por firmar escrituras ante notario. No baja si la casa cuesta más de 350.000 € o si ya tienes otra. El PP aprobó las cuentas en el Parlamento el 14 de diciembre y rechazó las 981 enmiendas (propuestas de cambio) de BNG y PSOE. Noa Presas, del BNG, dice que la subida del gasto «no compensa» el alza de los precios. Alberto Pazos Couñago, del PP, responde que esas enmiendas «suponen recortes» en los colegios concertados.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Diario Oficial de Galicia: ley de presupuestos de 2027",
+              "url": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioC3B0-231226-0001_es.html",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Diario Oficial de Galicia: ley de medidas fiscales y administrativas",
+              "url": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioC3B0-231226-0002_es.html",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Xunta de Galicia: los beneficios fiscales para 2027",
+              "url": "https://www.xunta.gal/es/notas-de-prensa/-/nova/029581/los-beneficios-fiscales-xunta-para-ano-2027-alcanzan-los-814-cerca-del-90-son",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "elDiario.es: la Xunta rebaja tramos del IRPF y el impuesto a la firma de la compra de vivienda nueva",
+              "url": "https://www.eldiario.es/galicia/xunta-rebaja-tramos-irpf-frente-inflacion-impuesto-firma-compra-vivienda-nueva_1_13591031.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: el PP gallego aprueba las cuentas de 2027 sin aceptar las 981 enmiendas",
+              "url": "https://www.democrata.es/galicia/ampliacion-el-ppdeg-aprueba-las-cuentas-gallegas-de-2027-sin-aceptar-las-981-enmiendas-de-la-oposicion/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "impuestos",
+            "territorial",
+            "vivienda"
+          ],
+          "subtemas": [
+            "presupuestos"
+          ],
+          "etiquetas": [
+            "Galicia",
+            "Xunta",
+            "presupuesto",
+            "IRPF",
+            "declaración de la renta",
+            "notario",
+            "comprar casa",
+            "DOG"
+          ],
+          "territorios": [
+            "galicia"
+          ]
+        },
+        {
+          "id": "2026-12-31-prestige-acuerdo-aseguradora",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "España y Francia cierran el caso Prestige con un acuerdo con la aseguradora",
+          "resumen": "España y Francia han pactado con la aseguradora del petrolero «Prestige», que se hundió frente a Galicia en 2002. El acuerdo pone fin a los pleitos por la marea negra. Se conoció el martes por un escrito de la Audiencia Provincial de A Coruña, que da por pagado lo que se debía a España.",
+          "queSignifica": "Más de 250 afectados podrán cobrar lo que les faltaba, como cofradías de pescadores, empresas y la propia Xunta (el Gobierno gallego). Son unos 21 millones de euros, según elDiario.es y la agencia EFE. Antes, el tribunal tiene que aprobar el reparto, y las partes pueden presentar alegaciones. Lo que paga la aseguradora en total no se sabe, porque el acuerdo es confidencial. Si sobra dinero, irá a las cuentas del Estado.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: España y Francia firman un acuerdo con la aseguradora del Prestige",
+              "url": "https://www.eldiario.es/galicia/espana-francia-firman-acuerdo-aseguradora-prestige-zanjar-reclamaciones-caso-25-anos-despues_1_13763922.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: se cierra el caso Prestige tras un acuerdo con la aseguradora",
+              "url": "https://www.eldebate.com/espana/galicia/20261229/cierra-caso-prestige-acuerdo-aseguradora-24-anos-despues-catastrofe_496484.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "La Región (con Europa Press): España y Francia cierran el caso judicial del Prestige",
+              "url": "https://www.laregion.es/galicia/espana-francia-cierran-caso-judicial_1_20261230-4546942.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Libertad Digital (con EFE): el caso Prestige se cierra con un acuerdo extrajudicial confidencial",
+              "url": "https://www.libertaddigital.com/sociedad/2026-12-30/el-caso-prestige-se-cierra-con-un-acuerdo-extrajudicial-confidencial-7511013/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "medio_ambiente"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Prestige",
+            "chapapote",
+            "marea negra",
+            "petrolero",
+            "indemnizaciones",
+            "A Coruña",
+            "aseguradora"
+          ],
+          "territorios": [
+            "galicia"
+          ],
+          "dibujo": "barco"
+        },
+        {
+          "id": "2026-12-31-navarra-ley-victimas-terrorismo",
+          "tipo": "ley",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "bildu",
+            "upn",
+            "geroabai"
+          ],
+          "titulo": "Navarra sube un 30 % las ayudas a las víctimas del terrorismo",
+          "resumen": "El BOE publica este jueves la nueva ley navarra de víctimas del terrorismo, en vigor desde el 4 de diciembre. Navarra añade un 30 % a lo que paga el Estado por muerte, heridas o secuestro. La ley vale para atentados desde el 1 de enero de 1960, aunque no en los daños materiales.",
+          "queSignifica": "Afecta a las víctimas navarras reconocidas por el Estado y a sus familias. Quienes ya cobraron la ayuda del Estado tienen cuatro años para pedir este añadido. También hay ayudas de vivienda, estudios y atención psicológica. El Parlamento navarro la aprobó en noviembre. Votaron a favor PSOE, Geroa Bai y Contigo-Zurekin. Se abstuvieron UPN, EH Bildu y PP. Vox votó en contra. Javier Lecumberri, del PSOE, dice que «es una buena ley». Isabel Olave, de UPN, la ve «buena» en las indemnizaciones, pero «injusta y mediocre por lo que no contiene». Emilio Jiménez, de Vox, dice que presentaron más de 160 enmiendas (propuestas de cambio) y «ni tan siquiera se dignaron a debatirlas».",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: Ley Foral 20/2026 de reconocimiento y reparación de las víctimas del terrorismo",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27603",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Instituto Nacional de Administración Pública (INAP): contenido de la ley navarra",
+              "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1271846",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: Navarra aprueba una nueva ley de víctimas del terrorismo",
+              "url": "https://www.eldiario.es/navarra/navarra-aprueba-nueva-ley-victimas-terrorismo-incrementa-30-indemnizaciones_1_13659140.amp.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: el Parlamento de Navarra da luz verde a la ley de víctimas",
+              "url": "https://www.democrata.es/comunidad-foral-de-navarra/el-parlamento-de-navarra-da-luz-verde-a-la-nueva-ley-de-victimas-del-terrorismo-con-solo-el-respaldo-de-los-socios-del-gobierno/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "seguridad",
+            "territorial"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "víctimas del terrorismo",
+            "ETA",
+            "Navarra",
+            "indemnización",
+            "ayudas",
+            "ley foral"
+          ],
+          "territorios": [
+            "navarra"
+          ]
+        },
+        {
+          "id": "2026-12-31-baleares-recursos-menores-migrantes",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Baleares recurre el traslado de dos menores migrantes desde Melilla",
+          "resumen": "El Govern (el Gobierno balear) acordó este miércoles recurrir ante los tribunales el traslado de dos menores extranjeros que llegaron solos a Melilla. Los envía la Delegación del Gobierno, dentro del reparto entre comunidades. Con estos, Baleares ha recurrido nueve traslados: seis desde Canarias y tres desde Melilla.",
+          "queSignifica": "Ahora decide un juez, y el reparto entre comunidades sigue en vigor. El portavoz del Govern, Antoni Costa, explicó los motivos. El Govern duda de la edad de los dos jóvenes, que no tienen documentos. También dice que no se tuvo en cuenta que querían ir a otros lugares. El Estado fija en 434 las plazas normales de Baleares para estos menores. El 18 de diciembre el Govern atendía a 910, según sus datos.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Última Hora: el Govern impugna dos traslados más de menores desde Melilla",
+              "url": "https://www.ultimahora.es/noticias/local/2026/12/30/2779431/govern-impugna-dos-traslados-mas-menores-desde-melilla-lleva-llevado-nueve-tribunales.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Ara Balears: el Govern recurre dos nuevos traslados de menores migrantes de Melilla",
+              "url": "https://es.arabalears.cat/politica/gobierno-recurre-nuevos-traslados-menores-migrantes-melilla-baleares_1_5957057.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata (con agencias): Baleares suma dos recursos y eleva el total a nueve",
+              "url": "https://www.democrata.es/politica/baleares-suma-dos-recursos-contra-traslados-de-menores-desde-melilla-y-eleva-el-total-a-nueve/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "inmigracion",
+            "territorial",
+            "justicia"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "menores migrantes",
+            "menores no acompañados",
+            "Baleares",
+            "Melilla",
+            "Antoni Costa",
+            "reparto",
+            "recurso"
+          ],
+          "territorios": [
+            "baleares",
+            "melilla"
+          ]
+        },
+        {
+          "id": "2026-12-31-canarias-consejero-diaz-matoso",
+          "tipo": "gobierno",
+          "partidos": [
+            "cc"
+          ],
+          "titulo": "Canarias cambia a su consejero de Política Territorial y Aguas",
+          "resumen": "Manuel Miranda, de Coalición Canaria, dejó el martes el Gobierno de Canarias. Era consejero (como un ministro, pero de la comunidad) de Política Territorial y Aguas. Desde el miércoles lo sustituye Andrés Díaz Matoso, que era director general de Ganadería.",
+          "queSignifica": "La consejería se ocupa del uso del suelo y del agua en las islas. El cambio no afecta directamente a la gente. Miranda se retira de la política después de 31 años. Dice que se va por motivos «estrictamente personales» y niega que haya «ninguna disensión» con el Gobierno canario.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Radio Televisión Canaria: Manuel Miranda deja la política tras 31 años",
+              "url": "https://rtvc.es/manuel-miranda-deja-la-politica-tras-31-anos-de-trayectoria-30-diciembre-2026/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Diario de Avisos (con Europa Press): Manuel Miranda se retira de la política",
+              "url": "https://diariodeavisos.elespanol.com/2026/12/manuel-miranda-dimite-de-la-politica/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Canarias Ahora, de elDiario.es (con EFE): Andrés Díaz asume la Consejería de Política Territorial",
+              "url": "https://www.eldiario.es/canariasahora/politica/andres-diaz-asume-consejeria-politica-territorial-gobierno-canario-dimision-manuel-miranda_1_13766739.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno",
+            "territorial"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Canarias",
+            "Manuel Miranda",
+            "Andrés Díaz Matoso",
+            "consejero",
+            "dimisión",
+            "agua"
+          ],
+          "territorios": [
+            "canarias"
+          ]
+        },
+        {
+          "id": "2026-12-31-ronda-contactos-feijoo",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "erc",
+            "bildu",
+            "compromis",
+            "bng",
+            "upn"
+          ],
+          "titulo": "Feijóo se reunirá con los partidos desde el 7 de enero",
+          "resumen": "Alberto Núñez Feijóo (PP), candidato a presidente del Gobierno, ha invitado este jueves a los grupos del Congreso a reunirse con él desde el 7 de enero. No ha invitado a EH Bildu. El PSOE irá. ERC, BNG y Compromís han dicho que no.",
+          "queSignifica": "Son reuniones voluntarias antes de la investidura, el debate del 12 y 13 de enero en el que el Congreso vota si elige presidente a Feijóo. No cambian los apoyos anunciados: PP, Vox y UPN suman 186 diputados y bastan 176. Feijóo dice que son «una muestra de respeto hacia las Cortes Generales». El PP deja fuera a EH Bildu «por no condenar los años de sufrimiento que padeció nuestro país por culpa del terrorismo». Gabriel Rufián (ERC) responde: «No podemos legitimar con nuestra presencia una ronda de contactos que veta a una formación». El BNG habla de «escenificación propagandística del PP». Águeda Micó (Compromís) dice que votarán no, pero que mantendrán «el diálogo institucional» cuando sea presidente. Arcadi España (PSOE) pide que PP y Vox hagan público antes su acuerdo.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: el PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan",
+              "url": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: el PSOE acudirá a la ronda de contactos de Feijóo y ERC y el BNG rechazan ir",
+              "url": "https://www.eldebate.com/espana/20261231/psoe-acudira-ronda-contactos-feijoo-investidura-erc-bng-rechazan_496973.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: Feijóo convoca una ronda de consultas para el 7 de enero",
+              "url": "https://www.elespanol.com/espana/politica/20261231/feijoo-comenzara-enero-ronda-contactos-grupos-parlamentarios-excepto-bildu/1003744512314_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: ERC y BNG no irán a la ronda de Feijóo",
+              "url": "https://www.elespanol.com/espana/politica/20261231/erc-bng-boicotean-ronda-consultas-feijoo-solidaridad-bildu-ningun-partido-deberia-acudir/1003744512668_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: Compromís no acudirá a la ronda de Feijóo con partidos",
+              "url": "https://www.democrata.es/politica/compromis-rechaza-reunirse-con-feijoo-y-le-acusa-de-tener-un-acuerdo-cerrado-con-vox/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Última Hora (Europa Press): el BNG no irá a la ronda de reuniones de Feijóo",
+              "url": "https://www.ultimahora.es/noticias/nacional/2026/12/31/2779997/bng-planta-feijoo-ronda-reuniones-rechaza-participar-paripe-para-lavar-imagen-del.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno",
+            "cortes"
+          ],
+          "subtemas": [
+            "investidura"
+          ],
+          "etiquetas": [
+            "Feijóo",
+            "ronda de contactos",
+            "investidura",
+            "Rufián",
+            "Armengol",
+            "Arcadi España",
+            "Micó",
+            "enero"
+          ],
+          "territorios": [
+            "estado"
+          ],
+          "dibujo": "reunion"
+        },
+        {
+          "id": "2026-12-31-peajes-2027",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Los peajes de las autopistas del Estado suben el 1 de enero",
+          "resumen": "Los peajes de las autopistas estatales que gestionan empresas suben entre un 4,54 % y un 5,67 % el 1 de enero de 2027. Las que gestiona una sociedad pública, como las radiales de Madrid, suben un 2 %. Lo ha comunicado el Ministerio de Transportes.",
+          "queSignifica": "Si pagas peaje, el viaje te costará algo más desde este viernes. La AP-7 entre Alicante y Cartagena y la AP-46 suben un 5,67 %. La AP-9 gallega, un 5,62 %. La AP-6, la AP-51, la AP-61, la AP-53, la AP-71 y la AP-7 entre Málaga y Guadiaro, un 4,64 %. La AP-66, entre León y Asturias, un 4,54 %. El ministerio da dos motivos: la subida general de los precios y el fin de una ayuda pública. Esa ayuda frenó los peajes desde 2023. Siguen los descuentos para quien viaja a menudo. Las autopistas de la sociedad pública siguen gratis de 00:00 a 06:00.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Demócrata (con agencias): los peajes estatales subirán hasta un 5,67 % en 2027 al desaparecer la subvención",
+              "url": "https://www.democrata.es/economia/los-peajes-estatales-subiran-hasta-un-5-67-en-2027-al-desaparecer-la-subvencion/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: los peajes de las autopistas de Castilla y León subirán desde el 1 de enero",
+              "url": "https://www.elespanol.com/castilla-y-leon/20261231/confirmado-gobierno-peajes-autopistas-castilla-leon-subiran-enero/1003744512685_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "La Región: así subirán los peajes de las autopistas gallegas en 2027",
+              "url": "https://www.laregion.es/galicia/viajar-autopistas-gallegas-caro-2027-subida-precios-peajes_1_20261231-4547865.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: los peajes de la AP-7 entre Alicante y Cartagena subirán un 5,67 %",
+              "url": "https://www.elespanol.com/alicante/20261231/peajes-ap-7-alicante-cartagena-subiran-partir-enero/1003744512653_0.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "consumo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "peajes",
+            "autopistas",
+            "AP-9",
+            "AP-7",
+            "AP-6",
+            "radiales",
+            "coche",
+            "Ministerio de Transportes"
+          ],
+          "territorios": [
+            "estado"
+          ],
+          "dibujo": "peaje"
+        },
+        {
+          "id": "2026-12-31-euskadi-viviendas-2027",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Euskadi empezará 1.680 viviendas públicas en 2027",
+          "resumen": "El Gobierno Vasco prevé empezar en 2027 las obras de 1.680 viviendas públicas y terminar otras 541. Lo ha anunciado este jueves su Departamento de Vivienda. También prevé que nueve municipios más sean zona tensionada, donde se limita el precio del alquiler.",
+          "queSignifica": "De las viviendas nuevas, 905 estarán en Gipuzkoa, 660 en Álava y 115 en Bizkaia. Es una previsión: aún hay que construirlas. Hay pisos protegidos y sociales, muchos en alquiler. Los nueve municipios son Deba, Oiartzun, Oñati, Hondarribia, Orio, Bermeo, Lekeitio, Elorrio y Erandio. El Gobierno Vasco espera que su declaración salga en el BOE a finales de enero. Con ellos serán 30 municipios, donde viven casi 6 de cada 10 vascos.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Gobierno Vasco (Irekia): en 2027 empezarán las obras de 1.680 viviendas públicas y terminarán 541",
+              "url": "https://www.irekia.euskadi.eus/es/news/115291-gobierno-vasco-iniciara-2027-las-obras-680-viviendas-publicas-finalizara-construccion-541",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "vivienda"
+          ],
+          "subtemas": [
+            "alquiler"
+          ],
+          "etiquetas": [
+            "vivienda pública",
+            "alquiler",
+            "zona tensionada",
+            "Gobierno Vasco",
+            "Itxaso",
+            "Irun",
+            "Vitoria"
+          ],
+          "territorios": [
+            "pais-vasco"
+          ]
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-30",
+      "numero": 30,
+      "resumen": "La tarifa regulada del gas tendrá nuevos precios desde el 1 de enero. Además, la Asamblea de Murcia baja las multas por contaminar el Mar Menor y la Guardia Civil detiene al presunto autor del ciberataque a Tráfico. Por la tarde: los precios suben un 3,5 % en un año y siguen en 2027 los descuentos del transporte público. Por la noche: Madrid recurre al Constitucional la norma estatal de vivienda y el Supremo rechaza una denuncia contra Pedro Sánchez.",
+      "hechos": [
+        {
+          "id": "2026-12-30-gas-tarifa-regulada-enero",
+          "tipo": "boe",
+          "partidos": [],
+          "titulo": "La tarifa regulada del gas cambia de precio el 1 de enero",
+          "resumen": "El BOE publica este miércoles los precios de la tarifa regulada del gas natural (TUR) desde el 1 de enero de 2027. Un piso que gasta entre 5.000 y 15.000 kWh al año pagará 8,15 € fijos al mes. A eso se suman unos 5,6 céntimos por cada kWh, sin contar impuestos.",
+          "queSignifica": "Te afecta si tienes la tarifa regulada, no si tienes un contrato de precio libre con una compañía. Con un gasto de 10.000 kWh al año, saldrían unos 55 € al mes de media, sin impuestos. También pueden usar esta tarifa las comunidades de vecinos con calefacción central. El coste del gas dentro de la tarifa no puede subir más de un 15 % respecto al de octubre. Es un límite que fijó el Gobierno en septiembre. El precio se revisa cada tres meses, así que la próxima revisión toca el 1 de abril.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: resolución de 23 de diciembre de 2026 con la tarifa de último recurso de gas natural",
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27477",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "La Moncloa: medidas del plan de respuesta a la guerra en Oriente Próximo",
+              "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/presidencia/Paginas/2026/plan-respuesta-guerra-oriente.aspx?qfr=2",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "consumo",
+            "medio_ambiente"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "gas",
+            "TUR",
+            "tarifa regulada",
+            "calefacción",
+            "factura",
+            "comunidades de vecinos",
+            "BOE"
+          ],
+          "territorios": [
+            "estado"
+          ],
+          "dibujo": "gas"
+        },
+        {
+          "id": "2026-12-30-murcia-ley-mar-menor-multas",
+          "tipo": "votacion",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "podemos"
+          ],
+          "titulo": "Murcia baja las multas por contaminar el Mar Menor",
+          "resumen": "El parlamento de Murcia, la Asamblea Regional, aprobó este martes un cambio en la ley que protege el Mar Menor. Votaron a favor PP, Vox y dos diputados que antes eran de Vox. Votaron en contra PSOE, Podemos e Izquierda Unida. La multa mínima por una falta grave baja de 5.001 a 1.001 €, y por una leve, de 2.000 a 600 €.",
+          "queSignifica": "Afecta sobre todo a los agricultores y ganaderos de la zona del Mar Menor, una laguna salada a la que llegan nitratos, que vienen sobre todo de los abonos. Las multas se igualan a las de la norma estatal. Además, quien contamine ya no perderá siempre las ayudas públicas: podrá perderlas. María Casajús (PP) dice que «lo que está prohibido, sigue prohibido». Antonio Martínez Nieto (Vox) lo llama «acto de justicia y de reparación». Carmina Fernández (PSOE) pregunta «a quién quiere satisfacer» el PP «con tanta prisa», y su partido anuncia que irá a los tribunales. María Marín (Podemos) critica que se quiten controles.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: PP y Vox rebajan las sanciones por contaminar el Mar Menor",
+              "url": "https://www.eldiario.es/murcia/politica/pp-vox-descafeinan-sanciones-contaminar-mar-menor_1_13763943.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: Murcia aprueba la modificación de la ley del Mar Menor",
+              "url": "https://www.eldebate.com/sociedad/sociedad-medio-ambiente/20261229/murcia-aprueba-modificacion-ley-mar-menor-rebaja-sanciones-contaminar_496404.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: PP y Vox modifican la Ley del Mar Menor para adaptar las multas a la norma estatal",
+              "url": "https://www.elespanol.com/espana/20261229/pp-vox-modifican-ley-mar-menor-adaptar-multas-norma-estatal-reduccion/1003744510615_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: la Asamblea de Murcia modifica la ley del Mar Menor",
+              "url": "https://www.democrata.es/politica/la-asamblea-de-murcia-modifica-la-ley-del-mar-menor-con-el-rechazo-del-psoe-podemos-e-iu-av/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "medio_ambiente"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Mar Menor",
+            "Murcia",
+            "multas",
+            "contaminación",
+            "agricultores",
+            "nitratos",
+            "Asamblea Regional"
+          ],
+          "territorios": [
+            "murcia"
+          ],
+          "documentoEsperado": "la ley en el Boletín Oficial de la Región de Murcia (BORM)"
+        },
+        {
+          "id": "2026-12-30-dgt-ciberataque-detenido",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Detenido en Barcelona el presunto autor del ciberataque a Tráfico",
+          "resumen": "La Guardia Civil detuvo este martes en Barcelona a un hombre. Cree que es el autor del ataque informático a la Dirección General de Tráfico (DGT) del 21 de diciembre. También cree que usó una herramienta de inteligencia artificial para lanzar muchas acciones a la vez.",
+          "queSignifica": "La detención no arregla todavía los servicios. Siguen con problemas las matriculaciones, los cambios de dueño de un coche y el pago de multas. Los plazos de esos trámites siguen ampliados hasta que todo vuelva a funcionar, así que no los pierdes. El detenido está investigado, no condenado: ahora decide un juez. La Guardia Civil mira también si participó en otros ataques a administraciones y empresas.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: la Guardia Civil detiene en Barcelona al presunto autor del ciberataque a la DGT",
+              "url": "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Ara: detenido en Barcelona el presunto autor del ciberataque que ha paralizado la DGT",
+              "url": "https://es.ara.cat/sociedad/detenido-barcelona-presunto-autor-ciberataque-paralizado-dgt_1_5956943.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: la Guardia Civil detiene en Barcelona al presunto autor del ciberataque a la DGT",
+              "url": "https://theobjective.com/sociedad/suceso/2026-12-30/guardia-civil-barcelona-ciberataque-dgt/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "seguridad",
+            "consumo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "DGT",
+            "Tráfico",
+            "ciberataque",
+            "Guardia Civil",
+            "multas",
+            "matriculación",
+            "inteligencia artificial"
+          ],
+          "territorios": [
+            "estado"
+          ],
+          "dibujo": "ciberataque"
+        },
+        {
+          "id": "2026-12-30-castilla-y-leon-vivienda-protegida",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Castilla y León pone 17,8 millones para vivienda protegida en 2027",
+          "resumen": "La Junta de Castilla y León (el Gobierno regional) destina 17,8 millones de euros a construir vivienda protegida en 2027. Lo aprobó este martes. También dará casi un millón para 34 viviendas en Segovia y Palencia. Serán para menores de 35 años, en alquiler con opción a compra.",
+          "queSignifica": "La vivienda protegida tiene un precio limitado y pide cumplir unos requisitos. El dinero va a Somacyl, la empresa pública que promueve las casas, no a las familias. Por ahora no hay nada que pedir: la Junta no ha dicho cuántas viviendas saldrán de los 17,8 millones ni en qué municipios. Además, dará 1,3 millones para arreglar viviendas de alquiler social en una decena de municipios.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Junta de Castilla y León: acuerdos del Consejo de Gobierno del 29 de diciembre de 2026",
+              "url": "https://comunicacion.jcyl.es/web/jcyl/Comunicacion/es/Plantilla100Detalle/1281372051501/ConsejoGobierno/1285710607119/Comunicacion",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "El Español: la Junta destina casi 18 millones a promover vivienda protegida",
+              "url": "https://www.elespanol.com/castilla-y-leon/region/20261229/oficial-junta-destina-meur-promover-vivienda-protegida-alquiler-asequible-venta-bonificada/1003744510204_0.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "vivienda"
+          ],
+          "subtemas": [
+            "alquiler",
+            "compra"
+          ],
+          "etiquetas": [
+            "vivienda protegida",
+            "Castilla y León",
+            "Somacyl",
+            "jóvenes",
+            "alquiler",
+            "Segovia",
+            "Palencia"
+          ],
+          "territorios": [
+            "castilla-y-leon"
+          ]
+        },
+        {
+          "id": "2026-12-30-castilla-la-mancha-ayudas-violencia-genero",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Castilla-La Mancha abre las ayudas de 2027 para víctimas de violencia de género",
+          "resumen": "El Gobierno de Castilla-La Mancha ha anunciado cinco ayudas para víctimas de violencia de género en 2027. Suman 742.000 €, un 4,5 % más que en 2026. Las convocatorias salen en su boletín oficial (DOCM) desde este miércoles 30 de diciembre.",
+          "queSignifica": "Las hijas e hijos de mujeres asesinadas pueden recibir 7.200 € al año hasta los 21 años, o hasta los 25 si tienen una discapacidad. Hay un pago único para mujeres con pocos ingresos y dificultades para encontrar trabajo. También hay ayudas por lesiones graves, pisos tutelados y becas de estudios de hasta 2.500 €. Las becas se piden hasta el 31 de julio de 2027; las demás ayudas, durante todo el año. Si sufres violencia, el teléfono gratuito 016 atiende las 24 horas.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Gobierno de Castilla-La Mancha: ayudas por valor de 742.000 euros para víctimas de violencia de género para 2027",
+              "url": "https://www.castillalamancha.es/node/1014399",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "igualdad"
+          ],
+          "subtemas": [
+            "violencia_genero"
+          ],
+          "etiquetas": [
+            "violencia de género",
+            "Castilla-La Mancha",
+            "ayudas",
+            "orfandad",
+            "becas",
+            "pisos tutelados",
+            "016"
+          ],
+          "territorios": [
+            "castilla-la-mancha"
+          ]
+        },
+        {
+          "id": "2026-12-30-madrid-auxiliares-conversacion",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Madrid tendrá su propio programa de auxiliares de idiomas en los colegios",
+          "resumen": "La Comunidad de Madrid empezará en enero un programa propio de auxiliares de conversación. Son personas que ayudan a los alumnos a practicar otro idioma en clase. Habrá más de 1.460 en más de 840 centros públicos bilingües, y empezarán a llegar el 11 de enero.",
+          "queSignifica": "Si tus hijos van a un centro público bilingüe de Madrid, pueden tener un auxiliar en clase tras las vacaciones. Trabajan siempre con el profesor, que sigue al cargo del grupo. Hasta ahora se usaba el modelo del Gobierno central. La Comunidad dice que en el suyo todos los auxiliares estarán dados de alta en la Seguridad Social. La nota no dice cuánto cuesta.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Comunidad de Madrid: nuevo programa de auxiliares de conversación, con 1.460 efectivos",
+              "url": "https://www.comunidad.madrid/noticias/2026/12/29/comunidad-madrid-estrenara-enero-su-nuevo-programa-auxiliares-conversacion-incorporara-1460-efectivos",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "educacion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "auxiliares de conversación",
+            "Madrid",
+            "colegios bilingües",
+            "inglés",
+            "idiomas",
+            "profesores"
+          ],
+          "territorios": [
+            "madrid"
+          ]
+        },
+        {
+          "id": "2026-12-30-supremo-jueces-dana-mazon",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "El Supremo archiva la querella contra los jueces que no investigaron a Mazón",
+          "resumen": "El Tribunal Supremo ha archivado una querella contra los jueces valencianos que decidieron no investigar a Carlos Mazón por la dana de octubre de 2024. Mazón era entonces presidente de la Generalitat Valenciana. La querella la presentó la Asociación Preeminencia del Derecho.",
+          "queSignifica": "Una querella es una acusación que alguien lleva ante un juez. Esta decía que los jueces actuaron mal a propósito. El Supremo responde que su decisión estaba bien razonada y no fue arbitraria. Escribe que «no toda conducta política o socialmente discutible» e incluso reprobable «tiene encaje en un precepto penal», es decir, que no siempre es delito. Por tanto, Mazón sigue sin estar investigado. La jueza que lleva el caso había pedido investigarlo, y el tribunal superior valenciano lo rechazó en marzo.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: el Supremo archiva la querella contra los jueces que descartaron imputar a Mazón",
+              "url": "https://www.eldiario.es/comunitat-valenciana/supremo-archiva-querella-abogado-jueces-descartaron-imputar-mazon-dana_1_13766381.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: el Supremo avala no imputar a Carlos Mazón por la dana",
+              "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/supremo-avala-no-imputar-carlos-mazon-dana-valencia_496638.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: el Supremo avala no imputar a Mazón por la dana",
+              "url": "https://theobjective.com/espana/tribunales/2026-12-30/supremo-avala-mazon-dana-valencia/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "dana",
+            "Carlos Mazón",
+            "Tribunal Supremo",
+            "Valencia",
+            "querella",
+            "jueces"
+          ],
+          "territorios": [
+            "comunidad-valenciana"
+          ]
+        },
+        {
+          "id": "2026-12-30-transporte-publico-descuentos-2027",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Los descuentos del transporte público siguen durante todo 2027",
+          "resumen": "El Ministerio de Transportes ha detallado este miércoles las ayudas al transporte público para 2027. Van del 1 de enero al 31 de diciembre. El Abono Único, que sirve para trenes y autobuses del Estado, sigue a 60 € al mes. Para quienes nacieron desde el 1 de enero de 2001 cuesta 30 €.",
+          "queSignifica": "Si solo usas Cercanías o Rodalies, el abono mensual cuesta 20 €, o 10 € si naciste entre 2001 y 2012. Los niños nacidos desde 2013 viajan gratis en esos trenes. El Abono Único vale 30 días y cubre también la Media Distancia de Renfe y los autobuses entre comunidades. Los jóvenes deben registrarse antes en la web del ministerio. En el metro y el autobús urbano, el Estado paga un 20 % de descuento, y cada comunidad o ayuntamiento decide si lo amplía. El Congreso dio el visto bueno a estas ayudas el 22 de diciembre.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "La Moncloa: ayudas al transporte público 2027",
+              "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/Paginas/2026/ayudas-descuentos-transporte-publico-2027.aspx?qfr=2",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "consumo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "transporte público",
+            "Abono Único",
+            "Cercanías",
+            "Renfe",
+            "autobús",
+            "jóvenes",
+            "descuentos"
+          ],
+          "territorios": [
+            "estado"
+          ],
+          "dibujo": "transporte"
+        },
+        {
+          "id": "2026-12-30-ipc-diciembre-precios",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Los precios suben un 3,5 % en un año, menos que en noviembre",
+          "resumen": "El Instituto Nacional de Estadística (INE) ha publicado este miércoles un primer cálculo de los precios de diciembre. Son un 3,5 % más altos que hace un año. En noviembre la subida era del 4 %. Es el dato más bajo desde junio.",
+          "queSignifica": "Los precios no bajan respecto a hace un año: siguen subiendo, pero más despacio. Algo que costaba 100 € hace un año cuesta ahora, de media, 103,50 €. El INE lo explica sobre todo por los carburantes, que se han abaratado. Sin contar la energía ni los alimentos frescos, la subida es del 2,6 %. El Ministerio de Economía dice que es «señal de que la inflación energética no se ha extendido» al resto de la compra. El dato definitivo sale el 14 de enero.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Demócrata: el IPC baja al 3,5 % en diciembre por los carburantes",
+              "url": "https://www.democrata.es/economia/el-ipc-baja-al-3-5-en-diciembre-por-los-carburantes-su-menor-tasa-desde-junio/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Público: la inflación se modera al 3,5 % en diciembre",
+              "url": "https://www.publico.es/economia/inflacion-modera-3-5-diciembre-carburantes.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: la inflación se modera en diciembre y cierra el año en el 3,5 %",
+              "url": "https://www.elespanol.com/invertia/economia/20261230/inflacion-modera-diciembre-cierra-ano-bajada-precios-carburantes/1003744510905_0.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "consumo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "IPC",
+            "inflación",
+            "precios",
+            "INE",
+            "carburantes",
+            "gasolina",
+            "cesta de la compra"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-30-castilla-la-mancha-vacunas-2027",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Castilla-La Mancha cambia su calendario de vacunas para 2027",
+          "resumen": "El Gobierno de Castilla-La Mancha ha autorizado este miércoles gastar unos 23 millones de euros en vacunas para 2027. Son 486.400 dosis de 17 vacunas distintas. También ha explicado los cambios del calendario de vacunas de ese año.",
+          "queSignifica": "La vacuna del virus del papiloma será para mujeres y hombres de hasta 25 años que no la tengan, con una sola dosis. La segunda dosis contra el sarampión, la rubeola y las paperas se adelanta a los 3 años, igual que la de la varicela. Desaparece la dosis de los 14 años. Las vacunas del calendario son gratis. Además, la prueba del talón, que se hace a los recién nacidos, detecta ya hasta 37 enfermedades. Desde el 1 de marzo buscará cuatro más.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Gobierno de Castilla-La Mancha: gasto de 23 millones en vacunas para 2027",
+              "url": "https://www.castillalamancha.es/node/1014475",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "sanidad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "vacunas",
+            "calendario de vacunación",
+            "papiloma",
+            "prueba del talón",
+            "Castilla-La Mancha",
+            "niños"
+          ],
+          "territorios": [
+            "castilla-la-mancha"
+          ],
+          "dibujo": "vacuna"
+        },
+        {
+          "id": "2026-12-30-castilla-la-mancha-terapias-respiratorias",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Castilla-La Mancha pagará 107,8 millones por tratamientos respiratorios en casa",
+          "resumen": "El Gobierno de Castilla-La Mancha ha autorizado este miércoles contratar el servicio de tratamientos respiratorios a domicilio. Costará 107,8 millones de euros en cinco años.",
+          "queSignifica": "Afecta a quienes usan en casa oxígeno o la máquina para la apnea del sueño (CPAP), entre otros aparatos. Las empresas que ganen el contrato los instalarán y mantendrán, y podrán seguir al paciente a distancia. Por ahora no tienes que hacer nada: falta elegir a esas empresas, y el Gobierno regional no ha dicho cuándo empezará el nuevo servicio.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Gobierno de Castilla-La Mancha: 107,8 millones para terapias respiratorias a domicilio",
+              "url": "https://www.castillalamancha.es/node/1014473",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "sanidad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "apnea del sueño",
+            "CPAP",
+            "oxígeno en casa",
+            "Castilla-La Mancha",
+            "SESCAM",
+            "sanidad"
+          ],
+          "territorios": [
+            "castilla-la-mancha"
+          ]
+        },
+        {
+          "id": "2026-12-30-madrid-recurso-decreto-vivienda",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Madrid recurre al Constitucional la norma estatal de vivienda",
+          "resumen": "La Comunidad de Madrid presentó este miércoles un recurso ante el Tribunal Constitucional. Va contra la norma urgente de vivienda que el Gobierno central aprobó el 6 de octubre, conocida como «decreto Maricarmen». El Gobierno madrileño, que preside Isabel Díaz Ayuso, ya había anunciado el recurso en noviembre.",
+          "queSignifica": "La norma sigue en vigor mientras el Constitucional decide. Entre otras cosas, permite alargar algunos alquileres y para hasta finales de 2030 ciertos desahucios de familias vulnerables. Madrid dice que la vivienda es competencia suya. El consejero de Vivienda, José María García Gómez, añade que «nos genera cargas económicas». Se refiere a que las administraciones tienen dos meses para ofrecer otra casa a esas familias. Si no lo hacen, responden de lo que se deba al propietario. En las noticias consultadas no aparece una respuesta del Gobierno central a este recurso. Andalucía también ha anunciado el suyo.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "El Español: Madrid lleva el decreto de vivienda al Constitucional",
+              "url": "https://www.elespanol.com/madrid/comunidad/20261230/ayuso-lleva-decreto-maricarmen-constitucional-invasion-competencias-comprometer-cuentas/1003744511657_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es (con EFE): Madrid recurre al Constitucional el decreto de vivienda",
+              "url": "https://www.eldiario.es/madrid/gobierno-ayuso-recurre-constitucional-decreto-vivienda-gobierno-invasion-competencias_1_13766773.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: Madrid lleva al Constitucional el decreto de vivienda",
+              "url": "https://www.eldebate.com/espana/madrid/20261230/ayuso-consuma-amenaza-lleva-constitucional-decreto-maricarmen-invasion-competencias_496649.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "vivienda",
+            "justicia",
+            "territorial"
+          ],
+          "subtemas": [
+            "alquiler"
+          ],
+          "etiquetas": [
+            "desahucios",
+            "decreto Maricarmen",
+            "Tribunal Constitucional",
+            "Comunidad de Madrid",
+            "alquiler",
+            "Isabel Díaz Ayuso"
+          ],
+          "territorios": [
+            "madrid"
+          ]
+        },
+        {
+          "id": "2026-12-30-supremo-denuncia-sanchez-amnistia",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "El Supremo rechaza una denuncia contra Sánchez por la ley de amnistía",
+          "resumen": "El Tribunal Supremo ha archivado una denuncia del colectivo Manos Limpias contra Pedro Sánchez, presidente del Gobierno en funciones. Lo acusaba de prevaricación (decidir algo injusto a propósito), cohecho (soborno) y tráfico de influencias. La denuncia se basaba en una entrevista de noviembre a Carles Puigdemont, expresidente de la Generalitat, sobre cómo se negoció la ley de amnistía.",
+          "queSignifica": "El Supremo no abre ninguna investigación a Sánchez por este asunto. La ley de amnistía perdonó los delitos ligados al proceso independentista de Cataluña. El tribunal dice que esos hechos «ya han dado lugar a resolución de archivo», porque rechazó antes una denuncia parecida. Recuerda que para investigar a un presidente hacen falta «sólidos indicios». También dice que revisar si una ley respeta la Constitución le toca al Tribunal Constitucional, que ya avaló esta. La decisión no cambia la ley.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: el Supremo rechaza la denuncia de Manos Limpias contra Sánchez por la amnistía",
+              "url": "https://www.eldiario.es/politica/supremo-tumba-ultimo-manos-limpias-imputar-sanchez-amnistia-no-bastan-conjeturas_1_13766117.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Libertad Digital: el Supremo descarta imputar a Sánchez por la amnistía",
+              "url": "https://www.libertaddigital.com/espana/2026-12-30/el-supremo-descarta-imputar-a-sanchez-por-la-amnistia-a-pesar-de-puigdemont-pero-apela-a-la-responsabilidad-politica-7511340/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Público (con EFE): el Supremo no ve delito de Sánchez en lo que contó Puigdemont",
+              "url": "https://www.publico.es/politica/tribunales/supremo-ve-delito-sanchez-revelaciones-puigdemont-sobre-amnistia.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate (con agencias): el Supremo rechaza investigar a Sánchez por la amnistía",
+              "url": "https://www.eldebate.com/espana/20261230/supremo-rechaza-investigar-sanchez-revelaciones-puigdemont-sobre-amnistia_496716.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Pedro Sánchez",
+            "amnistía",
+            "Tribunal Supremo",
+            "Manos Limpias",
+            "Carles Puigdemont",
+            "denuncia"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-30-dgt-ciberataque-prision",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Un juez envía a prisión al detenido por el ciberataque a Tráfico",
+          "resumen": "Un juzgado de Barcelona ordenó este miércoles prisión provisional sin fianza para el detenido por el ataque informático a la Dirección General de Tráfico (DGT). Está investigado por revelar secretos y por entrar sin permiso en sistemas informáticos. Lo comunicó el Tribunal Superior de Justicia de Cataluña.",
+          "queSignifica": "Prisión provisional significa que espera en la cárcel mientras se investiga. No es una condena: todavía no ha habido juicio. «Sin fianza» quiere decir que no puede salir pagando dinero. Las noticias consultadas no recogen qué dice su defensa. Para ti no cambia nada en los trámites: la DGT mantiene ampliados los plazos hasta que sus servicios vuelvan a funcionar con seguridad.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es (con Europa Press): prisión provisional para el detenido por el ciberataque a la DGT",
+              "url": "https://www.eldiario.es/catalunya/prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt_1_13766651.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Crónica Global (El Español): prisión sin fianza para el detenido en Barcelona",
+              "url": "https://cronicaglobal.elespanol.com/vida/20261230/prision-fianza-hacker-detenido-barcelona-ataque-dgt/1003742824280_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "infoLibre: investigan si el detenido atacó también a otras entidades",
+              "url": "https://www.infolibre.es/justicia/investigan-si-hacker-chino-detenido-colapsar-dgt-ataco-renfe-aena-hacienda_1_2243706.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "seguridad",
+            "justicia"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "DGT",
+            "Tráfico",
+            "ciberataque",
+            "prisión provisional",
+            "Barcelona",
+            "juez"
+          ],
+          "territorios": [
+            "estado"
+          ],
+          "dibujo": "ciberataque"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-29",
+      "numero": 29,
+      "resumen": "El Rey propone a Alberto Núñez Feijóo (PP) como candidato a presidente del Gobierno y el Congreso fija el debate para el 12 y 13 de enero. Además, el Tribunal Supremo rechaza repetir las elecciones generales en Melilla, como pedía Vox.",
+      "hechos": [
+        {
+          "id": "2026-12-29-fecha-investidura-feijoo",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "upn"
+          ],
+          "titulo": "El Congreso debatirá la investidura de Feijóo el 12 y 13 de enero",
+          "resumen": "La presidenta del Congreso, Cayetana Álvarez de Toledo, ha fijado para el 12 y 13 de enero el debate de investidura de Alberto Núñez Feijóo (PP). El Congreso lo anunció este martes por la tarde en una nota. Horas antes, el Rey lo había propuesto como candidato a presidente del Gobierno.",
+          "queSignifica": "La investidura es el debate y la votación en los que el Congreso decide si da su confianza al candidato. Feijóo explicará su programa y después hablarán los demás partidos. Cada diputado votará en voz alta. Necesita 176 votos en la primera votación. Si no llega, se repite 48 horas después y basta con más síes que noes. PP, Vox y UPN suman 186 diputados y han anunciado su apoyo. El PSOE votará en contra. PP y Vox tienen hasta entonces para decidir si gobiernan juntos: Feijóo dice que su «preferencia es tener una coalición de gobierno». Hasta que haya nuevo presidente, Pedro Sánchez sigue en funciones, solo para el día a día.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Público: el debate de investidura de Feijóo será los días 12 y 13 de enero",
+              "url": "https://www.publico.es/politica/debate-investidura-feijoo-sera-dias-12-13-enero.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "infoLibre (con EFE): el debate de investidura de Feijóo será los días 12 y 13 de enero",
+              "url": "https://www.infolibre.es/politica/debate-investidura-feijoo-sera-dias-12-13-enero_1_2243670.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: Álvarez de Toledo fija para el 12 y 13 de enero la investidura de Feijóo en el Congreso",
+              "url": "https://www.democrata.es/politica/ampliacion-alvarez-de-toledo-fija-para-el-12-y-13-de-enero-la-investidura-de-feijoo-en-el-congreso/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: cómo funciona el debate de investidura y qué escenarios hay para PP y Vox",
+              "url": "https://www.eldiario.es/politica/funciona-debate-investidura-escenarios-hay-pp-vox_1_13764736.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno",
+            "cortes"
+          ],
+          "subtemas": [
+            "investidura"
+          ],
+          "etiquetas": [
+            "investidura",
+            "Feijóo",
+            "Álvarez de Toledo",
+            "fecha",
+            "enero",
+            "votación",
+            "presidente del Gobierno"
+          ],
+          "territorios": [
+            "estado"
+          ],
+          "dibujo": "calendario"
+        },
+        {
+          "id": "2026-12-29-rey-propone-feijoo",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "upn"
+          ],
+          "titulo": "El Rey propone a Feijóo como candidato a presidente del Gobierno",
+          "resumen": "El rey Felipe VI ha propuesto a Alberto Núñez Feijóo, líder del PP, como candidato a presidente del Gobierno. Lo anunció este martes Cayetana Álvarez de Toledo, presidenta del Congreso, después de reunirse con él. Ella dijo que la votación debía ser «cuanto antes». Por la tarde, el Congreso fijó el debate para el 12 y 13 de enero.",
+          "queSignifica": "Feijóo todavía no es presidente. Ahora el Congreso tiene que votar si le da su confianza: es la investidura. Necesita 176 votos en la primera votación, o más síes que noes en la segunda. PP, Vox y UPN suman 186 diputados y han anunciado que votarán a favor. Santiago Abascal (Vox) dijo: «Voy a votar a favor de la investidura de Feijóo aunque me lance adoquines a la cabeza». Francina Armengol, que dirige el PSOE de forma provisional, confirmó que votará en contra: «No vamos a respaldar a un Gobierno con unas políticas retrógradas». PP y Vox siguen negociando y no se sabe si Vox entrará en el Gobierno. Hasta la votación, Pedro Sánchez sigue en funciones, solo para el día a día.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Público: la presidenta del Congreso no fija fecha para la investidura de Feijóo, pero dice que debe ser «cuanto antes»",
+              "url": "https://www.publico.es/politica/presidenta-congreso-fija-fecha-investidura-feijoo-pero-anuncia-debe.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: Álvarez de Toledo anuncia a Feijóo como candidato a la investidura sin dar fecha de la votación",
+              "url": "https://www.eldebate.com/espana/20261229/rey-reune-abascal-armengol-feijoo-ronda-consultas-investidura-directo_496190.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "ElNacional.cat: el rey Felipe VI confirma a Feijóo como candidato a la investidura",
+              "url": "https://elnacional.cat/es/politica/rey-felipe-vi-confirma-feijoo-como-candidato-investidura_1746195_102.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: el Rey propone a Feijóo y deja en manos de Álvarez de Toledo la fecha de la investidura",
+              "url": "https://www.democrata.es/politica/rey-propone-feijoo-candidato-presidencia-alvarez-toledo/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Público: Armengol confirma que el PSOE votará en contra de la investidura",
+              "url": "https://www.publico.es/politica/partidos/armengol-traslada-rey-gran-preocupacion-psoe-gobierno-pp-vox-habra-recortes-democracia.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: Abascal confirma que los 52 diputados de Vox votarán a favor de Feijóo",
+              "url": "https://www.eldiario.es/politica/abascal-confirma-reapaldo-feijoo-verse-rey-pide-comprension-secretismo-negociaciones-pp_1_13763951.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno",
+            "cortes"
+          ],
+          "subtemas": [
+            "investidura"
+          ],
+          "etiquetas": [
+            "Felipe VI",
+            "Rey",
+            "Feijóo",
+            "candidato",
+            "investidura",
+            "Álvarez de Toledo",
+            "Abascal",
+            "Armengol"
+          ],
+          "territorios": [
+            "estado"
+          ],
+          "dibujo": "corona"
+        },
+        {
+          "id": "2026-12-29-supremo-elecciones-melilla",
+          "tipo": "elecciones",
+          "partidos": [
+            "psoe",
+            "vox"
+          ],
+          "titulo": "El Supremo rechaza repetir las elecciones generales en Melilla",
+          "resumen": "El Tribunal Supremo ha rechazado este martes el recurso de Vox contra el resultado de las elecciones generales del 29-N en Melilla. Vox pedía anularlas y repetir la votación en tres meses. La sentencia dice que ninguna de las irregularidades que denuncia «viene avalada por datos».",
+          "queSignifica": "El resultado de Melilla queda como estaba: el PSOE conserva su diputado y sus dos senadores. Vox hablaba, entre otras cosas, de una supuesta compra de votos y de electores que no vivían en la ciudad. Antes, la Junta Electoral Central, que vigila las elecciones, ya había rechazado sus quejas. Contra la sentencia solo queda pedir amparo al Tribunal Constitucional, que protege los derechos fundamentales. Santiago Abascal, líder de Vox, dijo que si hay alguna posibilidad de recurso «recurriremos y si no, simplemente acataremos». El PSOE lo llamó «victoria de la democracia».",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Poder Judicial: el Tribunal Supremo desestima el recurso de Vox y declara válida la proclamación de diputados y senadores por Melilla",
+              "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-desestima-el-recurso-contencioso-electoral-de-VOX-y-declara-valida-la-proclamacion-de-diputados-y-senadores-por-Melilla",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "El Español: el Tribunal Supremo rechaza el recurso electoral de Vox por el resultado del 29-N en Melilla",
+              "url": "https://www.elespanol.com/espana/tribunales/20261229/tribunal-supremo-rechaza-recurso-electoral-vox-resultado-melilla/1003744509867_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "elDiario.es: el Supremo rechaza las acusaciones de Vox sobre el voto en Melilla",
+              "url": "https://www.eldiario.es/politica/supremo-entierra-acusaciones-pucherazo-vox-melilla_1_13763748.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Público: el Supremo rechaza el recurso de Vox contra los resultados del 29-N en Melilla",
+              "url": "https://www.publico.es/politica/tribunales/supremo-rechaza-recurso-vox-resultados-29n-melilla.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata (con Europa Press): el Supremo valida los resultados en Melilla y explica por qué",
+              "url": "https://www.democrata.es/tribunales/ampliacion-el-supremo-valida-los-resultados-del-29n-en-melilla-y-desestima-el-recurso-de-vox/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: Abascal deja abierta la opción de acudir al Tribunal Constitucional",
+              "url": "https://www.democrata.es/politica/abascal-deja-abierta-la-opcion-de-acudir-al-tc-tras-el-rechazo-del-supremo-al-recurso-de-vox-en-melilla/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective (con Europa Press): el PSOE celebra la decisión del Supremo",
+              "url": "https://theobjective.com/espana/politica/2026-12-29/psoe-celebra-decision-supremo-vox-melilla/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "elecciones",
+            "justicia"
+          ],
+          "subtemas": [
+            "resultados"
+          ],
+          "etiquetas": [
+            "Tribunal Supremo",
+            "Melilla",
+            "recurso",
+            "repetir elecciones",
+            "29-N",
+            "Abascal",
+            "sentencia"
+          ],
+          "territorios": [
+            "melilla"
+          ]
+        },
+        {
+          "id": "2026-12-29-partidos-ataque-cuba",
+          "tipo": "partidos",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox"
+          ],
+          "titulo": "PP, PSOE y Vox responden de forma distinta al ataque a Cuba",
+          "resumen": "Estados Unidos atacó el lunes 28 de diciembre el puerto de La Habana, en Cuba. Alberto Núñez Feijóo (PP) pidió «contención y respeto al Derecho Internacional». Santiago Abascal (Vox) dijo que «debemos apoyar cualquier acción que limite la capacidad ofensiva del régimen». El PSOE rechazó el ataque en un comunicado.",
+          "queSignifica": "De momento son posturas de los partidos, no una decisión de España. El Gobierno está en funciones: sigue solo para el día a día hasta que haya uno nuevo. Hasta la noche del lunes, ni el presidente, Pedro Sánchez, ni el Ministerio de Exteriores habían dado una respuesta oficial. Feijóo pide además una «transición pacífica» en Cuba. El PSOE le reclama que condene el ataque y critica el apoyo de Vox. La política exterior la fija el Gobierno, así que la postura de España dependerá del que se forme.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: El ataque de EEUU a Cuba y las posturas de Feijóo y Abascal en política exterior",
+              "url": "https://www.eldiario.es/politica/ataque-eeuu-cuba-evidencia-contradicciones-feijoo-abascal-politica-exterior_1_13762487.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: Feijóo pide «contención y respeto al Derecho Internacional» en Cuba y aboga por una «transición pacífica»",
+              "url": "https://www.eldebate.com/espana/20261228/feijoo-pide-contencion-respeto-derecho-internacional-cuba-aboga-transicion-pacifica_495975.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: Sánchez opta por el silencio para que sea Feijóo quien marque la posición española sobre la crisis de Cuba",
+              "url": "https://www.elespanol.com/espana/politica/20261229/sanchez-opta-silencio-feijoo-marque-posicion-espanola-crisis-cuba/1003744509475_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Público: la respuesta de Feijóo y del resto de partidos al ataque a Cuba",
+              "url": "https://www.publico.es/politica/partidos/feijoo-evita-condenar-agresion-trump-cuba-pero-pide-contencion-reclamo-venezuela.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: El PSOE urge a Feijóo a condenar el ataque de Trump a Cuba tras el respaldo de Abascal",
+              "url": "https://democrata.es/politica/psoe-feijoo-condena-ataque-trump-cuba-vox",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "europa"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Cuba",
+            "La Habana",
+            "Estados Unidos",
+            "Trump",
+            "Feijóo",
+            "Abascal",
+            "política exterior",
+            "derecho internacional"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-29-andalucia-activa-t-joven",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Andalucía da 90 millones para que los ayuntamientos contraten a jóvenes",
+          "resumen": "La Junta de Andalucía (el Gobierno andaluz) abre las ayudas de 2027 del programa Activa-T Joven. Son casi 90 millones de euros para que los ayuntamientos contraten a jóvenes en paro. Se publica este martes en su boletín oficial (BOJA).",
+          "queSignifica": "Es para personas de 18 años o más y menores de 30. Tienen que estar apuntadas en el paro, en el Servicio Andaluz de Empleo. También en Garantía Juvenil, el sistema de ayuda a jóvenes sin trabajo. Los contratos son de seis meses a jornada completa. La ayuda la pide el ayuntamiento, no el joven, hasta el 15 de febrero de 2027. Después, cada ayuntamiento presenta su oferta al Servicio Andaluz de Empleo. La Junta tiene seis meses para responder a cada solicitud, así que los contratos pueden tardar.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Boletín Oficial de la Junta de Andalucía (BOJA) del 29 de diciembre: resumen de la convocatoria de Activa-T Joven",
+              "url": "https://www.juntadeandalucia.es/boja/2026/249/BOJA26-249-00005-17090-01_00348315.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "BOJA del 29 de diciembre: convocatoria completa de Activa-T Joven",
+              "url": "https://www.juntadeandalucia.es/boja/2026/249/BOJA26-249-00054-17089-01_00348314.pdf",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "empleo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Activa-T Joven",
+            "empleo joven",
+            "paro",
+            "ayuntamientos",
+            "Garantía Juvenil",
+            "contratos",
+            "Junta de Andalucía"
+          ],
+          "territorios": [
+            "andalucia"
+          ]
+        },
+        {
+          "id": "2026-12-29-galicia-vacuna-gripe-covid",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Galicia amplía hasta el 24 de enero la vacuna de gripe y covid",
+          "resumen": "La Xunta de Galicia (el Gobierno gallego) anunció el lunes 28 de diciembre que alarga la campaña de vacunación contra la gripe y la covid. Dura hasta el 24 de enero y se abre a toda la población. Ya se han puesto más de 833.000 dosis contra la gripe.",
+          "queSignifica": "Si vives en Galicia, puedes vacunarte aunque no seas de un grupo de riesgo. Hay que pedir cita con enfermería en tu centro de salud. Los grupos de riesgo siguen teniendo prioridad. Se han vacunado de la gripe unas 7 de cada 10 personas de 65 años o más. Entre los niños de 6 meses a 11 años, la mitad.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Xunta de Galicia: A Xunta amplía ata o 24 de xaneiro a campaña de vacinación fronte á gripe e á covid",
+              "url": "https://www.xunta.gal/notas-de-prensa/-/nova/031604/xunta-amplia-ata-24-xaneiro-campana-vacinacion-fronte-gripe-covid-aberta-toda",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "La Región: Galicia amplía hasta el 24 de enero la vacunación contra la gripe y el covid para toda la población",
+              "url": "https://www.laregion.es/galicia/galicia-amplia-24-enero-vacunacion-gripe-covid_1_20261228-4545430.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "sanidad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "vacuna",
+            "gripe",
+            "covid",
+            "Xunta",
+            "Sergas",
+            "centro de salud",
+            "Galicia"
+          ],
+          "territorios": [
+            "galicia"
+          ]
+        },
+        {
+          "id": "2026-12-29-galicia-peajes-ag55-ag57",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Dos autopistas gallegas no subirán el peaje en 2027",
+          "resumen": "La Xunta de Galicia (el Gobierno gallego) mantiene en 2027 los peajes de 2026 en dos autopistas. Son la AG-55, entre A Coruña y Carballo, y la AG-57, entre Puxeiros y Val Miñor. El decreto se publicó el lunes 28 de diciembre en el Diario Oficial de Galicia.",
+          "queSignifica": "Si usas estas autopistas, pagarás lo mismo que este año. Siguen los descuentos por ida y vuelta, por viajar de madrugada y para familias numerosas. La Xunta paga la diferencia a la empresa que las gestiona: calcula unos 6 millones de euros en 2027, y hasta 2 millones más por los descuentos. Desde el 1 de enero de 2028 se aplicará la subida que toque.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Diario Oficial de Galicia (DOG) del 28 de diciembre: Decreto 150/2026, sobre los peajes de la AG-55 y la AG-57",
+              "url": "https://www.xunta.gal/dog/Publicados/2026/20261228/AnuncioG0765-161226-0002_gl.html",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "El Debate: Los conductores de estas dos autopistas gallegas se libran de la subida del peaje en 2027",
+              "url": "https://www.eldebate.com/espana/galicia/20261228/conductores-estas-dos-autopistas-gallegas-libran-subida-peaje-2027_495977.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "impuestos"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "peaje",
+            "autopista",
+            "AG-55",
+            "AG-57",
+            "Carballo",
+            "Val Miñor",
+            "transporte",
+            "Xunta"
+          ],
+          "territorios": [
+            "a-coruna",
+            "pontevedra"
+          ],
+          "dibujo": "peaje"
+        },
+        {
+          "id": "2026-12-29-tsjc-sant-pol-consell-republica",
+          "tipo": "gobierno",
+          "partidos": [
+            "erc",
+            "junts"
+          ],
+          "titulo": "Un tribunal anula el acuerdo de Sant Pol con el Consell de la República",
+          "resumen": "El Tribunal Superior de Justicia de Cataluña ha anulado dos acuerdos de 2022 del Ayuntamiento de Sant Pol de Mar (Barcelona). Uno era un convenio con el Consell de la República, la entidad que impulsó Carles Puigdemont. El otro promovía entre los vecinos su «identidad digital republicana», un carné de esa entidad.",
+          "queSignifica": "El DNI de los vecinos no cambia: ese carné no es un documento oficial. El tribunal dice que no se ha demostrado que el Consell tenga capacidad legal para firmar. Añade que el asunto no es competencia de un ayuntamiento y que el carné es símbolo «de una determinada ideología». Los acuerdos salieron con votos de ERC, CUP y Junts. Los recurrió Enrique Abad, entonces concejal socialista. En 2025, un juzgado había dado la razón al Ayuntamiento. Las noticias consultadas no recogen la respuesta del Ayuntamiento ni del Consell, ni dicen si cabe recurso.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "ElNacional.cat: El TSJC anula un convenio entre el Ayuntamiento de Sant Pol de Mar y el Consell de la República",
+              "url": "https://www.elnacional.cat/es/politica/tsjc-anula-convenio-ajuntament-sant-pol-mar-consell-republica_1745805_102.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Crónica Global: El TSJC anula el pacto de Sant Pol de Mar con el Consell de la República",
+              "url": "https://cronicaglobal.elespanol.com/vida/20261228/tsjc-anula-sant-pol-mar-consell-republica/1003742823694_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: El TSJC anula los acuerdos del Ayuntamiento de Sant Pol de Mar con el Consell de la República de Puigdemont",
+              "url": "https://www.eldebate.com/espana/cataluna/20261228/tsjc-anula-acuerdos-ayuntamiento-sant-pol-mar-consell-republica-puigdemont_496004.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "territorial"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "TSJC",
+            "Sant Pol de Mar",
+            "Consell de la República",
+            "Puigdemont",
+            "DNI catalán",
+            "identidad digital republicana",
+            "Enrique Abad"
+          ],
+          "territorios": [
+            "barcelona"
+          ]
+        },
+        {
+          "id": "2026-12-29-euskadi-gaztelagun-2026",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Euskadi paga el alquiler a 8.268 jóvenes con la ayuda Gaztelagun",
+          "resumen": "El Gobierno Vasco publicó el lunes 28 de diciembre los datos de 2026 de Gaztelagun, su ayuda para que los jóvenes paguen el alquiler. En diciembre la cobran 8.268 personas. Este año ha repartido más de 26 millones de euros.",
+          "queSignifica": "Gaztelagun paga hasta el 60 % del alquiler, con un máximo de 300 € al mes. Es para jóvenes de 18 a 35 años que cumplan unos requisitos de ingresos y lleven al menos seis meses viviendo en Euskadi. Vale para un piso entero o para una habitación. El alquiler no puede pasar de 900 € al mes en Bilbao, San Sebastián y Vitoria. En otros municipios el límite es más bajo, salvo en algunas zonas con precios muy altos. La nota no anuncia cambios para 2027.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Gobierno Vasco (Irekia): Gaztelagun cierra 2026 con 8.268 personas beneficiarias activas y más de 26 millones de euros",
+              "url": "https://www.irekia.euskadi.eus/es/news/115254-gaztelagun-cierra-2026-con-268-personas-beneficiarias-activas-mas-millones-euros-destinados-ayudas-para-pagar-alquiler",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "vivienda"
+          ],
+          "subtemas": [
+            "alquiler"
+          ],
+          "etiquetas": [
+            "Gaztelagun",
+            "alquiler",
+            "jóvenes",
+            "Euskadi",
+            "Gobierno Vasco",
+            "ayudas",
+            "emancipación"
+          ],
+          "territorios": [
+            "pais-vasco"
+          ]
+        },
+        {
+          "id": "2026-12-29-euskadi-viviendas-irun-barakaldo",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Euskadi impulsa 659 viviendas de alquiler asequible en Irun y Barakaldo",
+          "resumen": "El Gobierno Vasco ha firmado acuerdos con los ayuntamientos de Irun y Barakaldo para sacar adelante unas 659 viviendas y alojamientos. Lo hizo este martes en su Consejo de Gobierno, la reunión semanal de sus consejeros. En Irun serán 633 y en Barakaldo, 26.",
+          "queSignifica": "Interesa a quien busca alquiler en estas dos ciudades. En Irun habrá 611 viviendas protegidas de alquiler y 22 alojamientos dotacionales, que son pisos públicos para estancias temporales. El Ayuntamiento cede gratis suelos y edificios, y el Gobierno Vasco contrata y hace las obras. En Barakaldo, las 26 viviendas tendrán que seguir en alquiler asequible durante 50 años, con una ayuda pública de 1,17 millones de euros. La nota oficial no dice cuándo estarán listas ni cómo se podrán pedir.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Gobierno Vasco (Irekia): convenios con Irun y Barakaldo para 659 viviendas y apartamentos dotacionales",
+              "url": "https://www.irekia.euskadi.eus/es/news/115279-vivienda-suscribe-convenios-con-irun-barakaldo-para-impulsar-659-viviendas-apartamentos-dotacionales-consejo-gobierno-2026",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "vivienda"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Irun",
+            "Barakaldo",
+            "alquiler",
+            "vivienda protegida",
+            "Gobierno Vasco",
+            "pisos públicos"
+          ],
+          "territorios": [
+            "pais-vasco"
+          ]
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-28",
+      "numero": 28,
+      "resumen": "Desde hoy, las grandes empresas y las de luz, agua, gas o transporte tienen que cumplir la ley de atención a la clientela. Además, Andalucía convoca ayudas para hacer más accesibles los edificios de viviendas.",
+      "hechos": [
+        {
+          "id": "2026-12-28-ley-atencion-clientela",
+          "tipo": "ley",
+          "partidos": [],
+          "titulo": "Desde hoy, las empresas deben atender en menos de tres minutos",
+          "resumen": "Este lunes 28 de diciembre termina el plazo de un año que tenían las empresas para adaptarse a la ley de atención a la clientela. Desde ahora, 95 de cada 100 llamadas deben atenderse, de media, en menos de tres minutos. Las quejas deben resolverse en 15 días hábiles como máximo.",
+          "queSignifica": "Si te cobran algo que no debes, la empresa tiene cinco días para responderte. Si se corta un servicio básico, como la luz, tiene dos horas para explicarte qué pasa. También puedes pedir que te atienda una persona. La ley obliga a las empresas de luz, agua, gas, transporte y correos, y a las grandes que venden a particulares. Los bancos y las compañías de teléfono siguen primero sus propias normas. Si una empresa no cumple, puedes reclamar en la oficina de consumo de tu ayuntamiento o de tu comunidad, y puede recibir una multa.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: Ley 10/2025, de 26 de diciembre, por la que se regulan los servicios de atención a la clientela",
+              "url": "https://boe.es/boe/dias/2025/12/27/pdfs/BOE-A-2025-26698.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Comunidad de Madrid (Consumo): Entra en vigor la nueva Ley de Atención al Cliente",
+              "url": "https://www.comunidad.madrid/consumo/entra-vigor-nueva-ley-atencion-cliente",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "El Español: las empresas deben contestar las llamadas en menos de tres minutos",
+              "url": "https://www.elespanol.com/sociedad/20261228/entro-vigor-empresas-agua-luz-gas-telefono-deben-contestar-llamadas-clientes-minutos/1003744496740_0.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "consumo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "atención al cliente",
+            "atención a la clientela",
+            "Ley 10/2025",
+            "tres minutos",
+            "reclamaciones",
+            "quejas",
+            "teléfono"
+          ],
+          "territorios": [
+            "estado"
+          ],
+          "dibujo": "telefono"
+        },
+        {
+          "id": "2026-12-28-andalucia-ayudas-accesibilidad",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Andalucía convoca ayudas para hacer accesibles los edificios de viviendas",
+          "resumen": "La Junta de Andalucía (el Gobierno andaluz) publica este lunes 28 de diciembre ayudas para mejorar la accesibilidad de los edificios de viviendas. Hay 16,9 millones de euros, repartidos entre 2027 y 2028. Podrían sumarse hasta 50 millones más si hay dinero disponible.",
+          "queSignifica": "Las ayudas las piden las comunidades de propietarios, no cada vecino por su cuenta. Sirven para obras como poner un ascensor, una rampa o un salvaescaleras. Tendrán preferencia los edificios que no tienen ascensor. También cuentan los ingresos de los vecinos. El plazo para pedirlas dura un mes y empieza el 1 de abril de 2027, a las 9:00. Solo se pueden pedir por internet. No hay dinero asegurado para todos: se reparte según los puntos de cada solicitud.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Boletín Oficial de la Junta de Andalucía (BOJA) del 28 de diciembre: resumen de la convocatoria",
+              "url": "https://www.juntadeandalucia.es/boja/2026/248/BOJA26-248-00003-16983-01_00348208.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "BOJA del 28 de diciembre: normas completas de las ayudas de accesibilidad",
+              "url": "https://www.juntadeandalucia.es/boja/2026/248/BOJA26-248-00048-16982-01_00348207.pdf",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "vivienda"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "accesibilidad",
+            "ascensor",
+            "rampa",
+            "comunidad de propietarios",
+            "ayudas",
+            "discapacidad",
+            "Junta de Andalucía"
+          ],
+          "territorios": [
+            "andalucia"
+          ]
+        },
+        {
+          "id": "2026-12-28-detenidos-yihadismo-2026",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Interior cuenta 119 detenidos por yihadismo en España en 2026",
+          "resumen": "En España han sido detenidas 119 personas por terrorismo yihadista en 2026, en 78 operaciones. Son datos del Ministerio del Interior hasta el 14 de diciembre, que la prensa ha contado este domingo y este lunes. En 2025 fueron 100, según El Español.",
+          "queSignifica": "El terrorismo yihadista es el que usa la violencia en nombre de una idea extrema del islam. Una persona detenida no es una persona condenada: un juez decide después si hay delito. Barcelona es la provincia con más detenidos (21), seguida de Melilla (15) y Madrid (11). Según El Español, la cifra es la más alta desde 2004, el año de los atentados del 11 de marzo en Madrid, cuando hubo 131. La cifra final de 2026 puede cambiar, porque faltan los últimos días del año.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Ministerio del Interior: datos de la lucha contra el terrorismo, hasta el 14 de diciembre de 2026",
+              "url": "https://www.interior.gob.es/opencms/es/prensa/balances-e-informes/lucha-contra-el-terrorismo/Lucha-antiterrorista-contra-ETA-y-el-terrorismo-internacional-XV-Legislatura-Agosto-2023/",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "El Español: Interior certifica 119 detenidos por yihadismo",
+              "url": "https://www.elespanol.com/espana/20261228/interior-certifica-detenidos-yihadismo-record-situacion-geopolitica-incentiva-radicalidad/1003744506558_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Europa Press (en The Objective): los detenidos por yihadismo en 2026",
+              "url": "https://theobjective.com/espana/2026-12-27/lucha-yihadismo-record-detenidos/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "seguridad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "yihadismo",
+            "terrorismo",
+            "detenidos",
+            "Ministerio del Interior",
+            "policía",
+            "Guardia Civil"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-28-madrid-residencias-municipales",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Madrid pagará 24 millones por plazas en residencias municipales de mayores",
+          "resumen": "El Gobierno de la Comunidad de Madrid anunció el domingo 27 de diciembre 24,2 millones de euros para residencias de mayores de 15 municipios. Con ese dinero se atenderá a 927 personas mayores que necesitan ayuda en su día a día.",
+          "queSignifica": "Son residencias de los ayuntamientos, y la Comunidad paga las plazas. La mayor parte del dinero, más de 23 millones, es para 878 plazas en 11 municipios, como Fuenlabrada, Valdemoro o Navalcarnero. Esos acuerdos valen para todo 2027. La Comunidad pagará un 12,4 % más por cada plaza que hasta ahora. Podrán añadirse hasta 85 plazas en Griñón, Rozas de Puerto Real y Torremocha de Jarama.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Comunidad de Madrid: 24 millones para atender a mayores dependientes en residencias municipales",
+              "url": "https://www.comunidad.madrid/noticias/2026/12/27/comunidad-madrid-destina-24-millones-euros-atencion-casi-1000-personas-mayores-dependientes-residencias-municipales",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "sanidad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "residencias",
+            "mayores",
+            "dependencia",
+            "Comunidad de Madrid",
+            "Fuenlabrada",
+            "Valdemoro"
+          ],
+          "territorios": [
+            "madrid"
+          ]
+        },
+        {
+          "id": "2026-12-28-asturias-presupuestos-2027",
+          "tipo": "votacion",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox"
+          ],
+          "titulo": "Asturias aprueba su presupuesto para 2027",
+          "resumen": "La Junta General (el parlamento de Asturias) aprobó este lunes 28 de diciembre el presupuesto del Principado para 2027. Son unos 7.254 millones de euros, un 3,7 % más que este año. Votaron a favor PSOE, Convocatoria por Asturies-IU y la diputada Covadonga Tomé. Votaron en contra PP, Vox y Foro.",
+          "queSignifica": "El presupuesto decide en qué gasta su dinero el Gobierno asturiano durante el año. La sanidad y la educación se llevan cerca de la mitad. El parlamento rechazó las propuestas de cambio (enmiendas) de PP y Foro. Beatriz Polledo, del PP, ve en estas cuentas «el retrato de un régimen político que se acaba». Gonzalo Centeno, de Vox, habla de «un gobierno agotado, sin proyecto económico». Ramón Fernández Huerga, del PSOE, defiende que Asturias tiene una estabilidad que «difícilmente se encuentra en el resto de España».",
+          "sello": "contrastado",
+          "documentoEsperado": "la ley de presupuestos en el Boletín Oficial del Principado de Asturias (BOPA)",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es (con EFE): Asturias aprueba el octavo presupuesto consecutivo con Adrián Barbón al frente de su gobierno",
+              "url": "https://www.eldiario.es/asturias/asturias-aprueba-octavo-presupuesto-consecutivo-adrian-barbon-frente-gobierno_1_13761770.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "RTPA (radiotelevisión pública asturiana): El Gobierno de Barbón saca adelante sus octavos presupuestos consecutivos",
+              "url": "https://www.rtpa.es/noticias-asturias/2026-12-28/El-Gobierno-de-Barbon-saca-adelante-sus-octavos-presupuestos-consecutivos_111798458472.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: Asturias aprueba definitivamente el presupuesto de 2027 con los votos de PSOE, IU y Tomé",
+              "url": "https://www.democrata.es/principado-de-asturias/asturias-aprueba-definitivamente-el-presupuesto-de-2027-con-los-votos-de-psoe-iu-y-tome/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "impuestos",
+            "territorial"
+          ],
+          "subtemas": [
+            "presupuestos"
+          ],
+          "etiquetas": [
+            "presupuesto",
+            "Asturias",
+            "Junta General",
+            "Adrián Barbón",
+            "Covadonga Tomé",
+            "IU",
+            "Foro"
+          ],
+          "territorios": [
+            "asturias"
+          ]
+        },
+        {
+          "id": "2026-12-28-constitucional-concordia-extremadura",
+          "tipo": "ley",
+          "partidos": [
+            "pp",
+            "vox"
+          ],
+          "titulo": "El Constitucional mantiene parada parte de la Ley de Concordia extremeña",
+          "resumen": "El Tribunal Constitucional mantiene suspendida una parte de la Ley de Concordia de Extremadura, que aprobaron PP y Vox. Se ha conocido este lunes 28 de diciembre. El presidente del Gobierno en funciones, Pedro Sánchez, había recurrido la ley. El tribunal permite aplicar otros artículos que también estaban parados.",
+          "queSignifica": "La ley de memoria de Extremadura de 2019, sobre las víctimas de la Guerra Civil y la dictadura, sigue en vigor por ahora. La nueva ley quería eliminarla y cerrar los organismos que creó. El tribunal cree que eso podría causar a las víctimas daños «de difícil o imposible reparación». Sí se pueden aplicar los artículos sobre colaboración con otras administraciones y entidades. Cinco magistrados han anunciado que explicarán por escrito su desacuerdo. El Gobierno de España sostiene que la ley protege menos a las víctimas e invade competencias del Estado. El vicepresidente de la Junta, Óscar Fernández, de Vox, critica la decisión y destaca que lo no suspendido sigue vigente. Aún falta la sentencia que dirá si la ley respeta la Constitución.",
+          "sello": "contrastado",
+          "documentoEsperado": "la resolución del Tribunal Constitucional en su web",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: El Constitucional frena la derogación de la Ley de Memoria de Extremadura y mantiene la suspensión parcial de la Concordia de PP y Vox",
+              "url": "https://www.eldiario.es/extremadura/politica/constitucional-frena-derogacion-ley-memoria-extremadura-mantiene-suspension-parcial-concordia-pp-vox_1_13761956.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: El Constitucional mantiene parcialmente la suspensión de la Ley de Concordia de Extremadura",
+              "url": "https://www.eldebate.com/espana/20261228/constitucional-mantiene-parcialmente-suspension-ley-concordia-extremadura_495910.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "The Objective: El Constitucional mantiene la suspensión parcial de la Ley de Concordia de Extremadura",
+              "url": "https://theobjective.com/espana/tribunales/2026-12-28/constitucional-suspension-parcial-ley-concordia/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "territorial"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Tribunal Constitucional",
+            "Ley de Concordia",
+            "memoria histórica",
+            "memoria democrática",
+            "Extremadura",
+            "Guerra Civil",
+            "víctimas"
+          ],
+          "territorios": [
+            "extremadura"
+          ]
+        },
+        {
+          "id": "2026-12-28-audiencia-nacional-cuentas-zarrias",
+          "tipo": "partidos",
+          "partidos": [
+            "psoe"
+          ],
+          "titulo": "La Audiencia Nacional permite revisar las cuentas de Zarrías y del PSOE",
+          "resumen": "La Audiencia Nacional ha rechazado el recurso de Gaspar Zarrías, exdirigente del PSOE y exvicepresidente de la Junta de Andalucía. Zarrías quería evitar que se revisaran sus cuentas bancarias en el caso Leire Díez. La decisión se ha conocido este lunes 28 de diciembre. La Guardia Civil podrá seguir analizando esas cuentas y otras del PSOE.",
+          "queSignifica": "El juez Santiago Pedraz quiere saber quién pagó a Leire Díez, exmilitante del PSOE. Investiga si ella intentó entorpecer causas judiciales que afectaban al partido. El tribunal ve necesario aclarar «de dónde proceden en última instancia los pagos» y cree que el origen, de forma provisional, sería el PSOE. No es una condena: Zarrías está investigado y nadie ha sido juzgado por esto. Su defensa sostiene que revisar las cuentas es una medida «prospectiva, absurda y sin fundamento», es decir, que busca sin indicios. Fuentes del PSOE dicen que en los papeles de abogados que entregó al juez no hay servicios de Zarrías.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Público: La Audiencia Nacional avala investigar si desde el PSOE se financió a Leire Díez",
+              "url": "https://www.publico.es/politica/audiencia-nacional-avala-investigar-psoe-financio-leire-diez.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: La Audiencia avala investigar si Zarrías recibió 100.000 € del PSOE",
+              "url": "https://www.elespanol.com/espana/tribunales/20261228/audiencia-avala-investigar-pagos-zarrias-leire-labor-desprestigiar-atacar-uco/1003744508828_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: La Audiencia Nacional apoya que la UCO investigue si el PSOE financió la actividad de Leire Díez",
+              "url": "https://www.eldebate.com/espana/20261228/audiencia-nacional-apoya-uco-investigue-psoe-financio-actividad-leire-diez_496023.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "justicia",
+            "corrupcion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "caso Leire Díez",
+            "Gaspar Zarrías",
+            "Audiencia Nacional",
+            "Pedraz",
+            "cuentas bancarias",
+            "UCO",
+            "Guardia Civil"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-28-galicia-tarxeta-benvida",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Galicia sube a 1.500 € la ayuda mínima por tener un hijo",
+          "resumen": "La Xunta (el Gobierno gallego) ha aprobado este lunes 28 de diciembre la nueva convocatoria de la Tarxeta Benvida, la ayuda por nacimiento. El mínimo pasa de 1.200 € a 1.500 € por hijo. Lo ha anunciado su presidente, Alfonso Rueda.",
+          "queSignifica": "Podrán pedirla más familias: el límite de ingresos del hogar sube de 45.000 € a 70.000 € al año. La Xunta calcula que llegará al 85 % de las familias con hijos. Las familias numerosas y las de un solo progenitor podrán recibir hasta 2.500 €. En municipios de menos de 5.000 habitantes hay 500 € más. Se cobrará de una vez, en una tarjeta virtual para comprar cosas del bebé, como leche, pañales o cunas. Los medios consultados no aclaran desde qué fecha de nacimiento valen las nuevas cantidades.",
+          "sello": "contrastado",
+          "documentoEsperado": "la convocatoria de la Tarxeta Benvida en el Diario Oficial de Galicia (DOG)",
+          "fuentes": [
+            {
+              "nombre": "La Región: A Xunta promete a Tarxeta Benvida ao 85% das familias (en gallego)",
+              "url": "https://www.laregion.es/galicia/xunta-promete-tarxeta-benvida-ao_1_20261228-4545599.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español (Quincemil): la ayuda de hasta 3.000 euros por hijo destinada a ayudar a las familias en la crianza",
+              "url": "https://www.elespanol.com/quincemil/economia/20261228/oficial-ayuda-euros-hijo-destinada-ayudar-familias-crianza-trt/1003744508966_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: Galicia eleva a 1.500 euros la ayuda por tener un hijo y aumenta el tope de renta familiar",
+              "url": "https://www.eldebate.com/espana/galicia/20261228/galicia-eleva-1500-euros-ayuda-tener-hijo-aumenta-tope-renta-familiar_496053.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "igualdad"
+          ],
+          "subtemas": [
+            "conciliacion"
+          ],
+          "etiquetas": [
+            "Tarxeta Benvida",
+            "Tarjeta Bienvenida",
+            "Galicia",
+            "Xunta",
+            "ayuda por hijo",
+            "nacimiento",
+            "bebé",
+            "familias numerosas"
+          ],
+          "territorios": [
+            "galicia"
+          ]
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-27",
+      "numero": 27,
+      "resumen": "EH Bildu, ERC y BNG formarán un grupo conjunto en el Senado. Además, Andalucía abre el plazo para pedir la Beca 6000, para estudiantes de familias con pocos ingresos.",
+      "hechos": [
+        {
+          "id": "2026-12-27-bildu-erc-bng-grupo-senado",
+          "tipo": "partidos",
+          "partidos": [
+            "pp",
+            "vox",
+            "erc",
+            "bildu",
+            "bng"
+          ],
+          "titulo": "EH Bildu, ERC y BNG formarán un grupo conjunto en el Senado",
+          "resumen": "EH Bildu, ERC y BNG anunciaron este domingo 27 de diciembre que formarán un grupo parlamentario juntos en el Senado. Se llamará Naciones por la Soberanía. Suma 12 senadores y será el tercero más grande de la cámara.",
+          "queSignifica": "Un grupo parlamentario reúne a los senadores que trabajan juntos. Tener uno propio da más tiempo para hablar y más medios. Los tres partidos dicen que harán una oposición «firme, contundente y coordinada» al futuro Gobierno de PP y Vox. También dicen que cada uno mantiene su autonomía. El plazo para formar grupos en el Senado acaba el miércoles 30 de diciembre. No afecta a tu día a día.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: EH Bildu, ERC y BNG forman un grupo conjunto en el Senado",
+              "url": "https://www.eldiario.es/politica/eh-bildu-erc-bng-forman-grupo-conjunto-senado-nombre-naciones-soberania_1_13760292.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: Bildu, ERC y BNG constituyen un grupo conjunto en el Senado",
+              "url": "https://www.eldebate.com/espana/20261227/bildu-erc-bng-constituyen-grupo-conjunto-senado-denominado-naciones-soberania_495588.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "EFE (en Público): EH Bildu, ERC y BNG constituyen un grupo conjunto en el Senado",
+              "url": "https://www.publico.es/politica/partidos/eh-bildu-erc-bng-constituyen-grupo-conjunto-senado-naciones-soberania.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Europa Press (en The Objective): Bildu, ERC y BNG crean un grupo conjunto en el Senado",
+              "url": "https://theobjective.com/espana/politica/2026-12-27/bildu-erc-bng-naciones-soberania-senado/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "cortes"
+          ],
+          "subtemas": [
+            "senado"
+          ],
+          "etiquetas": [
+            "Senado",
+            "grupo parlamentario",
+            "Naciones por la Soberanía",
+            "senadores",
+            "oposición"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-27-andalucia-beca-6000",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Andalucía abre el plazo para pedir la Beca 6000",
+          "resumen": "La Junta de Andalucía (el Gobierno andaluz) publicó el jueves 24 de diciembre la convocatoria de la Beca 6000 para este curso. Da hasta 6.000 € a estudiantes de Bachillerato y de Formación Profesional de Grado Medio. Hay 24 millones de euros. El plazo dura un mes desde la publicación.",
+          "queSignifica": "Es para familias con pocos ingresos: una de cuatro personas no puede pasar de 7.306,50 € de renta en 2025. Hay que estudiar el curso completo en clase, en Andalucía, y no trabajar. También hay que pedir la beca general del Estado, y lo que se cobre de ella se descuenta. El dinero llega en un solo pago al final del curso, si se aprueba todo en la evaluación final ordinaria. La solicitud se hace por internet, en la Secretaría Virtual de los centros educativos. El mismo día se abrió la Beca Adriano, de 1.700 €, para quien no cumple las notas que pide la beca del Estado.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Boletín Oficial de la Junta de Andalucía (BOJA) del 24 de diciembre: convocatoria de la Beca 6000",
+              "url": "https://www.juntadeandalucia.es/boja/2026/247/BOJA26-247-00013-16918-01_00348142.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "BOJA del 24 de diciembre: resumen de la convocatoria de la Beca 6000",
+              "url": "https://www.juntadeandalucia.es/boja/2026/247/BOJA26-247-00002-16920-01_00348144.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "BOJA del 24 de diciembre: resumen de la convocatoria de la Beca Adriano",
+              "url": "https://www.juntadeandalucia.es/boja/2026/247/BOJA26-247-00002-16913-01_00348137.pdf",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "educacion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "becas",
+            "Beca 6000",
+            "Beca Adriano",
+            "Bachillerato",
+            "FP",
+            "estudiantes",
+            "Junta de Andalucía"
+          ],
+          "territorios": [
+            "andalucia"
+          ]
+        },
+        {
+          "id": "2026-12-27-madrid-summa-vehiculos",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Madrid alquilará 25 coches médicos para atender emergencias",
+          "resumen": "El Gobierno de la Comunidad de Madrid anunció el jueves 24 de diciembre que alquilará 25 vehículos de intervención rápida. Son para el SUMMA 112, el servicio público de emergencias sanitarias. Costarán 8,5 millones de euros en cinco años.",
+          "queSignifica": "Estos coches llevan un médico, un profesional de enfermería y un técnico de emergencias. Atienden a pacientes graves en la calle o en casa, pero no los trasladan: de eso se encargan las ambulancias. Funcionarán todos los días de la semana, solo en horario diurno. La nota oficial no dice qué día empezarán. La Comunidad prevé renovar en 2027 el resto de vehículos sanitarios del servicio.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Comunidad de Madrid: nota de prensa sobre los 25 vehículos del SUMMA 112",
+              "url": "https://www.comunidad.madrid/press-releases/download/123830",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "El Debate: Madrid amplía la flota de emergencias sanitarias",
+              "url": "https://www.eldebate.com/espana/madrid/20261224/madrid-amplia-flota-emergencias-sanitarias-25-nuevos-vehiculos_495096.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "sanidad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "SUMMA 112",
+            "emergencias",
+            "ambulancias",
+            "urgencias",
+            "Comunidad de Madrid",
+            "médicos"
+          ],
+          "territorios": [
+            "madrid"
+          ]
+        },
+        {
+          "id": "2026-12-27-galicia-graduado-eso-adultos",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Galicia convoca los exámenes para sacarse la ESO siendo adulto",
+          "resumen": "La Xunta (el Gobierno gallego) anunció este domingo 27 de diciembre las pruebas de 2027 para conseguir el título de la ESO. Son para mayores de 18 años. Habrá dos exámenes: el 12 de marzo y el 4 de junio.",
+          "queSignifica": "Puedes presentarte si tienes 18 años o los cumples en 2027 y no tienes ya ese título. Tampoco puedes estar matriculado este curso en estudios que lleven a él. Para el examen de marzo hay que apuntarse del 11 al 22 de enero. Para el de junio, del 30 de marzo al 12 de abril. La Xunta recomienda hacerlo por internet, en su sede electrónica. Los exámenes serán en A Coruña, Ferrol, Santiago, Lugo, Ourense, Pontevedra y Vigo.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Xunta de Galicia: convocatoria de las pruebas para el graduado en Secundaria de mayores de 18 años (en gallego)",
+              "url": "https://www.xunta.gal/notas-de-prensa/-/nova/031532/educacion-convoca-probas-para-obtencion-graduado-secundaria-dirixidas-maiores",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "educacion"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "ESO",
+            "graduado escolar",
+            "Secundaria",
+            "título",
+            "exámenes",
+            "adultos",
+            "Xunta"
+          ],
+          "territorios": [
+            "galicia"
+          ]
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-26",
       "numero": 26,
       "resumen": "La Comunitat Valenciana empezará 2027 con el presupuesto de 2026 y estrena ley de montes. Además, Andalucía abrirá en enero ayudas al alquiler para personas vulnerables.",
@@ -152,7 +2124,8 @@
           ],
           "territorios": [
             "andalucia"
-          ]
+          ],
+          "dibujo": "mascarilla"
         },
         {
           "id": "2026-12-26-andalucia-medicos-extranjeros",
@@ -282,7 +2255,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "cultura"
         },
         {
           "id": "2026-12-26-tribunal-cuentas-tasa-basura",
@@ -315,6 +2289,95 @@
           ],
           "territorios": [
             "estado"
+          ],
+          "dibujo": "basura"
+        },
+        {
+          "id": "2026-12-26-madrid-pagos-hospitales",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Madrid aprueba 425 millones para hospitales de Quirón y Ribera Salud",
+          "resumen": "El Gobierno de la Comunidad de Madrid aprobó el miércoles 23 de diciembre pagos por unos 425 millones de euros a cinco hospitales. Son las cuentas finales de la atención a pacientes de la sanidad pública en 2025. También reservó unos 587 millones para la Fundación Jiménez Díaz en 2027.",
+          "queSignifica": "Las empresas Quirón y Ribera Salud gestionan estos hospitales, que atienden a pacientes de la sanidad pública. La Comunidad les paga con dinero público. Unos 195 millones son para la Fundación Jiménez Díaz. El resto es para los hospitales de Móstoles, Villalba, Valdemoro y Torrejón. El acuerdo no cambia nada para los pacientes: solo fija lo que se paga.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Comunidad de Madrid: acuerdos del Consejo de Gobierno del 23 de diciembre de 2026",
+              "url": "https://www.comunidad.madrid/docs/2026-12/261223_cg.pdf?VersionId=GkIybDg5OW6eYqZg3BEVPpq3RahDWqb0",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "elDiario.es: el Gobierno madrileño aprueba 426 millones para Quirón y Ribera Salud",
+              "url": "https://www.eldiario.es/madrid/gobierno-ayuso-aprueba-426-millones-euros-quiron-ribera-salud_1_13757614.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "sanidad",
+            "impuestos"
+          ],
+          "subtemas": [
+            "presupuestos"
+          ],
+          "etiquetas": [
+            "hospitales",
+            "Quirón",
+            "Ribera Salud",
+            "Fundación Jiménez Díaz",
+            "sanidad privada",
+            "gasto público",
+            "Comunidad de Madrid"
+          ],
+          "territorios": [
+            "madrid"
+          ]
+        },
+        {
+          "id": "2026-12-26-andalucia-registro-objetores-aborto",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Andalucía prepara un registro de sanitarios que no quieran practicar abortos",
+          "resumen": "La Junta de Andalucía (el Gobierno andaluz) ha publicado el borrador de un registro de objetores al aborto. Son los sanitarios que se niegan a practicarlo por sus convicciones. Cualquiera puede enviar su opinión sobre el texto hasta el 15 de enero de 2027.",
+          "queSignifica": "Todavía no está en vigor: la Junta tiene que aprobarlo. Podrán apuntarse médicos y enfermeras que participan directamente en abortos, en todos los casos que permite la ley o solo en algunos. Podrán cambiar de idea cuando quieran. La lista no será pública. La ley estatal de 2023 pide este registro y obliga a que haya personal suficiente para atender a las mujeres.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Boletín Oficial de la Junta de Andalucía (BOJA): el proyecto se abre a la opinión pública",
+              "url": "https://www.juntadeandalucia.es/boja/2026/245/31.html",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Junta de Andalucía: texto del proyecto de decreto",
+              "url": "https://www.juntadeandalucia.es/sites/default/files/2026-12/Proyecto%20D%20Objetores.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "lavozdelsur.es: la Junta permitirá objetar al aborto de forma total o parcial",
+              "url": "https://www.lavozdelsur.es/actualidad/sociedad/la-junta-permitira-a-los-sanitarios-andaluces-objetar-al-aborto-de-forma-total-o-parcial.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: una aplicación protegerá la identidad de los sanitarios objetores",
+              "url": "https://www.eldebate.com/espana/andalucia/20261226/aplicacion-informatica-protegera-identidad-sanitarios-objetores-aborto-andalucia_495438.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "sanidad",
+            "igualdad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "aborto",
+            "objeción de conciencia",
+            "objetores",
+            "médicos",
+            "enfermeras",
+            "embarazo",
+            "Junta de Andalucía"
+          ],
+          "territorios": [
+            "andalucia"
           ]
         }
       ]
@@ -393,7 +2456,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "corona"
         },
         {
           "id": "2026-12-25-junts-grupo-senado",
@@ -524,7 +2588,8 @@
           ],
           "territorios": [
             "galicia"
-          ]
+          ],
+          "dibujo": "transporte"
         },
         {
           "id": "2026-12-25-barrabes-archivo",
@@ -569,7 +2634,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "justicia"
         }
       ]
     },
@@ -613,7 +2679,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "discapacidad"
         },
         {
           "id": "2026-12-24-congreso-reforma-reglamento",
@@ -765,7 +2832,8 @@
             "murcia",
             "alicante",
             "almeria"
-          ]
+          ],
+          "dibujo": "agua"
         },
         {
           "id": "2026-12-24-trevino-consulta-denegada",
@@ -1190,7 +3258,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "ciberataque"
         },
         {
           "id": "2026-12-24-albiol-querella-discriminacion",
@@ -1383,7 +3452,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "corona"
         },
         {
           "id": "2026-12-23-mesa-congreso-letrado-grupos",
@@ -2012,7 +4082,8 @@
           ],
           "territorios": [
             "pais-vasco"
-          ]
+          ],
+          "dibujo": "bebe"
         },
         {
           "id": "2026-12-23-medallas-trabajo-dictadura",
@@ -2047,7 +4118,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "ninguno"
         },
         {
           "id": "2026-12-23-caso-montoro-tarragona",
@@ -2095,7 +4167,8 @@
           ],
           "territorios": [
             "tarragona"
-          ]
+          ],
+          "dibujo": "corrupcion"
         }
       ]
     },
@@ -2156,7 +4229,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "gasolina"
         },
         {
           "id": "2026-12-22-rtve-iva",
@@ -2201,7 +4275,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "television"
         },
         {
           "id": "2026-12-22-empleo-turismo-noviembre",
@@ -2233,7 +4308,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "turismo"
         },
         {
           "id": "2026-12-22-galicia-permisos-trabajo",
@@ -2731,7 +4807,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "impuestos"
         },
         {
           "id": "2026-12-22-cantabria-rechaza-presupuesto",
@@ -2768,7 +4845,8 @@
           ],
           "territorios": [
             "cantabria"
-          ]
+          ],
+          "dibujo": "impuestos"
         },
         {
           "id": "2026-12-22-cataluna-prorroga-presupuesto",
@@ -2821,7 +4899,8 @@
           ],
           "territorios": [
             "cataluna"
-          ]
+          ],
+          "dibujo": "impuestos"
         }
       ]
     },
@@ -3108,7 +5187,8 @@
           ],
           "territorios": [
             "galicia"
-          ]
+          ],
+          "dibujo": "tren"
         },
         {
           "id": "2026-12-21-constitucional-madrid-network",
@@ -3141,7 +5221,8 @@
           ],
           "territorios": [
             "madrid"
-          ]
+          ],
+          "dibujo": "justicia"
         }
       ]
     },
@@ -3574,7 +5655,8 @@
           ],
           "territorios": [
             "madrid"
-          ]
+          ],
+          "dibujo": "impuestos"
         },
         {
           "id": "2026-12-18-puigdemont-deja-escano",
@@ -3625,7 +5707,8 @@
           ],
           "territorios": [
             "cataluna"
-          ]
+          ],
+          "dibujo": "partidos"
         },
         {
           "id": "2026-12-18-baleares-prorroga-presupuesto",
@@ -3678,7 +5761,8 @@
           ],
           "territorios": [
             "baleares"
-          ]
+          ],
+          "dibujo": "impuestos"
         },
         {
           "id": "2026-12-18-ley-nietos-mexico-pedraz",
@@ -3728,7 +5812,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "inmigracion"
         }
       ]
     },
@@ -3869,7 +5954,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "empleo"
         },
         {
           "id": "2026-12-17-fiscalia-europea-sede-vox",
@@ -4046,7 +6132,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "justicia"
         },
         {
           "id": "2026-12-17-navarra-presupuesto-2027",
@@ -4085,7 +6172,8 @@
           ],
           "territorios": [
             "navarra"
-          ]
+          ],
+          "dibujo": "impuestos"
         },
         {
           "id": "2026-12-17-fiscalia-ceuta-38-personas",
@@ -4128,7 +6216,8 @@
           ],
           "territorios": [
             "ceuta"
-          ]
+          ],
+          "dibujo": "justicia"
         }
       ]
     },
@@ -4336,7 +6425,8 @@
           ],
           "territorios": [
             "cataluna"
-          ]
+          ],
+          "dibujo": "justicia"
         },
         {
           "id": "2026-12-16-autonomos-cuotas-2027",
@@ -4386,7 +6476,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "empleo"
         }
       ]
     },
@@ -4569,7 +6660,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "trafico"
         },
         {
           "id": "2026-12-15-kitchen-condena-fernandez-diaz",
@@ -4688,7 +6780,7 @@
           ],
           "titulo": "Vox pide al Supremo anular las elecciones en Melilla",
           "resumen": "Vox recurrió el martes 15 de diciembre al Tribunal Supremo el resultado de las elecciones generales del 29-N en Melilla. Pide anularlo y repetir la votación en tres meses. Si no, pide repetirla al menos en cinco mesas.",
-          "queSignifica": "Vox habla de «la gravedad de las incidencias apreciadas» y dice que votaron personas «al parecer no residentes en Melilla». También ve «desproporcionado» el aumento de votos del PSOE. Es su acusación y no está probada. La Junta Electoral Central ya rechazó las quejas de PP y Vox el 11 de diciembre, porque no aportaron pruebas. El PSOE ganó en Melilla con 20.149 votos y tiene su diputado y sus dos senadores, que siguen en el cargo. Las noticias consultadas no recogen respuesta del PSOE a este recurso. El Supremo debe decidir como tarde el 5 de enero.",
+          "queSignifica": "Vox habla de «la gravedad de las incidencias apreciadas» y dice que votaron personas «al parecer no residentes en Melilla». También ve «desproporcionado» el aumento de votos del PSOE. Es su acusación y no está probada. La Junta Electoral Central ya rechazó las quejas de PP y Vox el 11 de diciembre, porque no aportaron pruebas. El PSOE ganó en Melilla con 20.149 votos y tiene su diputado y sus dos senadores, que siguen en el cargo. Las noticias consultadas no recogen respuesta del PSOE a este recurso. Dos semanas después, el Supremo rechazó el recurso.",
           "sello": "contrastado",
           "fuentes": [
             {
@@ -4717,7 +6809,6 @@
               "tipo": "prensa"
             }
           ],
-          "documentoEsperado": "la sentencia del Tribunal Supremo sobre las elecciones en Melilla",
           "temas": [
             "elecciones",
             "justicia"
@@ -4734,7 +6825,8 @@
           ],
           "territorios": [
             "melilla"
-          ]
+          ],
+          "dibujo": "elecciones"
         }
       ]
     },
@@ -4847,7 +6939,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "reunion"
         },
         {
           "id": "2026-12-14-fiscalia-zapatero-joyas-malversacion",
@@ -4903,8 +6996,13 @@
           "titulo": "Galicia aprueba su presupuesto de 2027 con los votos del PP",
           "resumen": "El Parlamento de Galicia aprobó el lunes 14 de diciembre el presupuesto de 2027, de 15.158 millones de euros. Votó a favor el PP, que tiene mayoría absoluta. BNG y PSdeG (los socialistas gallegos) votaron en contra.",
           "queSignifica": "El presupuesto dice en qué gastará la Xunta el dinero de sanidad, educación y otros servicios. Los peajes de las autopistas AG-55 y AG-57 no subirán. El Parlamento rechazó las 981 enmiendas, es decir, los cambios que pedía la oposición. Miguel Corgos, responsable de Hacienda de la Xunta, destaca el «alivio fiscal». Olalla Rodil, del BNG, critica que «no cambió ni un solo número». El PSdeG también rechazó las cuentas.",
-          "sello": "contrastado",
+          "sello": "oficial",
           "fuentes": [
+            {
+              "nombre": "Diario Oficial de Galicia: ley de presupuestos de 2027",
+              "url": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioC3B0-231226-0001_es.html",
+              "tipo": "oficial"
+            },
             {
               "nombre": "La Región: Galicia aprueba los presupuestos de 2027",
               "url": "https://www.laregion.es/galicia/galicia-aprueba-presupuestos-2027-15_1_20261214-4530886.html",
@@ -4921,7 +7019,6 @@
               "tipo": "prensa"
             }
           ],
-          "documentoEsperado": "la ley de presupuestos de 2027 en el Diario Oficial de Galicia (DOG)",
           "temas": [
             "impuestos",
             "territorial"
@@ -4939,7 +7036,8 @@
           ],
           "territorios": [
             "galicia"
-          ]
+          ],
+          "dibujo": "impuestos"
         },
         {
           "id": "2026-12-14-supremo-sefardies-nacionalidad",
@@ -4985,7 +7083,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "justicia"
         }
       ]
     },
@@ -5174,7 +7273,8 @@
           ],
           "territorios": [
             "baleares"
-          ]
+          ],
+          "dibujo": "trafico"
         }
       ]
     },
@@ -5284,7 +7384,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "patinete"
         },
         {
           "id": "2026-12-11-junta-electoral-central-melilla",
@@ -5448,7 +7549,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "reunion"
         },
         {
           "id": "2026-12-10-gobierno-recurre-ayudas-cine-castilla-leon",
@@ -5664,7 +7766,8 @@
           ],
           "territorios": [
             "comunidad-valenciana"
-          ]
+          ],
+          "dibujo": "vivienda"
         },
         {
           "id": "2026-12-10-madrid-ley-inteligencia-artificial",
@@ -5699,7 +7802,8 @@
           ],
           "territorios": [
             "madrid"
-          ]
+          ],
+          "dibujo": "ninguno"
         }
       ]
     },
@@ -5857,7 +7961,8 @@
           ],
           "territorios": [
             "cadiz"
-          ]
+          ],
+          "dibujo": "europa"
         }
       ]
     },
@@ -6173,7 +8278,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "telefono"
         },
         {
           "id": "2026-12-05-psoe-gestora-armengol",
@@ -6321,7 +8427,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "reunion"
         },
         {
           "id": "2026-12-04-clm-carrera-profesional-sanitaria",
@@ -6560,7 +8667,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "corona"
         }
       ]
     },
@@ -6739,7 +8847,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "videojuego"
         },
         {
           "id": "2026-12-02-tezanos-dimite-cis",
@@ -6787,7 +8896,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "ninguno"
         }
       ]
     },
@@ -6873,7 +8983,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "reunion"
         }
       ]
     },
@@ -7054,7 +9165,8 @@
           ],
           "territorios": [
             "estado"
-          ]
+          ],
+          "dibujo": "calendario"
         },
         {
           "id": "2026-11-30-pujol-sentencia",
@@ -7097,7 +9209,8 @@
           ],
           "territorios": [
             "cataluna"
-          ]
+          ],
+          "dibujo": "justicia"
         }
       ]
     },

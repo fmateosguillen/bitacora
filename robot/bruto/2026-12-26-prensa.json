@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-26",
- "generado": "2026-12-26 20:46 (hora peninsular)",
+ "generado": "2026-12-26 23:53 (hora peninsular)",
  "nota": "Solo pistas. Para publicar, abre las noticias y aplica la regla de oro.",
  "temas": [
   {
@@ -21,9 +21,9 @@
    "palabras": [
     "vox",
     "bildu",
+    "convert",
     "mied",
     "rabi",
-    "convert",
     "elector"
    ],
    "titulares": [
@@ -60,56 +60,6 @@
    ]
   },
   {
-   "grupos": 5,
-   "lineas": [
-    "centro",
-    "conservadora",
-    "progresista"
-   ],
-   "medios": [
-    "El Español",
-    "El Mundo",
-    "La Vanguardia",
-    "The Objective",
-    "elDiario.es"
-   ],
-   "palabras": [
-    "caus",
-    "caso",
-    "barrab",
-    "empresa",
-    "juez",
-    "archiv"
-   ],
-   "titulares": [
-    {
-     "medio": "elDiario.es",
-     "titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso Begoña Gómez",
-     "url": "https://www.eldiario.es/politica/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez_1_13759415.html"
-    },
-    {
-     "medio": "El Mundo",
-     "titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del 'caso Begoña Gómez'",
-     "url": "https://www.elmundo.es/espana/2026/12/25/6b2e7cf4fdddff9c328b4592.html"
-    },
-    {
-     "medio": "El Español",
-     "titulo": "El juez archiva la causa contra el empresario Barrabés tras 2 años investigado en el 'caso Begoña' por tráfico de influencias",
-     "url": "https://www.elespanol.com/espana/tribunales/20261225/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-anos-investigado/1003744507553_0.html"
-    },
-    {
-     "medio": "The Objective",
-     "titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del ‘caso Begoña Gómez’",
-     "url": "https://theobjective.com/espana/tribunales/2026-12-25/juez-archiva-causa-barrabes-caso-begona/"
-    },
-    {
-     "medio": "La Vanguardia",
-     "titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso Begoña Gómez",
-     "url": "https://www.lavanguardia.com/politica/20261225/11717018/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez.html"
-    }
-   ]
-  },
-  {
    "grupos": 4,
    "lineas": [
     "centro",
@@ -123,12 +73,12 @@
     "El Mundo"
    ],
    "palabras": [
-    "marihua",
-    "detenid",
     "person",
+    "detenid",
     "toled",
-    "organiz",
-    "crimina"
+    "marihua",
+    "crimina",
+    "organiz"
    ],
    "titulares": [
     {
@@ -156,31 +106,68 @@
   {
    "grupos": 3,
    "lineas": [
+    "centro",
     "conservadora"
    ],
    "medios": [
     "ABC",
-    "El Debate",
+    "La Vanguardia",
     "The Objective"
    ],
    "palabras": [
-    "destin",
-    "univers",
-    "millon",
-    "junt",
-    "nueve",
-    "cordob"
+    "autogob",
+    "reforza",
+    "illa",
+    "catalan",
+    "feijo",
+    "catalun"
    ],
    "titulares": [
     {
      "medio": "ABC",
-     "titulo": "La Junta destina 1,17 millones a la Universidad de Córdoba para contratar a nueve investigadores",
-     "url": "https://www.abc.es/espana/andalucia/cordoba/junta-destina-117-millones-universidad-cordoba-contratar-20261226173404-nts.html"
+     "titulo": "Illa advierte a Feijóo que reforzará el autogobierno catalán",
+     "url": "https://www.abc.es/espana/cataluna/illa-advierte-feijoo-reforzara-autogobierno-catalan-20261226210551-nt.html"
     },
     {
-     "medio": "El Debate",
-     "titulo": "La Junta de Castilla y León y el CEU buscan universitarios y profesionales para formar gratis a gestores en I+D+i",
-     "url": "https://www.eldebate.com/espana/castilla-y-leon/20261226/junta-castilla-leon-ceu-buscan-universitarios-profesionales-formar-gratis-gestores-idi_495423.html"
+     "medio": "The Objective",
+     "titulo": "Illa celebra la «plena normalización» de Cataluña y promete reforzar el autogobierno y la lengua",
+     "url": "https://theobjective.com/espana/politica/2026-12-26/illa-normalizacion-cataluna-reforzar-autogobierno-lengua/"
+    },
+    {
+     "medio": "La Vanguardia",
+     "titulo": "Illa aboga por reforzar el autogobierno y el catalán en el mensaje de Navidad",
+     "url": "https://www.lavanguardia.com/politica/20261226/11717279/illa-aboga-reforzar-autogobierno-catalan-mensaje-navidad.html"
+    }
+   ]
+  },
+  {
+   "grupos": 3,
+   "lineas": [
+    "conservadora"
+   ],
+   "medios": [
+    "ABC",
+    "El Español",
+    "The Objective"
+   ],
+   "palabras": [
+    "andaluc",
+    "millon",
+    "junt",
+    "investi",
+    "162",
+    "contrat"
+   ],
+   "titulares": [
+    {
+     "medio": "ABC",
+     "titulo": "La Junta de Andalucía concede 20 millones para contratar a 162 jóvenes investigadores",
+     "url": "https://www.abc.es/espana/andalucia/junta-andalucia-concede-millones-contratar-162-jovenes-20261226121935-nts.html"
+    },
+    {
+     "medio": "El Español",
+     "titulo": "Última hora política, en directo | Vox sostiene que la Junta de Andalucía puede frenar el \"efecto llamada\" de la inmigración",
+     "url": "https://www.elespanol.com/espana/politica/20261226/ultima-hora-politica-directo-puigdemont-llama-cataluna-confrontacion-jueces-supremo-ven-preocupante-hoy-sedicion-impune/1003744507638_10.html"
     },
     {
      "medio": "The Objective",
@@ -203,9 +190,9 @@
     "aval",
     "cart",
     "perdon",
-    "reinser",
     "naciona",
-    "prueb"
+    "pres",
+    "reinser"
    ],
    "titulares": [
     {
@@ -227,27 +214,63 @@
     "progresista"
    ],
    "medios": [
-    "El País",
-    "La Razón"
+    "El Español",
+    "elDiario.es"
    ],
    "palabras": [
-    "discurs",
-    "rey",
-    "fil",
-    "psoe",
-    "cierran",
-    "mejor"
+    "begon",
+    "caso",
+    "gomez",
+    "caus",
+    "barrab",
+    "archiv"
    ],
    "titulares": [
     {
-     "medio": "El País",
-     "titulo": "El PP y el PSOE cierran filas con el discurso del Rey",
-     "url": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html"
+     "medio": "elDiario.es",
+     "titulo": "Del 'caso Begoña Gómez' al 'caso Peinado', un abuso judicial sin castigo",
+     "url": "https://www.eldiario.es/politica/caso-begona-gomez-caso-peinado-abuso-judicial-castigo_129_13759589.html"
     },
     {
-     "medio": "La Razón",
-     "titulo": "El discurso del Rey logra su mejor audiencia desde la pandemia",
-     "url": "https://www.larazon.es/espana/discurso-rey-logra-mejor-audiencia-pandemia_202612266b2f95a9a7447d0a78ca5464.html"
+     "medio": "elDiario.es",
+     "titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso Begoña Gómez",
+     "url": "https://www.eldiario.es/politica/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez_1_13759415.html"
+    },
+    {
+     "medio": "El Español",
+     "titulo": "El juez archiva la causa contra el empresario Barrabés tras 2 años investigado en el 'caso Begoña' por tráfico de influencias",
+     "url": "https://www.elespanol.com/espana/tribunales/20261225/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-anos-investigado/1003744507553_0.html"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "ABC",
+    "elDiario.es"
+   ],
+   "palabras": [
+    "ciberat",
+    "ola",
+    "escud",
+    "desbord",
+    "digital",
+    "defens"
+   ],
+   "titulares": [
+    {
+     "medio": "elDiario.es",
+     "titulo": "La ola de ciberataques desborda el \"escudo digital\" del Gobierno",
+     "url": "https://www.eldiario.es/tecnologia/ola-ciberataques-desborda-escudo-digital-gobierno_1_13757653.html"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "Defensa blinda sus sistemas en plena ola de ciberataques",
+     "url": "https://www.abc.es/espana/defensa-blinda-sistemas-plena-ola-ciberataques-20261226010517-nt.html"
     }
    ]
   },
@@ -262,12 +285,12 @@
     "The Objective"
    ],
    "palabras": [
-    "funcion",
     "millon",
-    "eur",
+    "funcion",
+    "disen",
     "mult",
-    "tiktok",
-    "histori"
+    "asi",
+    "907"
    ],
    "titulares": [
     {
@@ -295,10 +318,10 @@
    "palabras": [
     "incogni",
     "vox",
-    "legisla",
-    "pact",
     "nuev",
-    "estabil"
+    "relev",
+    "psoe",
+    "pact"
    ],
    "titulares": [
     {
@@ -324,11 +347,11 @@
     "El Mundo"
    ],
    "palabras": [
-    "avis",
     "frio",
-    "zamor",
-    "niebl",
+    "avis",
     "amarill",
+    "niebl",
+    "zamor",
     "engelan"
    ],
    "titulares": [
@@ -347,68 +370,6 @@
   {
    "grupos": 2,
    "lineas": [
-    "conservadora",
-    "progresista"
-   ],
-   "medios": [
-    "Cadena SER",
-    "The Objective"
-   ],
-   "palabras": [
-    "perez",
-    "llorc",
-    "vivir",
-    "fuer",
-    "entrevi",
-    "acus"
-   ],
-   "titulares": [
-    {
-     "medio": "Cadena SER",
-     "titulo": "La oposición acusa a Pérez Llorca de vivir \"fuera de la realidad\" tras su entrevista en la SER",
-     "url": "https://cadenaser.com/comunitat-valenciana/2026/12/26/la-oposicion-acusa-a-perez-llorca-de-vivir-fuera-de-la-realidad-tras-su-entrevista-en-la-ser-radio-valencia/"
-    },
-    {
-     "medio": "The Objective",
-     "titulo": "Pérez Llorca pedirá a Feijóo más financiación «con las mismas palabras» que a Sánchez",
-     "url": "https://theobjective.com/espana/politica/2026-12-25/perez-llorca-feijoo-financiacion-mismas-palabras-sanchez/"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "centro",
-    "progresista"
-   ],
-   "medios": [
-    "20minutos",
-    "Cadena SER"
-   ],
-   "palabras": [
-    "navidad",
-    "vari",
-    "plen",
-    "denunci",
-    "vuelc",
-    "villara"
-   ],
-   "titulares": [
-    {
-     "medio": "Cadena SER",
-     "titulo": "Villaralbo denuncia el vuelco y la quema de varios contenedores en pleno día de Navidad",
-     "url": "https://cadenaser.com/castillayleon/2026/12/26/villaralbo-denuncia-el-vuelco-y-la-quema-de-varios-contenedores-en-pleno-dia-de-navidad-radio-zamora/"
-    },
-    {
-     "medio": "20minutos",
-     "titulo": "Repunte de la gripe en varias comunidades en plena Navidad: suben las hospitalizaciones y se recomienda recuperar el uso de mascarilla",
-     "url": "https://www.20minutos.es/nacional/repunte-gripe-varias-comunidades-plena-navidad-suben-las-hospitalizaciones-se-recomienda-recuperar-uso-mascarilla_7077900_0.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
     "centro",
     "conservadora"
    ],
@@ -417,12 +378,12 @@
     "El Confidencial"
    ],
    "palabras": [
-    "rescata",
     "piern",
+    "rescata",
     "penalar",
     "montane",
     "hor",
-    "fractur"
+    "sufrir"
    ],
    "titulares": [
     {
@@ -451,9 +412,9 @@
     "catalan",
     "congres",
     "embate",
-    "pingani",
+    "republi",
     "separat",
-    "persegu"
+    "rearm"
    ],
    "titulares": [
     {
@@ -481,10 +442,10 @@
    "palabras": [
     "indones",
     "naufrag",
-    "valenci",
+    "madre",
     "sobrevi",
     "refugi",
-    "madre"
+    "valenci"
    ],
    "titulares": [
     {
@@ -510,12 +471,12 @@
     "Europa Press"
    ],
    "palabras": [
+    "person",
+    "civil",
     "guardi",
     "detiene",
-    "hurt",
-    "presunt",
-    "person",
-    "civil"
+    "rob",
+    "hurt"
    ],
    "titulares": [
     {
@@ -540,11 +501,11 @@
     "La Razón"
    ],
    "palabras": [
+    "crisi",
     "podem",
+    "auge",
     "contras",
     "izquier",
-    "auge",
-    "crisi",
     "territo"
    ],
    "titulares": [
@@ -567,15 +528,45 @@
    ],
    "medios": [
     "ABC",
+    "La Razón"
+   ],
+   "palabras": [
+    "tanger",
+    "marruec",
+    "iglesi",
+    "retrat",
+    "documen",
+    "noch"
+   ],
+   "titulares": [
+    {
+     "medio": "ABC",
+     "titulo": "«4 Noches en Tánger», un documental que retrata la cara más solidaria de la Iglesia en Marruecos",
+     "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/noches-tanger-documental-retrata-cara-solidaria-iglesia-20261226202906-nt.html"
+    },
+    {
+     "medio": "La Razón",
+     "titulo": "Marruecos informa de que Bolaños y su familia han llegado en \"avión privado\" a Tánger para pasar las vacaciones navideñas",
+     "url": "https://www.larazon.es/espana/marruecos-informa-que-bolanos-familia-han-llegado-avion-privado-tanger-pasar-vacaciones-navidenas_202612266b301dc7ca3ee244ee0c249f.html"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
+    "conservadora"
+   ],
+   "medios": [
+    "ABC",
     "El Debate"
    ],
    "palabras": [
     "ener",
     "plaz",
-    "univers",
-    "line",
+    "cierr",
+    "eliptic",
     "ciudad",
-    "eliptic"
+    "univers"
    ],
    "titulares": [
     {
@@ -600,12 +591,12 @@
     "El Debate"
    ],
    "palabras": [
+    "colisio",
+    "muere",
     "burg",
     "mujer",
-    "muere",
-    "colisio",
     "rio",
-    "merinda"
+    "turism"
    ],
    "titulares": [
     {
@@ -633,9 +624,9 @@
     "expojov",
     "valenci",
     "detenid",
-    "feri",
+    "naviden",
     "abre",
-    "naviden"
+    "public"
    ],
    "titulares": [
     {
@@ -661,46 +652,16 @@
     "conservadora"
    ],
    "medios": [
-    "ABC",
-    "El Debate"
-   ],
-   "palabras": [
-    "550",
-    "galleg",
-    "millon",
-    "aleman",
-    "megas",
-    "siderur"
-   ],
-   "titulares": [
-    {
-     "medio": "ABC",
-     "titulo": "La gallega Megasa pacta la compra de una siderúrgica alemana valorada en 550 millones",
-     "url": "https://www.abc.es/espana/galicia/gallega-megasa-pacta-compra-siderurgica-alemana-valorada-20261226175339-nt.html"
-    },
-    {
-     "medio": "El Debate",
-     "titulo": "La gallega Megasa adquiere la siderúrgica alemana Stahlwerk Thüringen por 550 millones de euros",
-     "url": "https://www.eldebate.com/economia/20261226/gallega-megasa-adquiere-siderurgica-alemana-stahlwerk-thuringen-550-millones-euros_495461.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "conservadora"
-   ],
-   "medios": [
     "El Debate",
     "La Razón"
    ],
    "palabras": [
-    "esper",
     "municip",
-    "unan",
+    "esper",
+    "partid",
+    "estaban",
     "verem",
-    "denomin",
-    "frente"
+    "ampli"
    ],
    "titulares": [
     {
@@ -725,12 +686,12 @@
     "The Objective"
    ],
    "palabras": [
-    "litr",
-    "500",
-    "combust",
     "lanzaro",
     "barc",
-    "alert"
+    "500",
+    "litr",
+    "combust",
+    "habri"
    ],
    "titulares": [
     {
@@ -772,12 +733,44 @@
    "url": "https://elpais.com/espana/2026-12-26/adelante-andalucia-se-estrena-en-el-congreso-recoger-actas-pillar-sitio-dejar-huella.html"
   },
   {
-   "medio": "El País",
+   "medio": "elDiario.es",
    "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "25/12 15:37",
-   "titulo": "El PP y el PSOE cierran filas con el discurso del Rey",
-   "url": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html"
+   "grupo": "eldiario",
+   "hora": "26/12 21:29",
+   "titulo": "El Supremo advierte a los Rubiales del mundo: la efusividad o la cordialidad no permiten obviar el consentimiento sexual",
+   "url": "https://www.eldiario.es/politica/supremo-advierte-rubiales-mundo-efusividad-cordialidad-no-permiten-obviar-consentimiento-sexual_1_13757819.html"
+  },
+  {
+   "medio": "elDiario.es",
+   "linea": "progresista",
+   "grupo": "eldiario",
+   "hora": "26/12 21:29",
+   "titulo": "Los movimientos de las izquierdas en Catalunya: del frente imposible a la necesidad de acuerdos ante Feijóo",
+   "url": "https://www.eldiario.es/catalunya/movimientos-izquierdas-catalunya-frente-imposible-necesidad-acuerdos-feijoo_1_13757608.html"
+  },
+  {
+   "medio": "elDiario.es",
+   "linea": "progresista",
+   "grupo": "eldiario",
+   "hora": "26/12 21:29",
+   "titulo": "Mordaza, secretos oficiales, nacionalidad para los saharauis o tabaco: las reformas que decaen con el nuevo Congreso",
+   "url": "https://www.eldiario.es/politica/mordaza-secretos-oficiales-nacionalidad-saharauis-tabaco-reformas-decaen-nuevo-congreso_1_13757923.html"
+  },
+  {
+   "medio": "elDiario.es",
+   "linea": "progresista",
+   "grupo": "eldiario",
+   "hora": "26/12 21:29",
+   "titulo": "Del 'caso Begoña Gómez' al 'caso Peinado', un abuso judicial sin castigo",
+   "url": "https://www.eldiario.es/politica/caso-begona-gomez-caso-peinado-abuso-judicial-castigo_129_13759589.html"
+  },
+  {
+   "medio": "elDiario.es",
+   "linea": "progresista",
+   "grupo": "eldiario",
+   "hora": "26/12 21:29",
+   "titulo": "La ola de ciberataques desborda el \"escudo digital\" del Gobierno",
+   "url": "https://www.eldiario.es/tecnologia/ola-ciberataques-desborda-escudo-digital-gobierno_1_13757653.html"
   },
   {
    "medio": "elDiario.es",
@@ -911,6 +904,110 @@
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
+   "hora": "26/12 21:28",
+   "titulo": "EEUU asegura que el Gobierno cubano \"se tambalea\" y está \"más aislado que nunca\"",
+   "url": "https://cadenaser.com/nacional/2026/12/26/eeuu-asegura-que-el-gobierno-cubano-se-tambalea-y-esta-mas-aislado-que-nunca-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "26/12 20:53",
+   "titulo": "Medvedev ataca a Zverev: \"No estaría en el TOP1 si no se lesionara Alcaraz\"",
+   "url": "https://cadenaser.com/nacional/2026/12/26/medvedev-ataca-a-zverev-no-estaria-en-el-top1-si-no-se-lesionara-alcaraz-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "26/12 22:59",
+   "titulo": "Lo más destacado del Boxing Day: Haaland decide, Iraola se atasca y Arbeloa, en la cuerda floja",
+   "url": "https://cadenaser.com/nacional/2026/12/26/lo-mas-destacado-del-boxing-day-haaland-decide-iraola-se-atasca-y-arbeloa-en-la-cuerda-floja-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "26/12 22:58",
+   "titulo": "El ejército israelí afirma haber matado al jefe militar de Hezbolá en un bombardeo aéreo cerca de Beirut",
+   "url": "https://cadenaser.com/nacional/2026/12/26/el-ejercito-israeli-afirma-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "26/12 22:24",
+   "titulo": "El presidente de Cuba responde a las amenazas militares de EEUU: \"No va a haber rendición\"",
+   "url": "https://cadenaser.com/nacional/2026/12/26/el-presidente-de-cuba-responde-a-las-amenazas-militares-de-eeuu-no-va-a-haber-rendicion-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "26/12 20:08",
+   "titulo": "Marotta cierra la puerta a Lautaro al Barça: \"Dejamos claro que no estaba en venta\"",
+   "url": "https://cadenaser.com/nacional/2026/12/26/marotta-cierra-la-puerta-a-lautaro-al-barca-dejamos-claro-que-no-estaba-en-venta-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "26/12 21:59",
+   "titulo": "Netanyahu insta a luchar \"hasta que caiga el Gobierno\" en una protesta que desemboca en disturbios y el asalto a una autopista en Tel Aviv",
+   "url": "https://cadenaser.com/nacional/2026/12/26/netanyahu-insta-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-desemboca-en-disturbios-y-el-asalto-a-una-autopista-en-tel-aviv-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "26/12 21:07",
+   "titulo": "Ana Kiro, la Taylor Swift de la verbena gallega",
+   "url": "https://cadenaser.com/nacional/2026/12/26/ana-kiro-la-taylor-swift-de-la-verbena-gallega-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "26/12 21:04",
+   "titulo": "Louzán pide ser \"cautos\" ante la decisión final de la FIFA sobre las sedes españolas",
+   "url": "https://cadenaser.com/nacional/2026/12/26/louzan-pide-ser-cautos-ante-la-decision-final-de-la-fifa-sobre-las-sedes-espanolas-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "26/12 21:01",
+   "titulo": "Condenada una mujer de 75 años en Algeciras por conducir ebria y negarse a someterse a la prueba",
+   "url": "https://cadenaser.com/andalucia/2026/12/26/condenada-una-mujer-de-75-anos-en-algeciras-por-conducir-ebria-y-negarse-a-someterse-a-la-prueba-radio-algeciras/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "26/12 20:59",
+   "titulo": "Astún celebra su 50 aniversario con la inauguración del nuevo telesilla Balsas, una apuesta de futuro para la estación",
+   "url": "https://cadenaser.com/aragon/2026/12/26/astun-celebra-su-50-aniversario-con-la-inauguracion-del-nuevo-telesilla-balsas-una-apuesta-de-futuro-para-la-estacion-radio-jaca-ser-pirineos/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "26/12 20:57",
+   "titulo": "La UCA diseña 'nieblómetros' para medir la humedad en Los Alcornocales",
+   "url": "https://cadenaser.com/andalucia/2026/12/26/la-uca-disena-nieblometros-para-medir-la-humedad-en-los-alcornocales-radio-algeciras/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "26/12 18:54",
+   "titulo": "Dos cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+   "url": "https://cadenaser.com/nacional/2026/12/26/dos-cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico-cadena-ser/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
    "hora": "26/12 20:42",
    "titulo": "Examen de altura para Leyma Coruña con la visita de Unicaja al Coliseum",
    "url": "https://cadenaser.com/galicia/2026/12/26/examen-de-altura-para-leyma-coruna-con-la-visita-de-unicaja-al-coliseum-radio-coruna/"
@@ -967,14 +1064,6 @@
    "medio": "Cadena SER",
    "linea": "progresista",
    "grupo": "prisa",
-   "hora": "26/12 18:54",
-   "titulo": "Dos cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
-   "url": "https://cadenaser.com/nacional/2026/12/26/dos-cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
    "hora": "26/12 20:26",
    "titulo": "Cómo protegerte de los ciberataques esta Navidad: las recomendaciones que debes conocer",
    "url": "https://cadenaser.com/nacional/2026/12/26/todo-lo-que-debes-saber-para-no-sufrir-un-ciberataque-esta-navidad-cadena-ser/"
@@ -994,14 +1083,6 @@
    "hora": "26/12 20:15",
    "titulo": "Arbeloa, tras una nueva derrota en la Premier League: \"Es la primera vez que siento que este no es mi equipo\"",
    "url": "https://cadenaser.com/nacional/2026/12/26/arbeloa-tras-una-nueva-derrota-en-la-premier-es-la-primera-vez-que-siento-que-este-no-es-mi-equipo-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "26/12 20:08",
-   "titulo": "Marotta cierra la puerta a Lautaro al Barça: \"Dejamos claro que no estaba en venta\"",
-   "url": "https://cadenaser.com/nacional/2026/12/26/marotta-cierra-la-puerta-a-lautaro-al-barca-dejamos-claro-que-no-estaba-en-venta-cadena-ser/"
   },
   {
    "medio": "Cadena SER",
@@ -1140,108 +1221,12 @@
    "url": "https://cadenaser.com/castillayleon/2026/12/26/zamora-encadena-avisos-amarillos-por-frio-intenso-y-nieblas-engelantes-radio-zamora/"
   },
   {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "26/12 17:46",
-   "titulo": "El alegato de Ana Morgade para que la gente deje de llorar en Instagram: \"No te conozco de nada\"",
-   "url": "https://cadenaser.com/nacional/2026/12/26/el-alegato-de-ana-morgade-para-que-la-gente-deje-de-llorar-en-instagram-no-te-conozco-de-nada-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "26/12 12:59",
-   "titulo": "La oposición acusa a Pérez Llorca de vivir \"fuera de la realidad\" tras su entrevista en la SER",
-   "url": "https://cadenaser.com/comunitat-valenciana/2026/12/26/la-oposicion-acusa-a-perez-llorca-de-vivir-fuera-de-la-realidad-tras-su-entrevista-en-la-ser-radio-valencia/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "26/12 17:58",
-   "titulo": "Incertidumbre sobre el futuro del Centro del Lobo de Robledo tras cancelarse la licitación de su gestión",
-   "url": "https://cadenaser.com/castillayleon/2026/12/26/incertidumbre-sobre-el-futuro-del-centro-del-lobo-de-robledo-tras-cancelarse-la-licitacion-de-su-gestion-radio-zamora/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "26/12 17:54",
-   "titulo": "J.K. Rowling revela lo que opina su familia sobre la nueva serie de Harry Potter",
-   "url": "https://cadenaser.com/nacional/2026/12/26/jk-rowling-revela-lo-que-opina-su-familia-sobre-la-nueva-serie-de-harry-potter-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "26/12 17:47",
-   "titulo": "Villaralbo denuncia el vuelco y la quema de varios contenedores en pleno día de Navidad",
-   "url": "https://cadenaser.com/castillayleon/2026/12/26/villaralbo-denuncia-el-vuelco-y-la-quema-de-varios-contenedores-en-pleno-dia-de-navidad-radio-zamora/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "26/12 17:44",
-   "titulo": "Tres peleas, un coche abandonado tras un choque e intoxicaciones etílicas en Nochebuena",
-   "url": "https://cadenaser.com/castillayleon/2026/12/26/tres-peleas-un-coche-abandonado-tras-un-choque-e-intoxicaciones-etilicas-en-nochebuena-radio-zamora/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "26/12 17:39",
-   "titulo": "Lucía Fleta, la tinerfeña con formación americana que triunfa en Liga Femenina 2",
-   "url": "https://cadenaser.com/canarias/2026/12/26/lucia-fleta-la-tinerfena-con-formacion-americana-que-triunfa-en-liga-femenina-2-radio-club-tenerife/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "26/12 17:32",
-   "titulo": "La prensa británica utiliza el caso de España para ironizar sobre lo ocurrido en 2026: \"Allá vamos otra vez\"",
-   "url": "https://cadenaser.com/nacional/2026/12/26/la-prensa-britanica-utiliza-el-caso-de-espana-para-ironizar-sobre-lo-ocurrido-en-2026-alla-vamos-otra-vez-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "26/12 17:28",
-   "titulo": "Dumfries rompe su silencio y manda un mensaje a Mourinho: \"Juego menos de lo que me gustaría\"",
-   "url": "https://cadenaser.com/nacional/2026/12/26/dumfries-rompe-su-silencio-y-manda-un-mensaje-a-mourinho-juego-menos-de-lo-que-me-gustaria-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "26/12 17:20",
-   "titulo": "Málaga alcanza los 27,5 grados y coloca a la provincia como la más caliente de España",
-   "url": "https://cadenaser.com/andalucia/2026/12/26/malaga-alcanza-los-275-grados-y-coloca-a-la-provincia-como-la-mas-caliente-de-espana-ser-malaga/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "26/12 17:09",
-   "titulo": "El Zamora se encomienda a un mercado de invierno que le cambie la cara",
-   "url": "https://cadenaser.com/castillayleon/2026/12/26/el-zamora-se-encomienda-a-un-mercado-de-invierno-que-le-cambie-la-cara-radio-zamora/"
-  },
-  {
    "medio": "El Mundo",
    "linea": "conservadora",
    "grupo": "unidad-editorial",
    "hora": "25/12 20:24",
    "titulo": "El PSOE elude su responsabilidad ante el diagnóstico de Felipe VI",
    "url": "https://www.elmundo.es/espana/2026/12/25/6b2e10d5e9cf4ae7118b456e.html"
-  },
-  {
-   "medio": "El Mundo",
-   "linea": "conservadora",
-   "grupo": "unidad-editorial",
-   "hora": "25/12 17:27",
-   "titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del 'caso Begoña Gómez'",
-   "url": "https://www.elmundo.es/espana/2026/12/25/6b2e7cf4fdddff9c328b4592.html"
   },
   {
    "medio": "El Mundo",
@@ -1298,6 +1283,46 @@
    "hora": "25/12 19:05",
    "titulo": "Las navidades de la Familia Real: entre Zarzuela y Abu Dabi",
    "url": "https://www.elmundo.es/espana/2026/12/25/6b2eaf3ce9cf4a80368b456f.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "26/12 21:36",
+   "titulo": "Illa advierte a Feijóo que reforzará el autogobierno catalán",
+   "url": "https://www.abc.es/espana/cataluna/illa-advierte-feijoo-reforzara-autogobierno-catalan-20261226210551-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "26/12 21:06",
+   "titulo": "La Junta de Andalucía concede 20 millones para contratar a 162 jóvenes investigadores",
+   "url": "https://www.abc.es/espana/andalucia/junta-andalucia-concede-millones-contratar-162-jovenes-20261226121935-nts.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "26/12 20:59",
+   "titulo": "Defensa blinda sus sistemas en plena ola de ciberataques",
+   "url": "https://www.abc.es/espana/defensa-blinda-sistemas-plena-ola-ciberataques-20261226010517-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "26/12 20:43",
+   "titulo": "Siete días",
+   "url": "https://www.abc.es/espana/castilla-leon/ana-pedrero-siete-20261226204346-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "26/12 20:43",
+   "titulo": "Descarrila un símbolo",
+   "url": "https://www.abc.es/espana/castilla-leon/descarrila-simbolo-20261225204322-nt.html"
   },
   {
    "medio": "ABC",
@@ -1460,44 +1485,12 @@
    "url": "https://www.abc.es/espana/andalucia/cordoba/semana-santa/horario-estrenos-procesion-pastorcillo-divino-calles-centro-20261222065520-nts.html"
   },
   {
-   "medio": "ABC",
+   "medio": "La Razón",
    "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "26/12 17:57",
-   "titulo": "La gallega Megasa pacta la compra de una siderúrgica alemana valorada en 550 millones",
-   "url": "https://www.abc.es/espana/galicia/gallega-megasa-pacta-compra-siderurgica-alemana-valorada-20261226175339-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "26/12 17:43",
-   "titulo": "Treinta grandes veleros recalarán en Vigo en el regreso de la Tall Ships Races tras 18 años",
-   "url": "https://www.abc.es/espana/galicia/treinta-grandes-veleros-recalaran-vigo-regreso-tall-20261226130625-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "26/12 17:34",
-   "titulo": "La Junta destina 1,17 millones a la Universidad de Córdoba para contratar a nueve investigadores",
-   "url": "https://www.abc.es/espana/andalucia/cordoba/junta-destina-117-millones-universidad-cordoba-contratar-20261226173404-nts.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "26/12 17:32",
-   "titulo": "Un choque entre dos coches acaba con un anciano atropellado mientras esperaba en una parada de autobús",
-   "url": "https://www.abc.es/espana/madrid/choque-dos-coches-acaba-anciano-atropellado-esperaba-20261226173240-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "26/12 17:31",
-   "titulo": "La Junta refuerza su compromiso con la puesta en valor de la figura de Pepe Ortega",
-   "url": "https://www.abc.es/espana/castilla-la-mancha/junta-refuerza-compromiso-puesta-valor-figura-pepe-20261226173148-nt.html"
+   "grupo": "planeta",
+   "hora": "26/12 21:04",
+   "titulo": "Marruecos informa de que Bolaños y su familia han llegado en \"avión privado\" a Tánger para pasar las vacaciones navideñas",
+   "url": "https://www.larazon.es/espana/marruecos-informa-que-bolanos-familia-han-llegado-avion-privado-tanger-pasar-vacaciones-navidenas_202612266b301dc7ca3ee244ee0c249f.html"
   },
   {
    "medio": "La Razón",
@@ -1610,14 +1603,6 @@
    "hora": "26/12 06:29",
    "titulo": "La invasión que cambió para siempre Ceuta",
    "url": "https://www.larazon.es/espana/invasion-que-cambio-siempre-ceuta_202612266b2f50c2187d0d4959bfa73f.html"
-  },
-  {
-   "medio": "La Razón",
-   "linea": "conservadora",
-   "grupo": "planeta",
-   "hora": "26/12 03:21",
-   "titulo": "La batalla de Abascal más allá de la Moncloa: de transformar el Congreso a llegar a los medios",
-   "url": "https://www.larazon.es/espana/batalla-abascal-mas-alla-moncloa-transformar-congreso-llegar-medios_202612266b2eaaf6e379b114e4e457a7.html"
   },
   {
    "medio": "El Español",
@@ -2039,6 +2024,22 @@
    "medio": "The Objective",
    "linea": "conservadora",
    "grupo": "the-objective",
+   "hora": "26/12 23:46",
+   "titulo": "Illa celebra la «plena normalización» de Cataluña y promete reforzar el autogobierno y la lengua",
+   "url": "https://theobjective.com/espana/politica/2026-12-26/illa-normalizacion-cataluna-reforzar-autogobierno-lengua/"
+  },
+  {
+   "medio": "The Objective",
+   "linea": "conservadora",
+   "grupo": "the-objective",
+   "hora": "26/12 22:30",
+   "titulo": "La defensa de Freire recurre su ingreso en prisión en Torrelavega",
+   "url": "https://theobjective.com/espana/tribunales/2026-12-26/defensa-freire-ingreso-prision/"
+  },
+  {
+   "medio": "The Objective",
+   "linea": "conservadora",
+   "grupo": "the-objective",
    "hora": "26/12 18:03",
    "titulo": "Lanzarote activará la prealerta tras encallar un barco con 1.500 litros de combustible",
    "url": "https://theobjective.com/espana/2026-12-26/lanzarote-prealerta-combustible-barco/"
@@ -2164,22 +2165,6 @@
    "url": "https://theobjective.com/espana/politica/2026-12-25/perez-llorca-feijoo-financiacion-mismas-palabras-sanchez/"
   },
   {
-   "medio": "The Objective",
-   "linea": "conservadora",
-   "grupo": "the-objective",
-   "hora": "25/12 15:38",
-   "titulo": "Sanz se descarta como ministro en el futuro Gobierno de Feijóo: «No está en los planes»",
-   "url": "https://theobjective.com/espana/politica/2026-12-25/sanz-descarta-ministro-gobierno-feijoo/"
-  },
-  {
-   "medio": "The Objective",
-   "linea": "conservadora",
-   "grupo": "the-objective",
-   "hora": "25/12 15:17",
-   "titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del ‘caso Begoña Gómez’",
-   "url": "https://theobjective.com/espana/tribunales/2026-12-25/juez-archiva-causa-barrabes-caso-begona/"
-  },
-  {
    "medio": "El Confidencial",
    "linea": "centro",
    "grupo": "el-confidencial",
@@ -2279,6 +2264,30 @@
    "medio": "La Vanguardia",
    "linea": "centro",
    "grupo": "godo",
+   "hora": "26/12 23:29",
+   "titulo": "La competencia entre PP, Vox y Aliança Catalana",
+   "url": "https://www.lavanguardia.com/politica/20261226/11717399/competencia-pp-vox-alianca-catalana.html"
+  },
+  {
+   "medio": "La Vanguardia",
+   "linea": "centro",
+   "grupo": "godo",
+   "hora": "26/12 23:29",
+   "titulo": "La fecha de las primarias del PSOE",
+   "url": "https://www.lavanguardia.com/politica/20261226/11717398/fecha-primarias-psoe.html"
+  },
+  {
+   "medio": "La Vanguardia",
+   "linea": "centro",
+   "grupo": "godo",
+   "hora": "26/12 21:05",
+   "titulo": "Illa aboga por reforzar el autogobierno y el catalán en el mensaje de Navidad",
+   "url": "https://www.lavanguardia.com/politica/20261226/11717279/illa-aboga-reforzar-autogobierno-catalan-mensaje-navidad.html"
+  },
+  {
+   "medio": "La Vanguardia",
+   "linea": "centro",
+   "grupo": "godo",
    "hora": "26/12 00:05",
    "titulo": "Habla, pueblo, habla: la sintonía de la transición que llegó con las muñecas de Famosa y el turrón",
    "url": "https://www.lavanguardia.com/historiayvida/historia-contemporanea/20261226/11717047/habla-pueblo-habla-sintonia-transicion-llego-munecas-famosa-turron.html"
@@ -2292,12 +2301,36 @@
    "url": "https://www.lavanguardia.com/politica/20261226/11716585/catalan-turras-congreso.html"
   },
   {
-   "medio": "La Vanguardia",
+   "medio": "20minutos",
    "linea": "centro",
-   "grupo": "godo",
-   "hora": "25/12 17:26",
-   "titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso Begoña Gómez",
-   "url": "https://www.lavanguardia.com/politica/20261225/11717018/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez.html"
+   "grupo": "20minutos",
+   "hora": "26/12 22:22",
+   "titulo": "Llega una bajada brusca de temperatura, lluvias y fuertes vientos a parte de España en las próximas horas",
+   "url": "https://www.20minutos.es/nacional/llega-una-bajada-brusca-temperatura-lluvias-fuertes-vientos-parte-espana-las-proximas-horas_7077971_0.html"
+  },
+  {
+   "medio": "20minutos",
+   "linea": "centro",
+   "grupo": "20minutos",
+   "hora": "26/12 20:00",
+   "titulo": "Comprobar Sueldazo ONCE: resultados de hoy, sábado 26 de diciembre de 2026",
+   "url": "https://www.20minutos.es/nacional/comprobar-sueldazo-once-resultados-hoy-sabado-26-diciembre-2026_7077962_0.html"
+  },
+  {
+   "medio": "20minutos",
+   "linea": "centro",
+   "grupo": "20minutos",
+   "hora": "26/12 20:00",
+   "titulo": "Comprobar Primitiva: resultados de hoy, sábado 26 de diciembre de 2026",
+   "url": "https://www.20minutos.es/nacional/comprobar-primitiva-resultados-hoy-sabado-26-diciembre-2026_7077961_0.html"
+  },
+  {
+   "medio": "20minutos",
+   "linea": "centro",
+   "grupo": "20minutos",
+   "hora": "26/12 20:00",
+   "titulo": "Comprobar Bonoloto: resultados de hoy, sábado 26 de diciembre de 2026",
+   "url": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-sabado-26-diciembre-2026_7077960_0.html"
   },
   {
    "medio": "20minutos",
