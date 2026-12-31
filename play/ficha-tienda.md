@@ -22,6 +22,7 @@ Bitácora es el diario de a bordo de la política española. Cada día te cuenta
 
 QUÉ ENCUENTRAS
 • Hoy: lo más importante del día, explicado en pocas líneas y con el contexto que hace falta para entenderlo.
+• Cada noticia lleva un dibujo a tinta o un mapa de la zona, al estilo de un cuaderno de a bordo.
 • Leyes y votaciones: qué se vota en el Congreso y el Senado, cómo votó cada grupo y qué argumentos dio cada uno.
 • El BOE en lenguaje llano: lo que se publica en el Boletín Oficial del Estado, traducido a palabras de todos los días.
 • Gobierno: quién gobierna, quién forma parte del Gobierno y en qué situación está.
@@ -71,7 +72,7 @@ Todos están en `play/graficos/`:
 |---|---|---|
 | Icono de la app | `icono-512.png` | 512 × 512 PNG |
 | Gráfico destacado | `grafico-destacado-1024x500.png` | 1024 × 500 PNG/JPG |
-| Capturas de teléfono | `capturas/*.png` | de 2 a 8; 1080 × 1920 |
+| Capturas de teléfono | `capturas/*.png` (7, en orden) | de 2 a 8; 1080 × 1920 |
 
 ## Notas de la versión (primera subida)
 
