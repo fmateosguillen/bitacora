@@ -4,7 +4,7 @@
     {
       "fecha": "2026-12-31",
       "numero": 31,
-      "resumen": "Galicia publica su presupuesto de 2027 y baja varios impuestos, y España y Francia cierran el caso Prestige con un acuerdo con la aseguradora. Además, Navarra sube un 30 % las ayudas a las víctimas del terrorismo.",
+      "resumen": "Feijóo invita a los partidos a reunirse con él desde el 7 de enero, y el PSOE irá, pero ERC, BNG y Compromís no. Además, suben los peajes, y España y Francia cierran el caso Prestige.",
       "hechos": [
         {
           "id": "2026-12-31-galicia-presupuesto-impuestos-2027",
@@ -256,6 +256,158 @@
           ],
           "territorios": [
             "canarias"
+          ]
+        },
+        {
+          "id": "2026-12-31-ronda-contactos-feijoo",
+          "tipo": "gobierno",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox",
+            "erc",
+            "bildu",
+            "compromis",
+            "bng",
+            "upn"
+          ],
+          "titulo": "Feijóo se reunirá con los partidos desde el 7 de enero",
+          "resumen": "Alberto Núñez Feijóo (PP), candidato a presidente del Gobierno, ha invitado este jueves a los grupos del Congreso a reunirse con él desde el 7 de enero. No ha invitado a EH Bildu. El PSOE irá. ERC, BNG y Compromís han dicho que no.",
+          "queSignifica": "Son reuniones voluntarias antes de la investidura, el debate del 12 y 13 de enero en el que el Congreso vota si elige presidente a Feijóo. No cambian los apoyos anunciados: PP, Vox y UPN suman 186 diputados y bastan 176. Feijóo dice que son «una muestra de respeto hacia las Cortes Generales». El PP deja fuera a EH Bildu «por no condenar los años de sufrimiento que padeció nuestro país por culpa del terrorismo». Gabriel Rufián (ERC) responde: «No podemos legitimar con nuestra presencia una ronda de contactos que veta a una formación». El BNG habla de «escenificación propagandística del PP». Águeda Micó (Compromís) dice que votarán no, pero que mantendrán «el diálogo institucional» cuando sea presidente. Arcadi España (PSOE) pide que PP y Vox hagan público antes su acuerdo.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: el PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan",
+              "url": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: el PSOE acudirá a la ronda de contactos de Feijóo y ERC y el BNG rechazan ir",
+              "url": "https://www.eldebate.com/espana/20261231/psoe-acudira-ronda-contactos-feijoo-investidura-erc-bng-rechazan_496973.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: Feijóo convoca una ronda de consultas para el 7 de enero",
+              "url": "https://www.elespanol.com/espana/politica/20261231/feijoo-comenzara-enero-ronda-contactos-grupos-parlamentarios-excepto-bildu/1003744512314_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: ERC y BNG no irán a la ronda de Feijóo",
+              "url": "https://www.elespanol.com/espana/politica/20261231/erc-bng-boicotean-ronda-consultas-feijoo-solidaridad-bildu-ningun-partido-deberia-acudir/1003744512668_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: Compromís no acudirá a la ronda de Feijóo con partidos",
+              "url": "https://www.democrata.es/politica/compromis-rechaza-reunirse-con-feijoo-y-le-acusa-de-tener-un-acuerdo-cerrado-con-vox/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Última Hora (Europa Press): el BNG no irá a la ronda de reuniones de Feijóo",
+              "url": "https://www.ultimahora.es/noticias/nacional/2026/12/31/2779997/bng-planta-feijoo-ronda-reuniones-rechaza-participar-paripe-para-lavar-imagen-del.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "gobierno",
+            "cortes"
+          ],
+          "subtemas": [
+            "investidura"
+          ],
+          "etiquetas": [
+            "Feijóo",
+            "ronda de contactos",
+            "investidura",
+            "Rufián",
+            "Armengol",
+            "Arcadi España",
+            "Micó",
+            "enero"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-31-peajes-2027",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Los peajes de las autopistas del Estado suben el 1 de enero",
+          "resumen": "Los peajes de las autopistas estatales que gestionan empresas suben entre un 4,54 % y un 5,67 % el 1 de enero de 2027. Las que gestiona una sociedad pública, como las radiales de Madrid, suben un 2 %. Lo ha comunicado el Ministerio de Transportes.",
+          "queSignifica": "Si pagas peaje, el viaje te costará algo más desde este viernes. La AP-7 entre Alicante y Cartagena y la AP-46 suben un 5,67 %. La AP-9 gallega, un 5,62 %. La AP-6, la AP-51, la AP-61, la AP-53, la AP-71 y la AP-7 entre Málaga y Guadiaro, un 4,64 %. La AP-66, entre León y Asturias, un 4,54 %. El ministerio da dos motivos: la subida general de los precios y el fin de una ayuda pública. Esa ayuda frenó los peajes desde 2023. Siguen los descuentos para quien viaja a menudo. Las autopistas de la sociedad pública siguen gratis de 00:00 a 06:00.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "Demócrata (con agencias): los peajes estatales subirán hasta un 5,67 % en 2027 al desaparecer la subvención",
+              "url": "https://www.democrata.es/economia/los-peajes-estatales-subiran-hasta-un-5-67-en-2027-al-desaparecer-la-subvencion/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: los peajes de las autopistas de Castilla y León subirán desde el 1 de enero",
+              "url": "https://www.elespanol.com/castilla-y-leon/20261231/confirmado-gobierno-peajes-autopistas-castilla-leon-subiran-enero/1003744512685_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "La Región: así subirán los peajes de las autopistas gallegas en 2027",
+              "url": "https://www.laregion.es/galicia/viajar-autopistas-gallegas-caro-2027-subida-precios-peajes_1_20261231-4547865.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: los peajes de la AP-7 entre Alicante y Cartagena subirán un 5,67 %",
+              "url": "https://www.elespanol.com/alicante/20261231/peajes-ap-7-alicante-cartagena-subiran-partir-enero/1003744512653_0.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "consumo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "peajes",
+            "autopistas",
+            "AP-9",
+            "AP-7",
+            "AP-6",
+            "radiales",
+            "coche",
+            "Ministerio de Transportes"
+          ],
+          "territorios": [
+            "estado"
+          ]
+        },
+        {
+          "id": "2026-12-31-euskadi-viviendas-2027",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Euskadi empezará 1.680 viviendas públicas en 2027",
+          "resumen": "El Gobierno Vasco prevé empezar en 2027 las obras de 1.680 viviendas públicas y terminar otras 541. Lo ha anunciado este jueves su Departamento de Vivienda. También prevé que nueve municipios más sean zona tensionada, donde se limita el precio del alquiler.",
+          "queSignifica": "De las viviendas nuevas, 905 estarán en Gipuzkoa, 660 en Álava y 115 en Bizkaia. Es una previsión: aún hay que construirlas. Hay pisos protegidos y sociales, muchos en alquiler. Los nueve municipios son Deba, Oiartzun, Oñati, Hondarribia, Orio, Bermeo, Lekeitio, Elorrio y Erandio. El Gobierno Vasco espera que su declaración salga en el BOE a finales de enero. Con ellos serán 30 municipios, donde viven casi 6 de cada 10 vascos.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Gobierno Vasco (Irekia): en 2027 empezarán las obras de 1.680 viviendas públicas y terminarán 541",
+              "url": "https://www.irekia.euskadi.eus/es/news/115291-gobierno-vasco-iniciara-2027-las-obras-680-viviendas-publicas-finalizara-construccion-541",
+              "tipo": "oficial"
+            }
+          ],
+          "temas": [
+            "vivienda"
+          ],
+          "subtemas": [
+            "alquiler"
+          ],
+          "etiquetas": [
+            "vivienda pública",
+            "alquiler",
+            "zona tensionada",
+            "Gobierno Vasco",
+            "Itxaso",
+            "Irun",
+            "Vitoria"
+          ],
+          "territorios": [
+            "pais-vasco"
           ]
         }
       ]
