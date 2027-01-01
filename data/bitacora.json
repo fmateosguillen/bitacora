@@ -350,6 +350,57 @@
             "estado"
           ],
           "dibujo": "gas"
+        },
+        {
+          "id": "2027-01-01-plan-agua-segura",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "El Gobierno abre a opiniones el plan del agua del Segura",
+          "resumen": "El Ministerio para la Transición Ecológica ha abierto una consulta pública sobre el plan del agua de la cuenca del río Segura. Lo publicó el BOE el martes. El plan fija cómo se reparte y se cuida el agua entre 2028 y 2033. Prevé invertir 3.625 millones de euros entre todas las administraciones.",
+          "queSignifica": "La cuenca del Segura abarca casi toda la Región de Murcia y partes de Alicante, Albacete y Almería. Por ahora no cambia nada en tu grifo ni en tu recibo: es una propuesta. Cualquier persona puede leerla en la web de la Confederación Hidrográfica del Segura, el organismo del Estado que gestiona el río. Hay seis meses para enviar opiniones, hasta finales de junio. Unos 1.600 millones son para conseguir más agua y unos 950 para reducir el riesgo de inundaciones. Los regantes del trasvase Tajo-Segura están en contra. Su presidente, Lucas Jiménez, ve «inaudito» que lo impulse un Gobierno en funciones, que solo se ocupa del día a día. La Confederación dice que el plan busca adaptarse al cambio climático y atender a todos los usos del agua. El Consejo de Ministros debe aprobarlo antes del 22 de diciembre de 2027.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: consulta pública de la propuesta de Plan Hidrológico del Segura 2028-2033",
+              "url": "https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-B-2026-42932.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Demócrata: seis meses de consulta para el plan del Segura, con sus inversiones",
+              "url": "https://www.democrata.es/agricultura-alimentacion/ampliacion-el-gobierno-somete-a-consulta-durante-seis-meses-el-plan-hidrologico-del-segura-2028-2033/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: los regantes recurrirán la propuesta del plan del Segura",
+              "url": "https://www.democrata.es/agricultura-alimentacion/el-scrats-recurrira-la-propuesta-del-plan-hidrologico-del-segura-para-2028-2033/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: los regantes del Tajo-Segura anuncian recursos contra el plan",
+              "url": "https://www.eldebate.com/espana/comunidad-valenciana/20270101/regantes-tajosegura-recurriran-despedida-despota-e-inaudita-sanchez-enesimo-recorte_497238.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "medio_ambiente"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "agua",
+            "río Segura",
+            "trasvase Tajo-Segura",
+            "regantes",
+            "plan hidrológico",
+            "sequía",
+            "inundaciones"
+          ],
+          "territorios": [
+            "murcia",
+            "alicante",
+            "albacete",
+            "almeria"
+          ],
+          "dibujo": "agua"
         }
       ]
     },
