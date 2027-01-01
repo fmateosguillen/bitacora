@@ -2,6 +2,315 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2027-01-01",
+      "numero": 32,
+      "resumen": "El salario mínimo sube a 1.286 € y los autónomos pequeños podrán declarar el IVA una vez al año. Además, cambian impuestos en Madrid y en Castilla y León, y acaba la misión de la ONU en Líbano.",
+      "hechos": [
+        {
+          "id": "2027-01-01-salario-minimo-1286",
+          "tipo": "boe",
+          "partidos": [],
+          "titulo": "El salario mínimo sube desde hoy a 1.286 € al mes",
+          "resumen": "Desde este viernes, 1 de enero, el salario mínimo (SMI) es de 1.286 € brutos al mes en 14 pagas. Son 65 € más que en 2026, una subida del 5,3 %. El Gobierno aprobó la norma en noviembre y hoy empieza a aplicarse.",
+          "queSignifica": "Si cobras el salario mínimo a jornada completa, lo verás en la nómina de enero. Si trabajas menos horas, te corresponde la parte proporcional. En todo el año son 18.004 € como mínimo. Si ya ganas más que eso en total, tu empresa no está obligada a subirte el sueldo por esta norma. Las empleadas de hogar que trabajan por horas deben cobrar al menos 10,06 € por cada hora trabajada. Vale hasta el 31 de diciembre de 2027.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: Real Decreto 1013/2026, salario mínimo para 2027",
+              "url": "https://www.boe.es/boe/dias/2026/11/19/pdfs/BOE-A-2026-24189.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "La Región: qué cambia en 2027",
+              "url": "https://www.laregion.es/economia/cambia-2027-subida-pensiones-salario-minimo-novedades-enero_1_20270101-4546141.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Estrella Digital: qué cambia en España a partir del 1 de enero de 2027",
+              "url": "https://www.estrelladigital.es/economia/1-enero-2027-cambios-economicos/20261226190041455711.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "empleo"
+          ],
+          "subtemas": [
+            "salarios"
+          ],
+          "etiquetas": [
+            "salario mínimo",
+            "SMI",
+            "sueldo",
+            "nómina",
+            "empleadas de hogar",
+            "trabajo"
+          ],
+          "territorios": [
+            "estado"
+          ],
+          "dibujo": "empleo"
+        },
+        {
+          "id": "2027-01-01-iva-anual-autonomos",
+          "tipo": "ley",
+          "partidos": [],
+          "titulo": "Los autónomos pequeños podrán declarar el IVA una vez al año",
+          "resumen": "Desde este viernes, 1 de enero, hay una forma nueva y voluntaria de pagar el IVA, el impuesto de las compras. Es para autónomos que vendieron como mucho 85.000 € el año anterior. Hacen una declaración al año, en lugar de una cada tres meses.",
+          "queSignifica": "Si eres autónomo y te interesa, para 2027 tienes que pedirlo en marzo. Pagarás tres adelantos, en abril, julio y octubre. Cada uno será la cuarta parte del IVA que te salió a pagar el año anterior. Si acabas de empezar, el adelanto es cero. No pueden apuntarse quienes pagan el IVA por módulos (una cantidad calculada sin mirar las ventas reales). Si te apuntas y luego renuncias, la renuncia dura al menos tres años. También cambia el adelanto del impuesto sobre la renta (IRPF). Muchos autónomos que facturan menos de 250.000 € adelantarán el 19 % de lo que ganan, y no el 20 %. El Congreso dio el visto bueno a la norma en diciembre.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: Real Decreto-ley 43/2026, con el nuevo IVA anual",
+              "url": "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24701.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Demócrata: quién puede acogerse al IVA anual y cuándo solicitarlo",
+              "url": "https://www.democrata.es/economia/iva-anual-autonomos-2027-requisitos-solicitud/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Estrella Digital: qué cambia en España a partir del 1 de enero de 2027",
+              "url": "https://www.estrelladigital.es/economia/1-enero-2027-cambios-economicos/20261226190041455711.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "impuestos",
+            "empleo"
+          ],
+          "subtemas": [
+            "autonomos"
+          ],
+          "etiquetas": [
+            "autónomos",
+            "IVA",
+            "IRPF",
+            "Hacienda",
+            "declaración trimestral",
+            "pequeños negocios"
+          ],
+          "territorios": [
+            "estado"
+          ],
+          "dibujo": "impuestos"
+        },
+        {
+          "id": "2027-01-01-fin-mision-libano",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "Acaba la misión de la ONU en Líbano con militares españoles",
+          "resumen": "La misión de paz de la ONU en Líbano (UNIFIL) terminó sus operaciones el jueves 31 de diciembre. La fecha la fijó el Consejo de Seguridad de la ONU. España participaba desde septiembre de 2006. Con cerca de 700 militares, era la misión más numerosa de las Fuerzas Armadas españolas.",
+          "queSignifica": "Los militares no vuelven todos hoy: la retirada será ordenada y durará parte de 2027. Mientras tanto pueden seguir con tareas de apoyo, como quitar explosivos. La ministra de Defensa en funciones, Margarita Robles, dijo en diciembre que su presencia «ha sido clave para la estabilidad de la región». Según Defensa, en estos 20 años han muerto 15 militares españoles en la misión. La ONU debe decidir antes de abril cómo ayudará a Líbano después. Si España participa en otra misión allí, lo decidirá el próximo Gobierno.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Ministerio de Defensa: Robles elogia los 20 años de presencia española en Líbano",
+              "url": "https://www.defensa.gob.es/gabinete/notasPrensa/2026/12/DGC-261216-vtc-libano.html",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "El Debate: España pone fin a 20 años de misión militar en Líbano",
+              "url": "https://www.eldebate.com/espana/defensa/20270101/espana-pone-fin-20-anos-historica-mision-militar-libano-desplegar-30000-soldados_496963.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Estrella Digital: la ONU ralentiza la retirada de los cascos azules de Líbano",
+              "url": "https://www.estrelladigital.es/seguridad-defensa/onu-ralentiza-retirada-cascos-azules-libano-mientras-margarita-robles-pide-que-abandone-pueblo-libanes/20261219113013455377.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: Robles reivindica los 20 años de presencia militar española en Líbano",
+              "url": "https://www.elespanol.com/observatorio-defensa/20261216/robles-reivindica-anos-presencia-militar-espanola-libano-ultimo-relevo-mision-onu/1003744497749_0.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "seguridad",
+            "europa"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Líbano",
+            "ONU",
+            "UNIFIL",
+            "cascos azules",
+            "ejército",
+            "Margarita Robles",
+            "misión de paz"
+          ],
+          "territorios": [
+            "estado"
+          ],
+          "dibujo": "seguridad"
+        },
+        {
+          "id": "2027-01-01-madrid-impuestos-vivienda-jovenes",
+          "tipo": "ley",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox"
+          ],
+          "titulo": "Madrid baja impuestos a los menores de 40 que compren casa",
+          "resumen": "El presupuesto de la Comunidad de Madrid para 2027 empieza a aplicarse este viernes, 1 de enero. Incluye una rebaja para menores de 40 años que compren su vivienda habitual por menos de 450.000 €. Son 32.911 millones de euros, un 7,3 % más que en 2026.",
+          "queSignifica": "Si tienes menos de 40 años y compras una casa de segunda mano, pagarás el 4 % de impuesto, en vez del 6 %. En una casa de 300.000 €, son 12.000 € en lugar de 18.000 €. Si la casa es nueva, el impuesto por firmar la escritura baja del 0,75 % al 0,4 %. La Asamblea de Madrid (el parlamento de la región) aprobó las cuentas el 18 de diciembre. Votó a favor el PP, que tiene mayoría absoluta, y en contra Más Madrid, PSOE y Vox.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Comunidad de Madrid: la Asamblea aprueba los presupuestos de 2027",
+              "url": "https://www.comunidad.madrid/noticias/2026/12/18/comunidad-madrid-culmina-legislatura-mayores-presupuestos-su-historia-5350-millones-euros-2024",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Demócrata: la Asamblea publica el texto aprobado de los presupuestos de Madrid para 2027",
+              "url": "https://www.democrata.es/leyes/resultado/la-asamblea-publica-el-texto-aprobado-de-los-presupuestos-de-madrid-para-2027/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: la Asamblea aprueba los presupuestos de 2027",
+              "url": "https://www.eldebate.com/espana/madrid/20261218/asamblea-aprueba-ultimos-presupuestos-ayuso-legislatura-22-enmiendas-oposicion_493162.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Libertad Digital: así serán los impuestos de vivienda para jóvenes en Madrid desde 2027",
+              "url": "https://www.libertaddigital.com/madrid/2026-10-05/madrid-rebaja-el-itp-y-el-ajd-para-los-jovenes-que-compren-vivienda-asi-seran-los-nuevos-impuestos-desde-2027-7470559/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Público: Ayuso anuncia rebajas de impuestos para menores de 40 años que compren vivienda",
+              "url": "https://www.publico.es/politica/solucion-ayuso-crisis-vivienda-rebajar-impuestos-menores-40-anos-puedan-comprar.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "vivienda",
+            "impuestos"
+          ],
+          "subtemas": [
+            "compra",
+            "presupuestos"
+          ],
+          "etiquetas": [
+            "Comunidad de Madrid",
+            "comprar casa",
+            "jóvenes",
+            "impuesto de transmisiones",
+            "vivienda",
+            "presupuesto"
+          ],
+          "territorios": [
+            "madrid"
+          ],
+          "dibujo": "vivienda"
+        },
+        {
+          "id": "2027-01-01-castilla-y-leon-rebajas-fiscales",
+          "tipo": "ley",
+          "partidos": [
+            "pp",
+            "psoe",
+            "vox"
+          ],
+          "titulo": "Castilla y León baja el IRPF y ayuda a pagar el gimnasio",
+          "resumen": "La ley que cambia los impuestos de Castilla y León para 2027 empieza a aplicarse este viernes, 1 de enero. Baja del 9 % al 8,75 % el primer tramo de la parte autonómica del impuesto sobre la renta (IRPF). También crea descuentos nuevos por hacer deporte, ahorrar para una casa o alquilar un piso vacío.",
+          "queSignifica": "La rebaja del IRPF es pequeña: como mucho, unos 31 € al año por persona. Además, podrás descontarte el 15 % de lo que gastes en gimnasio o deporte, hasta 150 € al año. Si tienes menos de 40 años y ahorras para tu primera casa, el descuento llega a 1.500 € al año. Si alquilas un piso que tenías vacío, son 600 € al año. El alquiler no puede pasar de 750 € al mes, o de 500 € en los pueblos. Lo aprobaron PP y Vox. María Isabel Fernández, del PSOE, criticó en octubre unas «rebajas fiscales sin evaluar». El consejero de Economía, Carlos Fernández Carriedo, defiende que «es posible bajar los impuestos y subir la recaudación».",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Boletín Oficial de Castilla y León (copia en boe.es): Ley 1/2026, de medidas tributarias",
+              "url": "https://boe.es/ccaa/bocl/2026/249/h00006-00103.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "El Español: el Bocyl publica los presupuestos y las rebajas fiscales de Castilla y León",
+              "url": "https://www.elespanol.com/castilla-y-leon/region/20261229/bocyl-oficializa-primeros-presupuestos-gobierno-pp-vox-castilla-leon-meur-rebajas-fiscales/1003744509794_0.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: PP y Vox sacan adelante 36 rebajas fiscales en Castilla y León",
+              "url": "https://www.democrata.es/castilla-y-leon/pp-y-vox-sacan-adelante-en-castilla-y-leon-36-rebajas-fiscales-sin-aceptar-enmiendas/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Demócrata: las críticas del PSOE a los impuestos de 2027",
+              "url": "https://www.democrata.es/castilla-y-leon/el-psoe-denuncia-improvisacion-fiscal-y-un-impuesto-al-sol-que-castiga-la-inversion-en-el-medio-rural/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: PP y Vox rechazan las enmiendas a la totalidad de los presupuestos",
+              "url": "https://www.elespanol.com/castilla-y-leon/region/20261112/presupuestos-castilla-leon-encarrilan-aprobacion-pp-vox-tumban-enmiendas-totalidad-oposicion/1003744455530_0.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "impuestos",
+            "vivienda"
+          ],
+          "subtemas": [
+            "alquiler"
+          ],
+          "etiquetas": [
+            "Castilla y León",
+            "IRPF",
+            "gimnasio",
+            "deporte",
+            "ahorro vivienda",
+            "piso vacío",
+            "declaración de la renta"
+          ],
+          "territorios": [
+            "castilla-y-leon"
+          ],
+          "dibujo": "impuestos"
+        },
+        {
+          "id": "2027-01-01-comunitat-valenciana-transporte-descuentos",
+          "tipo": "gobierno",
+          "partidos": [],
+          "titulo": "La Comunitat Valenciana alarga los descuentos del transporte hasta junio",
+          "resumen": "El Gobierno valenciano (el Consell) ha alargado las rebajas del transporte público hasta el 30 de junio de 2027. Lo aprobó este martes con una norma urgente, y se aplica desde hoy, 1 de enero. Las rebajas anteriores acababan el 31 de diciembre.",
+          "queSignifica": "Si usas un abono o un bono de varios viajes, sigues pagando un 40 % menos. Los jóvenes de hasta 31 años pagan la mitad, y los niños de hasta 14 años viajan gratis con su abono. También es gratis para los vecinos de los municipios más afectados por la dana de 2024. El bono de diez viajes para una zona se queda en 5,40 € en València y Alicante. Vale en Metrovalencia, en el TRAM de Alicante y en los autobuses metropolitanos de Castellón, entre otros. El conseller de Infraestructuras, Vicente Martínez Mus, dijo que la medida «da continuidad» a la política del Consell. El Estado paga una parte.",
+          "sello": "contrastado",
+          "fuentes": [
+            {
+              "nombre": "elDiario.es: la Generalitat prorroga hasta junio los descuentos del transporte público",
+              "url": "https://www.eldiario.es/comunitat-valenciana/generalitat-prorroga-30-junio-2027-descuentos-40-50-gratuidad-menores-14-anos-transporte-publico_1_13768072.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "Última Hora (Europa Press): el Consell prorroga hasta junio las reducciones del transporte público",
+              "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/29/2778787/consell-prorroga-hasta-junio-reducciones-tarifarias-del-transporte-publico.html",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Debate: precios de Metrovalencia, los autobuses y los taxis desde el 1 de enero",
+              "url": "https://www.eldebate.com/espana/comunidad-valenciana/20270101/precios-tarifas-metrovalencia-autobuses-emt-taxis-desde-1-enero-2027_496569.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "consumo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "transporte público",
+            "Metrovalencia",
+            "TRAM",
+            "autobús",
+            "abono",
+            "jóvenes",
+            "dana",
+            "Comunitat Valenciana"
+          ],
+          "territorios": [
+            "comunidad-valenciana"
+          ],
+          "dibujo": "transporte"
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-31",
       "numero": 31,
       "resumen": "Feijóo invita a los partidos a reunirse con él desde el 7 de enero, y el PSOE irá, pero ERC, BNG y Compromís no. Además, suben los peajes, y España y Francia cierran el caso Prestige.",
@@ -5363,9 +5672,13 @@
           "titulo": "PP y Vox aprueban el presupuesto de Castilla y León para 2027",
           "resumen": "Las Cortes de Castilla y León (el parlamento de la región) aprobaron el miércoles 16 de diciembre el presupuesto de la Junta para 2027. Son 16.472 millones de euros, un 13 % más que el último aprobado, el de 2024. Votaron a favor PP y Vox, que tienen mayoría, y en contra PSOE, UPL, Por Ávila y Soria ¡Ya!.",
           "queSignifica": "Es el primer presupuesto nuevo desde 2024. Los de 2024 se alargaron (prorrogaron) en 2025 y 2026 porque no se aprobaron otros. Con cuentas nuevas, la Junta puede gastar en cosas que no estaban previstas en las de 2024. La oposición presentó más de 1.500 propuestas de cambio (enmiendas) y PP y Vox no aceptaron las que movían dinero. El consejero de Economía, Carlos Fernández Carriedo, dice que garantizan «servicios públicos de máxima calidad». La socialista Carmen Iglesias critica que meten «criterios ideológicos» en las ayudas al cine.",
-          "sello": "contrastado",
-          "documentoEsperado": "la ley de presupuestos en el Boletín Oficial de Castilla y León (BOCYL)",
+          "sello": "oficial",
           "fuentes": [
+            {
+              "nombre": "Boletín Oficial de Castilla y León: Ley 2/2026, de presupuestos para 2027 (sumario del día, con el enlace a la ley)",
+              "url": "https://bocyl.jcyl.es/boletin.do?fechaBoletin=29%2F12%2F2026",
+              "tipo": "oficial"
+            },
             {
               "nombre": "El Español: PP y Vox aprueban en las Cortes los presupuestos más altos de la historia de Castilla y León, los primeros desde 2024",
               "url": "https://www.elespanol.com/castilla-y-leon/region/20261216/pp-vox-aprueban-cortes-presupuestos-altos-historia-castilla-leon-primeros/1003744497399_0.html",
