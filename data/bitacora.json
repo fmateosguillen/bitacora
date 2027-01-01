@@ -4,7 +4,7 @@
     {
       "fecha": "2027-01-01",
       "numero": 32,
-      "resumen": "El salario mínimo sube a 1.286 € y los autónomos pequeños podrán declarar el IVA una vez al año. Además, cambian impuestos en Madrid y en Castilla y León, y acaba la misión de la ONU en Líbano.",
+      "resumen": "El salario mínimo sube a 1.286 € y los autónomos pequeños podrán declarar el IVA una vez al año. Además, cambian impuestos en Madrid y en Castilla y León, y acaba la misión de la ONU en Líbano. La Unión Europea prohíbe ya el gas ruso que llega en barco.",
       "hechos": [
         {
           "id": "2027-01-01-salario-minimo-1286",
@@ -307,6 +307,49 @@
             "comunidad-valenciana"
           ],
           "dibujo": "transporte"
+        },
+        {
+          "id": "2027-01-01-gas-ruso-barco",
+          "tipo": "ley",
+          "partidos": [],
+          "titulo": "Europa prohíbe desde hoy comprar gas ruso que llega en barco",
+          "resumen": "Desde este viernes, 1 de enero, los países de la Unión Europea no pueden importar gas ruso transportado en barco (gas natural licuado). La prohibición alcanza ya a los contratos de larga duración firmados antes del 17 de junio de 2025. Lo fija un reglamento europeo de enero de 2026, que España tiene que cumplir.",
+          "queSignifica": "La norma se dirige a las empresas que traen gas de fuera, no a los hogares: no cambia por sí sola tu contrato ni tu recibo. Rusia fue el tercer país que más gas vendió a España entre enero y noviembre de 2026, con cerca del 14 % del total. Ese gas tendrá que venir de otros países. La empresa española Naturgy tiene un contrato para comprar gas ruso hasta 2041. El gas ruso que llega a Europa por tubería tiene otro plazo: se prohíbe el 30 de septiembre de 2027, o el 1 de noviembre si un país tiene problemas para llenar sus reservas.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE (Diario Oficial de la Unión Europea): Reglamento (UE) 2026/261, artículos 3 y 4",
+              "url": "https://www.boe.es/doue/2026/261/L00001-00025.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "El Folio: la UE prohíbe el gas ruso por barco y prepara el corte total",
+              "url": "https://elfolio.es/gas-ruso-por-barco/",
+              "tipo": "prensa"
+            },
+            {
+              "nombre": "El Español: lo que España compra de gas ruso a un mes del veto europeo",
+              "url": "https://www.elespanol.com/invertia/empresas/energia/20261202/espana-compra-millones-toneladas-gas-ruso-mes-veto-europeo-factura-ue-supera/1003744479895_0.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "europa",
+            "medio_ambiente"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "gas ruso",
+            "Rusia",
+            "gas natural licuado",
+            "Unión Europea",
+            "Naturgy",
+            "energía"
+          ],
+          "territorios": [
+            "estado"
+          ],
+          "dibujo": "gas"
         }
       ]
     },
