@@ -8,7 +8,7 @@
    "tipoFuente": "gobierno",
    "fecha": "2026-12-31",
    "titulo": "El MITECO convoca ayudas por valor de 6 millones de euros para financiar proyectos innovadores y combatir la despoblación",
-   "url": "https://miteco-prod.adobecqms.net/content/miteco/es/es/prensa/ultimas-noticias/2026/diciembre/el-miteco-convoca-ayudas-por-valor-de-6-millones-de-euros-para-f.html",
+   "url": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias/2026/diciembre/el-miteco-convoca-ayudas-por-valor-de-6-millones-de-euros-para-f.html",
    "resumen": "El Boletín Oficial del Estado (BOE) ha publicado hoy el extracto de la orden por la que se convocan las subvenciones del Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO) destinadas a financiar proyectos innovadores para la transformación territorial y la lucha contra la despoblación, promovidos por entidades sin ánimo de lucro, durante el ejercicio de 2026."
   },
   {
@@ -154,33 +154,6 @@
    "titulo": "El Gobierno regional destina 1,2 millones a una nueva convocatoria de ayudas para mejorar el asesoramiento de agricultores y ganaderos",
    "url": "https://www.castillalamancha.es/node/1014489",
    "resumen": "La convocatoria permitirá financiar alrededor de 1.700 asesoramientos a explotaciones agrícolas y ganaderas de la región.Las ayudas cubrirán el 100% de los gastos subvencionables y contribuirán a mejorar la competitividad, la sostenibilidad y la adaptación de las explotaciones a los nuevos retos del sector."
-  },
-  {
-   "fuente": "Gobierno Vasco (Irekia): noticias",
-   "territorio": "pais-vasco",
-   "tipoFuente": "gobierno",
-   "fecha": "2026-12-31",
-   "titulo": "Mensaje de Fin de Año del Lehendakari Imanol Pradales",
-   "url": "https://www.irekia.euskadi.eus/es/news/115286-mensaje-fin-ano-del-lehendakari-imanol-pradales",
-   "resumen": "Arratsalde on guztioi! Despedimos 2026. Y damos la bienvenida a 2027. Dejamos atrás un año convulso. Sé que muchas personas estáis preocupadas. Y no es para menos. El mundo está revuelto: cambio climático, guerras, crisis de todo tipo, inteligencia artificial… Todo cambia muy rápido. Tenemos más dudas que certezas. A veces nos sentimos frágiles y vulnerables. Pero… miremos a nuestra propia historia. Diciembre de 1936. Caían las bombas. Gudaris y milicianos daban la vida por defender la tierra vasca. En la radio escuchamos una voz. Una voz que no prometió victorias. Que no habló de trincheras, "
-  },
-  {
-   "fuente": "Gobierno Vasco (Irekia): noticias",
-   "territorio": "pais-vasco",
-   "tipoFuente": "gobierno",
-   "fecha": "2026-12-31",
-   "titulo": "Euskadi cierra 2026 con 30 personas fallecidas por accidente de tráfico, doce menos que en 2025",
-   "url": "https://www.irekia.euskadi.eus/es/news/115292-euskadi-cierra-2026-con-personas-fallecidas-por-accidente-trafico-doce-menos-que-2025",
-   "resumen": "Este año se han registrado las cifras más bajas de personas fallecidas y heridas graves de los últimos cinco años En materia de movilidad, en 2026 se han superado los flujos de tráfico registrados en 2025, tanto en el acceso a las capitales, como en el largo recorrido y en el paso de la muga de Biriatou La Directora de Tráfico del Gobierno Vasco, Estibaliz Olabarri, ha presentado hoy el balance provisional de la accidentalidad en las carreteras de Euskadi de 2026. Este año se han registrado las cifras más bajas de personas fallecidas y heridas graves de los últimos cinco años. En total, 30 per"
-  },
-  {
-   "fuente": "Gobierno Vasco (Irekia): noticias",
-   "territorio": "pais-vasco",
-   "tipoFuente": "gobierno",
-   "fecha": "2026-12-31",
-   "titulo": "El Gobierno Vasco iniciará en 2027 las obras de 1.680 viviendas públicas y finalizará la construcción de 541",
-   "url": "https://www.irekia.euskadi.eus/es/news/115291-gobierno-vasco-iniciara-2027-las-obras-680-viviendas-publicas-finalizara-construccion-541",
-   "resumen": "El Departamento de Vivienda y Agenda Urbana pondrá en marcha 20 nuevas promociones repartidas por los tres territorios, con 1.561 viviendas impulsadas por Visesa y otras 119 directamente por el Departamento La entrada en vigor de tres modificaciones de la Ley de Vivienda reforzará el control de las transmisiones de VPO, prolongará la protección de determinadas viviendas y facilitará la movilización de suelo público para nuevas promociones Los ingresos máximos para acceder a una vivienda protegida se actualizarán conforme al IPC y Euskadi ampliará en enero a 30 los municipios declarados zonas d"
   },
   {
    "fuente": "BOIB (Illes Balears)",
@@ -381,5 +354,10 @@
    "resumen": "Lei Presidencia da Xunta de Galicia"
   }
  ],
- "errores": []
+ "errores": [
+  {
+   "fuente": "Gobierno Vasco (Irekia): noticias",
+   "error": "URLError: <urlopen error timed out>"
+  }
+ ]
 }

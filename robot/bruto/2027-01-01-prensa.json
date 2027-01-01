@@ -1,6 +1,6 @@
 {
  "fecha": "2027-01-01",
- "generado": "2027-01-01 20:46 (hora peninsular)",
+ "generado": "2027-01-01 21:55 (hora peninsular)",
  "nota": "Solo pistas. Para publicar, abre las noticias y aplica la regla de oro.",
  "temas": [
   {
@@ -25,8 +25,8 @@
     "2027",
     "primer",
     "bebe",
-    "viviend",
     "nuev",
+    "viviend",
     "castill"
    ],
    "titulares": [
@@ -51,16 +51,6 @@
      "url": "https://cadenaser.com/andalucia/2027/01/01/anil-primer-bebe-malagueno-de-2027-nacido-a-la-0103-en-hospital-quiron-ser-malaga/"
     },
     {
-     "medio": "Cadena SER",
-     "titulo": "¿Qué pasará con la vivienda en 2027?",
-     "url": "https://cadenaser.com/nacional/2026/12/31/que-pasara-con-la-vivienda-en-2027-cadena-ser/"
-    },
-    {
-     "medio": "Cadena SER",
-     "titulo": "Chus Mateo, sin límites con España para el Mundial de Catar 2027: \"¿Por qué no vamos a soñar?\"",
-     "url": "https://cadenaser.com/nacional/2027/01/01/chus-mateo-sin-limites-con-espana-para-el-mundial-de-catar-2027-por-que-no-vamos-a-sonar-cadena-ser/"
-    },
-    {
      "medio": "El Mundo",
      "titulo": "La madrileña Vera y la valenciana Aitana, primeras bebés del 2027 en España",
      "url": "https://www.elmundo.es/espana/2027/01/01/6b378c48e85ece4d1e8b4570.html"
@@ -69,6 +59,16 @@
      "medio": "ABC",
      "titulo": "Alma, la primera bebé de 2027 en Castilla y León, nace en Segovia",
      "url": "https://www.abc.es/espana/castilla-leon/sara-primera-bebe-2027-provincia-burgos-20270101105238-nt.html"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "Aaron, primogénito de Mostafa y Loubna, es el primer bebé andaluz de 2027 tras nacer un minuto después de las uvas en Almería",
+     "url": "https://www.abc.es/espana/andalucia/aaron-primogenito-mostafa-loubna-primer-recien-andaluz-20270101120222-nts.html"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "2027 empieza en Madrid con rebajas fiscales y subidas del agua y los taxis",
+     "url": "https://www.abc.es/espana/madrid/2027-empieza-madrid-rebajas-fiscales-subidas-agua-20270101184111-nt.html"
     }
    ]
   },
@@ -160,11 +160,11 @@
    ],
    "palabras": [
     "ceut",
-    "civil",
     "guardi",
+    "civil",
     "denunci",
     "polici",
-    "capitan"
+    "absuelv"
    ],
    "titulares": [
     {
@@ -230,7 +230,7 @@
     "bildu",
     "contact",
     "erc",
-    "investi"
+    "veto"
    ],
    "titulares": [
     {
@@ -282,10 +282,10 @@
    "palabras": [
     "vient",
     "alert",
-    "sabad",
     "naranj",
+    "sabad",
     "fuert",
-    "libre"
+    "olas"
    ],
    "titulares": [
     {
@@ -310,6 +310,11 @@
     },
     {
      "medio": "El Debate",
+     "titulo": "Activada la alerta naranja en La Coruña y Pontevedra por lluvias y por olas de hasta siete metros",
+     "url": "https://www.eldebate.com/espana/galicia/20270101/activada-alerta-naranja-coruna-pontevedra-lluvias-olas-hasta-siete-metros_497241.html"
+    },
+    {
+     "medio": "El Debate",
      "titulo": "Aemet amplía sus avisos por fenómenos costeros y vientos de hasta 100 kilómetros por hora este sábado 2 de enero en la Comunidad Valenciana",
      "url": "https://www.eldebate.com/espana/comunidad-valenciana/20270101/aemet-amplia-avisos-fenomenos-costeros-vientos-hasta-100-kilometros-hora-este-sabado-2-enero-comunidad-valenciana_497246.html"
     },
@@ -322,16 +327,11 @@
      "medio": "20minutos",
      "titulo": "Nevadas copiosas, fuertes vientos y lluvias intensas este fin de semana por un frente frío que pondrá en alerta a casi toda España",
      "url": "https://www.20minutos.es/nacional/nevadas-copiosas-fuertes-vientos-lluvias-intensas-este-fin-semana-por-un-frente-frio-que-pondra-alerta-casi-toda-espana_7079664_0.html"
-    },
-    {
-     "medio": "20minutos",
-     "titulo": "El Año Nuevo arranca con diez comunidades en alerta por olas, lluvia, nieve y viento",
-     "url": "https://www.20minutos.es/nacional/ano-nuevo-arranca-con-diez-comunidades-alerta-por-olas-lluvia-nieve-viento_7079556_0.html"
     }
    ]
   },
   {
-   "grupos": 4,
+   "grupos": 5,
    "lineas": [
     "agencia",
     "centro",
@@ -341,15 +341,16 @@
     "20minutos",
     "El Debate",
     "Europa Press",
-    "La Razón"
+    "La Razón",
+    "The Objective"
    ],
    "palabras": [
     "ceut",
     "recuper",
     "sanchez",
-    "abascal",
     "abandon",
-    "llam"
+    "abascal",
+    "santiag"
    ],
    "titulares": [
     {
@@ -366,6 +367,11 @@
      "medio": "El Debate",
      "titulo": "Abascal insiste en recuperar Ceuta, «abandonada por Sánchez», tras un nuevo incidente con inmigrantes",
      "url": "https://www.eldebate.com/espana/20270101/abascal-insiste-recuperar-ceuta-abandonada-sanchez-nuevo-incidente-inmigrantes_497242.html"
+    },
+    {
+     "medio": "The Objective",
+     "titulo": "Santiago Abascal llama a «recuperar» Ceuta tras haber sido «abandonada por Sánchez»",
+     "url": "https://theobjective.com/espana/politica/2027-01-01/abascal-recuperar-ceuta-sanchez/"
     },
     {
      "medio": "20minutos",
@@ -392,8 +398,8 @@
     "El Español"
    ],
    "palabras": [
-    "000",
     "eur",
+    "000",
     "once",
     "reparte",
     "navidad",
@@ -446,11 +452,11 @@
    ],
    "palabras": [
     "investi",
-    "congres",
     "grup",
+    "congres",
     "constit",
-    "batall",
-    "organiz"
+    "detall",
+    "asient"
    ],
    "titulares": [
     {
@@ -473,6 +479,43 @@
   {
    "grupos": 3,
    "lineas": [
+    "conservadora",
+    "progresista"
+   ],
+   "medios": [
+    "ABC",
+    "El Debate",
+    "El País"
+   ],
+   "palabras": [
+    "muert",
+    "trafic",
+    "2026",
+    "entr",
+    "dgt",
+    "sector"
+   ],
+   "titulares": [
+    {
+     "medio": "El País",
+     "titulo": "El sector del tráfico entra en punto muerto tras el ciberataque a la DGT",
+     "url": "https://elpais.com/espana/2027-01-01/el-sector-del-trafico-entra-en-punto-muerto-tras-el-ciberataque-a-la-dgt.html"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "Un negro 2026 vuelve a elevar las víctimas de tráfico: un muerto cada tres días",
+     "url": "https://www.abc.es/espana/castilla-leon/negro-2026-vuelve-elevar-victimas-trafico-muerto-20261228210637-nt.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "El dramático balance de las carreteras de Castilla y León, con 123 muertos en 2026",
+     "url": "https://www.eldebate.com/espana/castilla-y-leon/20270101/dramatico-balance-carreteras-castilla-leon-123-muertos-2026_497160.html"
+    }
+   ]
+  },
+  {
+   "grupos": 3,
+   "lineas": [
     "centro",
     "progresista"
    ],
@@ -482,14 +525,19 @@
     "El Confidencial"
    ],
    "palabras": [
+    "comprob",
+    "resulta",
     "2027",
     "ener",
-    "festiv",
-    "salari",
-    "transpo",
-    "minim"
+    "2026",
+    "juev"
    ],
    "titulares": [
+    {
+     "medio": "Cadena SER",
+     "titulo": "Las ayudas a pacientes y familiares por desplazamiento, alojamiento y manutención se duplican en 2027",
+     "url": "https://cadenaser.com/castillayleon/2027/01/01/las-ayudas-a-pacientes-y-familiares-por-desplazamiento-alojamiento-y-manutencion-se-duplican-en-2027-radio-palencia/"
+    },
     {
      "medio": "Cadena SER",
      "titulo": "Todo lo que cambia a partir del 1 de enero de 2027: pensiones, salario mínimo, ayudas al transporte, sueldo de funcionarios...",
@@ -502,8 +550,28 @@
     },
     {
      "medio": "20minutos",
+     "titulo": "Comprobar cuponazo ONCE: resultados de hoy, viernes 1 de enero de 2027",
+     "url": "https://www.20minutos.es/nacional/comprobar-cuponazo-once-resultados-hoy-viernes-1-enero-2027_7079689_0.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "Comprobar Euromillones: resultados de hoy, viernes 1 de enero de 2027",
+     "url": "https://www.20minutos.es/nacional/comprobar-euromillones-resultados-hoy-viernes-1-enero-2027_7079688_0.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "Comprobar Bonoloto: resultados de hoy, viernes 1 de enero de 2027",
+     "url": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-viernes-1-enero-2027_7079687_0.html"
+    },
+    {
+     "medio": "20minutos",
      "titulo": "El calendario laboral de 2027 tendrá 9 festivos comunes en toda España, con varios fines de semana largos",
      "url": "https://www.20minutos.es/nacional/calendario-laboral-2027-tendra-9-festivos-comunes-toda-espana-con-varios-fines-semana-largos_7079677_0.html"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "Comprobar ONCE: resultados de hoy, jueves 31 de diciembre de 2026",
+     "url": "https://www.20minutos.es/nacional/comprobar-once-resultados-hoy-jueves-31-diciembre-2026_7079569_0.html"
     }
    ]
   },
@@ -519,12 +587,12 @@
     "The Objective"
    ],
    "palabras": [
-    "confirm",
-    "dispar",
-    "suprem",
     "menor",
-    "cabez",
-    "prision"
+    "dispar",
+    "confirm",
+    "suprem",
+    "hombre",
+    "mato"
    ],
    "titulares": [
     {
@@ -547,6 +615,43 @@
   {
    "grupos": 3,
    "lineas": [
+    "centro",
+    "conservadora"
+   ],
+   "medios": [
+    "ABC",
+    "El Confidencial",
+    "El Debate"
+   ],
+   "palabras": [
+    "moss",
+    "escarp",
+    "rave",
+    "granj",
+    "control",
+    "lerid"
+   ],
+   "titulares": [
+    {
+     "medio": "ABC",
+     "titulo": "Los Mossos controlan los accesos a una 'rave' a las afueras de la Granja d'Escarp (Lérida)",
+     "url": "https://www.abc.es/espana/cataluna/mossos-controlan-accesos-rave-afueras-granja-descarp-20270101192205-nt.html"
+    },
+    {
+     "medio": "El Debate",
+     "titulo": "Los Mossos vigilan una 'rave' ilegal con cientos de asistentes españoles y extranjeros en La Granja d'Escarp (Lérida)",
+     "url": "https://www.eldebate.com/espana/cataluna/20270101/mossos-vigilan-rave-ilegal-cientos-asistentes-espanoles-extranjeros-granja-descarp-lerida_497261.html"
+    },
+    {
+     "medio": "El Confidencial",
+     "titulo": "Los Mossos controlan los accesos a una 'rave' a las afueras de la Granja d'Escarp (Lleida)",
+     "url": "https://www.elconfidencial.com/espana/cataluna/2027-01-01/rave-no-autorizada-lleida-mossos-1tna-1tps_4497088/"
+    }
+   ]
+  },
+  {
+   "grupos": 3,
+   "lineas": [
     "conservadora"
    ],
    "medios": [
@@ -556,11 +661,11 @@
    ],
    "palabras": [
     "puert",
-    "abre",
     "primer",
-    "cordob",
-    "arcange",
-    "entrena"
+    "abre",
+    "aficion",
+    "entrena",
+    "cordob"
    ],
    "titulares": [
     {
@@ -587,47 +692,16 @@
     "progresista"
    ],
    "medios": [
-    "El País",
-    "The Objective"
-   ],
-   "palabras": [
-    "nuev",
-    "mensaje",
-    "lanz",
-    "apoyand",
-    "proxim",
-    "necesar"
-   ],
-   "titulares": [
-    {
-     "medio": "El País",
-     "titulo": "El arzobispo de Oviedo lanza un último mensaje del año apoyando al próximo Gobierno: “Dibuja un necesario nuevo horizonte”",
-     "url": "https://elpais.com/espana/2026-12-31/el-arzobispo-de-oviedo-lanza-un-ultimo-mensaje-del-ano-apoyando-al-proximo-gobierno-dibuja-un-necesario-nuevo-horizonte.html"
-    },
-    {
-     "medio": "The Objective",
-     "titulo": "Montero tacha de «vacío e hipócrita» el mensaje de Año Nuevo de Moreno",
-     "url": "https://theobjective.com/espana/politica/2027-01-01/montero-mensaje-ano-nuevo-moreno/"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "conservadora",
-    "progresista"
-   ],
-   "medios": [
     "Cadena SER",
     "El Español"
    ],
    "palabras": [
-    "person",
     "viviend",
     "incendi",
-    "huesc",
+    "person",
+    "desaloj",
     "dan",
-    "persona"
+    "oblig"
    ],
    "titulares": [
     {
@@ -645,68 +719,6 @@
   {
    "grupos": 2,
    "lineas": [
-    "conservadora",
-    "progresista"
-   ],
-   "medios": [
-    "Cadena SER",
-    "El Mundo"
-   ],
-   "palabras": [
-    "inciden",
-    "nochevi",
-    "grave",
-    "beb",
-    "canari",
-    "violenc"
-   ],
-   "titulares": [
-    {
-     "medio": "Cadena SER",
-     "titulo": "Nochevieja en Canarias: 3 bebés y ni un sólo incidente grave",
-     "url": "https://cadenaser.com/canarias/2027/01/01/nochevieja-en-canarias-3-bebes-y-ni-un-solo-incidente-grave-ser-las-palmas/"
-    },
-    {
-     "medio": "El Mundo",
-     "titulo": "22 detenidos por violencia de género en Cataluña en una Nochevieja sin grandes incidentes en toda España",
-     "url": "https://www.elmundo.es/espana/2027/01/01/6b3780dbe4d4d859588b458a.html"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
-    "centro",
-    "conservadora"
-   ],
-   "medios": [
-    "ABC",
-    "El Confidencial"
-   ],
-   "palabras": [
-    "escarp",
-    "granj",
-    "acces",
-    "moss",
-    "afuer",
-    "control"
-   ],
-   "titulares": [
-    {
-     "medio": "ABC",
-     "titulo": "Los Mossos controlan los accesos a una 'rave' a las afueras de la Granja d'Escarp (Lérida)",
-     "url": "https://www.abc.es/espana/cataluna/mossos-controlan-accesos-rave-afueras-granja-descarp-20270101192205-nt.html"
-    },
-    {
-     "medio": "El Confidencial",
-     "titulo": "Los Mossos controlan los accesos a una 'rave' a las afueras de la Granja d'Escarp (Lleida)",
-     "url": "https://www.elconfidencial.com/espana/cataluna/2027-01-01/rave-no-autorizada-lleida-mossos-1tna-1tps_4497088/"
-    }
-   ]
-  },
-  {
-   "grupos": 2,
-   "lineas": [
     "centro",
     "conservadora"
    ],
@@ -715,12 +727,12 @@
     "El Debate"
    ],
    "palabras": [
-    "detenid",
     "mallorc",
+    "detenid",
+    "grupal",
+    "joven",
     "violaci",
-    "presunt",
-    "cinc",
-    "joven"
+    "presunt"
    ],
    "titulares": [
     {
@@ -742,26 +754,56 @@
    ],
    "medios": [
     "ABC",
-    "El Debate"
+    "El Español"
    ],
    "palabras": [
-    "respect",
-    "contami",
-    "reduce",
-    "madrid",
-    "quint",
-    "2019"
+    "terremo",
+    "sacude",
+    "granad",
+    "magnitu",
+    "cercan",
+    "localid"
    ],
    "titulares": [
     {
      "medio": "ABC",
-     "titulo": "Madrid reduce la contaminación un 37% respecto a 2019 y cumple con la directiva europea por quinto año",
-     "url": "https://www.abc.es/espana/madrid/madrid-reduce-contaminacion-respecto-2019-20270101171720-nt.html"
+     "titulo": "Un terremoto de magnitud 3,3 con epicentro en Ogíjares sacude Granada y otras localidades cercanas",
+     "url": "https://www.abc.es/espana/andalucia/granada/terremoto-magnitud-epicentro-ogijares-sacude-granada-localidades-20270101210124-nts.html"
     },
     {
-     "medio": "El Debate",
-     "titulo": "Almeida reduce la contaminación del aire un 37 % respecto a la época de Carmena",
-     "url": "https://www.eldebate.com/espana/madrid/20270101/almeida-reduce-contaminacion-aire-37-respecto-epoca-carmena_497183.html"
+     "medio": "El Español",
+     "titulo": "Nuevo terremoto en Granada: un seísmo de magnitud 3,3 sacude la capital y una veintena de municipios",
+     "url": "https://www.elespanol.com/espana/andalucia/20270101/nuevo-terremoto-granada-seismo-magnitud-sacude-capital-veintena-municipios/1003744513683_0.html"
+    }
+   ]
+  },
+  {
+   "grupos": 2,
+   "lineas": [
+    "conservadora"
+   ],
+   "medios": [
+    "ABC",
+    "El Español"
+   ],
+   "palabras": [
+    "foresta",
+    "declara",
+    "incendi",
+    "benauda",
+    "granad",
+    "paraje"
+   ],
+   "titulares": [
+    {
+     "medio": "ABC",
+     "titulo": "Declarado un incendio forestal en un paraje de Vélez de Benaudalla, en Granada",
+     "url": "https://www.abc.es/espana/andalucia/granada/declarado-incendio-forestal-paraje-velez-benaudalla-granada-20270101201430-nts.html"
+    },
+    {
+     "medio": "El Español",
+     "titulo": "Declarado un incendio forestal en un paraje de Vélez de Benaudalla (Granada): es el primero del año en Andalucía",
+     "url": "https://www.elespanol.com/espana/andalucia/20270101/declarado-incendio-forestal-paraje-velez-benaudalla-granada-primero-ano-andalucia/1003744513681_0.html"
     }
    ]
   },
@@ -775,12 +817,12 @@
     "La Razón"
    ],
    "palabras": [
+    "esper",
+    "europe",
     "feijo",
     "cumbr",
-    "europe",
-    "esper",
     "agend",
-    "diez"
+    "intens"
    ],
    "titulares": [
     {
@@ -820,14 +862,6 @@
    "hora": "01/01 05:30",
    "titulo": "El sector del tráfico entra en punto muerto tras el ciberataque a la DGT",
    "url": "https://elpais.com/espana/2027-01-01/el-sector-del-trafico-entra-en-punto-muerto-tras-el-ciberataque-a-la-dgt.html"
-  },
-  {
-   "medio": "El País",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "31/12 15:26",
-   "titulo": "El arzobispo de Oviedo lanza un último mensaje del año apoyando al próximo Gobierno: “Dibuja un necesario nuevo horizonte”",
-   "url": "https://elpais.com/espana/2026-12-31/el-arzobispo-de-oviedo-lanza-un-ultimo-mensaje-del-ano-apoyando-al-proximo-gobierno-dibuja-un-necesario-nuevo-horizonte.html"
   },
   {
    "medio": "elDiario.es",
@@ -956,6 +990,70 @@
    "hora": "01/01 06:01",
    "titulo": "Terrible cuento real de Navidad",
    "url": "https://www.infolibre.es/club-infolibre/librepensadores/terrible-cuento-real-navidad_129_2243608.html"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "01/01 21:53",
+   "titulo": "El acuerdo para conectar tres veces al día Tabarca de forma regular con Alicante se anunciará en los próximos días",
+   "url": "https://cadenaser.com/comunitat-valenciana/2027/01/01/el-acuerdo-para-conectar-tres-veces-al-dia-tabarca-de-forma-regular-con-alicante-se-anunciara-en-los-proximos-dias-radio-alicante/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "01/01 21:24",
+   "titulo": "Kai, el primer bebé nacido en Ibiza este 2027",
+   "url": "https://cadenaser.com/baleares/2027/01/01/kai-el-primer-bebe-nacido-en-ibiza-este-2027-radio-ibiza/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "01/01 21:08",
+   "titulo": "Un incidente de ciberseguridad provoca devoluciones masivas y venta de nuevas entradas para los espectáculos de FIBES",
+   "url": "https://cadenaser.com/andalucia/2027/01/01/un-incidente-de-ciberseguridad-provoca-devoluciones-masivas-y-venta-de-nuevas-entradas-para-los-espectaculos-de-fibes-radio-sevilla/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "01/01 20:55",
+   "titulo": "Evacúan en camilla y en plena nevada a una montañera lesionada que recibe 2027 en el refugio de Estós",
+   "url": "https://cadenaser.com/aragon/2027/01/01/evacuan-en-camilla-y-en-plena-nevada-a-una-montanera-lesionada-que-recibe-2027-en-el-refugio-de-estos-radio-huesca/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "01/01 21:03",
+   "titulo": "Las ayudas a pacientes y familiares por desplazamiento, alojamiento y manutención se duplican en 2027",
+   "url": "https://cadenaser.com/castillayleon/2027/01/01/las-ayudas-a-pacientes-y-familiares-por-desplazamiento-alojamiento-y-manutencion-se-duplican-en-2027-radio-palencia/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "01/01 21:03",
+   "titulo": "El 2027 llega con más presión para los bolsillos de los palentinos",
+   "url": "https://cadenaser.com/castillayleon/2027/01/01/el-2027-llega-con-mas-presion-para-los-bolsillos-de-los-palentinos-radio-palencia/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "01/01 21:02",
+   "titulo": "El Ateneo de Palencia arranca el año con una exposición colectiva de once artistas locales",
+   "url": "https://cadenaser.com/castillayleon/2027/01/01/el-ateneo-de-palencia-arranca-el-ano-con-una-exposicion-colectiva-de-once-artistas-locales-radio-palencia/"
+  },
+  {
+   "medio": "Cadena SER",
+   "linea": "progresista",
+   "grupo": "prisa",
+   "hora": "01/01 20:56",
+   "titulo": "Río Antolín Hompanera, primer bebé de 2027 en Palencia",
+   "url": "https://cadenaser.com/castillayleon/2027/01/01/rio-antolin-hompanera-primer-bebe-de-2027-en-palencia-radio-palencia/"
   },
   {
    "medio": "Cadena SER",
@@ -1214,68 +1312,12 @@
    "url": "https://cadenaser.com/nacional/2027/01/01/trump-advierte-de-que-todas-las-opciones-estan-abiertas-para-cuba-y-augura-la-salida-de-los-castro-cadena-ser/"
   },
   {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "31/12 14:59",
-   "titulo": "¿Qué pasará con la vivienda en 2027?",
-   "url": "https://cadenaser.com/nacional/2026/12/31/que-pasara-con-la-vivienda-en-2027-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "01/01 16:44",
-   "titulo": "La edad de jubilación alcanza los 67 años desde este 1 de enero: cómo afecta a la jubilación anticipada, parcial y demorada",
-   "url": "https://cadenaser.com/nacional/2027/01/01/la-edad-de-jubilacion-alcanza-los-67-anos-desde-este-1-de-enero-como-afecta-a-la-jubilacion-anticipada-parcial-y-demorada-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "01/01 16:30",
-   "titulo": "Visión Sector Primario: novedades y retos para empezar 2027",
-   "url": "https://cadenaser.com/andalucia/2026/12/31/vision-sector-primario-novedades-y-retos-para-empezar-2027-radio-jerez/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "01/01 16:25",
-   "titulo": "Grecia se convierte en el primer país de la UE en prohibir el uso de redes sociales a menores de 15 años",
-   "url": "https://cadenaser.com/nacional/2027/01/01/grecia-se-convierte-en-el-primer-pais-de-la-ue-en-prohibir-el-uso-de-redes-sociales-a-menores-de-15-anos-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "01/01 15:50",
-   "titulo": "Chus Mateo, sin límites con España para el Mundial de Catar 2027: \"¿Por qué no vamos a soñar?\"",
-   "url": "https://cadenaser.com/nacional/2027/01/01/chus-mateo-sin-limites-con-espana-para-el-mundial-de-catar-2027-por-que-no-vamos-a-sonar-cadena-ser/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "01/01 13:47",
-   "titulo": "Nochevieja en Canarias: 3 bebés y ni un sólo incidente grave",
-   "url": "https://cadenaser.com/canarias/2027/01/01/nochevieja-en-canarias-3-bebes-y-ni-un-solo-incidente-grave-ser-las-palmas/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "01/01 14:42",
-   "titulo": "Dela y Gayà llegan al derbi siendo agentes libres tras desestimar ofertas de renovación",
-   "url": "https://cadenaser.com/comunitat-valenciana/2027/01/01/dela-y-gaya-llegan-al-derbi-siendo-agentes-libres-tras-desestimar-ofertas-de-renovacion-radio-valencia/"
-  },
-  {
-   "medio": "Cadena SER",
-   "linea": "progresista",
-   "grupo": "prisa",
-   "hora": "01/01 15:09",
-   "titulo": "El Barça anuncia el fichaje de Paolo Galbiati para levantar a su equipo de baloncesto",
-   "url": "https://cadenaser.com/nacional/2027/01/01/el-barca-anuncia-el-fichaje-de-paolo-galbiati-para-levantar-a-su-equipo-de-baloncesto-cadena-ser/"
+   "medio": "El Mundo",
+   "linea": "conservadora",
+   "grupo": "unidad-editorial",
+   "hora": "31/12 21:48",
+   "titulo": "Los barones del PP cierran filas con el \"tiempo nuevo\" ante sus comicios de mayo",
+   "url": "https://www.elmundo.es/espana/2026/12/31/6b369c59e4d4d86c618b4574.html"
   },
   {
    "medio": "El Mundo",
@@ -1289,14 +1331,6 @@
    "medio": "El Mundo",
    "linea": "conservadora",
    "grupo": "unidad-editorial",
-   "hora": "31/12 19:06",
-   "titulo": "El PSOE azuza al PNV y Coalición Canaria contra el nuevo Gobierno por el \"desprecio absoluto\" y la \"falta de respeto\" del PP",
-   "url": "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html"
-  },
-  {
-   "medio": "El Mundo",
-   "linea": "conservadora",
-   "grupo": "unidad-editorial",
    "hora": "31/12 20:31",
    "titulo": "Una oposición muda",
    "url": "https://www.elmundo.es/espana/2026/12/31/6b369353fc6c8377718b4585.html"
@@ -1305,9 +1339,33 @@
    "medio": "El Mundo",
    "linea": "conservadora",
    "grupo": "unidad-editorial",
-   "hora": "31/12 20:34",
-   "titulo": "El 2027, sin filtro",
-   "url": "https://www.elmundo.es/espana/2026/12/31/6b355d76e9cf4a74088b4588.html"
+   "hora": "31/12 19:06",
+   "titulo": "El PSOE azuza al PNV y Coalición Canaria contra el nuevo Gobierno por el \"desprecio absoluto\" y la \"falta de respeto\" del PP",
+   "url": "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html"
+  },
+  {
+   "medio": "El Mundo",
+   "linea": "conservadora",
+   "grupo": "unidad-editorial",
+   "hora": "31/12 19:02",
+   "titulo": "Caso Andic, dos años después: el papel de la terapeuta y la ruta en Collbató, en el epicentro de la investigación",
+   "url": "https://www.elmundo.es/cataluna/2026/12/31/6b36970ffc6c839e388b457a.html"
+  },
+  {
+   "medio": "El Mundo",
+   "linea": "conservadora",
+   "grupo": "unidad-editorial",
+   "hora": "01/01 13:44",
+   "titulo": "El PP denuncia la reducción de agentes de Policía y Guardia Civil en Ceuta",
+   "url": "https://www.elmundo.es/espana/2027/01/01/6b3798bd21efa0f77b8b45ab.html"
+  },
+  {
+   "medio": "El Mundo",
+   "linea": "conservadora",
+   "grupo": "unidad-editorial",
+   "hora": "31/12 19:10",
+   "titulo": "El 69% cree que el castrismo caerá por la presión de EEUU, pero sólo el 25% defiende apoyar a Trump",
+   "url": "https://www.elmundo.es/espana/encuestas/2026/12/31/6b369082e85ece8b2d8b4578.html"
   },
   {
    "medio": "El Mundo",
@@ -1321,9 +1379,9 @@
    "medio": "El Mundo",
    "linea": "conservadora",
    "grupo": "unidad-editorial",
-   "hora": "01/01 13:44",
-   "titulo": "El PP denuncia la reducción de agentes de Policía y Guardia Civil en Ceuta",
-   "url": "https://www.elmundo.es/espana/2027/01/01/6b3798bd21efa0f77b8b45ab.html"
+   "hora": "31/12 20:34",
+   "titulo": "El 2027, sin filtro",
+   "url": "https://www.elmundo.es/espana/2026/12/31/6b355d76e9cf4a74088b4588.html"
   },
   {
    "medio": "El Mundo",
@@ -1350,20 +1408,68 @@
    "url": "https://www.elmundo.es/espana/2027/01/01/6b375be1e9cf4a60358b4576.html"
   },
   {
-   "medio": "El Mundo",
+   "medio": "ABC",
    "linea": "conservadora",
-   "grupo": "unidad-editorial",
-   "hora": "31/12 21:48",
-   "titulo": "Los barones del PP cierran filas con el \"tiempo nuevo\" ante sus comicios de mayo",
-   "url": "https://www.elmundo.es/espana/2026/12/31/6b369c59e4d4d86c618b4574.html"
+   "grupo": "vocento",
+   "hora": "01/01 21:35",
+   "titulo": "El diputado regional del PP Dani Molina, distinguido con la Medalla de Oro al Mérito Deportivo",
+   "url": "https://www.abc.es/espana/castilla-la-mancha/diputado-regional-pp-dani-molina-distinguido-medalla-20270101210416-nt.html"
   },
   {
-   "medio": "El Mundo",
+   "medio": "ABC",
    "linea": "conservadora",
-   "grupo": "unidad-editorial",
-   "hora": "31/12 19:10",
-   "titulo": "El 69% cree que el castrismo caerá por la presión de EEUU, pero sólo el 25% defiende apoyar a Trump",
-   "url": "https://www.elmundo.es/espana/encuestas/2026/12/31/6b369082e85ece8b2d8b4578.html"
+   "grupo": "vocento",
+   "hora": "01/01 21:29",
+   "titulo": "Canal Sur se cuela en la Navidad de Carlos Alcaraz y su familia",
+   "url": "https://www.abc.es/espana/andalucia/canal-sur-cuela-navidad-carlos-alcaraz-20270101212720-nts.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "01/01 21:08",
+   "titulo": "Interceptan un dron que volaba ilegalmente entre viviendas en el espacio protegido de Melilla",
+   "url": "https://www.abc.es/espana/andalucia/interceptan-dron-volaba-ilegalmente-viviendas-espacio-protegido-20270101190047-nts.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "01/01 21:08",
+   "titulo": "Un terremoto de magnitud 3,3 con epicentro en Ogíjares sacude Granada y otras localidades cercanas",
+   "url": "https://www.abc.es/espana/andalucia/granada/terremoto-magnitud-epicentro-ogijares-sacude-granada-localidades-20270101210124-nts.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "01/01 21:06",
+   "titulo": "Un negro 2026 vuelve a elevar las víctimas de tráfico: un muerto cada tres días",
+   "url": "https://www.abc.es/espana/castilla-leon/negro-2026-vuelve-elevar-victimas-trafico-muerto-20261228210637-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "01/01 21:05",
+   "titulo": "Cuando los juegos de rol se cuelan en la escena del crimen",
+   "url": "https://www.abc.es/espana/juegos-rol-cuelan-escena-crimen-20270101010257-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "01/01 20:52",
+   "titulo": "Alma, la primera bebé de 2027 en Castilla y León, nace en Segovia",
+   "url": "https://www.abc.es/espana/castilla-leon/sara-primera-bebe-2027-provincia-burgos-20270101105238-nt.html"
+  },
+  {
+   "medio": "ABC",
+   "linea": "conservadora",
+   "grupo": "vocento",
+   "hora": "01/01 20:50",
+   "titulo": "Aaron, primogénito de Mostafa y Loubna, es el primer bebé andaluz de 2027 tras nacer un minuto después de las uvas en Almería",
+   "url": "https://www.abc.es/espana/andalucia/aaron-primogenito-mostafa-loubna-primer-recien-andaluz-20270101120222-nts.html"
   },
   {
    "medio": "ABC",
@@ -1396,14 +1502,6 @@
    "hora": "01/01 20:17",
    "titulo": "Soria abre el centenario del 27 con el reparto de 300 latas de poemas en la calle",
    "url": "https://www.abc.es/espana/castilla-leon/soria-abre-centenario-reparto-300-latas-poemas-20270101201705-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "01/01 20:06",
-   "titulo": "Alma, la primera bebé de 2027 en Castilla y León, nace en Segovia",
-   "url": "https://www.abc.es/espana/castilla-leon/sara-primera-bebe-2027-provincia-burgos-20270101105238-nt.html"
   },
   {
    "medio": "ABC",
@@ -1465,14 +1563,6 @@
    "medio": "ABC",
    "linea": "conservadora",
    "grupo": "vocento",
-   "hora": "01/01 19:00",
-   "titulo": "Interceptan un dron que volaba ilegalmente entre viviendas en el espacio protegido de Melilla",
-   "url": "https://www.abc.es/espana/andalucia/interceptan-dron-volaba-ilegalmente-viviendas-espacio-protegido-20270101190047-nts.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
    "hora": "01/01 18:51",
    "titulo": "Castilla-La Mancha llevará 33 funciones de teatro gratuitas a los pueblos afectados por la despoblación",
    "url": "https://www.abc.es/espana/castilla-la-mancha/castillala-mancha-llevara-funciones-teatro-gratuitas-pueblos-20270101185151-nt.html"
@@ -1516,54 +1606,6 @@
    "hora": "01/01 18:15",
    "titulo": "Primer joven acuchillado del año, a manos de un grupo en el Ensanche de Vallecas",
    "url": "https://www.abc.es/espana/madrid/primer-joven-acuchillado-ano-manos-grupo-ensanche-20270101173634-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "01/01 17:41",
-   "titulo": "Los Carochos llenan las calles de Riofrío de Aliste (Zamora) de simbología, tradición ancestral y caos festivos",
-   "url": "https://www.abc.es/espana/castilla-leon/carochos-llenan-calles-riofrio-aliste-zamora-simbologia-20270101174119-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "01/01 17:39",
-   "titulo": "Villaseca de la Sagra estrena un documental sobre los 25 años del Alfarero de Oro",
-   "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/villaseca-sagra-estrena-documental-sobre-anos-alfarero-20270101173923-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "01/01 17:31",
-   "titulo": "Madrid reduce la contaminación un 37% respecto a 2019 y cumple con la directiva europea por quinto año",
-   "url": "https://www.abc.es/espana/madrid/madrid-reduce-contaminacion-respecto-2019-20270101171720-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "01/01 17:24",
-   "titulo": "Rajan las cuatro ruedas del coche del alcalde de Orgaz en Año Nuevo: «No soy de desear el mal a nadie»",
-   "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/rajan-cuatro-ruedas-coche-alcalde-orgaz-ano-20270101172415-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "01/01 17:17",
-   "titulo": "Rescatada 'in extremis' una pareja que subió a la Sierra a pesar del pésimo temporal",
-   "url": "https://www.abc.es/espana/madrid/rescatadas-dos-personas-bajo-condiciones-adversas-ventisca-20270101155834-nt.html"
-  },
-  {
-   "medio": "ABC",
-   "linea": "conservadora",
-   "grupo": "vocento",
-   "hora": "01/01 17:15",
-   "titulo": "María Jesús Montero cobrará 2.272 euros más de sueldo en 14 pagas tras su elección como vicepresidenta del Senado",
-   "url": "https://www.abc.es/espana/andalucia/maria-jesus-montero-cobrara-2272-euros-sueldo-20261231065756-nts.html"
   },
   {
    "medio": "La Razón",
@@ -1689,6 +1731,14 @@
    "medio": "El Español",
    "linea": "conservadora",
    "grupo": "el-espanol",
+   "hora": "01/01 20:55",
+   "titulo": "Declarado un incendio forestal en un paraje de Vélez de Benaudalla (Granada): es el primero del año en Andalucía",
+   "url": "https://www.elespanol.com/espana/andalucia/20270101/declarado-incendio-forestal-paraje-velez-benaudalla-granada-primero-ano-andalucia/1003744513681_0.html"
+  },
+  {
+   "medio": "El Español",
+   "linea": "conservadora",
+   "grupo": "el-espanol",
    "hora": "01/01 20:42",
    "titulo": "Nuevo terremoto en Granada: un seísmo de magnitud 3,3 sacude la capital y una veintena de municipios",
    "url": "https://www.elespanol.com/espana/andalucia/20270101/nuevo-terremoto-granada-seismo-magnitud-sacude-capital-veintena-municipios/1003744513683_0.html"
@@ -1772,6 +1822,22 @@
    "hora": "31/12 16:56",
    "titulo": "Frente Amplio abre la puerta a sumarse al plantón a Feijóo: lo decidirán los partidos que lo integran en una reunión",
    "url": "https://www.elespanol.com/espana/politica/20261231/frente-amplio-abre-puerta-sumarse-planton-feijoo-decidiran-partidos-integran-reunion/1003744512942_0.html"
+  },
+  {
+   "medio": "El Debate",
+   "linea": "conservadora",
+   "grupo": "el-debate",
+   "hora": "01/01 20:23",
+   "titulo": "Los Mossos vigilan una 'rave' ilegal con cientos de asistentes españoles y extranjeros en La Granja d'Escarp (Lérida)",
+   "url": "https://www.eldebate.com/espana/cataluna/20270101/mossos-vigilan-rave-ilegal-cientos-asistentes-espanoles-extranjeros-granja-descarp-lerida_497261.html"
+  },
+  {
+   "medio": "El Debate",
+   "linea": "conservadora",
+   "grupo": "el-debate",
+   "hora": "01/01 19:30",
+   "titulo": "Activada la alerta naranja en La Coruña y Pontevedra por lluvias y por olas de hasta siete metros",
+   "url": "https://www.eldebate.com/espana/galicia/20270101/activada-alerta-naranja-coruna-pontevedra-lluvias-olas-hasta-siete-metros_497241.html"
   },
   {
    "medio": "El Debate",
@@ -2078,20 +2144,12 @@
    "url": "https://www.eldebate.com/espana/20270101/congreso-ultima-detalles-organizativos-antes-investidura-grupos-batalla-asientos_497166.html"
   },
   {
-   "medio": "El Debate",
+   "medio": "The Objective",
    "linea": "conservadora",
-   "grupo": "el-debate",
-   "hora": "01/01 12:32",
-   "titulo": "La doble faceta empresarial y solidaria de Mayte García Salom, la exmujer de Santiago Cañizares",
-   "url": "https://www.eldebate.com/espana/comunidad-valenciana/20270101/doble-faceta-empresarial-solidaria-mayte-garcia-salom-exmujer-canizares_497137.html"
-  },
-  {
-   "medio": "El Debate",
-   "linea": "conservadora",
-   "grupo": "el-debate",
-   "hora": "01/01 12:27",
-   "titulo": "El PP felicita 2027 con un vídeo de estilo anime en el que Feijóo aparece en Moncloa: «Un futuro que escribir»",
-   "url": "https://www.eldebate.com/espana/20270101/pp-felicita-2027-video-estilo-anime-feijoo-aparece-moncloa-futuro-escribir_497162.html"
+   "grupo": "the-objective",
+   "hora": "01/01 21:29",
+   "titulo": "Santiago Abascal llama a «recuperar» Ceuta tras haber sido «abandonada por Sánchez»",
+   "url": "https://theobjective.com/espana/politica/2027-01-01/abascal-recuperar-ceuta-sanchez/"
   },
   {
    "medio": "The Objective",
@@ -2244,14 +2302,6 @@
    "hora": "01/01 05:25",
    "titulo": "Yolanda Díaz deja el cargo con una media de mortalidad laboral superior a sus predecesoras",
    "url": "https://theobjective.com/espana/politica/2027-01-01/yolanda-diaz-deja-cargo-mortalidad-laboral-superior/"
-  },
-  {
-   "medio": "The Objective",
-   "linea": "conservadora",
-   "grupo": "the-objective",
-   "hora": "01/01 05:25",
-   "titulo": "¿Qué hacía Bolaños pasando la Navidad en Tánger tras solo cinco meses de la invasión de Ceuta?",
-   "url": "https://theobjective.com/espana/tribunales/2027-01-01/meses-invasion-ceuta-bolanos-navidad-tanger/"
   },
   {
    "medio": "COPE",
@@ -2414,20 +2464,36 @@
    "url": "https://www.lavanguardia.com/politica/20270101/11715247/sera-ministro-catalan-feijoo.html"
   },
   {
-   "medio": "La Vanguardia",
-   "linea": "centro",
-   "grupo": "godo",
-   "hora": "31/12 15:42",
-   "titulo": "Azcón elige Sijena para dar su discurso de fin de año",
-   "url": "https://www.lavanguardia.com/politica/20261231/11720334/azcon-elige-sijena-dar-discurso-ano.html"
-  },
-  {
    "medio": "20minutos",
    "linea": "centro",
    "grupo": "20minutos",
    "hora": "01/01 10:04",
    "titulo": "Vera y Aitana Alejandra, dos niñas nacidas en Madrid y Valencia, se convierten en las primeras bebés españolas de 2027",
    "url": "https://www.20minutos.es/nacional/vera-primera-bebe-nacida-2027-espana_7079595_0.html"
+  },
+  {
+   "medio": "20minutos",
+   "linea": "centro",
+   "grupo": "20minutos",
+   "hora": "01/01 20:00",
+   "titulo": "Comprobar cuponazo ONCE: resultados de hoy, viernes 1 de enero de 2027",
+   "url": "https://www.20minutos.es/nacional/comprobar-cuponazo-once-resultados-hoy-viernes-1-enero-2027_7079689_0.html"
+  },
+  {
+   "medio": "20minutos",
+   "linea": "centro",
+   "grupo": "20minutos",
+   "hora": "01/01 20:00",
+   "titulo": "Comprobar Euromillones: resultados de hoy, viernes 1 de enero de 2027",
+   "url": "https://www.20minutos.es/nacional/comprobar-euromillones-resultados-hoy-viernes-1-enero-2027_7079688_0.html"
+  },
+  {
+   "medio": "20minutos",
+   "linea": "centro",
+   "grupo": "20minutos",
+   "hora": "01/01 20:00",
+   "titulo": "Comprobar Bonoloto: resultados de hoy, viernes 1 de enero de 2027",
+   "url": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-viernes-1-enero-2027_7079687_0.html"
   },
   {
    "medio": "20minutos",
@@ -2564,14 +2630,6 @@
    "hora": "31/12 16:42",
    "titulo": "Frente Amplio decidirá en su próxima reunión si acude a la ronda de contactos que plantea Feijóo antes de su investidura",
    "url": "https://www.20minutos.es/nacional/frente-amplio-decidira-su-proxima-reunion-si-acude-ronda-contactos-que-plantea-feijoo-antes-su-investidura_7079550_0.html"
-  },
-  {
-   "medio": "20minutos",
-   "linea": "centro",
-   "grupo": "20minutos",
-   "hora": "31/12 15:26",
-   "titulo": "Portugal y España competirán finalmente por separado por una gigafactoría europea de IA",
-   "url": "https://www.20minutos.es/nacional/portugal-espana-competiran-finalmente-por-separado-por-una-gigafactoria-europea-ia_7079531_0.html"
   },
   {
    "medio": "Europa Press",
