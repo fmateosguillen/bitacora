@@ -6,12 +6,22 @@
    "fecha": "2026-11-29",
    "tipo": "generales",
    "estado": "provisional",
-   "nota": "Recuento provisional de la noche electoral (Ministerio del Interior). Los resultados oficiales son los que publique la Junta Electoral Central en el BOE.",
+   "nota": "Votos: recuento provisional de la noche electoral (Ministerio del Interior). Los escaños ya cuentan el voto desde el extranjero, que dio al PSOE un diputado de A Coruña que era del BNG. Los resultados oficiales son los que publique la Junta Electoral Central en el BOE.",
    "fuentes": [
     {
      "nombre": "Ministerio del Interior: resultados provisionales",
      "url": "https://resultados.29neleccionesgenerales.es/",
      "tipo": "oficial"
+    },
+    {
+     "nombre": "El Independiente (EFE): el PSOE gana un escaño a costa del BNG por el voto exterior",
+     "url": "https://www.elindependiente.com/espana/2026/12/04/el-psoe-gana-un-escano-a-costa-del-bng-por-el-recuento-del-voto-cera/",
+     "tipo": "prensa"
+    },
+    {
+     "nombre": "El Español: el voto exterior deja al PSOE con 117 escaños",
+     "url": "https://www.elespanol.com/espana/politica/20261208/psoe-gana-voto-cera-circunscripciones-vencido-solo-pp-baja/1003744486652_0.html",
+     "tipo": "prensa"
     }
    ],
    "provincias": [
@@ -1126,14 +1136,14 @@
        "nombre": "PSdeG-PSOE",
        "votos": 201429,
        "voto": 27.47,
-       "escanos": 2
+       "escanos": 3
       },
       {
        "partido": "bng",
        "nombre": "B.N.G.",
        "votos": 135365,
        "voto": 18.46,
-       "escanos": 2
+       "escanos": 1
       },
       {
        "partido": "vox",
