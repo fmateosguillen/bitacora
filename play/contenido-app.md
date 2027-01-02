@@ -65,17 +65,48 @@ URL: `https://github.com/fmateosguillen/bitacora/blob/main/docs/privacidad.md`
 
 ## Apps gubernamentales
 
-**No.** Bitácora no está hecha por ni para ningún organismo público.
+**No.** Bitácora no está hecha por ni para ningún organismo público (declaración «Apps gubernamentales»: no).
 
-## Apps de noticias
+## Apps de noticias (declaración obligatoria)
 
-Al elegir la categoría «Noticias y revistas», Play pregunta si es una app de
-noticias. Respuesta: **Sí**. Lo que piden ya lo tenemos:
+Como la app va en «Noticias y revistas», Play Console pide la declaración de
+apps de noticias (Contenido de la app → Noticias y revistas). Respuesta: **Sí,
+es una app de noticias** (de actualidad, resúmenes con fuentes). Lo que Google
+exige y dónde lo cumplimos:
 
-- Quién la publica y cómo contactar: ficha de la tienda, política de privacidad
-  y la pantalla «Cómo verificamos» (sección «Quién hace Bitácora»).
-- Fuentes y enlaces a cada documento original.
-- Aviso de que no es una app oficial (en la descripción y dentro de la app).
+- **Contacto por URL, que se encuentre dentro de la app y sea la misma que
+  declares:** `https://github.com/fmateosguillen/bitacora/issues`. En la app
+  está en Ajustes → «Reportar un fallo» y en la política de privacidad. No vale
+  solo un perfil de redes sociales.
+- **Fecha en cada noticia:** sí, cada hecho lleva su fecha.
+- **Contenido reciente** (de menos de 30 días en apps de actualidad): sí, se
+  publica cada día.
+- **Fuente de cada noticia:** sí, cada hecho enlaza a su documento oficial o a
+  los medios que lo confirman. Como no hay firmas de periodistas, el editor que
+  se declara es la propia app: **Bitácora (Utraque Unum)**.
+- **Propósito principal:** informar. Sin anuncios ni afiliados.
+
+Si Play pregunta si usa inteligencia artificial para resumir: **sí**, los
+resúmenes se redactan con ayuda de IA a partir de fuentes oficiales y se
+enlaza siempre el original.
+
+## Apps que hablan de información del Gobierno
+
+No hay que declarar nada aparte, pero Google exige dos cosas, y ya están:
+
+- Fuentes visibles **en la descripción de la tienda**: la descripción completa
+  termina con los enlaces a boe.es, congreso.es, senado.es, lamoncloa.gob.es e
+  interior.gob.es.
+- Dejar claro que **no representa al Gobierno ni a ningún partido**: está en la
+  descripción («Aviso importante») y dentro de la app (Ajustes y «Cómo
+  verificamos»).
+
+## Elecciones
+
+Google no tiene una declaración especial para apps que muestran resultados
+electorales. Solo pide permiso oficial a las apps que sirven **para votar** o
+hacen trámites, y Bitácora no lo hace. Los resultados se muestran con su
+fuente (Ministerio del Interior y Junta Electoral Central en el BOE).
 
 ## Funciones financieras, salud, VPN, permisos sensibles
 

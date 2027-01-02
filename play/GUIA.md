@@ -27,6 +27,10 @@ Tiempo total: unos 20 días, casi todo esperando.
    debajo del nombre de la app (que sigue siendo «Bitácora: Diario político»).
    Con una cuenta personal, Google enseña además tu nombre legal y tu país en
    la ficha. El nombre de desarrollador se puede cambiar cuando quieras.
+   **Ojo:** en el perfil de pagos va tu **nombre real, como en el DNI**. Si
+   pones ahí «Utraque Unum», la verificación de identidad falla. Se corrige en
+   https://payments.google.com/#settings → Nombre → Editar (puede tardar hasta
+   5 días laborables).
 4. Paga los **25 $** (pago único, nunca más).
 5. Verifica tu identidad con el **DNI** y tu teléfono. Google también puede
    pedirte que instales la app **Play Console** en tu Android para confirmar
