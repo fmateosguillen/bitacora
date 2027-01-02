@@ -1,12 +1,13 @@
 # Política de privacidad de Bitácora
 
-Última actualización: 3 de diciembre de 2026.
+Última actualización: 2 de enero de 2027.
 
 Bitácora («Bitácora: Diario político») es una app gratuita e independiente que
 explica la actualidad política española con fuentes oficiales. No es una app
 oficial y no representa al Gobierno ni a ninguna institución o partido.
 
-Responsable: Francisco Javier Mateos Guillén, desarrollador de la app.
+Responsable: Francisco Javier Mateos Guillén, que publica la app con el nombre
+de desarrollador «Utraque Unum».
 Contacto: abre una incidencia en
 https://github.com/fmateosguillen/bitacora/issues
 
