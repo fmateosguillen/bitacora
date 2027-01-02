@@ -2,6 +2,153 @@
   "actualizado": "2026-12-01T09:30:00+01:00",
   "entradas": [
     {
+      "fecha": "2027-01-02",
+      "numero": 33,
+      "resumen": "Con el año nuevo, todas las compañías deben dar internet fijo donde ya llegan, y no solo Telefónica. También cambia el cálculo del impuesto sobre la renta para las segundas viviendas. Castilla y León duplica sus ayudas para ir al hospital de otra provincia.",
+      "hechos": [
+        {
+          "id": "2027-01-02-internet-fijo-todas-companias",
+          "tipo": "ley",
+          "partidos": [],
+          "titulo": "Telefónica deja de ser la compañía obligada a dar internet fijo",
+          "resumen": "Desde este viernes, 1 de enero, Telefónica ya no es la única compañía obligada por ley a dar teléfono e internet fijos. Ahora esa obligación la tienen todas las compañías, en los edificios donde ya dan servicio. La velocidad mínima garantizada sube de 10 a 100 megas de bajada.",
+          "queSignifica": "Si pides internet o teléfono fijo, puedes elegir entre las compañías que llegan a tu edificio. Tienen 30 días para conectarte, salvo causas ajenas a ellas. Si ninguna te atiende, puedes reclamar al Ministerio para la Transformación Digital. Quienes cobran el ingreso mínimo vital tendrán derecho a una tarifa social, al menos un 25 % más barata que el precio medio. El organismo que vigila la competencia (CNMC) tiene seis meses para calcular ese precio medio. Los jubilados y pensionistas con pocos ingresos que ya tenían el descuento de Telefónica (abono social) lo conservan. Ese descuento ya no admite personas nuevas. El Gobierno dice que ya no hace falta obligar a una sola compañía. Entre fibra, radio y satélite, la conexión llega a casi todo el país.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: orden que pone fin a la obligación de Telefónica",
+              "url": "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24784.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "BOE: reglamento del servicio universal de telecomunicaciones",
+              "url": "https://www.boe.es/boe/dias/2026/11/19/pdfs/BOE-A-2026-24190.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Ministerio para la Transformación Digital: nota sobre el nuevo reglamento",
+              "url": "https://digital.gob.es/content/dam/portal-mtdfp/comunicacion/comunicacion_setid/2026/11/2026-11-17/261117_NdP_Servicio%20Universal%20CMin_.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Libertad Digital: Telefónica deja de ser el prestador del servicio universal",
+              "url": "https://www.libertaddigital.com/libremercado/2027-01-01/casi-30-anos-despues-telefonica-deja-de-ser-el-prestador-del-servicio-universal-de-telecomunicaciones-7511710/",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "consumo"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "Telefónica",
+            "internet",
+            "teléfono fijo",
+            "fibra",
+            "abono social",
+            "ingreso mínimo vital",
+            "tarifa social"
+          ],
+          "territorios": [
+            "estado"
+          ],
+          "dibujo": "telefono"
+        },
+        {
+          "id": "2027-01-02-segundas-viviendas-irpf",
+          "tipo": "ley",
+          "partidos": [],
+          "titulo": "Cambia lo que se declara en la renta por una segunda vivienda",
+          "resumen": "Desde este viernes, 1 de enero, cambia el cálculo del impuesto sobre la renta (IRPF) para las segundas viviendas sin alquilar. Hacienda sumará el valor catastral de todas las casas de ese tipo que tenga una persona. Cuanto mayor sea la suma, mayor será el porcentaje, del 1,1 % al 3 %.",
+          "queSignifica": "Si tienes una segunda casa para tu uso o vacía, Hacienda cuenta una parte de su valor catastral como si fuera un ingreso tuyo. El valor catastral es el que aparece en el recibo del IBI. Hasta ahora esa parte era el 2 %, o el 1,1 % si el valor se había revisado hace poco. Ahora será el 1,1 % de los primeros 100.000 €. Por lo que pase de ahí y hasta 500.000 €, el 1,5 %. Después, el 2 % hasta un millón y el 3 % a partir de esa cifra. No es lo que pagas: esa cantidad se suma a tus ingresos. Por ejemplo, con una casa de 80.000 € de valor catastral se suman 880 € al año. Tu vivienda habitual no cuenta. Lo notarás en la declaración de 2027, que se presenta en 2028. El Congreso dio el visto bueno a la norma en noviembre.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "BOE: norma urgente de vivienda de octubre de 2026 (artículo 6)",
+              "url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-20823-consolidado.pdf",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Agencia Tributaria: los nuevos porcentajes, con la tabla completa",
+              "url": "https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/real-decreto-ley-29-2026.html",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Agencia Tributaria: cómo se calcula la renta de estas viviendas",
+              "url": "https://sede.agenciatributaria.gob.es/Sede/vivienda-otros-inmuebles/imputacion-rentas-inmobiliarias/calculo-renta-imputada.html",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "El Debate: qué aprobó la Diputación Permanente del Congreso sobre vivienda",
+              "url": "https://www.eldebate.com/economia/20261112/vivienda-aprueba-hoy-diputacion-permanente-no-salvo-sorpresa-medidas-decretos-maricarmen_479525.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "impuestos",
+            "vivienda"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "segunda vivienda",
+            "segunda residencia",
+            "casa vacía",
+            "IRPF",
+            "valor catastral",
+            "Hacienda",
+            "declaración de la renta"
+          ],
+          "territorios": [
+            "estado"
+          ],
+          "dibujo": "vivienda"
+        },
+        {
+          "id": "2027-01-02-castilla-y-leon-ayudas-viajes-hospital",
+          "tipo": "ley",
+          "partidos": [],
+          "titulo": "Castilla y León duplica las ayudas por ir al hospital de otra provincia",
+          "resumen": "La Junta de Castilla y León (el Gobierno de la comunidad) paga el doble a los pacientes que van a un hospital de otra provincia. Se aplica desde este viernes, 1 de enero. La ayuda por viaje pasa de 9 a 18 céntimos por kilómetro. Para comer son 12 € al día y para dormir, 43,20 €.",
+          "queSignifica": "Si la sanidad pública de Castilla y León te manda a un hospital de otra provincia, puedes pedir esta ayuda. Cuentan los kilómetros de ida y de vuelta. Si vas en autobús o tren, guarda los billetes: no te pagarán más de lo que costaron. Quien te acompaña cobra lo mismo por el viaje, pero solo si usa transporte público y presenta sus billetes. Los viajes de antes del 1 de enero se pagan con las cantidades anteriores. La Junta calcula que costará 5,15 millones de euros al año, unos 2,57 millones más que ahora.",
+          "sello": "oficial",
+          "fuentes": [
+            {
+              "nombre": "Boletín Oficial de Castilla y León: sumario del 22 de diciembre, con la orden de Sanidad",
+              "url": "https://bocyl.jcyl.es/boletin.do?fechaBoletin=22/12/2026",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "Junta de Castilla y León: las ayudas a pacientes y familiares se duplican",
+              "url": "https://comunicacion.jcyl.es/web/jcyl/Comunicacion/es/Plantilla100Detalle/1284877983892/NotaPrensa/1285709284754/Comunicacion",
+              "tipo": "oficial"
+            },
+            {
+              "nombre": "elDiario.es: Castilla y León duplica las ayudas a pacientes y acompañantes",
+              "url": "https://www.eldiario.es/castilla-y-leon/sociedad/castilla-leon-duplica-ayudas-pacientes-acompanantes-acudan-hospital-provincia_1_13752670.html",
+              "tipo": "prensa"
+            }
+          ],
+          "temas": [
+            "sanidad"
+          ],
+          "subtemas": [],
+          "etiquetas": [
+            "hospital",
+            "pacientes",
+            "acompañantes",
+            "kilometraje",
+            "ayudas",
+            "Sacyl",
+            "alojamiento"
+          ],
+          "territorios": [
+            "castilla-y-leon"
+          ],
+          "dibujo": "sanidad"
+        }
+      ]
+    },
+    {
       "fecha": "2027-01-01",
       "numero": 32,
       "resumen": "El salario mínimo sube a 1.286 € y los autónomos pequeños podrán declarar el IVA una vez al año. Además, cambian impuestos en Madrid y en Castilla y León, y acaba la misión de la ONU en Líbano. La Unión Europea prohíbe ya el gas ruso que llega en barco.",
@@ -5260,8 +5407,13 @@
           "titulo": "Cataluña empezará 2027 con el presupuesto de 2026",
           "resumen": "El Gobierno catalán aprobó el martes 22 de diciembre seguir en 2027 con las cuentas de 2026, porque no hay unas nuevas. También aprobó un decreto ley con medidas para ese tiempo. El sueldo de los empleados públicos podrá subir hasta un 4,5 %.",
           "queSignifica": "Los servicios públicos siguen funcionando con normalidad. Sube un 3,5 % el IRSC, el dato que se usa para saber quién puede pedir muchas ayudas en Cataluña. Queda en 829,92 € al mes. El Parlament aún tiene que votar el decreto ley. Alícia Romero, consejera de Economía, dice que ya se ha gastado el 83 % del dinero de 2026. Oriol Junqueras, de ERC, no quiere negociar ahora unas cuentas nuevas. Dice que un presupuesto «que no aporta nuevos recursos no es una opción que entusiasme a casi nadie».",
-          "sello": "contrastado",
+          "sello": "oficial",
           "fuentes": [
+            {
+              "nombre": "Diari Oficial de la Generalitat de Catalunya (en la web del BOE): Decreto ley 9/2026",
+              "url": "https://www.boe.es/ccaa/dogc/2026/9821/f00001-00014.pdf",
+              "tipo": "oficial"
+            },
             {
               "nombre": "Demócrata: decreto del Govern para la prórroga presupuestaria de 2027",
               "url": "https://www.democrata.es/ca/lleis/consell-govern/el-govern-aprova-el-decret-per-autoritzar-deute-i-avals-durant-la-prorroga-pressupostaria-del-2027/",
@@ -5283,7 +5435,6 @@
               "tipo": "prensa"
             }
           ],
-          "documentoEsperado": "el decreto ley en el Diari Oficial de la Generalitat de Catalunya (DOGC)",
           "temas": [
             "impuestos",
             "territorial"
@@ -6017,8 +6168,13 @@
           "titulo": "Madrid aprueba su presupuesto de 2027 con los votos del PP",
           "resumen": "La Asamblea de Madrid aprobó el viernes 18 de diciembre el presupuesto de la Comunidad para 2027. Votó a favor el PP, que tiene mayoría absoluta. Más Madrid, PSOE y Vox votaron en contra.",
           "queSignifica": "El presupuesto decide en qué gasta la Comunidad de Madrid el dinero de hospitales, colegios y transporte. Sanidad es la partida más grande, con unos 12.000 millones de euros. El Gobierno regional anuncia seis rebajas de impuestos. Una de ellas es para menores de 40 años que compren una vivienda de segunda mano para vivir en ella. Más Madrid y PSOE critican la falta de acuerdo y ven fallos en vivienda, educación y sanidad. Vox critica que no se incluya la «prioridad nacional», un criterio que pide para las ayudas públicas.",
-          "sello": "contrastado",
+          "sello": "oficial",
           "fuentes": [
+            {
+              "nombre": "Boletín Oficial de la Comunidad de Madrid (BOCM): Ley 12/2026, presupuestos para 2027",
+              "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/29/BOCM-20261229-1.PDF",
+              "tipo": "oficial"
+            },
             {
               "nombre": "Telemadrid: la Comunidad de Madrid aprueba sus presupuestos para 2027",
               "url": "https://www.telemadrid.es/noticias/madrid/comunidad-madrid-aprueba-presupuestos-2027-cuentas-mas-altas-historia_1_2883851.html",
@@ -6040,7 +6196,6 @@
               "tipo": "prensa"
             }
           ],
-          "documentoEsperado": "la ley de presupuestos de 2027 en el boletín de la Comunidad de Madrid (BOCM)",
           "temas": [
             "impuestos",
             "territorial"
@@ -9289,7 +9444,6 @@
               "tipo": "prensa"
             }
           ],
-          "documentoEsperado": "el cese de Tezanos en el Boletín Oficial del Estado (BOE)",
           "temas": [
             "gobierno"
           ],
